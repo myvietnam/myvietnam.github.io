@@ -19,7 +19,7 @@ You can also open `index.html` directly in a browser; the site uses relative pat
 index.html          Home — themes and featured books
 history.html        Lịch Sử section — three history sources
 library.html        Curated research index with links to relevant books
-music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records, Thúy Nga Paris TNCD catalogue, voices of the north, dilib.vn audiophile shelf, YouTube/SoundCloud picks
+music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records, Thúy Nga Paris TNCD catalogue, voices of the north, 19 dilib.vn audiophile streams, 11 official YouTube and 30 SoundCloud picks
 audiobooks.html     Audiobooks — 28 complete readings: Daoist and Buddhist works (archive.org) plus literature, history and folk tales (dilib.vn)
 collections.html    Downloadable collections: 15-volume history, Nguyễn Quang A, archive selection
 books.html          The nine source books with bibliographic notes
