@@ -19,7 +19,8 @@ You can also open `index.html` directly in a browser; the site uses relative pat
 index.html          Home — themes and featured books
 history.html        Lịch Sử section — three history sources
 library.html        Curated research index with links to relevant books
-music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, audiobooks
+music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography
+audiobooks.html     Audiobooks — 17 complete readings of Daoist and Buddhist works
 collections.html    Downloadable collections: 15-volume history, Nguyễn Quang A, archive selection
 books.html          The nine source books with bibliographic notes
 about.html          About the project and how sources were used
@@ -36,7 +37,8 @@ sources/           Source notes and reading log
 - Each topic page summarises ideas from the books in the author's voice, with short attributed excerpts rather than long reproduction.
 - The Library page is original research prose only: it does not reproduce book text. Its six sections cover culture, literature/literacy, music, poetry, customs and pre-modern history. Book lists hold titles, authors, the source library and external reading links; politics, modern warfare, dissident memoirs and other sensitive topics are excluded.
 - The library draws on three open collections: Tiếu Lùn (tieulun.hd.free.fr), Dân Tộc King (dantocking.com) and Việt Nam Thư Quán (vietnamthuquan.eu). Each card names its source.
-- The Music page links to audio hosted on archive.org and Dân Tộc King. No audio is stored in this repo and no embedded player is used.
+- The Music and Audiobooks pages link to audio hosted on archive.org and Dân Tộc King. No audio is stored in this repo. Album and audiobook cards use archive.org's embedded player; track lists link to the files directly.
+- Audiobooks were split out of the Music section into their own page.
 - Vietnamese and English versions sit side by side in the markup and are toggled with `data-lang`.
 - The original PDFs remain in their source folders and are deliberately not copied into this repo.
 - Large PDFs and archive files are distributed through GitHub Releases, not committed to Git. `collections.html` reads their asset URLs; read-online links use Google Docs Viewer for PDFs.

@@ -62,10 +62,10 @@ img { max-width: 100%; height: auto; }
 .brand-text strong { font-family: var(--serif); font-size: 17px; letter-spacing: .01em; }
 .brand-text small { font-size: 10px; letter-spacing: .17em; text-transform: uppercase; color: var(--muted); }
 
-.site-nav { display: flex; align-items: center; gap: 2px; margin-left: auto; }
+.site-nav { display: flex; align-items: center; gap: 1px; margin-left: auto; }
 .site-nav a {
-  color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 600;
-  padding: 9px 10px; border-radius: 8px; white-space: nowrap;
+  color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 600;
+  padding: 9px 9px; border-radius: 8px; white-space: nowrap;
 }
 .site-nav a:hover, .site-nav a[aria-current="page"] { background: var(--paper-deep); color: var(--red-dark); }
 

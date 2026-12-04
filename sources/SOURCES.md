@@ -97,11 +97,20 @@ The `library.html` page is a separate, research-led layer and does not draw on t
 `music.html` is the listening wing. Nothing is hosted here; every link points at the original archive.
 
 - `BayMuoiNamTinhCaVNHoaiNam_201903` — *70 Năm Tình Ca Việt Nam*, Hoài Nam, uploaded by Jeffrey Thai, 2019. 94 MP3 parts, listed individually with titles normalised from the archive filenames. A second upload of the same series exists as `70NamTinhCaTrongTanNhacVietNam` and is linked once rather than duplicated.
-- Jeffrey Thai's 69 uploads were classified by hand. The 26 music items are kept: the Mai Quốc Huy *Sến* series (1–5) plus *Kiếp Tằm*, *Bội Bạc*, *Hạnh Phúc Quanh Đây* and *Trả Nhẫn Kim Cương*; and solo or instrumental records by Nguyễn Hồng Ân, Vũ Thu Hiền, Lưu Hồng, Tuấn Vũ, Chu Tử, Trịnh Công Sơn and Vương Hồng Sen. Excluded: audiobooks of world novels, political memoirs, talk programmes and erotic fiction.
+- Jeffrey Thai's 69 uploads were classified by hand. The 24 music items kept are the Mai Quốc Huy *Sến* series (1–5) plus *Kiếp Tằm*, *Bội Bạc*, *Hạnh Phúc Quanh Đây* and *Trả Nhẫn Kim Cương*, and solo or instrumental records by Nguyễn Hồng Ân, Lưu Hồng, Tuấn Vũ, Chu Tử and Trịnh Công Sơn. Excluded: audiobooks of world novels, political memoirs, talk programmes and erotic fiction. `DEMGIUABANNGAYVUTHUHIEN_201903` (*Đêm Giữa Ban Ngày*, Vũ Thu Hiền) was removed on review — it is a dissident memoir, not an album.
 - Discography section: Trang Mỹ Dung's complete archive.org presence, found with `subject:"Trang Mỹ Dung"` (18 items) plus one live video found under `title:"Trang Mỹ Dung"`. That is 18 releases and 465 tracks, grouped into the five-volume *Các nhạc phẩm mới thu âm* series (2013–2019), five themed CDs, four compilations, and four sacred-music / tân cổ releases. Each album uses archive.org's `/embed/` player; the uploads carry the *Trang Mỹ Dung Collection* tag and the descriptions credit the Jeffrey Thai Blog. Songwriter frequency in the track lists — Anh Bằng (34), Lê Dinh (27), Trúc Phương (24), Lam Phương (22), Minh Kỳ (16) — is what the introduction describes.
 - Archival material: the eight Phạm Duy performances from Pete Seeger's *Rainbow Quest* (1966, items `RainbowQuest3004`–`3011`) and the twelve Vietnamese sides of *Mekong River Lament: Thailand and Vietnam at 78 RPM*.
 - Audiobooks: 16 of the 25 items on Dân Tộc King's *Sách nói* page, mostly Nguyễn Duy Cần's translations and commentaries on Laozi, the Yijing and Buddhist texts, plus Trần Trọng Kim's *Phật Lục*. Divination, physiognomy, alchemy and out-of-body titles were excluded.
 - The archive.org "CD Vietnamese Music" search returns mostly unrelated results (American war-era compilations, remixes, Quran recitations). Targeted subject and creator queries were used instead; low-metadata single-track uploads were not included.
+
+## Audiobooks
+
+`audiobooks.html` was split out of the Music section so that spoken books are not mixed with song.
+
+- Source: Dân Tộc King's *Sách nói* page (`https://www.dantocking.com/p/sach-noi-audio-books.html`), which embeds 25 archive.org items.
+- Selected: 17, grouped as Laozi and the Daoist school (5), the Yijing (2), Buddhist thought and Zen (5), living and conduct (4), and one music memoir. Runtime is about 68 hours for the sixteen philosophical titles.
+- Excluded: divination (*Nhập môn Chu Dịch dự đoán học*, *Tướng Mệnh khảo luận*, *Băng Giám*), alchemy (*Thuật Tự Tiên*, *Thượng Thanh Huỳnh Đình Nội Cảnh Kinh*), out-of-body practice (*Phép Xuất Hồn*), medical classics and meditation manuals.
+- Author review: every author was checked against the site's exclusion rule. *Hồi Ký 50 Năm Mê Hát* (Vương Hồng Sen) was kept only after reviewing its seven chapter titles, which cover singing rather than politics; it is treated as a music memoir and is the one item that could be dropped if a stricter line is preferred.
 
 ## Downloadable collections
 
