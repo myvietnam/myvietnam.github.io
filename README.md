@@ -32,7 +32,7 @@ sources/           Source notes and reading log
 ## Content principles
 
 - Each topic page summarises ideas from the books in the author's voice, with short attributed excerpts rather than long reproduction.
-- The Library page is original research prose only: it does not reproduce book text. Its book lists hold titles, authors and external reading links, with politics, dissident memoirs and other sensitive topics excluded.
+- The Library page is original research prose only: it does not reproduce book text. Its six sections cover culture, literature, music, poetry, customs and pre-modern history. Book lists hold titles, authors and external reading links; politics, modern warfare, dissident memoirs and other sensitive topics are excluded.
 - Vietnamese and English versions sit side by side in the markup and are toggled with `data-lang`.
 - The original PDFs remain in their source folders and are deliberately not copied into this repo.
 

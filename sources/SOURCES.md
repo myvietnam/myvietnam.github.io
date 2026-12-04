@@ -86,8 +86,8 @@ File: `E:/Ebooks/Vietnam/Lich su/Sach/Viet nam Su Luoc.pdf` (252 pages)
 
 The `library.html` page is a separate, research-led layer and does not draw on the nine PDFs above.
 
-- Source of titles: the public Tiếu Lùn mirror of the Drive collection, `https://tieulun.hd.free.fr/index.php/sachvanhoa`, sampled from the Văn hóa, Văn chương, Âm nhạc, Thi ca and Phong tục listings. Access required solving the site's arithmetic check; the sampled catalogue held 135 distinct records.
-- Selected: 30 titles across five sections — culture (5), literature (6), music (6), poetry (5), customs (8). Every selected reading URL was checked against the sampled catalogue before being added to `assets/js/library-data.js`.
-- Excluded: politics, dissident memoirs and other sensitive material, in line with the site's scope.
+- Source of titles: the public Tiếu Lùn mirror of the Drive collection. Culture, literature, music, poetry and customs came from `https://tieulun.hd.free.fr/index.php/sachvanhoa` (135 sampled records). History came from the companion mirror `https://tieulun.hd.free.fr/index.php/sachlichsu`, whose listing is embedded in an iframe pointing to `Sach.php?cat1=LichSu`; a stratified sample of 26 pages yielded 260 records out of 1,350 titles. Access required solving the site's arithmetic check.
+- Selected: 45 titles across six sections — culture (5), literature (6), music (6), poetry (5), customs (8), history (15). Every selected reading URL was checked against the sampled catalogues before being added to `assets/js/library-data.js`.
+- Excluded: politics, modern warfare, dissident memoirs and other sensitive material, in line with the site's scope. The history section therefore keeps to pre-modern chronicles, archaeology, early kingdoms, dynastic outlines, material culture and historiography.
 - The essays on the Library page are written in the site's own words from general reference sources. No book text is quoted or reproduced there, and no PDFs are hosted; each card links to the source library's reading view.
 - To update the index, edit only `window.VN_LIBRARY` in `assets/js/library-data.js`; `library.js` renders the cards and `main.js` applies the search filter.

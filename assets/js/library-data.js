@@ -1,7 +1,7 @@
 /*
  * Curated links from the Tiếu Lùn mirror of the Drive collection.
- * Only culture, literature, music, poetry and customs are included.
- * Politics, memoirs of dissidents and other sensitive topics are excluded.
+ * Only culture, literature, music, poetry, customs and non-sensitive history are included.
+ * Politics, memoirs of dissidents, modern warfare and other sensitive topics are excluded.
  * To update the library, edit this array only; library.html renders it.
  */
 window.VN_LIBRARY = [
@@ -58,6 +58,26 @@ window.VN_LIBRARY = [
       { title: "Dựng Vợ Gả Chồng: Hôn Lễ Và Nghi Thức", author: "Phạm Côn Sơn, Nguyễn Minh Tiến", url: "https://tieulun.hd.free.fr/view.php?file=DungVoGaChongHonLeVaNghiThuc_PhamConSonNguyenMinhTien" },
       { title: "Nhà Ở Theo Phong Tục Dân Gian", author: "Văn Dương Sĩ", url: "https://tieulun.hd.free.fr/view.php?file=NhaOTheoPhongTucDanGian_VanDuongSi" },
       { title: "Nét Đẹp Phong Tục Các Dân Tộc Thiểu Số", author: "Vi Hoàng", url: "https://tieulun.hd.free.fr/view.php?file=NetDepPhongTucCacDanTocThieuSo_ViHoang" }
+    ]
+  },
+  {
+    section: "history",
+    books: [
+      { title: "Vương Quốc Phù Nam Và Văn Hóa Óc Eo", author: "", url: "https://tieulun.hd.free.fr/view.php?file=VuongQuocPhuNamVaVanHoaOcEo" },
+      { title: "Vương Quốc Champa Lịch Sử 33 Năm Cuối Cùng", author: "Po Dhama", url: "https://tieulun.hd.free.fr/view.php?file=VuongQuocChampaLichSu33NamCuoiCung_PoDhama" },
+      { title: "12 Sứ Quân", author: "Vũ Ngọc Đình", url: "https://tieulun.hd.free.fr/view.php?file=12SuQuan_VuNgocDinh" },
+      { title: "Vương Triều Lý (1009-1226)", author: "Nguyễn Quang Ngoc", url: "https://tieulun.hd.free.fr/view.php?file=VuongTrieuLy10091226_NguyenQuangNgoc" },
+      { title: "Vương Triều Trần (1226-1400)", author: "Vũ Văn Quân", url: "https://tieulun.hd.free.fr/view.php?file=VuongTrieuTran12261400_VuVanQuan" },
+      { title: "Cuộc Kháng Chiến Chống Xâm Lược Mông Nguyên Thế Kỷ XIII", author: "Hà Văn Tấn - Phạm Thị Tâm", url: "https://tieulun.hd.free.fr/view.php?file=CuocKhangChienChongXamLuocNguyenMongTheKy13_HaVanTan" },
+      { title: "Việt Sử Tân Biên Tập 1 - Thượng Cổ Và Trung Cổ Thời Đại", author: "Phạm Văn Sơn", url: "https://tieulun.hd.free.fr/view.php?file=VietSuTanBien1ThuongCoVaTrungCoThoiDai_PhamVanSon" },
+      { title: "Đại Việt Sử Ký Toàn Thư Tập 1", author: "Viện Khoa Học Xã Hội Việt Nam", url: "https://tieulun.hd.free.fr/view.php?file=DaiVietSuKyToanThu1_VienKhoaHocXaHoiVietNam" },
+      { title: "An Nam Chí Lược", author: "Lê Tắc", url: "https://tieulun.hd.free.fr/view.php?file=AnNamChiLuoc_LeTac" },
+      { title: "Các Triều Đại Việt Nam", author: "Quỳnh Cư - Đỗ Đức Hùng", url: "https://tieulun.hd.free.fr/view.php?file=CacTrieuDaiVietNam_QuynhCuDoDucHung" },
+      { title: "Ấn Chương Việt Nam Từ Thế Kỷ 15 Đến Cuối Thế Kỷ 19", author: "Nguyễn Công Việt", url: "https://tieulun.hd.free.fr/view.php?file=AnChuongVietNamTuTheKy15DenCuoiTheKy19_NguyenCongViet" },
+      { title: "Thiền Uyển Tập Anh", author: "Lê Mạnh Thát", url: "https://tieulun.hd.free.fr/view.php?file=ThienUyenTapAnh_LeManhThAt" },
+      { title: "Nam Bộ Với Triều Nguyễn Và Huế Xưa", author: "Nguyễn Đắc Xuân", url: "https://tieulun.hd.free.fr/view.php?file=NamBoVoiTrieuNguyenVaHueXua_NguyenDacXuan" },
+      { title: "Lịch Sử Thế Giới Cổ Trung Tập 1", author: "", url: "https://tieulun.hd.free.fr/view.php?file=LichSuTheGioiCoTrung1" },
+      { title: "Các Trường Phái Sử Học", author: "Guy Bourdé - Hervé Martin", url: "https://tieulun.hd.free.fr/view.php?file=CacTruongPhaiSuHoc_GuyBourdeHerveMartin" }
     ]
   }
 ];
