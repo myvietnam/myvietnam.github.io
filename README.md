@@ -19,7 +19,7 @@ You can also open `index.html` directly in a browser; the site uses relative pat
 index.html          Home — themes and featured books
 history.html        Lịch Sử section — three history sources
 library.html        Curated research index with links to relevant books
-music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records
+music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records, Thúy Nga Paris TNCD catalogue
 audiobooks.html     Audiobooks — 17 complete readings of Daoist and Buddhist works
 collections.html    Downloadable collections: 15-volume history, Nguyễn Quang A, archive selection
 books.html          The nine source books with bibliographic notes

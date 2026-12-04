@@ -75,19 +75,22 @@
     });
   }
 
-  var jbFrame = document.querySelector('#jb-frame');
-  if (jbFrame) {
-    var jbTitle = document.querySelector('#jb-title');
-    var jbButtons = Array.prototype.slice.call(document.querySelectorAll('.jb-play'));
-    jbButtons.forEach(function (btn) {
+  Array.prototype.forEach.call(document.querySelectorAll('.jukebox'), function (box) {
+    var frame = box.querySelector('.jukebox-frame iframe');
+    var nowTitle = box.querySelector('.jukebox-title');
+    if (!frame) return;
+    var key = box.getAttribute('data-jukebox') || '';
+    var buttons = Array.prototype.slice.call(
+      document.querySelectorAll('.jb-play[data-box="' + key + '"]'));
+    buttons.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        jbFrame.src = 'https://archive.org/embed/' + btn.getAttribute('data-embed');
-        if (jbTitle) jbTitle.textContent = btn.getAttribute('data-title') || '';
-        jbButtons.forEach(function (other) { other.classList.remove('is-playing'); });
+        frame.src = 'https://archive.org/embed/' + btn.getAttribute('data-embed');
+        if (nowTitle) nowTitle.textContent = btn.getAttribute('data-title') || '';
+        buttons.forEach(function (other) { other.classList.remove('is-playing'); });
         btn.classList.add('is-playing');
       });
     });
-  }
+  });
 
   var year = document.querySelector('#year');
   if (year) year.textContent = String(new Date().getFullYear());
