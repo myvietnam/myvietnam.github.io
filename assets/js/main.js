@@ -75,6 +75,20 @@
     });
   }
 
+  var jbFrame = document.querySelector('#jb-frame');
+  if (jbFrame) {
+    var jbTitle = document.querySelector('#jb-title');
+    var jbButtons = Array.prototype.slice.call(document.querySelectorAll('.jb-play'));
+    jbButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        jbFrame.src = 'https://archive.org/embed/' + btn.getAttribute('data-embed');
+        if (jbTitle) jbTitle.textContent = btn.getAttribute('data-title') || '';
+        jbButtons.forEach(function (other) { other.classList.remove('is-playing'); });
+        btn.classList.add('is-playing');
+      });
+    });
+  }
+
   var year = document.querySelector('#year');
   if (year) year.textContent = String(new Date().getFullYear());
 })();
