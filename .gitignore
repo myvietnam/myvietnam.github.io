@@ -1,0 +1,8 @@
+# Local development
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+
+# Never commit the source books; they stay in the parent folder.
+*.pdf
