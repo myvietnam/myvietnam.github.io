@@ -1,10 +1,10 @@
 # Source notes
 
-Working notes for the six PDFs in `E:/Văn Hóa`. The PDFs stay in the parent folder; this file records what was actually read and where.
+Working notes for nine PDFs: six in `E:/Văn Hóa` and three in `E:/Ebooks/Vietnam/Lich su/Sach`. The PDFs stay in their source folders; this file records what was actually read and where.
 
 ## Extraction method
 
-- Book 1 has a digital text layer; text was extracted directly.
+- Books 1 and 7–9 have digital text layers; text was extracted directly.
 - Books 2–6 are image scans with no text layer. Front matter and selected body pages were OCR'd with Tesseract using `vie+eng` at 170 dpi. OCR output was used for structure and short quotes, lightly normalised in the site. Page references are PDF page numbers unless marked "printed".
 - The site does not reproduce whole chapters. Each theme page links back to the book catalogue.
 
@@ -57,3 +57,27 @@ File: `Phong tục thờ cúng của người Việt - Song Mai, Quỳnh Trang t
 - Selected by Song Mai and Quỳnh Trang; Culture and Information Publishing House.
 - Read: PDF pp. 3–6 (publisher's preface and opening essay), 21–23 (fifth-generation tablet, genealogy, horizontal boards, couplets).
 - Key idea: ancestor worship as "uống nước nhớ nguồn"; Buddhism added a new layer after its arrival in the first centuries CE.
+
+## Book 7 — An Nam Chí Lược
+
+File: `E:/Ebooks/Vietnam/Lich su/Sach/An Nam Chi Luoc.pdf` (170 pages)
+
+- Author: Lê Tắc, 1335 (14th century). Translated by Ủy ban Phiên dịch sử liệu Việt Nam, 1960; Viện Đại học Huế, 1961; electronic edition 2001 (Công Đệ, Doãn Vượng, Lê Bắc).
+- Read: PDF pp. 1–3 (title, publication note, introduction).
+- Important caveat from the introduction: the author wrote from a Yuan-era standpoint; the committee translated it as historical source material, not as an endorsement.
+
+## Book 8 — Đại Việt Sử Ký Toàn Thư
+
+File: `E:/Ebooks/Vietnam/Lich su/Sach/Dai_Viet_Su_Ky_Toan_Thu.pdf` (739 pages)
+
+- Compiled by Lê Văn Hưu, Phan Phu Tiên, Ngô Sĩ Liên and others; Nội Các Quan Bản woodblock, Chính Hòa 18 (1697). Translated by Viện Khoa học Xã hội Việt Nam, 1985–1992; NXB Khoa học Xã hội, Hanoi, 1993; electronic edition 2001.
+- Read: PDF pp. 1–3 (title, publication note, Ngoại Kỷ vol. I opening).
+- Key link: opening passage on Giao Chỉ, Bách Việt and the origin of the name Việt — used on the history page and related to Book 1.
+
+## Book 9 — Việt Nam Sử Lược
+
+File: `E:/Ebooks/Vietnam/Lich su/Sach/Viet nam Su Luoc.pdf` (252 pages)
+
+- Author: Trần Trọng Kim (signature under the preface). Publication year not stated in the PDF.
+- Read: PDF pp. 2–4 (table of contents, preface), plus full-text search for the signature on p. 4.
+- Structure: five periods — Thượng Cổ, Bắc Thuộc, Tự Chủ, Tự Chủ (nam bắc phân tranh), Cận Kim. Preface explains the aim of telling history in quốc ngữ and discarding marvellous tales.

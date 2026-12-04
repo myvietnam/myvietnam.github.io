@@ -1,6 +1,6 @@
 # Vietnam Culture — bilingual knowledge library
 
-A static, dependency-free website about Vietnamese culture, built from the six books in the parent folder (`E:/Văn Hóa`). Content is presented in Vietnamese and English with a language switcher.
+A static, dependency-free website about Vietnamese culture, built from nine books: six in `E:/Văn Hóa` and three histories in `E:/Ebooks/Vietnam/Lich su/Sach`. Content is presented in Vietnamese and English with a language switcher.
 
 ## Run locally
 
@@ -17,7 +17,8 @@ You can also open `index.html` directly in a browser; the site uses relative pat
 
 ```
 index.html          Home — themes and featured books
-books.html          The six source books with bibliographic notes
+history.html        Lịch Sử section — three history sources
+books.html          The nine source books with bibliographic notes
 about.html          About the project and how sources were used
 topics/*.html       One page per cultural theme
 assets/css/        Styles
@@ -29,7 +30,7 @@ sources/           Source notes and reading log
 
 - Each topic page summarises ideas from the books in the author's voice, with short attributed excerpts rather than long reproduction.
 - Vietnamese and English versions sit side by side in the markup and are toggled with `data-lang`.
-- The original PDFs remain in the parent folder and are deliberately not copied into this repo.
+- The original PDFs remain in their source folders and are deliberately not copied into this repo.
 
 ## Books used
 
@@ -39,3 +40,6 @@ sources/           Source notes and reading log
 4. *Hà Nội nghìn xưa* — Trần Quốc Vượng, Vũ Tuấn Sán
 5. *Mười tôn giáo lớn trên thế giới* — Hoàng Tâm Xuyên
 6. *Phong tục thờ cúng của người Việt* — Song Mai, Quỳnh Trang (tuyển chọn)
+7. *An Nam Chí Lược* — Lê Tắc (1335)
+8. *Đại Việt Sử Ký Toàn Thư* — Lê Văn Hưu, Phan Phu Tiên, Ngô Sĩ Liên và các sử giả (1697)
+9. *Việt Nam Sử Lược* — Trần Trọng Kim
