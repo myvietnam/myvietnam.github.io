@@ -16,7 +16,7 @@ You can also open `index.html` directly in a browser; the site uses relative pat
 ## Structure
 
 ```
-index.html          Home — themes and featured books
+index.html          Home — 12 gateways, featured books and a 9-video source-checked shelf (#video)
 history.html        Lịch Sử section — three history sources
 library.html        Curated research index with links to relevant books, plus the folded Bộ Sách downloadable collections (anchor #bo-sach)
 music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records, Thúy Nga Paris TNCD catalogue, voices of the north, 19 audiophile streams, 11 official YouTube and 30 SoundCloud picks
