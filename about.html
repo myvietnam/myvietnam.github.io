@@ -20,6 +20,8 @@
       <a href="index.html#topics"><span data-lang="vi">Chủ đề</span><span data-lang="en">Themes</span></a>
       <a href="history.html"><span data-lang="vi">Lịch sử</span><span data-lang="en">History</span></a>
       <a href="library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a>
+      <a href="music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a>
+      <a href="collections.html"><span data-lang="vi">Bộ sách</span><span data-lang="en">Collections</span></a>
       <a href="books.html"><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a>
       <a href="about.html" aria-current="page"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a>
     </nav>
@@ -58,8 +60,16 @@
         <p>Năm cuốn sách scan chỉ được nhận dạng một phần, nên một số chi tiết trong trang chủ đề dựa trên lời tựa và các trang đã kiểm tra; điều này được ghi rõ trong phần nguồn của từng trang.</p>
 
         <h2>Chỉ mục thư viện</h2>
-        <p>Ngoài chín cuốn nguồn, trang <a href="library.html">Thư viện</a> là một chỉ mục có chọn lọc gồm sáu chủ đề: văn hóa, văn chương, âm nhạc, thi ca, phong tục và lịch sử cổ – trung đại. Mỗi chủ đề được nghiên cứu và viết lại bằng lời của riêng trang web; phần đầu sách chỉ gồm tên sách, tác giả và liên kết xem trực tuyến tại thư viện gốc. Không trích nguyên văn và không lưu trữ file sách. Phần văn chương và phong tục được bổ sung từ các mục riêng Văn Chương và Phong Tục của thư viện gốc; phần lịch sử từ mục Lịch Sử.</p>
+        <p>Ngoài chín cuốn nguồn, trang <a href="library.html">Thư viện</a> là một chỉ mục có chọn lọc gồm sáu chủ đề: văn hóa, văn chương, âm nhạc, thi ca, phong tục và lịch sử cổ – trung đại. Mỗi chủ đề được nghiên cứu và viết lại bằng lời của riêng trang web; phần đầu sách chỉ gồm tên sách, tác giả, thư viện nguồn và liên kết xem trực tuyến tại thư viện gốc. Không trích nguyên văn và không lưu trữ file sách.</p>
+        <p>Chỉ mục hiện dựa trên ba thư viện mở. <strong>Tiếu Lùn</strong> (tieulun.hd.free.fr) cung cấp các mục Văn Hóa, Văn Chương, Phong Tục, Lịch Sử và Âm Nhạc. <strong>Dân Tộc King</strong> (dantocking.com) cung cấp sách scan của các nhà xuất bản trước 1945 và thập niên 1950–60 — văn học sử, ngữ pháp, chữ Nôm, phong tục, địa chí — cùng một kho sách nói. <strong>Việt Nam Thư Quán</strong> (vietnamthuquan.eu) cung cấp cổ văn Việt Nam: Truyện Kiều, Chinh Phụ Ngâm, Lục Vân Tiên, Truyền Kỳ Mạn Lục, các bản phú Nôm và tuyển tập thi ca.</p>
         <p>Các chủ đề chính trị, chiến tranh hiện đại, hồi ký của người bất đồng chính kiến và nội dung nhạy cảm đã được loại trừ khỏi chỉ mục. Danh sách đầu sách nằm trong <code>assets/js/library-data.js</code>; muốn cập nhật thì sửa đúng một mảng dữ liệu này.</p>
+
+        <h2>Thư viện âm nhạc</h2>
+        <p>Trang <a href="music.html">Âm nhạc</a> là phần nghe của trang web, gồm bốn nhóm: chương trình 94 kỳ <em>Bảy mươi năm tình ca Việt Nam</em> của Hoài Nam; kệ đĩa của Mai Quốc Huy, Trang Mỹ Dung và một số giọng hát khác; bản thu lưu trữ — tám bài dân ca Phạm Duy hát trong chương trình Rainbow Quest năm 1966 và mười hai mặt đĩa 78 vòng phút thu ở Hà Nội và Chợ Lớn; và mười sáu sách nói về Đạo giáo, Phật học và tư tưởng phương Đông.</p>
+        <p>Toàn bộ tệp âm thanh nằm trên archive.org và Dân Tộc King. Trang web không lưu bản sao nào và không dùng trình phát nhúng — mỗi liên kết mở thẳng tới tệp hoặc trang gốc.</p>
+
+        <h2>Bộ sách tải về</h2>
+        <p>Trang <a href="collections.html">Bộ sách</a> tập hợp ba bộ tài liệu: bộ 15 tập <em>Lịch sử Việt Nam</em>, tủ sách Nguyễn Quang A, và 30 đầu sách chọn lọc từ kho Vietnamthuquan. Các tệp lớn được lưu trên GitHub Releases và không nằm trong repo của trang web; mỗi đầu sách có liên kết đọc trực tuyến hoặc tải xuống.</p>
 
         <h2>Cấu trúc kỹ thuật</h2>
         <p>Trang tĩnh thuần HTML, CSS, JavaScript, không cần build. Nút VI/EN lưu lựa chọn ngôn ngữ trên thiết bị của bạn. Máy chủ cục bộ có thể khởi chạy bằng <code>python -m http.server 8080</code> từ thư mục dự án.</p>
@@ -87,8 +97,16 @@
         <p>Five scanned books were only partly OCR'd, so some details on theme pages come from prefaces and the pages that were checked; this is stated in each page's source note.</p>
 
         <h2>Curated index</h2>
-        <p>Besides the nine source books, the <a href="library.html">Library</a> page is a curated index in six sections: culture, literature, music, poetry, customs and pre-modern history. Each section is researched and written in the site's own words; the book lists contain only titles, authors and reading links to the source library. No book text is reproduced and no book files are hosted. Literature and customs were extended from the source library's dedicated Literature and Customs sections; history from its History section.</p>
+        <p>Besides the nine source books, the <a href="library.html">Library</a> page is a curated index in six sections: culture, literature, music, poetry, customs and pre-modern history. Each section is researched and written in the site's own words; the book lists contain only titles, authors, the source library and a reading link. No book text is reproduced and no book files are hosted.</p>
+        <p>The index now draws on three open libraries. <strong>Tiếu Lùn</strong> (tieulun.hd.free.fr) supplies its Culture, Literature, Customs, History and Music sections. <strong>Dân Tộc King</strong> (dantocking.com) supplies scans from pre-1945 and 1950s–60s publishing houses — literary history, grammar, Nôm script, customs, local gazetteers — together with an audiobook collection. <strong>Việt Nam Thư Quán</strong> (vietnamthuquan.eu) supplies classical Vietnamese texts: Truyện Kiều, Chinh Phụ Ngâm, Lục Vân Tiên, Truyền Kỳ Mạn Lục, the Nôm verse-phú and poetry anthologies.</p>
         <p>Politics, modern warfare, dissident memoirs and sensitive material are excluded from the index. The titles live in <code>assets/js/library-data.js</code>; to update the index, edit that single data array.</p>
+
+        <h2>Music library</h2>
+        <p>The <a href="music.html">Music</a> page is the site's listening wing, in four groups: Hoài Nam's 94-episode survey <em>Seventy Years of the Vietnamese Love Song</em>; an album shelf of Mai Quốc Huy, Trang Mỹ Dung and other singers; archival recordings — eight folk songs Phạm Duy sang on Rainbow Quest in 1966 and twelve 78 rpm sides cut in Hà Nội and Chợ Lớn; and sixteen audiobooks on Daoist and Buddhist thought.</p>
+        <p>All audio files live on archive.org and Dân Tộc King. The site keeps no copies and embeds no player — every link opens the file or the original page directly.</p>
+
+        <h2>Downloadable collections</h2>
+        <p>The <a href="collections.html">Collections</a> page gathers three sets: the 15-volume <em>Lịch sử Việt Nam</em>, the Nguyễn Quang A library, and 30 titles selected from the Vietnamthuquan archive. Large files live on GitHub Releases rather than in the site repository; each title has a read-online or download link.</p>
 
         <h2>Technical notes</h2>
         <p>A plain static site: HTML, CSS and JavaScript, with no build step. The VI/EN switch remembers your choice locally. Run a local server with <code>python -m http.server 8080</code> from the project folder.</p>

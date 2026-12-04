@@ -23,6 +23,13 @@
         card.appendChild(author);
       }
 
+      if (book.source) {
+        var source = document.createElement('p');
+        source.className = 'lib-source';
+        source.textContent = book.source;
+        card.appendChild(source);
+      }
+
       var link = document.createElement('a');
       link.className = 'lib-link';
       link.href = book.url;
@@ -31,10 +38,10 @@
 
       var vi = document.createElement('span');
       vi.setAttribute('data-lang', 'vi');
-      vi.textContent = 'Xem tại thư viện →';
+      vi.textContent = 'Đọc tại nguồn →';
       var en = document.createElement('span');
       en.setAttribute('data-lang', 'en');
-      en.textContent = 'View at the library →';
+      en.textContent = 'Open at source →';
       link.appendChild(vi);
       link.appendChild(en);
       card.appendChild(link);

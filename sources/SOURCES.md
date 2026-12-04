@@ -86,8 +86,28 @@ File: `E:/Ebooks/Vietnam/Lich su/Sach/Viet nam Su Luoc.pdf` (252 pages)
 
 The `library.html` page is a separate, research-led layer and does not draw on the nine PDFs above.
 
-- Source of titles: the public Tiếu Lùn mirrors of the Drive collection. Culture, music and poetry came from `https://tieulun.hd.free.fr/index.php/sachvanhoa` (135 sampled records). Literature/literacy came from `https://tieulun.hd.free.fr/index.php/sachvanchuong` (827 titles, 107 sampled across 11 pages), customs from `https://tieulun.hd.free.fr/index.php/sachphongtuc` (all 15 titles), and history from `https://tieulun.hd.free.fr/index.php/sachlichsu` (1,350 titles, 260 sampled across 26 pages). Each category index embeds an iframe pointing to `Sach.php?cat1=...`. Access required solving the site's arithmetic check.
-- Selected: 62 titles across six sections — culture (5), literature/literacy (16), music (6), poetry (5), customs (15), history (15). Every selected reading URL was checked against the sampled catalogues before being added to `assets/js/library-data.js`.
-- Excluded: politics, modern warfare, dissident memoirs and other sensitive material, in line with the site's scope. The history section therefore keeps to pre-modern chronicles, archaeology, early kingdoms, dynastic outlines, material culture and historiography.
-- The essays on the Library page are written in the site's own words from general reference sources. No book text is quoted or reproduced there, and no PDFs are hosted; each card links to the source library's reading view.
+- Source of titles: three open libraries. **Tiếu Lùn** (`tieulun.hd.free.fr`) contributes its Culture, Literature, Customs, History and Music mirrors — `sachvanhoa` (135 sampled records), `sachvanchuong` (827 titles, 107 sampled across 11 pages), `sachphongtuc` (all 15), `sachlichsu` (1,350 titles, 260 sampled across 26 pages) and `sachamnhac` (402 titles over 41 pages). Access required solving the site's arithmetic check. **Dân Tộc King** (`dantocking.com`) contributes 128 posts under the label *Thi – Ca – Văn* and 101 under *Sách Phong Tục – Văn Hóa*, harvested through the Blogger JSON feed; these are scans of pre-1945 and 1950s–60s imprints. **Việt Nam Thư Quán** (`vietnamthuquan.eu`) contributes its *Cổ Văn Việt Nam*, *Thần Thoại – Cổ Tích*, *Văn Học Miền Nam Trước 75*, *Biên Khảo*, *Thơ – Trường Ca* and *Kinh Điển* categories (up to 160 titles each).
+- Selected: 143 titles across six sections — culture (17), literature/literacy (31), music (12), poetry (24), customs (32), history (27). Every selected URL was checked against the harvested catalogues before being added to `assets/js/library-data.js`.
+- Excluded: politics, modern warfare, dissident memoirs and other sensitive material, in line with the site's scope. The history section therefore keeps to pre-modern chronicles, archaeology, early kingdoms, dynastic outlines, material culture and historiography. From Việt Nam Thư Quán the *Lịch Sử – Dã Sử* category was deliberately skipped: it is dominated by war, refugee and political material. From Dân Tộc King, items about colonial administration, political figures and divination were left out.
+- The essays on the Library page are written in the site's own words from general reference sources. No book text is quoted or reproduced there, and no PDFs are hosted; each card names its source library and links to that library's own reading page.
 - To update the index, edit only `window.VN_LIBRARY` in `assets/js/library-data.js`; `library.js` renders the cards and `main.js` applies the search filter.
+
+## Music library
+
+`music.html` is the listening wing. Nothing is hosted here; every link points at the original archive.
+
+- `BayMuoiNamTinhCaVNHoaiNam_201903` — *70 Năm Tình Ca Việt Nam*, Hoài Nam, uploaded by Jeffrey Thai, 2019. 94 MP3 parts, listed individually with titles normalised from the archive filenames. A second upload of the same series exists as `70NamTinhCaTrongTanNhacVietNam` and is linked once rather than duplicated.
+- Jeffrey Thai's 69 uploads were classified by hand. The 28 music items are kept: the Mai Quốc Huy *Sến* series (1–5) plus *Kiếp Tằm*, *Bội Bạc*, *Hạnh Phúc Quanh Đây* and *Trả Nhẫn Kim Cương*; seventeen Trang Mỹ Dung albums and compilations; and solo or instrumental records by Nguyễn Hồng Ân, Vũ Thu Hiền, Lưu Hồng, Tuấn Vũ, Chu Tử, Trịnh Công Sơn and Vương Hồng Sen. Excluded: audiobooks of world novels, political memoirs, talk programmes and erotic fiction.
+- Archival material: the eight Phạm Duy performances from Pete Seeger's *Rainbow Quest* (1966, items `RainbowQuest3004`–`3011`) and the twelve Vietnamese sides of *Mekong River Lament: Thailand and Vietnam at 78 RPM*.
+- Audiobooks: 16 of the 25 items on Dân Tộc King's *Sách nói* page, mostly Nguyễn Duy Cần's translations and commentaries on Laozi, the Yijing and Buddhist texts, plus Trần Trọng Kim's *Phật Lục*. Divination, physiognomy, alchemy and out-of-body titles were excluded.
+- The archive.org "CD Vietnamese Music" search returns mostly unrelated results (American war-era compilations, remixes, Quran recitations). Targeted subject and creator queries were used instead; low-metadata single-track uploads were not included.
+
+## Downloadable collections
+
+Large files are distributed through GitHub Releases in the `myvietnam/myvietnam.github.io` repository; none are committed to Git. `collections.html` is generated from the release asset manifests.
+
+- `lich-su-viet-nam-15-tap` — 15 PDF volumes of *Lịch sử Việt Nam* (NXB Khoa học Xã hội Việt Nam, 2013–2017), about 1.98 GB total. Read-online links use Google Docs Viewer; download links use the release assets.
+- `tu-sach-nguyen-quang-a` — 34 files covering 12 titles from `E:/Ebooks/Tu Sach Nguyen Quang A`, in PDF, EPUB and MOBI where available.
+- `vietnamthuquan-selected` — 30 PalmDOC (`.prc`) titles selected from the 9,617-file `E:/Ebooks/Vietnamthuquan` archive. Selection favours culture, customs, literacy, literature, music, poetry and non-political history; political titles, dissident memoirs and modern warfare were excluded.
+
+The collection page is bilingual and searchable. Because the PDFs are large, they are never copied into the repository or Pages build.
