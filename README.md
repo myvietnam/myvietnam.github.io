@@ -18,10 +18,10 @@ You can also open `index.html` directly in a browser; the site uses relative pat
 ```
 index.html          Home — themes and featured books
 history.html        Lịch Sử section — three history sources
-library.html        Curated research index with links to relevant books
+library.html        Curated research index with links to relevant books, plus the folded Bộ Sách downloadable collections (anchor #bo-sach)
 music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records, Thúy Nga Paris TNCD catalogue, voices of the north, 19 dilib.vn audiophile streams, 11 official YouTube and 30 SoundCloud picks
 audiobooks.html     Audiobooks — 28 complete readings: Daoist and Buddhist works (archive.org) plus literature, history and folk tales (dilib.vn)
-collections.html    Downloadable collections: 15-volume history, Nguyễn Quang A, archive selection
+collections.html    Redirect only — the three collections now live in library.html#bo-sach
 books.html          The nine source books with bibliographic notes
 about.html          About the project and how sources were used
 topics/*.html       One page per cultural theme
@@ -41,7 +41,7 @@ sources/           Source notes and reading log
 - Audiobooks were split out of the Music section into their own page.
 - Vietnamese and English versions sit side by side in the markup and are toggled with `data-lang`.
 - The original PDFs remain in their source folders and are deliberately not copied into this repo.
-- Large PDFs and archive files are distributed through GitHub Releases, not committed to Git. `collections.html` reads their asset URLs; read-online links use Google Docs Viewer for PDFs.
+- Large PDFs and archive files are distributed through GitHub Releases, not committed to Git. The Bộ Sách shelves in `library.html` use those asset URLs; read-online links use Google Docs Viewer for PDFs. `collections.html` is only a redirect for old links.
 
 ## Books used
 

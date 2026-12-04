@@ -158,7 +158,7 @@ Music section 07 answers the Thúy Nga shelf with singers from northern Vietnam.
 
 ## Downloadable collections
 
-Large files are distributed through GitHub Releases in the `myvietnam/myvietnam.github.io` repository; none are committed to Git. `collections.html` is generated from the release asset manifests.
+Large files are distributed through GitHub Releases in the `myvietnam/myvietnam.github.io` repository; none are committed to Git. The collections were generated from the release asset manifests and now live inside `library.html` under `#bo-sach`; `collections.html` is a redirect stub for old links.
 
 - `lich-su-viet-nam-15-tap` — 15 PDF volumes of *Lịch sử Việt Nam* (NXB Khoa học Xã hội Việt Nam, 2013–2017), about 1.98 GB total. Read-online links use Google Docs Viewer; download links use the release assets.
 - `tu-sach-nguyen-quang-a` — 34 files covering 12 titles from `E:/Ebooks/Tu Sach Nguyen Quang A`, in PDF, EPUB and MOBI where available.
