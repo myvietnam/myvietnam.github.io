@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="vi" data-lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audiophile — Thư viện Âm Thanh Chất Lượng Cao | Vietnam Culture Library</title>
+<meta name="description" content="A single audiophile category: high-fidelity Vietnamese love songs, instrumental records and lossless-tagged transfers from dilib.vn, SoundCloud and official YouTube channels.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/audiophile-player.js" defer></script>
+<style>
+  .ap-player { background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.25rem; }
+  .ap-now h3 { font-size: 1.15rem; margin: .25rem 0 .1rem; }
+  .ap-now audio { display: none; }
+  .ap-controls { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: 1rem 0 1.25rem; }
+  .ap-controls button { min-width: 44px; padding: .45rem .7rem; border-radius: 8px; border: 1px solid var(--line, #ddd); background: var(--card, #fff); cursor: pointer; }
+  .ap-controls input[type="range"] { flex: 1 1 220px; }
+  .ap-tracklist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: .5rem; }
+  .ap-tracklist button { width: 100%; text-align: left; display: grid; grid-template-columns: 2rem 1fr; gap: 0 .5rem; padding: .6rem .7rem; border: 1px solid var(--line, #ddd); border-radius: 9px; background: var(--card, #fff); cursor: pointer; }
+  .ap-tracklist button.is-current { border-color: var(--teal-dark, #0f766e); background: #eefbf8; }
+  .ap-no { grid-row: 1 / 3; align-self: center; color: var(--muted, #666); font-variant-numeric: tabular-nums; }
+  .ap-name { font-weight: 600; line-height: 1.35; }
+  .ap-by { color: var(--muted, #666); font-size: .85rem; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main" data-lang-ui data-lang-ui-vi="Chuyển đến nội dung" data-lang-ui-en="Skip to content">Chuyển vào nội dung</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">❋</span><span class="brand-text">
+      <strong data-lang="vi">Văn hóa Việt</strong><strong data-lang="en">Vietnam Culture</strong>
+      <small data-lang="vi">Thư viện song ngữ</small><small data-lang="en">Bilingual library</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a>
+      <a href="index.html#topics"><span data-lang="vi">Chủ đề</span><span data-lang="en">Themes</span></a>
+      <a href="history.html"><span data-lang="vi">Lịch sử</span><span data-lang="en">History</span></a>
+      <a href="library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a>
+      <a href="music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a>
+      <a href="audiobooks.html"><span data-lang="vi">Sách nói</span><span data-lang="en">Audiobooks</span></a>
+      <a href="audiophile.html" aria-current="page"><span data-lang="vi">Audiophile</span><span data-lang="en">Audiophile</span></a>
+      <a href="books.html"><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a>
+      <a href="about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language / Ngôn ngữ">
+      <button type="button" data-lang-choice="vi" aria-pressed="true">VI</button>
+      <button type="button" data-lang-choice="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+  </div>
+</header>
+<main id="main">
+  <section class="section-tight">
+    <div class="wrap article">
+      <div class="breadcrumb"><a href="index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a> / <span data-lang="vi">Audiophile</span><span data-lang="en">Audiophile</span></div>
+      <p class="eyebrow" data-lang="vi">Một chuyên mục · Chất lượng cao</p><p class="eyebrow" data-lang="en">One category · High fidelity</p>
+      <h1 data-lang="vi">Kệ audiophile</h1><h1 data-lang="en">The audiophile shelf</h1>
+      <p class="dek" data-lang="vi">Một chuyên mục duy nhất, chỉ gồm bản thu chất lượng cao: đĩa audiophile từ dilib.vn, các bản FLAC/Lossless do người sưu tầm đăng trên SoundCloud và ba kênh lossless chính thức trên YouTube. Không có sách nói, không có nhạc thiền, không có bản remix hay AI cover.</p>
+      <p class="dek" data-lang="en">One category, high-fidelity recordings only: audiophile discs from dilib.vn, FLAC/Lossless-tagged uploads on SoundCloud, and three official lossless channels on YouTube. No audiobooks, no meditation music, no remixes or AI covers.</p>
+      <label class="searchbar" for="site-search" style="margin-top:18px">
+        <span aria-hidden="true">⌕</span>
+        <input id="site-search" type="search" autocomplete="off" placeholder="Tìm nghệ sĩ, đĩa, bản thu / Search artists, discs, tracks…" aria-label="Search the audiophile shelf">
+      </label>
+      <p class="empty" hidden data-lang="vi">Không có bản thu nào khớp.</p>
+      <p class="empty" hidden data-lang="en">No recording matches that search.</p>
+      <p class="source-note" data-lang="vi"><strong>Lưu ý về chất lượng và nguồn file:</strong> nhãn “FLAC Lossless” là do người đăng ghi trên SoundCloud; trình phát của SoundCloud phát lại bản transcode của họ, không phải tệp FLAC gốc. Mười chín đĩa dilib.vn đã được tải về (mỗi bản HEAD-verified <code>audio/mpeg</code>, khoảng 50 MB) và đăng lại trên <a href="https://github.com/myvietnam/myvietnam.github.io/releases/tag/audiophile-mp3s" target="_blank" rel="noopener">GitHub Releases</a> để trình phát chạy ổn định; trang web không lưu file. Kênh YouTube thuộc các nhà xuất bản lossless chuyên về nhạc Việt. archive.org đã được rà soát nhưng không có bản nhạc Việt nào gắn nhãn audiophile, nên không đưa vào đây; xem thêm ở <a href="music.html">mục Âm nhạc</a>.</p>
+      <p class="source-note" data-lang="en"><strong>Quality and hosting note:</strong> “FLAC Lossless” is the uploader's own label on SoundCloud — its player streams SoundCloud's transcode, not the original FLAC file. The nineteen dilib.vn discs were downloaded (each HEAD-verified <code>audio/mpeg</code>, about 50 MB) and republished on <a href="https://github.com/myvietnam/myvietnam.github.io/releases/tag/audiophile-mp3s" target="_blank" rel="noopener">GitHub Releases</a> so playback works reliably; this site stores no files. The YouTube channels are lossless specialists publishing Vietnamese repertoire. archive.org was searched too but has no audiophile-tagged Vietnamese music, so it is not represented here; see the <a href="music.html">Music section</a> instead.</p>
+    </div>
+  </section>
+  <section class="section" id="dilib-audiophile">
+    <div class="wrap">
+      <div class="section-head"><div>
+        <p class="eyebrow" data-lang="vi">01 · dilib.vn</p><p class="eyebrow" data-lang="en">01 · dilib.vn</p>
+        <h2 data-lang="vi">Mười chín đĩa phát trực tiếp</h2><h2 data-lang="en">Nineteen direct streams</h2>
+      </div><a class="section-link" href="https://dilib.vn/am-nhac/audiophile/" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Kệ gốc →</span><span data-lang="en">Original shelf →</span></a></div>
+      <div class="article">
+        <p data-lang="vi">Thư viện số dilib.vn giữ một kệ nhạc audiophile: các đĩa thu và phối âm nổi bật của Đồng Lệ (Tong Li) — giọng hát Trung Quốc được người Việt yêu mến qua những bản hát lại tình khúc Hoa bất hủ — cùng tuyển <em>Tình Yêu Thế Kỷ</em>, một đĩa sáo trúc – đàn tranh không lời, và mười hai tập <em>Tình Yêu Bất Tận</em> của Yao Si Ting, Jin Chi, Feng Xue và Tong Li. Mười chín đĩa dưới đây phát trực tiếp từ máy chủ dilib.vn; trình phát dùng tải lười, nên đĩa chỉ chạy khi bạn bấm play.</p>
+        <p data-lang="en">The dilib.vn digital library keeps an audiophile shelf: standout records of Đồng Lệ (Tong Li), the Chinese singer beloved in Vietnam for her covers of the great Chinese love songs, alongside the <em>Century Love</em> anthology, an instrumental disc for bamboo flute and zither, and twelve <em>Endless Love</em> volumes by Yao Si Ting, Jin Chi, Feng Xue and Tong Li. The nineteen records below are now served from a GitHub Release so the player works reliably; the audio loads only when you press play.</p>
+      </div>
+      <div>
+        <div class="ap-player" id="ap-player">
+          <div class="ap-now">
+            <p class="eyebrow" data-lang="vi">Đang phát</p><p class="eyebrow" data-lang="en">Now playing</p>
+            <h3 data-ap="title">Tình Yêu Thế Kỷ — Century Love</h3>
+            <p class="card-index" data-ap="artist">Various Artists</p>
+            <audio preload="none" src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/01-century-love.mp3"></audio>
+            <div class="ap-controls">
+              <button type="button" data-ap="prev" aria-label="Previous / Bài trước">◀◀</button>
+              <button type="button" data-ap="play" aria-label="Play or pause / Phát hoặc tạm dừng">▶</button>
+              <button type="button" data-ap="next" aria-label="Next / Bài sau">▶▶</button>
+              <input type="range" data-ap="seek" min="0" max="100" value="0" aria-label="Seek / Tìm đoạn">
+              <span data-ap="time">0:00 / 0:00</span>
+            </div>
+          </div>
+          <ol class="ap-tracklist">
+          <li><button type="button" data-ap-track data-searchable="tình yêu thế kỷ — century love various artists audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/01-century-love.mp3" data-title="Tình Yêu Thế Kỷ — Century Love" data-artist="Various Artists"><span class="ap-no">01</span><span class="ap-name">Tình Yêu Thế Kỷ — Century Love</span><span class="ap-by">Various Artists</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="những bài hát hay nhất của đồng lệ đồng lệ · tong li audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/02-dong-le-greatest-hits.mp3" data-title="Những Bài Hát Hay Nhất Của Đồng Lệ" data-artist="Đồng Lệ · Tong Li"><span class="ap-no">02</span><span class="ap-name">Những Bài Hát Hay Nhất Của Đồng Lệ</span><span class="ap-by">Đồng Lệ · Tong Li</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="lựa chọn đối thoại — dialogue selected đồng lệ · tong li audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/03-dialogue-selected.mp3" data-title="Lựa Chọn Đối Thoại — Dialogue Selected" data-artist="Đồng Lệ · Tong Li"><span class="ap-no">03</span><span class="ap-name">Lựa Chọn Đối Thoại — Dialogue Selected</span><span class="ap-by">Đồng Lệ · Tong Li</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu ở phương nào — where's my love đồng lệ · tong li audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/04-wheres-my-love.mp3" data-title="Tình Yêu Ở Phương Nào — Where's My Love" data-artist="Đồng Lệ · Tong Li"><span class="ap-no">04</span><span class="ap-name">Tình Yêu Ở Phương Nào — Where's My Love</span><span class="ap-by">Đồng Lệ · Tong Li</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="khó nói lời tạm biệt — hard to say goodbye đồng lệ · tong li audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/05-hard-to-say-goodbye.mp3" data-title="Khó Nói Lời Tạm Biệt — Hard To Say Goodbye" data-artist="Đồng Lệ · Tong Li"><span class="ap-no">05</span><span class="ap-name">Khó Nói Lời Tạm Biệt — Hard To Say Goodbye</span><span class="ap-by">Đồng Lệ · Tong Li</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="yêu em đừng đi — love me don't leave đồng lệ · tong li audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/06-love-me-dont-leave.mp3" data-title="Yêu Em Đừng Đi — Love Me Don't Leave" data-artist="Đồng Lệ · Tong Li"><span class="ap-no">06</span><span class="ap-name">Yêu Em Đừng Đi — Love Me Don't Leave</span><span class="ap-by">Đồng Lệ · Tong Li</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="15 tuyệt phẩm sáo trúc đàn tranh hoa bất hủ (không lời) feifan yueduì audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/07-flute-zither-instrumental.mp3" data-title="15 Tuyệt Phẩm Sáo Trúc Đàn Tranh Hoa Bất Hủ (Không Lời)" data-artist="Feifan Yueduì"><span class="ap-no">07</span><span class="ap-name">15 Tuyệt Phẩm Sáo Trúc Đàn Tranh Hoa Bất Hủ (Không Lời)</span><span class="ap-by">Feifan Yueduì</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 2 yao si ting audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/08-endless-love-02.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 2" data-artist="Yao Si Ting"><span class="ap-no">08</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 2</span><span class="ap-by">Yao Si Ting</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 3 jin chi audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/09-endless-love-03.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 3" data-artist="Jin Chi"><span class="ap-no">09</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 3</span><span class="ap-by">Jin Chi</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 4 yao si ting audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/10-endless-love-04.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 4" data-artist="Yao Si Ting"><span class="ap-no">10</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 4</span><span class="ap-by">Yao Si Ting</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 5 yao si ting audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/11-endless-love-05.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 5" data-artist="Yao Si Ting"><span class="ap-no">11</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 5</span><span class="ap-by">Yao Si Ting</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 6 feng xue audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/12-endless-love-06.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 6" data-artist="Feng Xue"><span class="ap-no">12</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 6</span><span class="ap-by">Feng Xue</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 7 yao si ting audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/13-endless-love-07.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 7" data-artist="Yao Si Ting"><span class="ap-no">13</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 7</span><span class="ap-by">Yao Si Ting</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 8 jin chi audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/14-endless-love-08.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 8" data-artist="Jin Chi"><span class="ap-no">14</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 8</span><span class="ap-by">Jin Chi</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 9 yao si ting audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/15-endless-love-09.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 9" data-artist="Yao Si Ting"><span class="ap-no">15</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 9</span><span class="ap-by">Yao Si Ting</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 10 đồng lệ · tong li audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/16-endless-love-10.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 10" data-artist="Đồng Lệ · Tong Li"><span class="ap-no">16</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 10</span><span class="ap-by">Đồng Lệ · Tong Li</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 11 yao si ting audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/17-endless-love-11.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 11" data-artist="Yao Si Ting"><span class="ap-no">17</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 11</span><span class="ap-by">Yao Si Ting</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 12 jin chi audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/18-endless-love-12.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 12" data-artist="Jin Chi"><span class="ap-no">18</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 12</span><span class="ap-by">Jin Chi</span></button></li>
+          <li><button type="button" data-ap-track data-searchable="tình yêu bất tận — endless love vol. 13 yao si ting audiophile" data-src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/19-endless-love-13.mp3" data-title="Tình Yêu Bất Tận — Endless Love Vol. 13" data-artist="Yao Si Ting"><span class="ap-no">19</span><span class="ap-name">Tình Yêu Bất Tận — Endless Love Vol. 13</span><span class="ap-by">Yao Si Ting</span></button></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="soundcloud-lossless">
+    <div class="wrap">
+      <div class="section-head"><div>
+        <p class="eyebrow" data-lang="vi">02 · SoundCloud</p><p class="eyebrow" data-lang="en">02 · SoundCloud</p>
+        <h2 data-lang="vi">Hai mươi bản FLAC/Lossless</h2><h2 data-lang="en">Twenty FLAC/Lossless picks</h2>
+        <p data-lang="vi">Chỉ những giọng ca đã có mặt trong thư viện; mọi mã bản thu đều được kiểm tra qua API trước khi đưa vào.</p>
+        <p data-lang="en">Only voices already in the library; every track ID was resolved through the API before inclusion.</p>
+      </div></div>
+      <div class="disc-grid">
+        <article class="card audio-card" data-searchable="soundcloud flac lossless khánh ly &amp; elvis phương — niệm khúc cuối (flac lossless)">
+          <h3>Khánh Ly &amp; Elvis Phương — Niệm Khúc Cuối (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 66 nghìn lượt nghe</span><span data-lang="en">Collector upload · 66k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F70638422&color=%237a1f1f&show_comments=false&visual=false" title="Khánh Ly &amp; Elvis Phương — Niệm Khúc Cuối (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless khánh ly — kinh kho (flac lossless)">
+          <h3>Khánh Ly — Kinh Kho (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 196 lượt nghe</span><span data-lang="en">Collector upload · 196 plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F337666201&color=%237a1f1f&show_comments=false&visual=false" title="Khánh Ly — Kinh Kho (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless khánh ly — con thuyền không bến (lossless flac)">
+          <h3>Khánh Ly — Con Thuyền Không Bến (Lossless FLAC)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 313 lượt nghe</span><span data-lang="en">Collector upload · 313 plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F335662743&color=%237a1f1f&show_comments=false&visual=false" title="Khánh Ly — Con Thuyền Không Bến (Lossless FLAC)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless khánh ly — bài không tên số 7 (flac lossless)">
+          <h3>Khánh Ly — Bài Không Tên Số 7 (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 296 lượt nghe</span><span data-lang="en">Collector upload · 296 plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F280909089&color=%237a1f1f&show_comments=false&visual=false" title="Khánh Ly — Bài Không Tên Số 7 (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless tuấn ngọc — bạn tình cuối (flac lossless)">
+          <h3>Tuấn Ngọc — Bạn Tình Cuối (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 55 nghìn lượt nghe</span><span data-lang="en">Collector upload · 55k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F171959011&color=%237a1f1f&show_comments=false&visual=false" title="Tuấn Ngọc — Bạn Tình Cuối (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless tuấn ngọc — ngậm ngùi (flac lossless)">
+          <h3>Tuấn Ngọc — Ngậm Ngùi (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 7,9 nghìn lượt nghe</span><span data-lang="en">Collector upload · 7.9k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F288972091&color=%237a1f1f&show_comments=false&visual=false" title="Tuấn Ngọc — Ngậm Ngùi (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless tuấn ngọc — đội dã vàng (flac lossless)">
+          <h3>Tuấn Ngọc — Đội Dã Vàng (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 12 nghìn lượt nghe</span><span data-lang="en">Collector upload · 12k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F171963943&color=%237a1f1f&show_comments=false&visual=false" title="Tuấn Ngọc — Đội Dã Vàng (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless tuấn ngọc — niệm khúc cuối (flac lossless)">
+          <h3>Tuấn Ngọc — Niệm Khúc Cuối (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 2,5 nghìn lượt nghe</span><span data-lang="en">Collector upload · 2.5k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F259742613&color=%237a1f1f&show_comments=false&visual=false" title="Tuấn Ngọc — Niệm Khúc Cuối (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless elvis phương — đàn bà (flac lossless)">
+          <h3>Elvis Phương — Đàn Bà (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 25 nghìn lượt nghe</span><span data-lang="en">Collector upload · 25k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F178852069&color=%237a1f1f&show_comments=false&visual=false" title="Elvis Phương — Đàn Bà (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless chế linh &amp; trường vũ — thành phố buồn (flac lossless)">
+          <h3>Chế Linh &amp; Trường Vũ — Thành Phố Buồn (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 34 nghìn lượt nghe</span><span data-lang="en">Collector upload · 34k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F416533896&color=%237a1f1f&show_comments=false&visual=false" title="Chế Linh &amp; Trường Vũ — Thành Phố Buồn (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless chế linh &amp; thanh tuyền — bài hương ca vô tận (flac lossless)">
+          <h3>Chế Linh &amp; Thanh Tuyền — Bài Hương Ca Vô Tận (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 18 nghìn lượt nghe</span><span data-lang="en">Collector upload · 18k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F249446037&color=%237a1f1f&show_comments=false&visual=false" title="Chế Linh &amp; Thanh Tuyền — Bài Hương Ca Vô Tận (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless chế linh — tuy ca (flac lossless)">
+          <h3>Chế Linh — Tuy Ca (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 2,9 nghìn lượt nghe</span><span data-lang="en">Collector upload · 2.9k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F285403136&color=%237a1f1f&show_comments=false&visual=false" title="Chế Linh — Tuy Ca (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless chế linh &amp; hương lan — nói lại tình xưa (flac lossless)">
+          <h3>Chế Linh &amp; Hương Lan — Nói Lại Tình Xưa (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 628 lượt nghe</span><span data-lang="en">Collector upload · 628 plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F416530608&color=%237a1f1f&show_comments=false&visual=false" title="Chế Linh &amp; Hương Lan — Nói Lại Tình Xưa (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless bằng kiều — lại gần hôn anh (flac lossless)">
+          <h3>Bằng Kiều — Lại Gần Hôn Anh (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 379 nghìn lượt nghe</span><span data-lang="en">Collector upload · 379k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F69395765&color=%237a1f1f&show_comments=false&visual=false" title="Bằng Kiều — Lại Gần Hôn Anh (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless bằng kiều &amp; vân quỳnh — đâu có lời lam (flac lossless)">
+          <h3>Bằng Kiều &amp; Vân Quỳnh — Đâu Có Lời Lam (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 651 nghìn lượt nghe</span><span data-lang="en">Collector upload · 651k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F69395762&color=%237a1f1f&show_comments=false&visual=false" title="Bằng Kiều &amp; Vân Quỳnh — Đâu Có Lời Lam (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless bằng kiều — phút cuối (flac lossless)">
+          <h3>Bằng Kiều — Phút Cuối (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 201 nghìn lượt nghe</span><span data-lang="en">Collector upload · 201k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F69395769&color=%237a1f1f&show_comments=false&visual=false" title="Bằng Kiều — Phút Cuối (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless bằng kiều — để nhớ một thời ta đã yêu (flac lossless)">
+          <h3>Bằng Kiều — Để Nhớ Một Thời Ta Đã Yêu (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 77 nghìn lượt nghe</span><span data-lang="en">Collector upload · 77k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F69395763&color=%237a1f1f&show_comments=false&visual=false" title="Bằng Kiều — Để Nhớ Một Thời Ta Đã Yêu (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless bằng kiều — kiếp đam mê (flac lossless)">
+          <h3>Bằng Kiều — Kiếp Đam Mê (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 45 nghìn lượt nghe</span><span data-lang="en">Collector upload · 45k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F69395764&color=%237a1f1f&show_comments=false&visual=false" title="Bằng Kiều — Kiếp Đam Mê (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless bằng kiều &amp; vân quỳnh — anh (flac lossless)">
+          <h3>Bằng Kiều &amp; Vân Quỳnh — Anh (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 18 nghìn lượt nghe</span><span data-lang="en">Collector upload · 18k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F183543367&color=%237a1f1f&show_comments=false&visual=false" title="Bằng Kiều &amp; Vân Quỳnh — Anh (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="soundcloud flac lossless trọng tấn — người hà nội (flac lossless)">
+          <h3>Trọng Tấn — Người Hà Nội (FLAC Lossless)</h3>
+          <p class="card-index"><span data-lang="vi">Sưu tầm · 1,1 nghìn lượt nghe</span><span data-lang="en">Collector upload · 1.1k plays</span></p>
+          <div class="disc-player"><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F164241276&color=%237a1f1f&show_comments=false&visual=false" title="Trọng Tấn — Người Hà Nội (FLAC Lossless)" loading="lazy"></iframe></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="youtube-lossless">
+    <div class="wrap">
+      <div class="section-head"><div>
+        <p class="eyebrow" data-lang="vi">03 · YouTube</p><p class="eyebrow" data-lang="en">03 · YouTube</p>
+        <h2 data-lang="vi">Ba kênh lossless Việt Nam</h2><h2 data-lang="en">Three Vietnamese lossless channels</h2>
+        <p data-lang="vi">Hoàng Nguyễn Lossless và Hữu Thái Lossless Music — những bản chuyển và tuyển chọn nhạc Việt được gắn nhãn không tổn hao.</p>
+        <p data-lang="en">Hoàng Nguyễn Lossless and Hữu Thái Lossless Music — Vietnamese transfers and compilations labelled lossless.</p>
+      </div></div>
+      <div class="disc-grid">
+        <article class="card audio-card" data-searchable="youtube lossless tình trầm — trịnh công sơn | xuân hảo · vn acoustic">
+          <h3>Tình Trầm — Trịnh Công Sơn | Xuân Hảo · VN Acoustic</h3>
+          <p class="card-index"><span data-lang="vi">Kênh Hoàng Nguyễn Lossless</span><span data-lang="en">Hoàng Nguyễn Lossless channel</span></p>
+          <div class="disc-player disc-player--video"><iframe src="https://www.youtube.com/embed/yG106UEGhb0" title="Tình Trầm — Trịnh Công Sơn | Xuân Hảo · VN Acoustic" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="youtube lossless em còn nhớ hay em đã quên — vn acoustic">
+          <h3>Em Còn Nhớ Hay Em Đã Quên — VN Acoustic</h3>
+          <p class="card-index"><span data-lang="vi">Kênh Hoàng Nguyễn Lossless</span><span data-lang="en">Hoàng Nguyễn Lossless channel</span></p>
+          <div class="disc-player disc-player--video"><iframe src="https://www.youtube.com/embed/n04FwRXlXM4" title="Em Còn Nhớ Hay Em Đã Quên — VN Acoustic" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+        </article>
+        <article class="card audio-card" data-searchable="youtube lossless mở nhẹ nhàng — liên khúc nhạc vàng hải ngoại xưa bất hủ">
+          <h3>Mở Nhẹ Nhàng — Liên Khúc Nhạc Vàng Hải Ngoại Xưa Bất Hủ</h3>
+          <p class="card-index"><span data-lang="vi">Kênh Hữu Thái Lossless Music</span><span data-lang="en">Hữu Thái Lossless Music channel</span></p>
+          <div class="disc-player disc-player--video"><iframe src="https://www.youtube.com/embed/ZOHpoELR4Dk" title="Mở Nhẹ Nhàng — Liên Khúc Nhạc Vàng Hải Ngoại Xưa Bất Hủ" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div><div class="footer-brand" data-lang="vi">Văn hóa Việt · Thư viện song ngữ</div><div class="footer-brand" data-lang="en">Vietnam Culture · Bilingual library</div>
+      <p data-lang="vi">Âm thanh được lưu trên GitHub Releases, SoundCloud và YouTube. Trang web không lưu tệp âm thanh.</p><p data-lang="en">Audio is hosted on GitHub Releases, SoundCloud and YouTube. The site stores no audio files.</p></div>
+    <div class="footer-links"><a href="library.html#bo-sach"><span data-lang="vi">Bộ sách</span><span data-lang="en">Collections</span></a><a href="music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a><a href="about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a></div>
+  </div>
+</footer>
+</body>
+</html>
