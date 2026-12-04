@@ -1,6 +1,7 @@
 /*
- * Curated links from the Tiếu Lùn mirror of the Drive collection.
- * Only culture, literature, music, poetry, customs and non-sensitive history are included.
+ * Curated links from the Tiếu Lùn mirrors of the Drive collection.
+ * Sources: sachvanhoa, sachvanchuong, sachphongtuc and sachlichsu.
+ * Only culture, literature/literacy, music, poetry, customs and non-sensitive history are included.
  * Politics, memoirs of dissidents, modern warfare and other sensitive topics are excluded.
  * To update the library, edit this array only; library.html renders it.
  */
@@ -23,7 +24,17 @@ window.VN_LIBRARY = [
       { title: "Báo Chí Và Nhà Văn Quốc Ngữ Thời Sơ Khởi", author: "Huỳnh Ái Tông", url: "https://tieulun.hd.free.fr/view.php?file=BaoChiNhaVanThoiSoKhoi_HuynhAiTong" },
       { title: "Bà Huyện Thanh Quan Hồ Xuân Hương Thi Tập", author: "Hoàng Xuân", url: "https://tieulun.hd.free.fr/view.php?file=BaHuyenThanhQuanHoXuanHuongThiTap_HoangXuan" },
       { title: "Ba Đỉnh Cao Thơ Mới: Xuân Diệu – Nguyễn Bính – Hàn Mặc Tử", author: "Chu Văn Sơn", url: "https://tieulun.hd.free.fr/view.php?file=BaDinhCaoThoMoiXuanDieuNguyenBinhHanMacTu_ChuVanSon" },
-      { title: "Ba Phong Cách Truyện Ngắn Trong Văn Học Việt Nam 1930–1945", author: "Trần Ngọc Dụng", url: "https://tieulun.hd.free.fr/view.php?file=BaPhongCachTruyenNganTrongVanHocVietNamNhungNam19301945NguyenCongHoanThachLamNamCao_TranNgocDung" }
+      { title: "Ba Phong Cách Truyện Ngắn Trong Văn Học Việt Nam 1930–1945", author: "Trần Ngọc Dụng", url: "https://tieulun.hd.free.fr/view.php?file=BaPhongCachTruyenNganTrongVanHocVietNamNhungNam19301945NguyenCongHoanThachLamNamCao_TranNgocDung" },
+      { title: "Bích Câu Kỳ Ngộ Dẫn Giải", author: "Nguyễn Đỗ Mục", url: "https://tieulun.hd.free.fr/view.php?file=BichCauKyNgoDanGiai_NguyenDoMuc" },
+      { title: "Bí Quyết Chinh Phục Môn Ngữ Văn", author: "Trần Thùy Dương", url: "https://tieulun.hd.free.fr/view.php?file=BiQuyetChinhPhucMonNguVan_TranThuyDuong" },
+      { title: "Dịch Văn Học Một Số Vấn Đề Lý Thuyết Và Các Bài Học Kinh Nghiệm", author: "Phạm Gia Lâm", url: "https://tieulun.hd.free.fr/view.php?file=DichVanHocMotSoVanDeLyThuyetVaCacBaiHocKinhNghiem_PhamGiaLam" },
+      { title: "Điển Phạm Và Vấn Đề Điển Phạm Trong Văn Học Việt Nam", author: "Đỗ Thu Hiền", url: "https://tieulun.hd.free.fr/view.php?file=DienPhamVaVanDeDienPhamHoaTrongVanHocVietNam_DoThuHien" },
+      { title: "Giai Thoại Văn Học Việt Nam", author: "Hoàng Ngọc Phách - Kiều Thu Hoạch", url: "https://tieulun.hd.free.fr/view.php?file=GiaiThoaiVanHocVietNam_HoangNgocPhachKieuThuHoach" },
+      { title: "Giáo Trình Lịch Sử Văn Học Việt Nam Tập 1", author: "Bùi Văn Nguyên", url: "https://tieulun.hd.free.fr/view.php?file=GiaoTrinhLichSuVanHocVietNam1_BuiVanNguyen" },
+      { title: "Giới Thiệu Các Luật Thơ Thể Thơ Cách Làm Thơ", author: "Hoàng Xuân Họa", url: "https://tieulun.hd.free.fr/view.php?file=GioiThieuCacLuatTheCachLamTho_HoangXuanHoa" },
+      { title: "Hỏi Ngã Chánh Tả Tự Vị", author: "Doanh Doanh", url: "https://tieulun.hd.free.fr/view.php?file=HoiNgaChanhTaTuVi_DoanhDoanh" },
+      { title: "Luyện Văn Tập 1", author: "Nguyễn Hiến Lê", url: "https://tieulun.hd.free.fr/view.php?file=LuyenVan1_NguyenHienLe" },
+      { title: "Phê Bình Văn Học Là Gì ?", author: "Đỗ Lai Thúy", url: "https://tieulun.hd.free.fr/view.php?file=PheBinhVanHocLaGi_DoLaiThuy" }
     ]
   },
   {
@@ -57,7 +68,14 @@ window.VN_LIBRARY = [
       { title: "Cẩm Nang Ứng Dụng Phong Tục Dân Gian", author: "Tuấn Khanh, Thanh Thủy", url: "https://tieulun.hd.free.fr/view.php?file=CamNangUngDungPhongTucDanGian_TuanKhanhThanhThuy" },
       { title: "Dựng Vợ Gả Chồng: Hôn Lễ Và Nghi Thức", author: "Phạm Côn Sơn, Nguyễn Minh Tiến", url: "https://tieulun.hd.free.fr/view.php?file=DungVoGaChongHonLeVaNghiThuc_PhamConSonNguyenMinhTien" },
       { title: "Nhà Ở Theo Phong Tục Dân Gian", author: "Văn Dương Sĩ", url: "https://tieulun.hd.free.fr/view.php?file=NhaOTheoPhongTucDanGian_VanDuongSi" },
-      { title: "Nét Đẹp Phong Tục Các Dân Tộc Thiểu Số", author: "Vi Hoàng", url: "https://tieulun.hd.free.fr/view.php?file=NetDepPhongTucCacDanTocThieuSo_ViHoang" }
+      { title: "Nét Đẹp Phong Tục Các Dân Tộc Thiểu Số", author: "Vi Hoàng", url: "https://tieulun.hd.free.fr/view.php?file=NetDepPhongTucCacDanTocThieuSo_ViHoang" },
+      { title: "Các Thú Tiêu Khiển Việt Nam - Thú Vui Tao Nhã", author: "Toan Ánh", url: "https://tieulun.hd.free.fr/view.php?file=CacThuTieuKhienVietNamThuVuiTaoNha_ToanAnh" },
+      { title: "Dựng Vợ Gả Chồng Theo Phong Tục Dân Gian", author: "Quảng Tuệ", url: "https://tieulun.hd.free.fr/view.php?file=DungVoGaChongTheoPhongTucDanGian_QuangTue" },
+      { title: "Lễ Động Thỏ", author: "Jean Przyluski", url: "https://tieulun.hd.free.fr/view.php?file=LeDongTho_JeanPrzyluski" },
+      { title: "Phong Lưu Đồng Ruộng", author: "Toan Ánh", url: "https://tieulun.hd.free.fr/view.php?file=PhongLuuDongRuong_ToanAnh" },
+      { title: "Phong Tục Dân Gian - Nghi Lễ Thờ Phật", author: "Thuận Phước", url: "https://tieulun.hd.free.fr/view.php?file=PhongTucDanGianNghiLeThoPhat_ThuanPhuoc" },
+      { title: "Thọ Mai Sinh Tử - Phong Tục Dân Gian Về Sinh Nở Cưới Hỏi Trường Thọ Ma Chay", author: "Nguyễn Mạnh Linh", url: "https://tieulun.hd.free.fr/view.php?file=PhongTucDanGianVeSinhNoCuoiHoiTruongThoMaChay_NguyenManhLinh" },
+      { title: "Phong Tục Đi Hỏi Vợ Đám Cưới Cổ Truyền Mường", author: "Bùi Huy Vọng", url: "https://tieulun.hd.free.fr/view.php?file=PhongTucDiHoiVoDamCuoiCoTruyenMuong_BuiHuyVong" }
     ]
   },
   {
