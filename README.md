@@ -20,7 +20,7 @@ index.html          Home — themes and featured books
 history.html        Lịch Sử section — three history sources
 library.html        Curated research index with links to relevant books
 music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records, Thúy Nga Paris TNCD catalogue, voices of the north
-audiobooks.html     Audiobooks — 17 complete readings of Daoist and Buddhist works
+audiobooks.html     Audiobooks — 28 complete readings: Daoist and Buddhist works (archive.org) plus literature, history and folk tales (dilib.vn)
 collections.html    Downloadable collections: 15-volume history, Nguyễn Quang A, archive selection
 books.html          The nine source books with bibliographic notes
 about.html          About the project and how sources were used
@@ -36,8 +36,8 @@ sources/           Source notes and reading log
 
 - Each topic page summarises ideas from the books in the author's voice, with short attributed excerpts rather than long reproduction.
 - The Library page is original research prose only: it does not reproduce book text. Its six sections cover culture, literature/literacy, music, poetry, customs and pre-modern history. Book lists hold titles, authors, the source library and external reading links; politics, modern warfare, dissident memoirs and other sensitive topics are excluded.
-- The library draws on three open collections: Tiếu Lùn (tieulun.hd.free.fr), Dân Tộc King (dantocking.com) and Việt Nam Thư Quán (vietnamthuquan.eu). Each card names its source.
-- The Music and Audiobooks pages link to audio hosted on archive.org and Dân Tộc King. No audio is stored in this repo. Album and audiobook cards use archive.org's embedded player; track lists link to the files directly.
+- The library draws on four open collections: Tiếu Lùn (tieulun.hd.free.fr), Dân Tộc King (dantocking.com), Việt Nam Thư Quán (vietnamthuquan.eu) and dilib.vn (antiquarian scans with downloadable PDF/EPUB). Each card names its source.
+- The Music and Audiobooks pages link to audio hosted on archive.org, Dân Tộc King and dilib.vn. No audio is stored in this repo. Album and archive.org audiobook cards use archive.org's embedded player; the dilib.vn readings stream through the browser's native audio player; track lists link to the files directly.
 - Audiobooks were split out of the Music section into their own page.
 - Vietnamese and English versions sit side by side in the markup and are toggled with `data-lang`.
 - The original PDFs remain in their source folders and are deliberately not copied into this repo.
