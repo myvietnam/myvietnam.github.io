@@ -81,3 +81,13 @@ File: `E:/Ebooks/Vietnam/Lich su/Sach/Viet nam Su Luoc.pdf` (252 pages)
 - Author: Trần Trọng Kim (signature under the preface). Publication year not stated in the PDF.
 - Read: PDF pp. 2–4 (table of contents, preface), plus full-text search for the signature on p. 4.
 - Structure: five periods — Thượng Cổ, Bắc Thuộc, Tự Chủ, Tự Chủ (nam bắc phân tranh), Cận Kim. Preface explains the aim of telling history in quốc ngữ and discarding marvellous tales.
+
+## Curated library index
+
+The `library.html` page is a separate, research-led layer and does not draw on the nine PDFs above.
+
+- Source of titles: the public Tiếu Lùn mirror of the Drive collection, `https://tieulun.hd.free.fr/index.php/sachvanhoa`, sampled from the Văn hóa, Văn chương, Âm nhạc, Thi ca and Phong tục listings. Access required solving the site's arithmetic check; the sampled catalogue held 135 distinct records.
+- Selected: 30 titles across five sections — culture (5), literature (6), music (6), poetry (5), customs (8). Every selected reading URL was checked against the sampled catalogue before being added to `assets/js/library-data.js`.
+- Excluded: politics, dissident memoirs and other sensitive material, in line with the site's scope.
+- The essays on the Library page are written in the site's own words from general reference sources. No book text is quoted or reproduced there, and no PDFs are hosted; each card links to the source library's reading view.
+- To update the index, edit only `window.VN_LIBRARY` in `assets/js/library-data.js`; `library.js` renders the cards and `main.js` applies the search filter.

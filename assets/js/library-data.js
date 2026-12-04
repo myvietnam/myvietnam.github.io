@@ -1,0 +1,63 @@
+/*
+ * Curated links from the Tiếu Lùn mirror of the Drive collection.
+ * Only culture, literature, music, poetry and customs are included.
+ * Politics, memoirs of dissidents and other sensitive topics are excluded.
+ * To update the library, edit this array only; library.html renders it.
+ */
+window.VN_LIBRARY = [
+  {
+    section: "culture",
+    books: [
+      { title: "1000 Câu Hỏi Đáp Về Thăng Long Hà Nội Tập 1", author: "Nguyễn Hải Kế (chủ biên)", url: "https://tieulun.hd.free.fr/view.php?file=1000CauHoiDapVeThangLongHaNoi1_NguyenHaiKe" },
+      { title: "1000 Năm Thăng Long Đông Đô Hà Nội", author: "Nguyễn Nhung", url: "https://tieulun.hd.free.fr/view.php?file=1000NamThangLongDongDoHaNoi_NguyenNhung" },
+      { title: "100 Năm Chữ Quốc Ngữ Ở Việt Nam", author: "", url: "https://tieulun.hd.free.fr/view.php?file=100NamChuQuocNguOVietNam" },
+      { title: "100 Điều Cần Biết Về Phong Tục Thờ Cúng Của Người Việt", author: "Minh Đường", url: "https://tieulun.hd.free.fr/view.php?file=100DieuCanBietVePhongTucThoCungCuaNguoiViet_MinhDuong" },
+      { title: "100 Điều Nên Biết Về Lễ Hội Các Dân Tộc Việt Nam", author: "Hà Nguyễn", url: "https://tieulun.hd.free.fr/view.php?file=100DieuNenBietVeLeHoiCacDanTocVietNam_HaNguyen" }
+    ]
+  },
+  {
+    section: "literature",
+    books: [
+      { title: "150 Thuật Ngữ Văn Học", author: "Lại Nguyên Ân", url: "https://tieulun.hd.free.fr/view.php?file=150ThuatNguVanHoc_LaiNguyenAn" },
+      { title: "Bảng Lược Đồ Văn Học Việt Nam Tập Thượng", author: "Thanh Lãng", url: "https://tieulun.hd.free.fr/view.php?file=BangLuocDoVanHocVietNamQuyenThuong_ThanhLang" },
+      { title: "Báo Chí Và Nhà Văn Quốc Ngữ Thời Sơ Khởi", author: "Huỳnh Ái Tông", url: "https://tieulun.hd.free.fr/view.php?file=BaoChiNhaVanThoiSoKhoi_HuynhAiTong" },
+      { title: "Bà Huyện Thanh Quan Hồ Xuân Hương Thi Tập", author: "Hoàng Xuân", url: "https://tieulun.hd.free.fr/view.php?file=BaHuyenThanhQuanHoXuanHuongThiTap_HoangXuan" },
+      { title: "Ba Đỉnh Cao Thơ Mới: Xuân Diệu – Nguyễn Bính – Hàn Mặc Tử", author: "Chu Văn Sơn", url: "https://tieulun.hd.free.fr/view.php?file=BaDinhCaoThoMoiXuanDieuNguyenBinhHanMacTu_ChuVanSon" },
+      { title: "Ba Phong Cách Truyện Ngắn Trong Văn Học Việt Nam 1930–1945", author: "Trần Ngọc Dụng", url: "https://tieulun.hd.free.fr/view.php?file=BaPhongCachTruyenNganTrongVanHocVietNamNhungNam19301945NguyenCongHoanThachLamNamCao_TranNgocDung" }
+    ]
+  },
+  {
+    section: "music",
+    books: [
+      { title: "Âm Nhạc Cổ Truyền Việt Nam", author: "Nguyễn Thụy Loan", url: "https://tieulun.hd.free.fr/view.php?file=AmNhacCoTruyenVietNam_NguyenThuyLoan" },
+      { title: "Âm Nhạc Cổ Việt Nam – Cổ Nhạc Tầm Nguyên Tập 1", author: "Võ Tấn Hưng", url: "https://tieulun.hd.free.fr/view.php?file=AmNhacCoVietNamCoNhacTamNguyen1_VoTanHung" },
+      { title: "Âm Nhạc Dân Tộc H Mông", author: "Hồng Thao", url: "https://tieulun.hd.free.fr/view.php?file=AmNhacDanTocHMong_HongThao" },
+      { title: "100 Làn Điệu Chèo Đặc Sắc Việt Nam Tập 1", author: "Thôn Ca", url: "https://tieulun.hd.free.fr/view.php?file=100LanDieuCheoDacSacVietNam1_ThonCa" },
+      { title: "300 Điệu Lý Nam Bộ", author: "Lư Nhất Vũ, Lê Giang", url: "https://tieulun.hd.free.fr/view.php?file=300DieuLyNamBo_LuNhatVuLeGiang" },
+      { title: "1256 Bản Nhạc Việt", author: "Lê Bắc", url: "https://tieulun.hd.free.fr/view.php?file=1256BanNhacViet_LeBac" }
+    ]
+  },
+  {
+    section: "poetry",
+    books: [
+      { title: "1000 Bài Thơ Tứ Tuyệt", author: "Lưu Sơn Tự", url: "https://tieulun.hd.free.fr/view.php?file=1000BaiThoTuTuyet_LuuSonTu" },
+      { title: "100 Bài Đường Luật", author: "Trần Bảo Kim Thư", url: "https://tieulun.hd.free.fr/view.php?file=100BaiDuongLuat_TranBaoKimThu" },
+      { title: "90 Bài Thơ Đường Do Tản Đà Dịch", author: "Tản Đà Nguyễn Khắc Hiếu", url: "https://tieulun.hd.free.fr/view.php?file=90BaiThoDuongDoTanDaDich" },
+      { title: "100 Chân Dung Thơ", author: "Đặng Tiến", url: "https://tieulun.hd.free.fr/view.php?file=100ChanDungTho_DangTienThaiNguyen" },
+      { title: "99 Tình Khúc", author: "Hoàng Cầm", url: "https://tieulun.hd.free.fr/view.php?file=99TinhKhuc_HoangCam" }
+    ]
+  },
+  {
+    section: "customs",
+    books: [
+      { title: "Việt Nam Phong Tục", author: "Phan Kế Bính", url: "https://tieulun.hd.free.fr/view.php?file=VietNamPhongTuc_PhanKeBinh" },
+      { title: "Phong Tục Việt Nam", author: "Toan Ánh", url: "https://tieulun.hd.free.fr/view.php?file=PhongTucVietNam_ToanAnh" },
+      { title: "Phong Tục Thờ Cúng Tổ Tiên Trong Gia Đình Việt Nam", author: "Toan Ánh", url: "https://tieulun.hd.free.fr/view.php?file=PhongTucThoCungToTienTrongGiaDinhVietNam_ToanAnh" },
+      { title: "Phong Tục Thờ Cúng Của Người Việt", author: "Song Mai, Quỳnh Trang", url: "https://tieulun.hd.free.fr/view.php?file=PhongTucThoCungCuaNguoiViet_SongMaiQuynhTrang" },
+      { title: "Cẩm Nang Ứng Dụng Phong Tục Dân Gian", author: "Tuấn Khanh, Thanh Thủy", url: "https://tieulun.hd.free.fr/view.php?file=CamNangUngDungPhongTucDanGian_TuanKhanhThanhThuy" },
+      { title: "Dựng Vợ Gả Chồng: Hôn Lễ Và Nghi Thức", author: "Phạm Côn Sơn, Nguyễn Minh Tiến", url: "https://tieulun.hd.free.fr/view.php?file=DungVoGaChongHonLeVaNghiThuc_PhamConSonNguyenMinhTien" },
+      { title: "Nhà Ở Theo Phong Tục Dân Gian", author: "Văn Dương Sĩ", url: "https://tieulun.hd.free.fr/view.php?file=NhaOTheoPhongTucDanGian_VanDuongSi" },
+      { title: "Nét Đẹp Phong Tục Các Dân Tộc Thiểu Số", author: "Vi Hoàng", url: "https://tieulun.hd.free.fr/view.php?file=NetDepPhongTucCacDanTocThieuSo_ViHoang" }
+    ]
+  }
+];

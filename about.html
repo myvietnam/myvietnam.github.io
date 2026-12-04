@@ -19,6 +19,7 @@
       <a href="index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a>
       <a href="index.html#topics"><span data-lang="vi">Chủ đề</span><span data-lang="en">Themes</span></a>
       <a href="history.html"><span data-lang="vi">Lịch sử</span><span data-lang="en">History</span></a>
+      <a href="library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a>
       <a href="books.html"><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a>
       <a href="about.html" aria-current="page"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a>
     </nav>
@@ -56,6 +57,10 @@
         <p>Đây là bản giới thiệu, không phải bản sao học thuật của toàn bộ sách. Trích dẫn được giữ ngắn và có nguồn. Với các nhận định chuyên sâu, hãy đọc trực tiếp cuốn sách gốc — thông tin thư mục nằm tại <a href="books.html">trang bộ sách</a>.</p>
         <p>Năm cuốn sách scan chỉ được nhận dạng một phần, nên một số chi tiết trong trang chủ đề dựa trên lời tựa và các trang đã kiểm tra; điều này được ghi rõ trong phần nguồn của từng trang.</p>
 
+        <h2>Chỉ mục thư viện</h2>
+        <p>Ngoài chín cuốn nguồn, trang <a href="library.html">Thư viện</a> là một chỉ mục có chọn lọc gồm năm chủ đề: văn hóa, văn chương, âm nhạc, thi ca và phong tục. Mỗi chủ đề được nghiên cứu và viết lại bằng lời của riêng trang web; phần đầu sách chỉ gồm tên sách, tác giả và liên kết xem trực tuyến tại thư viện gốc. Không trích nguyên văn và không lưu trữ file sách.</p>
+        <p>Các chủ đề chính trị, hồi ký của người bất đồng chính kiến và nội dung nhạy cảm đã được loại trừ khỏi chỉ mục. Danh sách đầu sách nằm trong <code>assets/js/library-data.js</code>; muốn cập nhật thì sửa đúng một mảng dữ liệu này.</p>
+
         <h2>Cấu trúc kỹ thuật</h2>
         <p>Trang tĩnh thuần HTML, CSS, JavaScript, không cần build. Nút VI/EN lưu lựa chọn ngôn ngữ trên thiết bị của bạn. Máy chủ cục bộ có thể khởi chạy bằng <code>python -m http.server 8080</code> từ thư mục dự án.</p>
       </div>
@@ -81,6 +86,10 @@
         <p>This is an introduction, not a scholarly replacement for the books. Excerpts are short and attributed. For deeper arguments, go to the original — bibliographic details are on the <a href="books.html">books page</a>.</p>
         <p>Five scanned books were only partly OCR'd, so some details on theme pages come from prefaces and the pages that were checked; this is stated in each page's source note.</p>
 
+        <h2>Curated index</h2>
+        <p>Besides the nine source books, the <a href="library.html">Library</a> page is a curated index in five sections: culture, literature, music, poetry and customs. Each section is researched and written in the site's own words; the book lists contain only titles, authors and reading links to the source library. No book text is reproduced and no book files are hosted.</p>
+        <p>Politics, dissident memoirs and sensitive material are excluded from the index. The titles live in <code>assets/js/library-data.js</code>; to update the index, edit that single data array.</p>
+
         <h2>Technical notes</h2>
         <p>A plain static site: HTML, CSS and JavaScript, with no build step. The VI/EN switch remembers your choice locally. Run a local server with <code>python -m http.server 8080</code> from the project folder.</p>
       </div>
@@ -91,8 +100,8 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div><div class="footer-brand" data-lang="vi">Văn hóa Việt · Thư viện song ngữ</div><div class="footer-brand" data-lang="en">Vietnam Culture · Bilingual library</div>
-      <p data-lang="vi">Biên soạn từ chín cuốn sách. Trích dẫn ngắn, có nguồn.</p><p data-lang="en">Built from nine books. Short, attributed excerpts only.</p></div>
-    <div class="footer-links"><a href="books.html"><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a><a href="about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a></div>
+      <p data-lang="vi">Biên soạn từ chín cuốn sách và một chỉ mục có chọn lọc. Trích dẫn ngắn, có nguồn.</p><p data-lang="en">Built from nine books and a curated index. Short, attributed excerpts only.</p></div>
+    <div class="footer-links"><a href="library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a><a href="books.html"><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a><a href="about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a></div>
   </div>
 </footer>
 </body>

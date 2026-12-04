@@ -18,17 +18,21 @@ You can also open `index.html` directly in a browser; the site uses relative pat
 ```
 index.html          Home — themes and featured books
 history.html        Lịch Sử section — three history sources
+library.html        Curated research index with links to relevant books
 books.html          The nine source books with bibliographic notes
 about.html          About the project and how sources were used
 topics/*.html       One page per cultural theme
 assets/css/        Styles
 assets/js/main.js   Language switcher, mobile nav, search filter
+assets/js/library-data.js  Book-list data for library.html (edit to update)
+assets/js/library.js       Renders book cards from library-data.js
 sources/           Source notes and reading log
 ```
 
 ## Content principles
 
 - Each topic page summarises ideas from the books in the author's voice, with short attributed excerpts rather than long reproduction.
+- The Library page is original research prose only: it does not reproduce book text. Its book lists hold titles, authors and external reading links, with politics, dissident memoirs and other sensitive topics excluded.
 - Vietnamese and English versions sit side by side in the markup and are toggled with `data-lang`.
 - The original PDFs remain in their source folders and are deliberately not copied into this repo.
 

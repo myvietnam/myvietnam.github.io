@@ -162,6 +162,35 @@ img { max-width: 100%; height: auto; }
 .book-cover small { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; opacity: .78; }
 .book-meta { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
 
+/* Curated library links */
+.lib-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+.lib-book {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: 11px;
+  padding: 16px 18px;
+  box-shadow: 0 8px 22px rgba(70, 45, 28, 0.05);
+  transition: transform .18s ease, border-color .18s ease;
+}
+.lib-book:hover { transform: translateY(-2px); border-left-color: var(--red); }
+.lib-book[hidden] { display: none; }
+.lib-book h4 {
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0 0 4px;
+}
+.lib-author { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
+.lib-link { font-size: 13px; font-weight: 650; text-decoration: none; }
+.lib-link:hover { text-decoration: underline; }
+
 /* Search + article */
 .searchbar { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); background: var(--card); border-radius: 11px; padding: 0 14px; max-width: 420px; }
 .searchbar input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; padding: 12px 0; font-size: 14px; }
@@ -206,7 +235,7 @@ img { max-width: 100%; height: auto; }
 }
 
 @media (max-width: 600px) {
-  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .grid-3, .grid-2, .lib-grid { grid-template-columns: 1fr; }
   .hero { padding: 56px 0 40px; }
   .section { padding: 46px 0; }
   .section-head { flex-direction: column; align-items: start; }
