@@ -118,6 +118,17 @@ Music section 06 covers the Thúy Nga / Paris by Night catalogue, contrasted wit
 - A `catmap` table compares how the archive's holdings distribute across TNCD number ranges, because the catalogue thins out sharply past number 300 as the physical market collapsed.
 - Reference links: Wikipedia, thuynga.com's music catalogue, the fandom CD index, and Genius.
 
+## Voices of the North
+
+Music section 07 answers the Thúy Nga shelf with singers from northern Vietnam.
+
+- The frame is institutional: Thúy Nga recorded for those who left, Dihavina (Nhà Xuất Bản Âm nhạc, Hà Nội) for those who stayed. The introduction says this plainly rather than dressing it up.
+- Audio came from an archive.org title search over 20 singer names plus genre queries (ca trù, quan họ, chèo, dân ca, chầu văn) and a `creator/title:"Dihavina"` pass: 466 candidates, 85 verified with playable MP3s, 40 listed across 41 rows and 10 voices. Each voice block also carries a YouTube search link, because the northern catalogue is far less digitised than the diaspora one.
+- Revolutionary song, discs of political leaders and wartime material are excluded even where the archive holds them (Trọng Tấn's *Việt Nam Tổ quốc tôi*, Thanh Hoa's *Bác Hồ*), so the shelf is folk song, chamber pop and the Hanoi ballad school.
+- Four Dihavina numbered albums are the Hà Nội originals of programmes Thúy Nga reissued abroad under their own Vol. numbers; section 05 already holds the Thúy Nga copies, and the introduction names that relationship rather than hiding it.
+- The heritage layer (quan họ, ca trù) is thin on archive.org and the section says so. Early Dihavina vinyl from the 1960s — Thương Huyền, Họa Mi — survives on Discogs and 45cat as listings, not as sound, and is mentioned as such.
+- Identifiers were transcribed by hand; six were initially truncated and caught by the MP3 check, so a link-check pass over every identifier on the page is mandatory before publishing a shelf.
+
 ## Audiobooks
 
 `audiobooks.html` was split out of the Music section so that spoken books are not mixed with song.
