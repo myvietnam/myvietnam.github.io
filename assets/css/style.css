@@ -727,3 +727,125 @@ body.reader {
   .reader-bar-tools { gap: 8px; }
   .reader-stage { padding: 10px; }
 }
+
+/* Audiophile page — section nav, now-playing bar, grid polish.
+   Page-specific; the classes below are only used on audiophile.html. */
+html { scroll-padding-top: 128px; }
+section[id] { scroll-margin-top: 128px; }
+
+/* Sticky section nav: sits under the sticky site header, jump links to
+   the three sections. Horizontally scrollable on narrow screens. */
+.page-nav {
+  position: sticky; top: 72px; z-index: 25;
+  background: rgba(247, 243, 234, 0.97);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.page-nav-inner {
+  display: flex; align-items: center; gap: 8px;
+  overflow-x: auto; scrollbar-width: none;
+  padding: 9px 0;
+}
+.page-nav-inner::-webkit-scrollbar { display: none; }
+.page-nav-title {
+  flex: 0 0 auto; font-family: var(--serif); font-size: 15px; font-weight: 500;
+  color: var(--ink); margin-right: 6px; white-space: nowrap;
+}
+.page-nav a {
+  flex: 0 0 auto; white-space: nowrap;
+  font-size: 13px; font-weight: 650; color: var(--muted);
+  text-decoration: none; padding: 7px 13px; border-radius: 999px;
+  border: 1px solid transparent;
+}
+.page-nav a:hover { color: var(--red-dark); background: var(--paper-deep); }
+.page-nav a[aria-current="true"] { background: var(--red); border-color: var(--red); color: #fdf6e8; }
+.page-nav a.page-nav-top { margin-left: auto; }
+.page-nav a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* Persistent now-playing bar (fixed bottom). Hidden until the first
+   track plays; a body class reserves space so it never covers content. */
+.nowbar[hidden] { display: none; }
+.nowbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  display: flex; align-items: center; gap: 14px;
+  padding: 10px clamp(14px, 3vw, 26px);
+  background: rgba(43, 32, 27, 0.98); color: #f6efe2;
+  border-top: 1px solid rgba(179, 133, 63, 0.45);
+  box-shadow: 0 -8px 28px rgba(43, 32, 27, 0.25);
+}
+.nowbar-cover {
+  flex: 0 0 46px; width: 46px; height: 46px; border-radius: 8px;
+  background: var(--paper-deep); color: var(--gold);
+  display: grid; place-items: center;
+  font-family: var(--serif); font-size: 22px; overflow: hidden;
+}
+.nowbar-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.nowbar-cover img[hidden] { display: none; }
+.nowbar-info { flex: 0 1 320px; min-width: 0; }
+.nowbar-label { margin: 0; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: #d7c9b8; }
+.nowbar-title { margin: 1px 0 0; font-family: var(--serif); font-size: 15px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nowbar-artist { margin: 1px 0 0; font-size: 12px; color: #d7c9b8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nowbar-controls { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.nowbar-controls button, .nowbar > button {
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid rgba(246, 239, 226, 0.35); background: transparent; color: #f6efe2;
+  font-size: 15px; cursor: pointer; display: grid; place-items: center;
+}
+.nowbar-controls button:hover, .nowbar > button:hover { border-color: var(--gold); color: #f2d7a4; }
+#nowbar-play { width: 46px; height: 46px; background: var(--red); border-color: var(--red); font-size: 17px; }
+#nowbar-play:hover { background: var(--red-dark); color: #fff; }
+.nowbar-seek { flex: 1 1 200px; display: flex; align-items: center; gap: 10px; min-width: 0; }
+.nowbar-seek input[type="range"] { flex: 1 1 auto; min-width: 60px; accent-color: var(--gold); cursor: pointer; }
+#nowbar-time { font-size: 12px; color: #d7c9b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nowbar button:focus-visible, .nowbar input[type="range"]:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+body.has-nowbar { padding-bottom: 78px; }
+
+/* Lossless catalogue: roomier cards, clearer hierarchy, bigger targets. */
+.ll-grid { grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 26px 20px; }
+.ll-card { gap: 10px; }
+.ll-thumb { border-radius: 10px; transition: border-color .18s ease, box-shadow .18s ease; }
+.ll-card:hover .ll-thumb { border-color: rgba(155, 47, 40, 0.4); box-shadow: 0 10px 24px rgba(70, 45, 28, 0.14); }
+.ll-info h3 { font-size: 15px; }
+.ll-meta { font-size: 12px; }
+.ll-chip { padding: 7px 13px; font-size: 12.5px; min-height: 34px; }
+.ll-search input { padding: 13px 0; }
+.ll-more-wrap .btn { padding: 13px 30px; }
+.ll-thumb:focus-visible, .ll-info h3 a:focus-visible, .ll-chip:focus-visible, #ll-more:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+/* Archive shelf: three columns on wide screens, tighter cards, bigger play buttons.
+   Higher specificity is deliberate: the archive player's own styles live in an
+   inline <style> block on the page, which beats same-specificity rules here. */
+.arc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.arc-grid .arc-card { padding: 18px; }
+.arc-grid .arc-card .arc-thumb { border-radius: 10px; }
+.arc-grid .arc-card .arc-info h3 { font-size: 16.5px; }
+.arc-grid .arc-card .arc-actions { gap: 12px; }
+.arc-grid .arc-card .arc-play { min-height: 40px; padding: 8px 16px; }
+.arc-chips .arc-chip { min-height: 36px; padding: 8px 14px; }
+.arc-chip:focus-visible, .arc-play:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+/* dilib track list: a little more air, visible hover/focus states. */
+.ap-player .ap-tracklist button { padding: .7rem .8rem; }
+.ap-player .ap-tracklist button:hover { border-color: rgba(155, 47, 40, 0.4); }
+.ap-player .ap-tracklist button:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+@media (max-width: 860px) {
+  html { scroll-padding-top: 122px; }
+  section[id] { scroll-margin-top: 122px; }
+  .arc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .page-nav-title { display: none; }
+  .page-nav a { padding: 6px 11px; font-size: 12.5px; }
+  .nowbar { flex-wrap: wrap; gap: 10px 12px; padding: 10px 14px; }
+  .nowbar-info { flex: 1 1 140px; }
+  .nowbar-seek { flex: 1 1 100%; order: 6; }
+  body.has-nowbar { padding-bottom: 124px; }
+  .ll-grid { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 20px 14px; }
+  .ll-info h3 { font-size: 13.5px; }
+}
+
+@media (max-width: 600px) {
+  .arc-grid { grid-template-columns: 1fr; }
+}

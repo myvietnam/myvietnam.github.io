@@ -12,6 +12,7 @@
 <script src="assets/js/lossless.js" defer></script>
 <script src="assets/js/archive-audiophile-data.js" defer></script>
 <script src="assets/js/archive-audiophile.js" defer></script>
+<script src="assets/js/audiophile-nowbar.js" defer></script>
 <style>
   .ap-player { background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.25rem; }
   .ap-now h3 { font-size: 1.15rem; margin: .25rem 0 .1rem; }
@@ -30,7 +31,7 @@
 </head>
 <body>
 <a class="skip-link" href="#main" data-lang-ui data-lang-ui-vi="Chuyển đến nội dung" data-lang-ui-en="Skip to content">Chuyển vào nội dung</a>
-<header class="site-header">
+<header class="site-header" id="top">
   <div class="wrap header-inner">
     <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">❋</span><span class="brand-text">
       <strong data-lang="vi">Văn hóa Việt</strong><strong data-lang="en">Vietnam Culture</strong>
@@ -54,6 +55,15 @@
   </div>
 </header>
 <main id="main">
+  <nav class="page-nav" data-i18n-aria-vi="Điều hướng trong trang" data-i18n-aria-en="On this page" aria-label="Điều hướng trong trang">
+    <div class="wrap page-nav-inner">
+      <span class="page-nav-title"><span data-lang="vi">Kệ audiophile</span><span data-lang="en">Audiophile shelf</span></span>
+      <a href="#dilib-audiophile" data-nav="dilib-audiophile"><span data-lang="vi">▶ Nghe ngay</span><span data-lang="en">▶ Listen now</span></a>
+      <a href="#lossless-vn" data-nav="lossless-vn"><span data-lang="vi">Danh mục 1.888 đĩa</span><span data-lang="en">1,888-disc catalogue</span></a>
+      <a href="#archive-releases" data-nav="archive-releases"><span data-lang="vi">Kệ archive.org</span><span data-lang="en">archive.org shelf</span></a>
+      <a class="page-nav-top" href="#top"><span data-lang="vi">↑ Đầu trang</span><span data-lang="en">↑ Top</span></a>
+    </div>
+  </nav>
   <section class="section-tight">
     <div class="wrap article">
       <div class="breadcrumb"><a href="index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a> / <span data-lang="vi">Audiophile</span><span data-lang="en">Audiophile</span></div>
@@ -236,5 +246,24 @@
     <div class="footer-links"><a href="library.html#bo-sach"><span data-lang="vi">Bộ sách</span><span data-lang="en">Collections</span></a><a href="music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a><a href="about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a></div>
   </div>
 </footer>
+<div class="nowbar" id="nowbar" hidden>
+  <div class="nowbar-cover" id="nowbar-cover"><span aria-hidden="true">♪</span><img id="nowbar-img" alt="" hidden></div>
+  <div class="nowbar-info">
+    <p class="nowbar-label"><span data-lang="vi">Đang phát</span><span data-lang="en">Now playing</span></p>
+    <p class="nowbar-title" id="nowbar-title">—</p>
+    <p class="nowbar-artist" id="nowbar-artist"></p>
+  </div>
+  <div class="nowbar-controls">
+    <button type="button" id="nowbar-prev" data-i18n-aria-vi="Bài trước" data-i18n-aria-en="Previous track" aria-label="Bài trước">◀◀</button>
+    <button type="button" id="nowbar-play" aria-label="Phát" aria-pressed="false">▶</button>
+    <button type="button" id="nowbar-next" data-i18n-aria-vi="Bài sau" data-i18n-aria-en="Next track" aria-label="Bài sau">▶▶</button>
+  </div>
+  <div class="nowbar-seek">
+    <input type="range" id="nowbar-seek" min="0" max="100" value="0" step="1" data-i18n-aria-vi="Tìm đoạn" data-i18n-aria-en="Seek" aria-label="Tìm đoạn">
+    <span id="nowbar-time">0:00 / 0:00</span>
+  </div>
+  <button type="button" id="nowbar-top" data-i18n-aria-vi="Lên đầu trang" data-i18n-aria-en="Back to top" aria-label="Lên đầu trang">↑</button>
+  <button type="button" id="nowbar-close" data-i18n-aria-vi="Đóng thanh phát nhạc" data-i18n-aria-en="Close player bar" aria-label="Đóng thanh phát nhạc">×</button>
+</div>
 </body>
 </html>
