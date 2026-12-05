@@ -611,6 +611,213 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "bolero-100-part2",
+      "title": "Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Tracks 62–100 of the ten-disc Bolero compilation; the first 61 tracks are in the companion item.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-bolero-100-part2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-bolero-100-part2",
+      "tracks": [
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-62.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-62.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-63.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-64.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-65.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-66.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-67.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-68.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-69.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-70.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-71.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-72.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-73.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-74.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-75.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-76.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-77.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-78.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-79.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-80.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-81.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-82.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-83.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-84.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-85.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-86.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-87.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-88.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-89.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-90.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-91.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-92.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-93.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-94.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-95.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-96.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-97.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-98.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-99.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-100.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-100.mp3"
+        }
+      ]
+    },
+    {
       "id": "bsb-1996-backstreet-boys",
       "title": "Backstreet Boys (Collectors Edition)",
       "creator": "Backstreet Boys",
@@ -2587,77 +2794,77 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Track 2",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-16.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-16.mp3"
         },
         {
           "title": "Track 2",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-17.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-17.mp3"
         },
         {
           "title": "Track 2",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-18.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-18.mp3"
         },
         {
           "title": "Track 2",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-19.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-19.mp3"
         },
         {
           "title": "Track 2",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-20.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-20.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-21.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-21.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-22.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-22.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-23.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-23.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-24.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-24.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-25.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-25.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-26.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-26.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-27.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-27.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-28.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-28.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-29.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-29.mp3"
         },
         {
           "title": "Track 3",
           "src": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-30.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/track-30.mp3"
         },
         {
           "title": "Track 4",
@@ -3470,6 +3677,123 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "mac-thuy-hoai-niem-6-2022",
+      "title": "Mac Thuy - Hoai Niem 6 (2022)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 6 (2022).",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-6-2022",
+      "tracks": [
+        {
+          "title": "Lời giới thiệu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-01.mp3"
+        },
+        {
+          "title": "Mùa xuân của mẹ",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-02.mp3"
+        },
+        {
+          "title": "Mùa đông của anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-03.mp3"
+        },
+        {
+          "title": "Hàn Mặc Tử",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-04.mp3"
+        },
+        {
+          "title": "Ai nói với em",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-05.mp3"
+        },
+        {
+          "title": "Xin thời gian qua mau",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-06.mp3"
+        },
+        {
+          "title": "Huyền thoại một chiều mưa",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-07.mp3"
+        },
+        {
+          "title": "Trả lại thoáng mây bay",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-08.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-08.mp3"
+        },
+        {
+          "title": "Trả lại thoáng mây bay",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-09.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-09.mp3"
+        },
+        {
+          "title": "Chờ người",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-10.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-10.mp3"
+        },
+        {
+          "title": "Chờ người",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-11.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-11.mp3"
+        },
+        {
+          "title": "Xin thời gian qua mau",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-12.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-12.mp3"
+        },
+        {
+          "title": "Xin thời gian qua mau",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-13.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-13.mp3"
+        },
+        {
+          "title": "Giọt mưa thu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-14.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-14.mp3"
+        },
+        {
+          "title": "Giọt mưa thu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-15.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-15.mp3"
+        },
+        {
+          "title": "Nỗi buồn gác trọ",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-16.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-16.mp3"
+        },
+        {
+          "title": "Nỗi buồn gác trọ",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-17.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-17.mp3"
+        },
+        {
+          "title": "Bến giang đầu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-18.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-18.mp3"
+        },
+        {
+          "title": "Bến giang đầu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-19.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-19.mp3"
+        },
+        {
+          "title": "Đèn khuya",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-20.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-20.mp3"
+        },
+        {
+          "title": "Đèn khuya",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-21.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-21.mp3"
+        }
+      ]
+    },
+    {
       "id": "modern-talking",
       "title": "Modern Talking",
       "creator": "Various Artists",
@@ -4239,6 +4563,78 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 12",
           "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-12.wav",
           "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l",
+      "title": "Phương Phương Thảo - Cho người tình lỡ",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo - Cho người tình lỡ.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-01.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-02.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-03.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-04.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-05.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-06.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-07.mp3"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-08.mp3"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/track-12.wav",
+          "mp3": null
         }
       ]
     },
@@ -5357,16 +5753,17 @@ window.ARCHIVE_AUDIOPHILE = {
       "headingEn": "Various Artists",
       "search": "https://archive.org/advancedsearch.php?q=Various%20Artists&output=json",
       "vi": [
-        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 28 đĩa và 519 bản thu được sưu tầm. Các đĩa mang tựa đề như “6 CD Tran Thai Hoa”, “Canh Thiep Dau Xuan-Guitar”, “20th Anniversary Chesky Records” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
+        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 31 đĩa và 591 bản thu được sưu tầm. Các đĩa mang tựa đề như “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
         "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
       ],
       "en": [
-        "Various Artists appears on this high-fidelity shelf with 28 discs and 519 collected tracks. Titles such as “6 CD Tran Thai Hoa”, “Canh Thiep Dau Xuan-Guitar”, “20th Anniversary Chesky Records” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
+        "Various Artists appears on this high-fidelity shelf with 31 discs and 591 collected tracks. Titles such as “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
         "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
       ],
       "name": "Various Artists",
       "releases": [
         "6-cd-tran-thai-hoa",
+        "bolero-100-part2",
         "canh-thiep-dau-xuan-guitar",
         "chesky-20th-anniversary",
         "classical-anthology-35",
@@ -5380,6 +5777,7 @@ window.ARCHIVE_AUDIOPHILE = {
         "mac-thuy-hoai-niem-1-2018",
         "mac-thuy-hoai-niem-3-2020",
         "mac-thuy-hoai-niem-5-2021",
+        "mac-thuy-hoai-niem-6-2022",
         "modern-talking",
         "nhac-10",
         "nhac-11",
@@ -5387,6 +5785,7 @@ window.ARCHIVE_AUDIOPHILE = {
         "nhac-4-chinese",
         "nhac-quoc-te-bat-hu-vol2",
         "ph-ng-ph-ng-th-o-chill-acoustic",
+        "ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l",
         "ph-ng-ph-ng-th-o-t-nh-d-n-ph-ng",
         "ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2",
         "russian-piano-works",
