@@ -12,6 +12,7 @@
   var nowTitle = document.getElementById('arc-title');
   var nowArtist = document.getElementById('arc-artist');
   var nowCount = document.getElementById('arc-count');
+  var trackBox = document.getElementById('arc-tracks');
   var seek = document.querySelector('[data-arc="seek"]');
   var timeEl = document.querySelector('[data-arc="time"]');
   var search = document.getElementById('arc-search');
@@ -39,6 +40,22 @@
       .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
   }
 
+  function renderTracks() {
+    if (!trackBox) return;
+    trackBox.innerHTML = '';
+    if (state.release < 0) return;
+    var rel_tracks = releases[state.release].tracks;
+    rel_tracks.forEach(function (tr, k) {
+      var b = el('button', k === state.track ? 'is-current' : '', (k + 1) + '. ' + tr.title);
+      b.type = 'button';
+      b.setAttribute('title', tr.title);
+      b.addEventListener('click', function () { load(state.release, k, true); });
+      trackBox.appendChild(b);
+    });
+    var cur = trackBox.querySelector('.is-current');
+    if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
+  }
+
   function load(i, j, autoplay) {
     if (!releases[i] || !releases[i].tracks[j]) return;
     state.release = i;
@@ -50,6 +67,7 @@
     if (nowTitle) nowTitle.textContent = rel.title;
     if (nowArtist) nowArtist.textContent = rel.creator;
     if (nowCount) nowCount.textContent = (j + 1) + ' / ' + rel.tracks.length;
+    renderTracks();
     cardEls.forEach(function (card, k) { card.classList.toggle('is-current', k === i); });
     if (autoplay) {
       var p = audio.play();
