@@ -176,6 +176,17 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
+  // The nav's "Top" link points at #top, which is the sticky header
+  // itself — already in view, so a plain anchor jump does nothing.
+  // Scroll explicitly instead, like the bar's own top button.
+  var navTop = document.querySelector('.page-nav-top');
+  if (navTop) {
+    navTop.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
   // Scroll-spy: highlight the section link for the section in view.
   var links = Array.prototype.slice.call(document.querySelectorAll('.page-nav [data-nav]'));
   var sections = links
