@@ -1,6 +1,368 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "6-cd-tran-thai-hoa",
+      "title": "6 CD Tran Thai Hoa",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/6 CD Tran Thai Hoa.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-6-cd-tran-thai-hoa",
+      "tracks": [
+        {
+          "title": "Bao Giờ Biết Tương Tư(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-01.mp3"
+        },
+        {
+          "title": "Cuối Cùng Cho Một Tình Yêu(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-02.mp3"
+        },
+        {
+          "title": "Cô Hàng Nước(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-03.mp3"
+        },
+        {
+          "title": "Dạ Khúc Cuối(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-04.mp3"
+        },
+        {
+          "title": "Hương Giang - LK Mắt Thu & Tuổi Xa Người(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-05.mp3"
+        },
+        {
+          "title": "Hương Mộc Lan(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-06.mp3"
+        },
+        {
+          "title": "Hạ Trắng(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-07.mp3"
+        },
+        {
+          "title": "Khoảng Cách(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-08.mp3"
+        },
+        {
+          "title": "Khánh Hà - LK Đời Đá Vàng & Tưởng Niệm(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-09.mp3"
+        },
+        {
+          "title": "Lá Rơi Bên Thềm(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-10.mp3"
+        },
+        {
+          "title": "Mười Năm Yêu Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-11.mp3"
+        },
+        {
+          "title": "Một Mình(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-12.mp3"
+        },
+        {
+          "title": "Ngoc Ha - LK Còn Gì Nữa Đâu & Kiếp Nào Có Yêu Nhau(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-13.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-13.mp3"
+        },
+        {
+          "title": "Ngoc Ha - Trở Về Mái Nhà Xưa(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-14.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-14.mp3"
+        },
+        {
+          "title": "Ngoc ̣ Hạ - Ngày Đó Chúng Mình(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-15.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-15.mp3"
+        },
+        {
+          "title": "Người Đi Qua Đời Tôi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-16.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-16.mp3"
+        },
+        {
+          "title": "Niệm Khúc Cuối(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-17.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-17.mp3"
+        },
+        {
+          "title": "Nắng Hạ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-18.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-18.mp3"
+        },
+        {
+          "title": "Rưng Rưng Lệ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-19.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-19.mp3"
+        },
+        {
+          "title": "Ta(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-20.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-20.mp3"
+        },
+        {
+          "title": "Thôi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-21.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-21.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Ao Anh Sut Chi Duong Ta",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-22.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-22.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Buồn Đến Bao Giờ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-23.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-23.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Cho Lần Cuối(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-24.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-24.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Chuyen Tinh Buon",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-25.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-25.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Coi Vang",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-26.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-26.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Con Đường Tình Ta Đi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-27.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-27.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Cây Đàn Bỏ Quên(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-28.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-28.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Có Bao Giờ Em Hỏi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-29.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-29.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Cô Láng Giềng(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-30.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-30.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Dạ Khúc Cho Tình Nhân(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-31.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-31.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Dạ Quỳnh Hương(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-32.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-32.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Dốc Mơ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-33.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-33.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Hai Nam Tinh Lan Dan",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-34.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-34.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Hat Mua Buon",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-35.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-35.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Hãy Ngồi Xuống Đây(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-36.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-36.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Hờn Ghen(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-37.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-37.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Không Nhìn Nhau Lần Cuối(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-38.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-38.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Mot Thoang Mo Phai",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-39.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-39.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Mua Hoa Bo Lai",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-40.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-40.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Màu Mắt Nhung(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-41.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-41.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Mơ Hoa(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-42.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-42.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Mưa Lệ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-43.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-43.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Mưa Tím(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-44.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-44.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Một Ngày Vui Mùa Đông(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-45.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-45.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Nghe Nhung Tan Phai",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-46.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-46.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Người Em Sáng Trong Cô Độc(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-47.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-47.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Ngồi Lại Trên Đồi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-48.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-48.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Những Chiều Không Có Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-49.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-49.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Nơi Nào Em Có Biết(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-50.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-50.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Nỗi Buồn Dâng Hiến(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-51.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-51.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Thuo Ay CO Em",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-52.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-52.mp3"
+        },
+        {
+          "title": "Trần Thái Hòa - Tiếng Mưa Đêm(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-53.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Tra Lai Em",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-54.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Tình Khúc Cho Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-55.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Tình Rơi",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-56.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Vũng Lầy Của Chúng Ta(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-57.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Đá Xanh(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-58.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Đêm Chợ Phiên Mùa Đông(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-59.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Đêm Đông(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-60.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Đưa Người Tuyệt Vọng(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-61.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Đường Em Đi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-62.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa - Ở Nơi Nào Em Còn Nhớ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-63.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa、Ngoc Ha - Trở Về Mái Nhà Xưa(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-64.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa、Thuy Tien - Lời Gọi Chân Mây(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-65.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trở Về Bến Mơ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-66.flac",
+          "mp3": null
+        },
+        {
+          "title": "Tình Rơi",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-67.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xin Còn Gọi Tên Nhau(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-68.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xót Xa(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-69.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ở Đâu Cũng Có Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/track-70.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "akira-phan-bai-toan-tinh-yeu",
       "title": "Bài Toán Tình Yêu (Vol. 3)",
       "creator": "Akira Phan",
@@ -1302,6 +1664,68 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "canh-thiep-dau-xuan-guitar",
+      "title": "Canh Thiep Dau Xuan-Guitar",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Canh Thiep Dau Xuan-Guitar.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-canh-thiep-dau-xuan-guitar",
+      "tracks": [
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Bài Ca Tết Cho Em - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-01.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Cánh Thiệp Đầu Xuân - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-02.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Câu Chuyện Đầu Năm - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-03.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Mùa Xuân Đó Có Em - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-04.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Nếu Xuân Này Vắng Anh - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-05.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Thì Thầm Mùa Xuân - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-06.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Tâm Sự Nàng Xuân - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-07.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Đoản Xuân Ca - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-08.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Đêm Giao Thừa Nghe Một Khúc Dân Ca - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-09.mp3"
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại - Đón Xuân Này Nhớ Xuân Xưa - Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/track-10.mp3"
+        }
+      ]
+    },
+    {
       "id": "chesky-20th-anniversary",
       "title": "20th Anniversary Chesky Records",
       "creator": "Various Artists",
@@ -1849,172 +2273,172 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "The 4 Seasons_ Violin Concerto in E Major, Op. 8, No. 1, RV 269, _La primavera_ (Spring)_ I. Allegro",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-01.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-01.mp3"
         },
         {
           "title": "The Butterfly Lovers Violin Concerto",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-02.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-02.mp3"
         },
         {
           "title": "Piano Sonata No. 8 in C Minor, Op. 13, _Pathétique__ III. Rondo_ Allegro",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-03.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-03.mp3"
         },
         {
           "title": "Symphony No. 7 in A Major, Op. 92_ I. Poco sostenuto - Vivace",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-04.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-04.mp3"
         },
         {
           "title": "Così fan tutte, K. 588_ Aria_ Come scoglio",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-05.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-05.mp3"
         },
         {
           "title": "Symphony No. 4 in E-Flat Major, WAB 104, _Romantic_ (1881 version, ed. R. Haas)_ III. Scherzo_ Bewegt",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-06.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-06.mp3"
         },
         {
           "title": "String Quartet No. 2 in A Minor_ IV. Epilogue_ Andante sostenuto",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-07.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-07.mp3"
         },
         {
           "title": "Violin Sonata in D Major, Op. 8, No. 3_ Largo Espressivo",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-08.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-08.mp3"
         },
         {
           "title": "The Well-Tempered Clavier, Book 1, BWV 846-869_ No. 2 in C Minor, BWV 847",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-09.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-09.mp3"
         },
         {
           "title": "Berceuse in D-Flat Major, Op. 57",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-10.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-10.mp3"
         },
         {
           "title": "Cello Sonata No. 1_ I. Largo",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-11.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-11.mp3"
         },
         {
           "title": "String Quartet No. 53 in D Major, Op. 64, No. 5, Hob.III_63, _The Lark__ III. Menuetto_ Allegretto",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-12.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-12.mp3"
         },
         {
           "title": "24 Caprices, Op. 1_ No. 5 in A Minor",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-13.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-13.mp3"
         },
         {
           "title": "Flute Concerto No. 2 in D Major, K. 314_ I. Allegro aperto",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-14.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-14.mp3"
         },
         {
           "title": "Romance d_amour",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-15.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-15.mp3"
         },
         {
           "title": "Carmen Fantasy, Op. 25 (after G. Bizet)_ I. Introduction_ Allegro moderato",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-16.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-16.mp3"
         },
         {
           "title": "Piano Sonata_ II. Andante ben moderato",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-17.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-17.mp3"
         },
         {
           "title": "Piano Concerto No. 1 in E-Flat Major, S124_R455_ Allegro maestoso - Tempo giusto -",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-18.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-18.mp3"
         },
         {
           "title": "Grand Variations on Rule Britannia, Op. 116",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-19.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-19.mp3"
         },
         {
           "title": "Manfred, Op. 58_ II. Vivace con spirito",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-20.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-20.mp3"
         },
         {
           "title": "Symphony No. 8 in G Major, Op. 88, B. 163_ III. Allegretto grazioso - Molto vivace",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-21.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-21.mp3"
         },
         {
           "title": "Swan Lake, Op. 20_ Act II  No. 14_ Scene",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-22.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-22.mp3"
         },
         {
           "title": "Overture (Suite) in G Minor, TWV 55_g4_ III. Les Irresoluts",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-23.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-23.mp3"
         },
         {
           "title": "Overture in D Major",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-24.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-24.mp3"
         },
         {
           "title": "A Midsummer Night_s Dream, Op. 61, MWV M13 (Sung in English)_ Act IV Scene 1_ Wedding March",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-25.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-25.mp3"
         },
         {
           "title": "Symphony, _Humen 1839__ I. Andante luminoso",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-26.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-26.mp3"
         },
         {
           "title": "Variations on a Rococo Theme in A Major, Op. 33_ Moderato quasi andante - Tema_ Moderato semplice",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-27.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-27.mp3"
         },
         {
           "title": "Violin Concerto, Op. 28_ II. Andante sostenuto",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-28.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-28.mp3"
         },
         {
           "title": "Piano Concerto No. 2 in C Minor, Op. 18_ I. Moderato - Allegro",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-29.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-29.mp3"
         },
         {
           "title": "Symphony No. 9 in D Minor, Op. 125, _Choral__ IV. Finale_ Presto - Allegro assai",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-30.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-30.mp3"
         },
         {
           "title": "Symphony No. 10 in E Minor, Op. 93_ II. Allegro",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-31.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-31.mp3"
         },
         {
           "title": "Keyboard Sonata in D Major, Op. 25, No. 6_ I. Presto",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-32.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-32.mp3"
         },
         {
           "title": "Piano Sonata No. 1 in F Minor, Op. 2, No. 1_ I. Allegro",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-33.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-33.mp3"
         },
         {
           "title": "Oration, Concerto elegiaco_ Allegro giusto -",
           "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-34.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-34.mp3"
         }
       ]
     },
@@ -2180,6 +2604,309 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "kh-nh-ly-b-n-d-i-h-u-qu-nh",
+      "title": "Khánh Ly - Bên đời hưu quạnh",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Bên đời hưu quạnh.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-01.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-02.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-03.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-04.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-05.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-06.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-07.mp3"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-08.mp3"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-09.mp3"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/track-10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "kh-nh-ly-nh-c-nh-v-c-bay",
+      "title": "Khánh Ly - Như cánh vạc bay",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Như cánh vạc bay.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-01.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-02.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-03.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-04.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-05.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-06.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-07.mp3"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-08.mp3"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-09.mp3"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-10.mp3"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-11.mp3"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-12.mp3"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/track-13.mp3"
+        }
+      ]
+    },
+    {
+      "id": "kh-nh-ly-th-ng-m-t-ng-i",
+      "title": "Khánh Ly - Thương một người",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Thương một người.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-01.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-02.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-03.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-04.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-05.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-06.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-07.mp3"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-08.mp3"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-09.mp3"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-10.mp3"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-11.mp3"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-12.mp3"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-13.mp3"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "m-c-th-y-ho-i-ni-m-7",
+      "title": "Mạc Thủy - Hoài niệm 7",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Mạc Thủy - Hoài niệm 7.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-m-c-th-y-ho-i-ni-m-7",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-01.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-02.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-03.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-04.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-05.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-06.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-07.mp3"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-08.mp3"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-09.mp3"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-10.mp3"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-11.mp3"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-12.mp3"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-13.mp3"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-14.mp3"
+        }
+      ]
+    },
+    {
       "id": "mac-thuy-hoai-niem-1-2018",
       "title": "Mac Thuy - Hoai niem 1 (2018)",
       "creator": "Various Artists",
@@ -2335,6 +3062,93 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Instrumental - Dau chan dia dang",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-13.wav",
           "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-13.mp3"
+        }
+      ]
+    },
+    {
+      "id": "mac-thuy-hoai-niem-5-2021",
+      "title": "Mac Thuy - Hoai Niem 5 (2021)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 5 (2021).",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-5-2021",
+      "tracks": [
+        {
+          "title": "Lời giới thiệu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-01.mp3"
+        },
+        {
+          "title": "Kỷ niệm nào buồn",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-02.mp3"
+        },
+        {
+          "title": "Một đời yêu anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-03.mp3"
+        },
+        {
+          "title": "Bóng chiều xưa",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-04.mp3"
+        },
+        {
+          "title": "Nghìn trùng xa cách",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-05.mp3"
+        },
+        {
+          "title": "Biết nói gì đây",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-06.mp3"
+        },
+        {
+          "title": "Cô lái đò",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-07.mp3"
+        },
+        {
+          "title": "Trăng Sơn cước",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-08.mp3"
+        },
+        {
+          "title": "Khi đã yêu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-09.mp3"
+        },
+        {
+          "title": "Mấy độ thu về",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-10.mp3"
+        },
+        {
+          "title": "Ngậm ngùi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-11.mp3"
+        },
+        {
+          "title": "Định mệnh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-12.mp3"
+        },
+        {
+          "title": "Nhạt nhoà",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-13.mp3"
+        },
+        {
+          "title": "Trên đỉnh mùa đông",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-14.mp3"
+        },
+        {
+          "title": "Thu vàng",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/track-15.mp3"
         }
       ]
     },
@@ -2660,6 +3474,98 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "nhac-11",
+      "title": "Nhac 11",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Nhac 11.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-11/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-11",
+      "tracks": [
+        {
+          "title": "一杯美酒(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-11/track-01.mp3"
+        },
+        {
+          "title": "你会后悔(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-11/track-02.mp3"
+        },
+        {
+          "title": "可怜的人(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-11/track-03.mp3"
+        },
+        {
+          "title": "可爱的马(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "妈妈请您也保重(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "嫁不对人(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "心情无人知(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "歌声恋情(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "漂泊的笑容(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "爱情的骗子我问你(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "田庄兄哥(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "码头惜别(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "等无人(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "老兄行酒楼(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "酒醉的探戈(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "阿爸原谅我(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-11/track-16.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "nhac-2-chinese",
       "title": "Nhac 2 — Chinese lossless songs",
       "creator": "梅小琴",
@@ -2948,6 +3854,200 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "ph-ng-ph-ng-th-o-chill-acoustic",
+      "title": "Phương Phương Thảo - chill ACOUSTIC",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo - chill ACOUSTIC.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-01.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-02.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-03.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-04.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-05.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/track-12.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2",
+      "title": "Phương Phương Thảo-Yêu anh một đời CD1&CD2",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo-Yêu anh một đời CD1&CD2.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-01.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-02.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-03.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-04.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-05.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-06.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-07.mp3"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-08.mp3"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-09.mp3"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-10.mp3"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-11.mp3"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-12.mp3"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-13.mp3"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-14.mp3"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-15.mp3"
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-16.mp3"
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-17.mp3"
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-18.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-18.mp3"
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-19.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-19.mp3"
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-20.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-20.mp3"
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-21.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-21.mp3"
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-22.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/track-22.mp3"
+        }
+      ]
+    },
+    {
       "id": "rosanne-yesterday",
       "title": "Yesterday",
       "creator": "Rosanne",
@@ -3104,6 +4204,113 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Simone Kopmajer - Didn't You Say",
           "src": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/track-01.flac",
           "mp3": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ti-ng-h-t-duy-kh-nh",
+      "title": "Tiếng hát Duy Khánh",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Tiếng hát Duy Khánh.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-ti-ng-h-t-duy-kh-nh",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-01.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-02.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-03.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-04.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-05.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-06.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-07.mp3"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-08.mp3"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-09.mp3"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-10.mp3"
+        },
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-11.mp3"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-12.mp3"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-13.mp3"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-14.mp3"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-15.mp3"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-16.mp3"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-17.mp3"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-18.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-18.mp3"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-19.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/track-19.mp3"
         }
       ]
     },
@@ -3659,27 +4866,38 @@ window.ARCHIVE_AUDIOPHILE = {
       "headingEn": "Various Artists",
       "search": "https://archive.org/advancedsearch.php?q=Various%20Artists&output=json",
       "vi": [
-        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 14 đĩa và 213 bản thu được sưu tầm. Các đĩa mang tựa đề như “20th Anniversary Chesky Records”, “Classical anthology — 35 movements”, “Here Is the Best Part” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
+        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 25 đĩa và 428 bản thu được sưu tầm. Các đĩa mang tựa đề như “6 CD Tran Thai Hoa”, “Canh Thiep Dau Xuan-Guitar”, “20th Anniversary Chesky Records” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
         "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
       ],
       "en": [
-        "Various Artists appears on this high-fidelity shelf with 14 discs and 213 collected tracks. Titles such as “20th Anniversary Chesky Records”, “Classical anthology — 35 movements”, “Here Is the Best Part” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
+        "Various Artists appears on this high-fidelity shelf with 25 discs and 428 collected tracks. Titles such as “6 CD Tran Thai Hoa”, “Canh Thiep Dau Xuan-Guitar”, “20th Anniversary Chesky Records” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
         "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
       ],
       "name": "Various Artists",
       "releases": [
+        "6-cd-tran-thai-hoa",
+        "canh-thiep-dau-xuan-guitar",
         "chesky-20th-anniversary",
         "classical-anthology-35",
         "here-is-the-best-part",
         "huyen-randy",
+        "kh-nh-ly-b-n-d-i-h-u-qu-nh",
+        "kh-nh-ly-nh-c-nh-v-c-bay",
+        "kh-nh-ly-th-ng-m-t-ng-i",
+        "m-c-th-y-ho-i-ni-m-7",
         "mac-thuy-hoai-niem-1-2018",
         "mac-thuy-hoai-niem-3-2020",
+        "mac-thuy-hoai-niem-5-2021",
         "modern-talking",
         "nhac-10",
+        "nhac-11",
         "nhac-3-vietnamese",
         "nhac-4-chinese",
         "nhac-quoc-te-bat-hu-vol2",
+        "ph-ng-ph-ng-th-o-chill-acoustic",
+        "ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2",
         "russian-piano-works",
+        "ti-ng-h-t-duy-kh-nh",
         "uyen-linh",
         "vietnamese-love-songs-5"
       ]
