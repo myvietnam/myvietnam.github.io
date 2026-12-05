@@ -534,7 +534,7 @@ body.reader {
   padding: 0 clamp(14px, 3vw, 26px) 11px;
 }
 .reader-bar-tools .lang-toggle { margin-left: auto; }
-.reader-pager, .reader-zoom {
+.reader-pager, .reader-zoom, .reader-view {
   display: inline-flex;
   align-items: center;
   gap: 2px;
@@ -543,6 +543,26 @@ body.reader {
   border-radius: 999px;
   background: var(--card);
 }
+.reader-view button {
+  width: 34px;
+  height: 30px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.reader-view button svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+.reader-view button:hover { color: var(--red-dark); background: var(--paper-deep); }
+.reader-view button[aria-pressed="true"] { background: var(--paper-deep); color: var(--red-dark); }
 .reader-pager button, .reader-zoom button {
   width: 32px;
   height: 30px;
@@ -576,22 +596,32 @@ body.reader {
 .reader-stage {
   position: relative;
   flex: 1 1 auto;
-  display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
+  display: block;
   overflow: auto;
   padding: 18px;
   background: #2e2925;
   background-image: radial-gradient(rgba(255, 249, 237, 0.05) 0.6px, transparent 0.6px);
   background-size: 20px 20px;
+  overscroll-behavior: contain;
 }
-.reader-page {
-  margin: auto;
+.reader-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: max-content;
+  margin: 0 auto;
+}
+.reader-row { display: flex; align-items: flex-start; gap: 14px; }
+.reader-slot {
   background: #fff;
-  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
   line-height: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
 }
-.reader-page canvas { display: block; max-width: none; }
+.reader-slot canvas { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; }
 
 .reader-overlay {
   position: absolute;
@@ -639,6 +669,10 @@ body.reader {
 }
 .reader-overlay-card a.read-more:hover { text-decoration: underline; }
 .reader-overlay-card a.read-more[hidden] { display: none; }
+
+@media (max-width: 640px) {
+  .reader-view { display: none; }
+}
 
 @media (max-width: 720px) {
   .reader-bar-main { flex-wrap: wrap; gap: 10px; }

@@ -166,8 +166,9 @@ window.BOOK_LIBRARY = {
     vi: "Bảng Lược Đồ Văn Học Việt Nam",
     en: "Outline Map of Vietnamese Literature",
     pages: 945,
-    bytes: 279577726,
-    file: null,
-    download: "https://github.com/myvietnam/myvietnam.github.io/releases/download/tieulun-pdfs/bang-luoc-do-van-hoc-viet-nam.pdf"
+    bytes: 78954802,
+    file: "pdfs/bang-luoc-do-van-hoc-viet-nam.pdf",
+    download: "https://github.com/myvietnam/myvietnam.github.io/releases/download/tieulun-pdfs/bang-luoc-do-van-hoc-viet-nam.pdf",
+    downloadBytes: 279577726
   }
 };

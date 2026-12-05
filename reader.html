@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Đọc sách — Văn hóa Việt</title>
-<meta name="description" content="Trình đọc PDF của Văn hóa Việt: mở trực tiếp hai mươi mốt đầu sách trong bộ sưu tập, có nút tải PDF.">
+<meta name="description" content="Trình đọc PDF của Văn hóa Việt: cuộn liên tục, một hoặc hai trang, phóng to thu nhỏ, mở trực tiếp 21 đầu sách trong bộ sưu tập.">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/books-manifest.js" defer></script>
@@ -36,6 +36,14 @@
       </label>
       <button type="button" id="next" data-i18n-aria data-i18n-aria-vi="Trang sau" data-i18n-aria-en="Next page">›</button>
     </div>
+    <div class="reader-view" role="group" aria-label="Chế độ xem / View mode">
+      <button type="button" id="view-one" aria-pressed="true" data-i18n-aria data-i18n-aria-vi="Xem một trang" data-i18n-aria-en="Single page view">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="6" y="3" width="8" height="14" rx="1"></rect></svg>
+      </button>
+      <button type="button" id="view-two" aria-pressed="false" data-i18n-aria data-i18n-aria-vi="Xem hai trang" data-i18n-aria-en="Two page view">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="3" width="7.5" height="14" rx="1"></rect><rect x="11" y="3" width="7.5" height="14" rx="1"></rect></svg>
+      </button>
+    </div>
     <div class="reader-zoom" role="group" aria-label="Thu phóng / Zoom">
       <button type="button" id="zoom-out" data-i18n-aria data-i18n-aria-vi="Thu nhỏ" data-i18n-aria-en="Zoom out">−</button>
       <button type="button" id="zoom-in" data-i18n-aria data-i18n-aria-vi="Phóng to" data-i18n-aria-en="Zoom in">+</button>
@@ -50,7 +58,7 @@
 </header>
 
 <main class="reader-stage" id="stage">
-  <div class="reader-page" id="page-wrap" hidden><canvas id="canvas"></canvas></div>
+  <div class="reader-pages" id="pages"></div>
   <div class="reader-overlay" id="overlay">
     <div class="reader-overlay-card">
       <p class="status-line" id="status-vi" data-lang="vi">Đang mở sách…</p>
