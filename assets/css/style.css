@@ -146,6 +146,9 @@ img { max-width: 100%; height: auto; }
 .feature .eyebrow { color: #e6b96b; }
 .feature ul { padding-left: 20px; color: #e6dccd; }
 .feature li { margin-bottom: 8px; }
+/* A cream pill on the dark strip: the background stays light, so the label must be ink. */
+.feature .btn-ghost { background: #f6efe2; border-color: #f6efe2; color: #2b201b; }
+.feature .btn-ghost:hover { background: #fffdf8; border-color: var(--gold); color: var(--red-dark); }
 
 /* Books */
 .book-card { display: flex; flex-direction: column; gap: 14px; }
