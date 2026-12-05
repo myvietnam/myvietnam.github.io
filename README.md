@@ -1,6 +1,6 @@
 # Vietnam Culture — bilingual knowledge library
 
-A static, dependency-free website about Vietnamese culture, built from seventeen titles: six in `E:/Văn Hóa`, two in `E:/Văn học`, three histories in `E:/Ebooks/Vietnam/Lich su/Sach`, one 42-volume anthology and five titles introduced in the press. Content is presented in Vietnamese and English with a language switcher.
+A static, dependency-free website about Vietnamese culture, built from twenty-seven titles: six in `E:/Văn Hóa`, two in `E:/Văn học`, three histories in `E:/Ebooks/Vietnam/Lich su/Sach`, one 42-volume anthology, five titles introduced in the press, and eleven from the Tiếu Lùn shelves. Content is presented in Vietnamese and English with a language switcher.
 
 ## Run locally
 
@@ -23,7 +23,7 @@ music.html          Music library — 94-part song survey, albums, 78 rpm sides,
 audiophile.html     Audiophile-only category — 19 self-hosted playlist tracks, 20 FLAC/Lossless SoundCloud picks, 3 official lossless YouTube channels
 audiobooks.html     Audiobooks — 28 complete readings: Daoist and Buddhist works (archive.org) plus literature, history and folk tales (dilib.vn)
 collections.html    Redirect only — the three collections now live in library.html#bo-sach
-books.html          The seventeen source titles with bibliographic notes
+books.html          The twenty-seven source titles, grouped by subject
 about.html          About the project and how sources were used
 topics/*.html       One page per cultural theme
 assets/css/        Styles
