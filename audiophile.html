@@ -10,6 +10,8 @@
 <script src="assets/js/audiophile-player.js" defer></script>
 <script src="assets/js/lossless-data.js" defer></script>
 <script src="assets/js/lossless.js" defer></script>
+<script src="assets/js/archive-audiophile-data.js" defer></script>
+<script src="assets/js/archive-audiophile.js" defer></script>
 <style>
   .ap-player { background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.25rem; }
   .ap-now h3 { font-size: 1.15rem; margin: .25rem 0 .1rem; }
@@ -287,6 +289,70 @@
     </div>
   </section>
 
+<!-- ARCHIVE_SECTION_START -->
+  <section class="section" id="archive-releases">
+    <div class="wrap">
+      <div class="section-head"><div>
+        <p class="eyebrow" data-lang="vi">05 · archive.org</p><p class="eyebrow" data-lang="en">05 · archive.org</p>
+        <h2 data-lang="vi">Kệ đĩa chất lượng cao từ bộ sưu tập</h2><h2 data-lang="en">High-fidelity discs from the collection</h2>
+        <p data-lang="vi">Các đĩa FLAC và WAV đã được giải nén từ kho đĩa, đăng trên archive.org và phát lại trực tiếp tại đây. Mỗi thẻ có ảnh bìa; bấm nghe để đưa toàn bộ đĩa vào trình phát, hoặc mở trang archive.org để tải bản gốc.</p>
+        <p data-lang="en">FLAC and WAV discs unpacked from the collection, uploaded to archive.org and played back here. Every card carries cover art; press play to load the whole disc into the player, or open the archive.org page for the original files.</p>
+      </div><a class="section-link" href="https://archive.org/details/@phamduchai2025_gmail_com" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Kệ archive.org →</span><span data-lang="en">The archive.org shelf →</span></a></div>
+      <div class="arc-player">
+        <img id="arc-cover" src="" alt="" width="120" height="120">
+        <div class="arc-now">
+          <p class="eyebrow" data-lang="vi">Đang phát</p><p class="eyebrow" data-lang="en">Now playing</p>
+          <h3 id="arc-title">—</h3>
+          <p class="card-index" id="arc-artist"></p>
+          <p class="arc-meta" id="arc-count"></p>
+          <audio id="arc-audio" preload="none"></audio>
+          <div class="ap-controls">
+            <button type="button" data-arc="prev" aria-label="Previous / Bài trước">◀◀</button>
+            <button type="button" data-arc="play" aria-label="Play or pause / Phát hoặc tạm dừng">▶</button>
+            <button type="button" data-arc="next" aria-label="Next / Bài sau">▶▶</button>
+            <input type="range" data-arc="seek" min="0" max="100" value="0" aria-label="Seek / Tìm đoạn">
+            <span data-arc="time">0:00 / 0:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="arc-toolbar">
+        <label class="searchbar" for="arc-search"><span aria-hidden="true">⌕</span>
+          <input id="arc-search" type="search" autocomplete="off" placeholder="Tìm đĩa, nghệ sĩ / Search discs, artists…" aria-label="Search the archive.org shelf">
+        </label>
+        <p class="arc-count" id="arc-total"></p>
+      </div>
+      <div class="arc-chips" id="arc-chips" role="group" aria-label="Thể loại / Genre"></div>
+      <div class="disc-grid arc-grid" id="arc-grid"></div>
+      <p class="source-note" data-lang="vi"><strong>Nguồn và định dạng:</strong> toàn bộ tệp được đăng từ bộ sưu tập của người dùng trên archive.org; bản gốc FLAC/WAV được giữ nguyên và archive.org tạo thêm bản MP3 để phát nhanh hơn. Trang web không lưu tệp âm thanh. Đây là bản thu đã qua rip hoặc chuyển số, không phải bản phát hành chính thức.</p>
+      <p class="source-note" data-lang="en"><strong>Source and format:</strong> all files were uploaded from the user's collection to archive.org; the original FLAC/WAV transfers are kept intact, and archive.org creates additional MP3 copies for faster streaming. This site hosts no audio files. These are collector rips and transfers, not official releases.</p>
+    </div>
+  </section>
+  <style>
+  .arc-player { display: flex; gap: 18px; align-items: flex-start; background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.1rem; margin: 18px 0; }
+  .arc-player > img { width: 120px; height: 120px; object-fit: cover; border-radius: 10px; flex: 0 0 120px; background: #eee; }
+  .arc-now { flex: 1 1 auto; min-width: 0; }
+  .arc-now h3 { font-size: 1.15rem; margin: .2rem 0 .1rem; }
+  .arc-now audio { display: none; }
+  .arc-toolbar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 12px 0; }
+  .arc-toolbar .searchbar { flex: 1 1 320px; margin: 0; }
+  .arc-count { margin: 0; color: var(--muted, #666); font-variant-numeric: tabular-nums; }
+  .arc-chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 18px; }
+  .arc-chip { padding: .35rem .75rem; border-radius: 999px; border: 1px solid var(--line, #ddd); background: var(--card, #fff); cursor: pointer; font-size: .85rem; }
+  .arc-chip.is-active { background: var(--teal-dark, #0f766e); color: #fff; border-color: var(--teal-dark, #0f766e); }
+  .arc-card .arc-thumb { display: block; aspect-ratio: 1; overflow: hidden; border-radius: 10px; background: #eee; }
+  .arc-card .arc-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .arc-card.is-current { outline: 3px solid var(--teal-dark, #0f766e); outline-offset: 2px; }
+  .arc-info h3 { font-size: 1rem; line-height: 1.35; margin: .7rem 0 .2rem; }
+  .arc-info h3 a { color: inherit; text-decoration: none; }
+  .arc-info h3 a:hover { text-decoration: underline; }
+  .arc-meta { color: var(--muted, #666); font-size: .82rem; margin: .15rem 0; }
+  .arc-actions { display: flex; align-items: center; gap: 10px; margin-top: .6rem; flex-wrap: wrap; }
+  .arc-play { padding: .35rem .8rem; font-size: .85rem; cursor: pointer; }
+  .arc-open { color: var(--teal-dark, #0f766e); font-size: .82rem; text-decoration: none; }
+  .arc-open:hover { text-decoration: underline; }
+  @media (max-width: 640px) { .arc-player { flex-direction: column; } .arc-player > img { width: 96px; height: 96px; flex-basis: 96px; } }
+  </style>
+<!-- ARCHIVE_SECTION_END -->
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
