@@ -159,15 +159,6 @@
           box.appendChild(p);
         });
       });
-      var link = el('a', 'section-link');
-      link.href = artist.search;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.appendChild(el('span', null, 'Tìm trên archive.org →'));
-      link.appendChild(el('span', null, 'Search archive.org →'));
-      link.children[0].setAttribute('data-lang', 'vi');
-      link.children[1].setAttribute('data-lang', 'en');
-      box.appendChild(link);
       artistBox.appendChild(box);
     });
   }
