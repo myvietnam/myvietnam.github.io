@@ -6266,6 +6266,192 @@ window.ARCHIVE_AUDIOPHILE = {
           "mp3": "https://archive.org/download/07-ngau-hung-ru-con/10%20Em%20Ve%20Qua%20Ben%20Bac.mp3"
         }
       ]
+    },
+    {
+      "id": "viettan-cd-dem-thanh-pho-day-sao-quang-dung-320kbps",
+      "title": "CD Quang Dũng - Đêm Thành Phố Đầy Sao (NRG/FLAC)",
+      "creator": "Quang Dũng",
+      "year": "2004",
+      "note": "Viết Tân Studio CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/DemThanhPhoDaySao-QuangDung%20front.jpg",
+      "item": "https://archive.org/details/cd-dem-thanh-pho-day-sao-quang-dung-320kbps",
+      "tracks": [
+        {
+          "title": "Track01",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track01.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track01.mp3"
+        },
+        {
+          "title": "Track02",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track02.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track02.mp3"
+        },
+        {
+          "title": "Track03",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track03.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track03.mp3"
+        },
+        {
+          "title": "Track04",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track04.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track04.mp3"
+        },
+        {
+          "title": "Track05",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track05.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track05.mp3"
+        },
+        {
+          "title": "Track06",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track06.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track06.mp3"
+        },
+        {
+          "title": "Track07",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track07.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track07.mp3"
+        },
+        {
+          "title": "Track08",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track08.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track08.mp3"
+        },
+        {
+          "title": "Track09",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track09.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track09.mp3"
+        },
+        {
+          "title": "Track10",
+          "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track10.mp3",
+          "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "viettan-04-tim-lai-lan-nua",
+      "title": "VietTan Audio: Lệ Quyên - Vol 4 - Để nhớ một thời ta đã yêu [FLAC]",
+      "creator": "Lệ Quyên",
+      "year": "",
+      "note": "Viết Tân Studio CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/04-tim-lai-lan-nua/DeNhoMotThoiTaDaYeu-LeQuyenV4%20front.jpg",
+      "item": "https://archive.org/details/04-tim-lai-lan-nua",
+      "tracks": [
+        {
+          "title": "De Nho Mot Thoi Ta Da Yeu",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/01%20-%20De%20Nho%20Mot%20Thoi%20Ta%20Da%20Yeu.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/01%20-%20De%20Nho%20Mot%20Thoi%20Ta%20Da%20Yeu.mp3"
+        },
+        {
+          "title": "Noi Dau Ngu Tri",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/02%20-%20Noi%20Dau%20Ngu%20Tri.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/02%20-%20Noi%20Dau%20Ngu%20Tri.mp3"
+        },
+        {
+          "title": "Van Biet La Nhung Nho",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/03%20-%20Van%20Biet%20La%20Nhung%20Nho.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/03%20-%20Van%20Biet%20La%20Nhung%20Nho.mp3"
+        },
+        {
+          "title": "Tim Lai Lan Nua",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/04%20-%20Tim%20Lai%20Lan%20Nua.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/04%20-%20Tim%20Lai%20Lan%20Nua.mp3"
+        },
+        {
+          "title": "Ngoi Sao Nho",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/05%20-%20Ngoi%20Sao%20Nho.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/05%20-%20Ngoi%20Sao%20Nho.mp3"
+        },
+        {
+          "title": "Hay De Em Ra Di",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/06%20-%20Hay%20De%20Em%20Ra%20Di.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/06%20-%20Hay%20De%20Em%20Ra%20Di.mp3"
+        },
+        {
+          "title": "Biet Den Bao Gio",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/07%20-%20Biet%20Den%20Bao%20Gio.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/07%20-%20Biet%20Den%20Bao%20Gio.mp3"
+        },
+        {
+          "title": "Xin Hay Cho Quen",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/08%20-%20Xin%20Hay%20Cho%20Quen.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/08%20-%20Xin%20Hay%20Cho%20Quen.mp3"
+        },
+        {
+          "title": "Hay Yeu That Long",
+          "src": "https://archive.org/download/04-tim-lai-lan-nua/09%20-%20Hay%20Yeu%20That%20Long.flac",
+          "mp3": "https://archive.org/download/04-tim-lai-lan-nua/09%20-%20Hay%20Yeu%20That%20Long.mp3"
+        }
+      ]
+    },
+    {
+      "id": "viettan-09-neu-anh-dung-hen-lo-yeu-roi",
+      "title": "VietTan Audio: Lệ Quyên - Khúc tình xưa 2 - Trả lại thời gian [FLAC]",
+      "creator": "Lệ Quyên",
+      "year": "",
+      "note": "Viết Tân Studio CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/Untitled-15.jpg",
+      "item": "https://archive.org/details/09-neu-anh-dung-hen-lo-yeu-roi",
+      "tracks": [
+        {
+          "title": "Tra Lai Thoi Gian",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/01%20-%20Tra%20Lai%20Thoi%20Gian.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/01%20-%20Tra%20Lai%20Thoi%20Gian.mp3"
+        },
+        {
+          "title": "Sau Tim Thiep Hong (song ca Quang Le)",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/02%20-%20Sau%20Tim%20Thiep%20Hong%20%28song%20ca%20Quang%20Le%29.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/02%20-%20Sau%20Tim%20Thiep%20Hong%20%28song%20ca%20Quang%20Le%29.mp3"
+        },
+        {
+          "title": "Ai Kho Vi Ai",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/03%20-%20Ai%20Kho%20Vi%20Ai.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/03%20-%20Ai%20Kho%20Vi%20Ai.mp3"
+        },
+        {
+          "title": "Sang Ngang",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/04%20-%20Sang%20Ngang.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/04%20-%20Sang%20Ngang.mp3"
+        },
+        {
+          "title": "Sao Em No Vo Tinh",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/05%20-%20Sao%20Em%20No%20Vo%20Tinh.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/05%20-%20Sao%20Em%20No%20Vo%20Tinh.mp3"
+        },
+        {
+          "title": "Cho Nguoi",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/06%20-%20Cho%20Nguoi.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/06%20-%20Cho%20Nguoi.mp3"
+        },
+        {
+          "title": "Mua Rung",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/07%20-%20Mua%20Rung.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/07%20-%20Mua%20Rung.mp3"
+        },
+        {
+          "title": "Nua Dem Ngoai Pho",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/08%20-%20Nua%20Dem%20Ngoai%20Pho.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/08%20-%20Nua%20Dem%20Ngoai%20Pho.mp3"
+        },
+        {
+          "title": "Neu Anh Dung Hen (Lo Yeu Roi)",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/09%20-%20Neu%20Anh%20Dung%20Hen%20%28Lo%20Yeu%20Roi%29.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/09%20-%20Neu%20Anh%20Dung%20Hen%20%28Lo%20Yeu%20Roi%29.mp3"
+        },
+        {
+          "title": "Vet Thuong Cuoi Cung",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/10%20-%20Vet%20Thuong%20Cuoi%20Cung.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/10%20-%20Vet%20Thuong%20Cuoi%20Cung.mp3"
+        },
+        {
+          "title": "Khong Gio Roi",
+          "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/11%20-%20Khong%20Gio%20Roi.flac",
+          "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/11%20-%20Khong%20Gio%20Roi.mp3"
+        }
+      ]
     }
   ],
   "artists": [
@@ -6396,6 +6582,23 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "headingVi": "Lệ Quyên",
+      "headingEn": "Lệ Quyên",
+      "vi": [
+        "Lệ Quyên là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 2 đĩa và 20 bản thu được sưu tầm. Các đĩa mang tựa đề như “VietTan Audio: Lệ Quyên - Vol 4 - Để nhớ một thời ta đã yêu [FLAC]”, “VietTan Audio: Lệ Quyên - Khúc tình xưa 2 - Trả lại thời gian [FLAC]” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Lệ Quyên appears on this high-fidelity shelf with 2 discs and 20 collected tracks. Titles such as “VietTan Audio: Lệ Quyên - Vol 4 - Để nhớ một thời ta đã yêu [FLAC]”, “VietTan Audio: Lệ Quyên - Khúc tình xưa 2 - Trả lại thời gian [FLAC]” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Lệ Quyên",
+      "releases": [
+        "viettan-04-tim-lai-lan-nua",
+        "viettan-09-neu-anh-dung-hen-lo-yeu-roi"
+      ]
+    },
+    {
       "headingVi": "Phương Thanh",
       "headingEn": "Phương Thanh",
       "vi": [
@@ -6409,6 +6612,22 @@ window.ARCHIVE_AUDIOPHILE = {
       "name": "Phương Thanh",
       "releases": [
         "pgp-cd-con-yeu-nhau-phuong-thanh"
+      ]
+    },
+    {
+      "headingVi": "Quang Dũng",
+      "headingEn": "Quang Dũng",
+      "vi": [
+        "Quang Dũng là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 10 bản thu được sưu tầm. Các đĩa mang tựa đề như “CD Quang Dũng - Đêm Thành Phố Đầy Sao (NRG/FLAC)” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2004.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Quang Dũng appears on this high-fidelity shelf with 1 discs and 10 collected tracks. Titles such as “CD Quang Dũng - Đêm Thành Phố Đầy Sao (NRG/FLAC)” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2004.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Quang Dũng",
+      "releases": [
+        "viettan-cd-dem-thanh-pho-day-sao-quang-dung-320kbps"
       ]
     },
     {
