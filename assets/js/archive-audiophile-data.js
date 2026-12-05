@@ -5527,6 +5527,745 @@ window.ARCHIVE_AUDIOPHILE = {
           "mp3": "https://archive.org/download/vn-audiophile-violin-encores/track-20.mp3"
         }
       ]
+    },
+    {
+      "id": "pgp-cd-kiep-hoa",
+      "title": "CD KIẾP HOA",
+      "creator": "Various Artists",
+      "year": "1997",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-kiep-hoa/PGPCD010-KiepHoa-1.jpg",
+      "item": "https://archive.org/details/cd-kiep-hoa",
+      "tracks": [
+        {
+          "title": "Song Nuoc Ngoc Tuyen - My Linh",
+          "src": "https://archive.org/download/cd-kiep-hoa/01.%20Song%20Nuoc%20Ngoc%20Tuyen%20-%20My%20Linh.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/01.%20Song%20Nuoc%20Ngoc%20Tuyen%20-%20My%20Linh.mp3"
+        },
+        {
+          "title": "Ben Cu - Cao Duy, Cam Tho",
+          "src": "https://archive.org/download/cd-kiep-hoa/02.%20Ben%20Cu%20-%20Cao%20Duy%2C%20Cam%20Tho.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/02.%20Ben%20Cu%20-%20Cao%20Duy%2C%20Cam%20Tho.mp3"
+        },
+        {
+          "title": "Thu Vang - Hoang Kim",
+          "src": "https://archive.org/download/cd-kiep-hoa/03.%20Thu%20Vang%20-%20Hoang%20Kim.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/03.%20Thu%20Vang%20-%20Hoang%20Kim.mp3"
+        },
+        {
+          "title": "Ngay Xua - Ngoc Quynh",
+          "src": "https://archive.org/download/cd-kiep-hoa/04.%20Ngay%20Xua%20-%20Ngoc%20Quynh.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/04.%20Ngay%20Xua%20-%20Ngoc%20Quynh.mp3"
+        },
+        {
+          "title": "Xa Que - Thanh Lam",
+          "src": "https://archive.org/download/cd-kiep-hoa/05.%20Xa%20Que%20-%20Thanh%20Lam.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/05.%20Xa%20Que%20-%20Thanh%20Lam.mp3"
+        },
+        {
+          "title": "Ngoc Lan - Hong Nhung",
+          "src": "https://archive.org/download/cd-kiep-hoa/06.%20Ngoc%20Lan%20-%20Hong%20Nhung.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/06.%20Ngoc%20Lan%20-%20Hong%20Nhung.mp3"
+        },
+        {
+          "title": "Kiep Hoa - Thuy Duong",
+          "src": "https://archive.org/download/cd-kiep-hoa/07.%20Kiep%20Hoa%20-%20Thuy%20Duong.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/07.%20Kiep%20Hoa%20-%20Thuy%20Duong.mp3"
+        },
+        {
+          "title": "Ta Ao Van Quan - Yen Linh",
+          "src": "https://archive.org/download/cd-kiep-hoa/08.%20Ta%20Ao%20Van%20Quan%20-%20Yen%20Linh.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/08.%20Ta%20Ao%20Van%20Quan%20-%20Yen%20Linh.mp3"
+        },
+        {
+          "title": "Tieng Xua - Thanh Thuy",
+          "src": "https://archive.org/download/cd-kiep-hoa/09.%20Tieng%20Xua%20-%20Thanh%20Thuy.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/09.%20Tieng%20Xua%20-%20Thanh%20Thuy.mp3"
+        },
+        {
+          "title": "Cung Mot Kiep Hoa - Hoang Kim",
+          "src": "https://archive.org/download/cd-kiep-hoa/10.%20Cung%20Mot%20Kiep%20Hoa%20-%20Hoang%20Kim.mp3",
+          "mp3": "https://archive.org/download/cd-kiep-hoa/10.%20Cung%20Mot%20Kiep%20Hoa%20-%20Hoang%20Kim.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-la-thu-thanh-lam",
+      "title": "CD LÁ THƯ: Thanh Lam",
+      "creator": "Thanh Lam",
+      "year": "1998",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-la-thu-thanh-lam/a-lathu-1.jpg",
+      "item": "https://archive.org/details/cd-la-thu-thanh-lam",
+      "tracks": [
+        {
+          "title": "Tinh Nghe Si",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/01.%20Tinh%20Nghe%20Si.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/01.%20Tinh%20Nghe%20Si.mp3"
+        },
+        {
+          "title": "Dem Dong",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/02.%20Dem%20Dong.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/02.%20Dem%20Dong.mp3"
+        },
+        {
+          "title": "Ta Ao Xanh",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/03.%20Ta%20Ao%20Xanh.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/03.%20Ta%20Ao%20Xanh.mp3"
+        },
+        {
+          "title": "Suoi Mo",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/04.%20Suoi%20Mo.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/04.%20Suoi%20Mo.mp3"
+        },
+        {
+          "title": "Xa Que",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/05.%20Xa%20Que.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/05.%20Xa%20Que.mp3"
+        },
+        {
+          "title": "Trang Son Cuoc",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/06.%20Trang%20Son%20Cuoc.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/06.%20Trang%20Son%20Cuoc.mp3"
+        },
+        {
+          "title": "Buon Tan Thu",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/07.%20Buon%20Tan%20Thu.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/07.%20Buon%20Tan%20Thu.mp3"
+        },
+        {
+          "title": "Huong Co Nhan",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/08.%20Huong%20Co%20Nhan.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/08.%20Huong%20Co%20Nhan.mp3"
+        },
+        {
+          "title": "La Thu",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/09.%20La%20Thu.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/09.%20La%20Thu.mp3"
+        },
+        {
+          "title": "La Do Muon Chieu",
+          "src": "https://archive.org/download/cd-la-thu-thanh-lam/10.%20La%20Do%20Muon%20Chieu.mp3",
+          "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/10.%20La%20Do%20Muon%20Chieu.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-mot-thuo-yeu-nguoi_202308",
+      "title": "CD MỘT THƯỞ YÊU NGƯỜI",
+      "creator": "Various Artists",
+      "year": "1998",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/MotThuoYeuNguoi-PGPCD1.jpg",
+      "item": "https://archive.org/details/cd-mot-thuo-yeu-nguoi_202308",
+      "tracks": [
+        {
+          "title": "Gia Tu Di Vang - Thu Phuong",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/01.%20Gia%20Tu%20Di%20Vang%20-%20Thu%20Phuong.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/01.%20Gia%20Tu%20Di%20Vang%20-%20Thu%20Phuong.mp3"
+        },
+        {
+          "title": "Noi Nho Diu Em - Bang Kieu",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/02.%20Noi%20Nho%20Diu%20Em%20-%20Bang%20Kieu.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/02.%20Noi%20Nho%20Diu%20Em%20-%20Bang%20Kieu.mp3"
+        },
+        {
+          "title": "Mua - Phuong Thanh",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/03.%20Mua%20-%20Phuong%20Thanh.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/03.%20Mua%20-%20Phuong%20Thanh.mp3"
+        },
+        {
+          "title": "Mot Ngay Mua Dong - Bang Kieu",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/04.%20Mot%20Ngay%20Mua%20Dong%20-%20Bang%20Kieu.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/04.%20Mot%20Ngay%20Mua%20Dong%20-%20Bang%20Kieu.mp3"
+        },
+        {
+          "title": "Nhung Loi Doi Gian - Hien Thuc",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/05.%20Nhung%20Loi%20Doi%20Gian%20-%20Hien%20Thuc.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/05.%20Nhung%20Loi%20Doi%20Gian%20-%20Hien%20Thuc.mp3"
+        },
+        {
+          "title": "999 Doa Hong - Van Khanh",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/06.%20999%20Doa%20Hong%20-%20Van%20Khanh.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/06.%20999%20Doa%20Hong%20-%20Van%20Khanh.mp3"
+        },
+        {
+          "title": "Mot Thuo Yeu Nguoi - Hien Thuc",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/07.%20Mot%20Thuo%20Yeu%20Nguoi%20-%20Hien%20Thuc.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/07.%20Mot%20Thuo%20Yeu%20Nguoi%20-%20Hien%20Thuc.mp3"
+        },
+        {
+          "title": "Nu Hong Mong Manh - Hien Thuc",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/08.%20Nu%20Hong%20Mong%20Manh%20-%20Hien%20Thuc.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/08.%20Nu%20Hong%20Mong%20Manh%20-%20Hien%20Thuc.mp3"
+        },
+        {
+          "title": "Anh La Tia Nang Trong Em - Hien Thuc",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/09.%20Anh%20La%20Tia%20Nang%20Trong%20Em%20-%20Hien%20Thuc.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/09.%20Anh%20La%20Tia%20Nang%20Trong%20Em%20-%20Hien%20Thuc.mp3"
+        },
+        {
+          "title": "Vao Ha - Hien Thuc",
+          "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/10.%20Vao%20Ha%20-%20Hien%20Thuc.mp3",
+          "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/10.%20Vao%20Ha%20-%20Hien%20Thuc.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-tieng-da-tieng-thuong-quang-linh-van-khanh",
+      "title": "CD TIẾNG DẠ TIẾNG THƯƠNG: Quang Linh, Vân Khánh",
+      "creator": "Quang Linh & Vân Khánh",
+      "year": "2000",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/TiengDaTiengThuong-QuangLinhVanKhanh1.jpg",
+      "item": "https://archive.org/details/cd-tieng-da-tieng-thuong-quang-linh-van-khanh",
+      "tracks": [
+        {
+          "title": "Me Oi - Quang Linh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/01.%20Me%20Oi%20-%20Quang%20Linh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/01.%20Me%20Oi%20-%20Quang%20Linh.mp3"
+        },
+        {
+          "title": "Tieng Da Tieng Thuong - Van Khanh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/02.%20Tieng%20Da%20Tieng%20Thuong%20-%20Van%20Khanh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/02.%20Tieng%20Da%20Tieng%20Thuong%20-%20Van%20Khanh.mp3"
+        },
+        {
+          "title": "Nghe Mua Nho Nguoi - Quang Linh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/03.%20Nghe%20Mua%20Nho%20Nguoi%20-%20Quang%20Linh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/03.%20Nghe%20Mua%20Nho%20Nguoi%20-%20Quang%20Linh.mp3"
+        },
+        {
+          "title": "Dem Tan Ben Ngu - Van Khanh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/04.%20Dem%20Tan%20Ben%20Ngu%20-%20Van%20Khanh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/04.%20Dem%20Tan%20Ben%20Ngu%20-%20Van%20Khanh.mp3"
+        },
+        {
+          "title": "Non Nuoc Chung Tinh - Quang Linh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/05.%20Non%20Nuoc%20Chung%20Tinh%20-%20Quang%20Linh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/05.%20Non%20Nuoc%20Chung%20Tinh%20-%20Quang%20Linh.mp3"
+        },
+        {
+          "title": "Ca Dao Em Va Toi - Van Khanh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/06.%20Ca%20Dao%20Em%20Va%20Toi%20-%20Van%20Khanh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/06.%20Ca%20Dao%20Em%20Va%20Toi%20-%20Van%20Khanh.mp3"
+        },
+        {
+          "title": "Em Gai Toi - Quang Linh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/07.%20Em%20Gai%20Toi%20-%20Quang%20Linh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/07.%20Em%20Gai%20Toi%20-%20Quang%20Linh.mp3"
+        },
+        {
+          "title": "Dong Song Ai Da Dat Ten - Van Khanh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/08.%20Dong%20Song%20Ai%20Da%20Dat%20Ten%20-%20Van%20Khanh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/08.%20Dong%20Song%20Ai%20Da%20Dat%20Ten%20-%20Van%20Khanh.mp3"
+        },
+        {
+          "title": "Thon Trang - Quang Linh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/09.%20Thon%20Trang%20-%20Quang%20Linh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/09.%20Thon%20Trang%20-%20Quang%20Linh.mp3"
+        },
+        {
+          "title": "Mua Tren Pho Hue - Van Khanh",
+          "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/10.%20Mua%20Tren%20Pho%20Hue%20-%20Van%20Khanh.mp3",
+          "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/10.%20Mua%20Tren%20Pho%20Hue%20-%20Van%20Khanh.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-xuan-ve-tren-lang-que",
+      "title": "CD XUÂN VỀ TRÊN LÀNG QUÊ",
+      "creator": "Various Artists",
+      "year": "1998",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-xuan-ve-tren-lang-que/XuanVeTrenLangQue-1.jpg",
+      "item": "https://archive.org/details/cd-xuan-ve-tren-lang-que",
+      "tracks": [
+        {
+          "title": "Loi To Tinh Cuoi Nam - Dinh Van",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/01.%20Loi%20To%20Tinh%20Cuoi%20Nam%20-%20Dinh%20Van.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/01.%20Loi%20To%20Tinh%20Cuoi%20Nam%20-%20Dinh%20Van.mp3"
+        },
+        {
+          "title": "Mua Hoa Anh Dao - Yen Khoa",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/02.%20Mua%20Hoa%20Anh%20Dao%20-%20Yen%20Khoa.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/02.%20Mua%20Hoa%20Anh%20Dao%20-%20Yen%20Khoa.mp3"
+        },
+        {
+          "title": "Xuan Nay Xuan Xua - Che Thanh",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/03.%20Xuan%20Nay%20Xuan%20Xua%20-%20Che%20Thanh.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/03.%20Xuan%20Nay%20Xuan%20Xua%20-%20Che%20Thanh.mp3"
+        },
+        {
+          "title": "Ong Do - Van Khanh",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/04.%20Ong%20Do%20-%20Van%20Khanh.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/04.%20Ong%20Do%20-%20Van%20Khanh.mp3"
+        },
+        {
+          "title": "LK Xuan Tuoi_Mua Xuan Se Dua Em Ve - Yen Khoa_Mai Tuan_Trung Hau",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/05.%20LK%20Xuan%20Tuoi_Mua%20Xuan%20Se%20Dua%20Em%20Ve%20-%20Yen%20Khoa_Mai%20Tuan_Trung%20Hau.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/05.%20LK%20Xuan%20Tuoi_Mua%20Xuan%20Se%20Dua%20Em%20Ve%20-%20Yen%20Khoa_Mai%20Tuan_Trung%20Hau.mp3"
+        },
+        {
+          "title": "O Giua Mua Xuan - Thuy Trang",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/06.%20O%20Giua%20Mua%20Xuan%20-%20Thuy%20Trang.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/06.%20O%20Giua%20Mua%20Xuan%20-%20Thuy%20Trang.mp3"
+        },
+        {
+          "title": "Don Xuan Nay Nho Xuan Xua - Khanh Duy",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/07.%20Don%20Xuan%20Nay%20Nho%20Xuan%20Xua%20-%20Khanh%20Duy.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/07.%20Don%20Xuan%20Nay%20Nho%20Xuan%20Xua%20-%20Khanh%20Duy.mp3"
+        },
+        {
+          "title": "Du Am Mua Xuan - Thanh Thuy",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/08.%20Du%20Am%20Mua%20Xuan%20-%20Thanh%20Thuy.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/08.%20Du%20Am%20Mua%20Xuan%20-%20Thanh%20Thuy.mp3"
+        },
+        {
+          "title": "Mua Xuan Xon Xao - Hoang Tho_Dao Duc",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/09.%20Mua%20Xuan%20Xon%20Xao%20-%20Hoang%20Tho_Dao%20Duc.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/09.%20Mua%20Xuan%20Xon%20Xao%20-%20Hoang%20Tho_Dao%20Duc.mp3"
+        },
+        {
+          "title": "LK Xuan Ve Tren Lang Que - Ha My_Thao Vy_Kieu Loan",
+          "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/10.%20LK%20Xuan%20Ve%20Tren%20Lang%20Que%20-%20Ha%20My_Thao%20Vy_Kieu%20Loan.mp3",
+          "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/10.%20LK%20Xuan%20Ve%20Tren%20Lang%20Que%20-%20Ha%20My_Thao%20Vy_Kieu%20Loan.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-con-yeu-nhau-phuong-thanh",
+      "title": "CD CÒN YÊU NHAU: Phương Thanh",
+      "creator": "Phương Thanh",
+      "year": "1998",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/ConYeuNhau-1.jpg",
+      "item": "https://archive.org/details/cd-con-yeu-nhau-phuong-thanh",
+      "tracks": [
+        {
+          "title": "Hay Den Voi Toi",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/01.%20Hay%20Den%20Voi%20Toi.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/01.%20Hay%20Den%20Voi%20Toi.mp3"
+        },
+        {
+          "title": "Tinh Yeu Tro Lai",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/02.%20Tinh%20Yeu%20Tro%20Lai.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/02.%20Tinh%20Yeu%20Tro%20Lai.mp3"
+        },
+        {
+          "title": "Tinh Bang Gia",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/03.%20Tinh%20Bang%20Gia.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/03.%20Tinh%20Bang%20Gia.mp3"
+        },
+        {
+          "title": "Con Yeu Nhau",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/04.%20Con%20Yeu%20Nhau.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/04.%20Con%20Yeu%20Nhau.mp3"
+        },
+        {
+          "title": "Tinh Duyen Dau Nam",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/05.%20Tinh%20Duyen%20Dau%20Nam.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/05.%20Tinh%20Duyen%20Dau%20Nam.mp3"
+        },
+        {
+          "title": "Biet Ly",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/06.%20Biet%20Ly.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/06.%20Biet%20Ly.mp3"
+        },
+        {
+          "title": "Lam Quen",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/07.%20Lam%20Quen.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/07.%20Lam%20Quen.mp3"
+        },
+        {
+          "title": "Yeu Thuong Nong Tham",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/08.%20Yeu%20Thuong%20Nong%20Tham.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/08.%20Yeu%20Thuong%20Nong%20Tham.mp3"
+        },
+        {
+          "title": "Hay Tim Nhau",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/09.%20Hay%20Tim%20Nhau.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/09.%20Hay%20Tim%20Nhau.mp3"
+        },
+        {
+          "title": "Chia Tay Tinh Dau",
+          "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/10.%20Chia%20Tay%20Tinh%20Dau.mp3",
+          "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/10.%20Chia%20Tay%20Tinh%20Dau.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-khi-mua-xuan-den",
+      "title": "CD KHI MÙA XUÂN ĐẾN",
+      "creator": "Various Artists",
+      "year": "1998",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-khi-mua-xuan-den/KhiMuaXuanDen-1.jpg",
+      "item": "https://archive.org/details/cd-khi-mua-xuan-den",
+      "tracks": [
+        {
+          "title": "Chieu Xuan - Lam Truong",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/01.%20Chieu%20Xuan%20-%20Lam%20Truong.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/01.%20Chieu%20Xuan%20-%20Lam%20Truong.mp3"
+        },
+        {
+          "title": "Khuc Hat Thanh Xuan - Thu Phuong",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/02.%20Khuc%20Hat%20Thanh%20Xuan%20-%20Thu%20Phuong.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/02.%20Khuc%20Hat%20Thanh%20Xuan%20-%20Thu%20Phuong.mp3"
+        },
+        {
+          "title": "LK Canh Hong Trung Quoc, Nu Hong Mong Manh, Shalala - Minh Thuan, Van Khanh",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/03.%20LK%20Canh%20Hong%20Trung%20Quoc%2C%20Nu%20Hong%20Mong%20Manh%2C%20Shalala%20-%20Minh%20Thuan%2C%20Van%20Khanh.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/03.%20LK%20Canh%20Hong%20Trung%20Quoc%2C%20Nu%20Hong%20Mong%20Manh%2C%20Shalala%20-%20Minh%20Thuan%2C%20Van%20Khanh.mp3"
+        },
+        {
+          "title": "Hoi Tho Mua Xuan - Thanh Lam",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/04.%20Hoi%20Tho%20Mua%20Xuan%20-%20Thanh%20Lam.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/04.%20Hoi%20Tho%20Mua%20Xuan%20-%20Thanh%20Lam.mp3"
+        },
+        {
+          "title": "LK Huong Xuan, Khi Mua Xuan Den - Ngoc Xuan, Bao Tho",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/05.%20LK%20Huong%20Xuan%2C%20Khi%20Mua%20Xuan%20Den%20-%20Ngoc%20Xuan%2C%20Bao%20Tho.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/05.%20LK%20Huong%20Xuan%2C%20Khi%20Mua%20Xuan%20Den%20-%20Ngoc%20Xuan%2C%20Bao%20Tho.mp3"
+        },
+        {
+          "title": "Tim Dau Mua Xuan Cu - Hong Nhung",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/06.%20Tim%20Dau%20Mua%20Xuan%20Cu%20-%20Hong%20Nhung.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/06.%20Tim%20Dau%20Mua%20Xuan%20Cu%20-%20Hong%20Nhung.mp3"
+        },
+        {
+          "title": "Gai Xuan - Tik Tik Tak",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/07.%20Gai%20Xuan%20-%20Tik%20Tik%20Tak.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/07.%20Gai%20Xuan%20-%20Tik%20Tik%20Tak.mp3"
+        },
+        {
+          "title": "Rong Choi Dem Giao Thua - Minh Thuan",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/08.%20Rong%20Choi%20Dem%20Giao%20Thua%20-%20Minh%20Thuan.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/08.%20Rong%20Choi%20Dem%20Giao%20Thua%20-%20Minh%20Thuan.mp3"
+        },
+        {
+          "title": "LK Xuan Yeu Thuong, Khuc Ca Mung Xuan - Bang Kieu, Hien Thuc",
+          "src": "https://archive.org/download/cd-khi-mua-xuan-den/09.%20LK%20Xuan%20Yeu%20Thuong%2C%20Khuc%20Ca%20Mung%20Xuan%20-%20Bang%20Kieu%2C%20Hien%20Thuc.mp3",
+          "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/09.%20LK%20Xuan%20Yeu%20Thuong%2C%20Khuc%20Ca%20Mung%20Xuan%20-%20Bang%20Kieu%2C%20Hien%20Thuc.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-ve-day-nghe-em",
+      "title": "CD VỀ ĐÂY NGHE EM",
+      "creator": "Various Artists",
+      "year": "1997",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-ve-day-nghe-em/VeDayNgheEm-TranQuangLocLaVanCuong-1.jpg",
+      "item": "https://archive.org/details/cd-ve-day-nghe-em",
+      "tracks": [
+        {
+          "title": "Khuc Chia Xa - Hong Nhung",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/01.%20Khuc%20Chia%20Xa%20-%20Hong%20Nhung.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/01.%20Khuc%20Chia%20Xa%20-%20Hong%20Nhung.mp3"
+        },
+        {
+          "title": "Co Nhung Chieu Rat La - Thanh Lam",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/02.%20Co%20Nhung%20Chieu%20Rat%20La%20-%20Thanh%20Lam.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/02.%20Co%20Nhung%20Chieu%20Rat%20La%20-%20Thanh%20Lam.mp3"
+        },
+        {
+          "title": "Bien Cua Doi Anh - Cao Duy",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/03.%20Bien%20Cua%20Doi%20Anh%20-%20Cao%20Duy.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/03.%20Bien%20Cua%20Doi%20Anh%20-%20Cao%20Duy.mp3"
+        },
+        {
+          "title": "La Roi Cuoi Chieu - My Le",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/04.%20La%20Roi%20Cuoi%20Chieu%20-%20My%20Le.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/04.%20La%20Roi%20Cuoi%20Chieu%20-%20My%20Le.mp3"
+        },
+        {
+          "title": "Ve Day Nghe Em - Khac Trieu",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/05.%20Ve%20Day%20Nghe%20Em%20-%20Khac%20Trieu.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/05.%20Ve%20Day%20Nghe%20Em%20-%20Khac%20Trieu.mp3"
+        },
+        {
+          "title": "Ben Mo - Kim Thoa",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/06.%20Ben%20Mo%20-%20Kim%20Thoa.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/06.%20Ben%20Mo%20-%20Kim%20Thoa.mp3"
+        },
+        {
+          "title": "Giua Tiec Doi - Hoang Kim",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/07.%20Giua%20Tiec%20Doi%20-%20Hoang%20Kim.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/07.%20Giua%20Tiec%20Doi%20-%20Hoang%20Kim.mp3"
+        },
+        {
+          "title": "Tinh Khuc Thang Gieng - Cam Van",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/08.%20Tinh%20Khuc%20Thang%20Gieng%20-%20Cam%20Van.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/08.%20Tinh%20Khuc%20Thang%20Gieng%20-%20Cam%20Van.mp3"
+        },
+        {
+          "title": "Tinh Giac Mong Dai - Khac Dung",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/09.%20Tinh%20Giac%20Mong%20Dai%20-%20Khac%20Dung.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/09.%20Tinh%20Giac%20Mong%20Dai%20-%20Khac%20Dung.mp3"
+        },
+        {
+          "title": "Chuyen Tau Thoi Gian - My Le",
+          "src": "https://archive.org/download/cd-ve-day-nghe-em/10.%20Chuyen%20Tau%20Thoi%20Gian%20-%20My%20Le.mp3",
+          "mp3": "https://archive.org/download/cd-ve-day-nghe-em/10.%20Chuyen%20Tau%20Thoi%20Gian%20-%20My%20Le.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-em-dau-yeu-bang-kieu",
+      "title": "CD EM DẤU YÊU: Bằng Kiều",
+      "creator": "Bằng Kiều",
+      "year": "1999",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/EmDauYeu-BangKieu-1.jpg",
+      "item": "https://archive.org/details/cd-em-dau-yeu-bang-kieu",
+      "tracks": [
+        {
+          "title": "Tinh Da Tan",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/01.%20Tinh%20Da%20Tan.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/01.%20Tinh%20Da%20Tan.mp3"
+        },
+        {
+          "title": "Em Dau Yeu",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/02.%20Em%20Dau%20Yeu.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/02.%20Em%20Dau%20Yeu.mp3"
+        },
+        {
+          "title": "Hay Quen Sau Di",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/03.%20Hay%20Quen%20Sau%20Di.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/03.%20Hay%20Quen%20Sau%20Di.mp3"
+        },
+        {
+          "title": "Em La Nguon Cam Xuc",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/04.%20Em%20La%20Nguon%20Cam%20Xuc.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/04.%20Em%20La%20Nguon%20Cam%20Xuc.mp3"
+        },
+        {
+          "title": "Chieu Mo",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/05.%20Chieu%20Mo.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/05.%20Chieu%20Mo.mp3"
+        },
+        {
+          "title": "Neu Doi Vang Em",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/06.%20Neu%20Doi%20Vang%20Em.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/06.%20Neu%20Doi%20Vang%20Em.mp3"
+        },
+        {
+          "title": "Van Mo Ve Em",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/07.%20Van%20Mo%20Ve%20Em.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/07.%20Van%20Mo%20Ve%20Em.mp3"
+        },
+        {
+          "title": "Hoi Nguoi Yeu Dau",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/08.%20Hoi%20Nguoi%20Yeu%20Dau.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/08.%20Hoi%20Nguoi%20Yeu%20Dau.mp3"
+        },
+        {
+          "title": "Giac Mong Buom Hoa",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/09.%20Giac%20Mong%20Buom%20Hoa.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/09.%20Giac%20Mong%20Buom%20Hoa.mp3"
+        },
+        {
+          "title": "Tinh Mai Quanh Ta",
+          "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/10.%20Tinh%20Mai%20Quanh%20Ta.mp3",
+          "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/10.%20Tinh%20Mai%20Quanh%20Ta.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-huong-co-nhan",
+      "title": "CD HƯƠNG CỐ NHÂN",
+      "creator": "Various Artists",
+      "year": "1997",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-huong-co-nhan/HuongCoNhan-4.jpg",
+      "item": "https://archive.org/details/cd-huong-co-nhan",
+      "tracks": [
+        {
+          "title": "Xa Que - Thanh Lam",
+          "src": "https://archive.org/download/cd-huong-co-nhan/01.%20Xa%20Que%20-%20Thanh%20Lam.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/01.%20Xa%20Que%20-%20Thanh%20Lam.mp3"
+        },
+        {
+          "title": "Ben Mo - Ho Le Thu",
+          "src": "https://archive.org/download/cd-huong-co-nhan/02.%20Ben%20Mo%20-%20Ho%20Le%20Thu.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/02.%20Ben%20Mo%20-%20Ho%20Le%20Thu.mp3"
+        },
+        {
+          "title": "Huong Ve Ha Noi - Hong Nhung",
+          "src": "https://archive.org/download/cd-huong-co-nhan/03.%20Huong%20Ve%20Ha%20Noi%20-%20Hong%20Nhung.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/03.%20Huong%20Ve%20Ha%20Noi%20-%20Hong%20Nhung.mp3"
+        },
+        {
+          "title": "Xom Ngheo - Thu Minh",
+          "src": "https://archive.org/download/cd-huong-co-nhan/04.%20Xom%20Ngheo%20-%20Thu%20Minh.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/04.%20Xom%20Ngheo%20-%20Thu%20Minh.mp3"
+        },
+        {
+          "title": "Ban Dan Xuan - Ngoc Quynh",
+          "src": "https://archive.org/download/cd-huong-co-nhan/05.%20Ban%20Dan%20Xuan%20-%20Ngoc%20Quynh.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/05.%20Ban%20Dan%20Xuan%20-%20Ngoc%20Quynh.mp3"
+        },
+        {
+          "title": "Moi Do Xuan Ve - Hong Nhung",
+          "src": "https://archive.org/download/cd-huong-co-nhan/06.%20Moi%20Do%20Xuan%20Ve%20-%20Hong%20Nhung.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/06.%20Moi%20Do%20Xuan%20Ve%20-%20Hong%20Nhung.mp3"
+        },
+        {
+          "title": "Nho Que Huong - Tam Ca 3A",
+          "src": "https://archive.org/download/cd-huong-co-nhan/07.%20Nho%20Que%20Huong%20-%20Tam%20Ca%203A.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/07.%20Nho%20Que%20Huong%20-%20Tam%20Ca%203A.mp3"
+        },
+        {
+          "title": "Huong Co Nhan - Thanh Lam",
+          "src": "https://archive.org/download/cd-huong-co-nhan/08.%20Huong%20Co%20Nhan%20-%20Thanh%20Lam.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/08.%20Huong%20Co%20Nhan%20-%20Thanh%20Lam.mp3"
+        },
+        {
+          "title": "Song Nuoc Ngoc Tuyen - My Linh",
+          "src": "https://archive.org/download/cd-huong-co-nhan/09.%20Song%20Nuoc%20Ngoc%20Tuyen%20-%20My%20Linh.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/09.%20Song%20Nuoc%20Ngoc%20Tuyen%20-%20My%20Linh.mp3"
+        },
+        {
+          "title": "Ngay Xua - Ngoc Quynh",
+          "src": "https://archive.org/download/cd-huong-co-nhan/10.%20Ngay%20Xua%20-%20Ngoc%20Quynh.mp3",
+          "mp3": "https://archive.org/download/cd-huong-co-nhan/10.%20Ngay%20Xua%20-%20Ngoc%20Quynh.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-cd-hay-den-ben-doi-nhau",
+      "title": "CD HÃY ĐẾN BÊN ĐỜI NHAU",
+      "creator": "Various Artists",
+      "year": "1998",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/cd-hay-den-ben-doi-nhau/HayDenBenDoiNhau-1.jpg",
+      "item": "https://archive.org/details/cd-hay-den-ben-doi-nhau",
+      "tracks": [
+        {
+          "title": "Rung Thu - Thu Ha",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/01.%20Rung%20Thu%20-%20Thu%20Ha.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/01.%20Rung%20Thu%20-%20Thu%20Ha.mp3"
+        },
+        {
+          "title": "Hay Den Ben Doi Nhau - Hoang Kim",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/02.%20Hay%20Den%20Ben%20Doi%20Nhau%20-%20Hoang%20Kim.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/02.%20Hay%20Den%20Ben%20Doi%20Nhau%20-%20Hoang%20Kim.mp3"
+        },
+        {
+          "title": "Khong Bao Gio Xa Cach - Duc Minh",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/03.%20Khong%20Bao%20Gio%20Xa%20Cach%20-%20Duc%20Minh.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/03.%20Khong%20Bao%20Gio%20Xa%20Cach%20-%20Duc%20Minh.mp3"
+        },
+        {
+          "title": "Tinh Yeu Tro Lai - Hong Nhung",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/04.%20Tinh%20Yeu%20Tro%20Lai%20-%20Hong%20Nhung.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/04.%20Tinh%20Yeu%20Tro%20Lai%20-%20Hong%20Nhung.mp3"
+        },
+        {
+          "title": "Giua Doi Ta La Tinh Yeu - Thanh Hoa, Bao Phuc",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/05.%20Giua%20Doi%20Ta%20La%20Tinh%20Yeu%20-%20Thanh%20Hoa%2C%20Bao%20Phuc.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/05.%20Giua%20Doi%20Ta%20La%20Tinh%20Yeu%20-%20Thanh%20Hoa%2C%20Bao%20Phuc.mp3"
+        },
+        {
+          "title": "Dieu Em Muon Hoi - Hoang Kim, Duc Minh",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/06.%20Dieu%20Em%20Muon%20Hoi%20-%20Hoang%20Kim%2C%20Duc%20Minh.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/06.%20Dieu%20Em%20Muon%20Hoi%20-%20Hoang%20Kim%2C%20Duc%20Minh.mp3"
+        },
+        {
+          "title": "Thuyen Tinh - Ngoc Xuan",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/07.%20Thuyen%20Tinh%20-%20Ngoc%20Xuan.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/07.%20Thuyen%20Tinh%20-%20Ngoc%20Xuan.mp3"
+        },
+        {
+          "title": "Yeu Thuong Nong Tham - Phuong Thanh",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/08.%20Yeu%20Thuong%20Nong%20Tham%20-%20Phuong%20Thanh.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/08.%20Yeu%20Thuong%20Nong%20Tham%20-%20Phuong%20Thanh.mp3"
+        },
+        {
+          "title": "Da Trao Ve Nguoi - Cam Tho",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/09.%20Da%20Trao%20Ve%20Nguoi%20-%20Cam%20Tho.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/09.%20Da%20Trao%20Ve%20Nguoi%20-%20Cam%20Tho.mp3"
+        },
+        {
+          "title": "LK Voulez, Vous - Lam Truong, Hoang Kim",
+          "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/10.%20LK%20Voulez%2C%20Vous%20-%20Lam%20Truong%2C%20Hoang%20Kim.mp3",
+          "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/10.%20LK%20Voulez%2C%20Vous%20-%20Lam%20Truong%2C%20Hoang%20Kim.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pgp-07-ngau-hung-ru-con",
+      "title": "CD KHÓC THẦM: Yến Khoa",
+      "creator": "Yến Khoa",
+      "year": "1996",
+      "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/07-ngau-hung-ru-con/download.jpg",
+      "item": "https://archive.org/details/07-ngau-hung-ru-con",
+      "tracks": [
+        {
+          "title": "Tim Mai Thuong Yeu",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/01%20Tim%20Mai%20Thuong%20Yeu.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/01%20Tim%20Mai%20Thuong%20Yeu.mp3"
+        },
+        {
+          "title": "Tinh Nho Mau Quen",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/02%20Tinh%20Nho%20Mau%20Quen.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/02%20Tinh%20Nho%20Mau%20Quen.mp3"
+        },
+        {
+          "title": "Sao Em No Voi Lay Chong",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/03%20Sao%20Em%20No%20Voi%20Lay%20Chong.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/03%20Sao%20Em%20No%20Voi%20Lay%20Chong.mp3"
+        },
+        {
+          "title": "Tinh Giong Bao",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/04%20Tinh%20Giong%20Bao.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/04%20Tinh%20Giong%20Bao.mp3"
+        },
+        {
+          "title": "Mot Thuo Yeu Anh",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/05%20Mot%20Thuo%20Yeu%20Anh.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/05%20Mot%20Thuo%20Yeu%20Anh.mp3"
+        },
+        {
+          "title": "Bac Trang Lua Hong",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/06%20Bac%20Trang%20Lua%20Hong.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/06%20Bac%20Trang%20Lua%20Hong.mp3"
+        },
+        {
+          "title": "Ngau Hung Ru Con",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/07%20Ngau%20Hung%20Ru%20Con.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/07%20Ngau%20Hung%20Ru%20Con.mp3"
+        },
+        {
+          "title": "Hinh Bong Que Nha",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/08%20Hinh%20Bong%20Que%20Nha.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/08%20Hinh%20Bong%20Que%20Nha.mp3"
+        },
+        {
+          "title": "Khoc Tham",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/09%20Khoc%20Tham.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/09%20Khoc%20Tham.mp3"
+        },
+        {
+          "title": "Em Ve Qua Ben Bac",
+          "src": "https://archive.org/download/07-ngau-hung-ru-con/10%20Em%20Ve%20Qua%20Ben%20Bac.mp3",
+          "mp3": "https://archive.org/download/07-ngau-hung-ru-con/10%20Em%20Ve%20Qua%20Ben%20Bac.mp3"
+        }
+      ]
     }
   ],
   "artists": [
@@ -5591,6 +6330,22 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "headingVi": "Bằng Kiều",
+      "headingEn": "Bằng Kiều",
+      "vi": [
+        "Bằng Kiều là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 10 bản thu được sưu tầm. Các đĩa mang tựa đề như “CD EM DẤU YÊU: Bằng Kiều” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 1999.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Bằng Kiều appears on this high-fidelity shelf with 1 discs and 10 collected tracks. Titles such as “CD EM DẤU YÊU: Bằng Kiều” point to a themed run of songs rather than a chart-led selection; the collector's dates: 1999.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Bằng Kiều",
+      "releases": [
+        "pgp-cd-em-dau-yeu-bang-kieu"
+      ]
+    },
+    {
       "headingVi": "Camille Saint-Saëns",
       "headingEn": "Camille Saint-Saëns",
       "vi": [
@@ -5638,6 +6393,38 @@ window.ARCHIVE_AUDIOPHILE = {
         "clara-schumann-piano-cd1",
         "clara-schumann-piano-cd2",
         "clara-schumann-piano-cd3"
+      ]
+    },
+    {
+      "headingVi": "Phương Thanh",
+      "headingEn": "Phương Thanh",
+      "vi": [
+        "Phương Thanh là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 10 bản thu được sưu tầm. Các đĩa mang tựa đề như “CD CÒN YÊU NHAU: Phương Thanh” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 1998.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Phương Thanh appears on this high-fidelity shelf with 1 discs and 10 collected tracks. Titles such as “CD CÒN YÊU NHAU: Phương Thanh” point to a themed run of songs rather than a chart-led selection; the collector's dates: 1998.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Phương Thanh",
+      "releases": [
+        "pgp-cd-con-yeu-nhau-phuong-thanh"
+      ]
+    },
+    {
+      "headingVi": "Quang Linh & Vân Khánh",
+      "headingEn": "Quang Linh & Vân Khánh",
+      "vi": [
+        "Quang Linh & Vân Khánh là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 10 bản thu được sưu tầm. Các đĩa mang tựa đề như “CD TIẾNG DẠ TIẾNG THƯƠNG: Quang Linh, Vân Khánh” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2000.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Quang Linh & Vân Khánh appears on this high-fidelity shelf with 1 discs and 10 collected tracks. Titles such as “CD TIẾNG DẠ TIẾNG THƯƠNG: Quang Linh, Vân Khánh” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2000.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Quang Linh & Vân Khánh",
+      "releases": [
+        "pgp-cd-tieng-da-tieng-thuong-quang-linh-van-khanh"
       ]
     },
     {
@@ -5705,6 +6492,22 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "headingVi": "Thanh Lam",
+      "headingEn": "Thanh Lam",
+      "vi": [
+        "Thanh Lam là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 10 bản thu được sưu tầm. Các đĩa mang tựa đề như “CD LÁ THƯ: Thanh Lam” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 1998.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Thanh Lam appears on this high-fidelity shelf with 1 discs and 10 collected tracks. Titles such as “CD LÁ THƯ: Thanh Lam” point to a themed run of songs rather than a chart-led selection; the collector's dates: 1998.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Thanh Lam",
+      "releases": [
+        "pgp-cd-la-thu-thanh-lam"
+      ]
+    },
+    {
       "headingVi": "Trường Hải, Hương Lan and others",
       "headingEn": "Trường Hải, Hương Lan and others",
       "vi": [
@@ -5740,11 +6543,11 @@ window.ARCHIVE_AUDIOPHILE = {
       "headingVi": "Various Artists",
       "headingEn": "Various Artists",
       "vi": [
-        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 31 đĩa và 591 bản thu được sưu tầm. Các đĩa mang tựa đề như “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
+        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 38 đĩa và 660 bản thu được sưu tầm. Các đĩa mang tựa đề như “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 1997–2006.",
         "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
       ],
       "en": [
-        "Various Artists appears on this high-fidelity shelf with 31 discs and 591 collected tracks. Titles such as “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
+        "Various Artists appears on this high-fidelity shelf with 38 discs and 660 collected tracks. Titles such as “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” point to a themed run of songs rather than a chart-led selection; the collector's dates: 1997–2006.",
         "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
       ],
       "name": "Various Artists",
@@ -5779,7 +6582,30 @@ window.ARCHIVE_AUDIOPHILE = {
         "ti-ng-h-t-duy-kh-nh",
         "uyen-linh",
         "vietnamese-love-songs-5",
-        "violin-encores"
+        "violin-encores",
+        "pgp-cd-kiep-hoa",
+        "pgp-cd-mot-thuo-yeu-nguoi_202308",
+        "pgp-cd-xuan-ve-tren-lang-que",
+        "pgp-cd-khi-mua-xuan-den",
+        "pgp-cd-ve-day-nghe-em",
+        "pgp-cd-huong-co-nhan",
+        "pgp-cd-hay-den-ben-doi-nhau"
+      ]
+    },
+    {
+      "headingVi": "Yến Khoa",
+      "headingEn": "Yến Khoa",
+      "vi": [
+        "Yến Khoa là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 10 bản thu được sưu tầm. Các đĩa mang tựa đề như “CD KHÓC THẦM: Yến Khoa” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 1996.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Yến Khoa appears on this high-fidelity shelf with 1 discs and 10 collected tracks. Titles such as “CD KHÓC THẦM: Yến Khoa” point to a themed run of songs rather than a chart-led selection; the collector's dates: 1996.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Yến Khoa",
+      "releases": [
+        "pgp-07-ngau-hung-ru-con"
       ]
     },
     {
