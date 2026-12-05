@@ -1267,37 +1267,37 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Just Want You To Know",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-70.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-70.mp3"
         },
         {
           "title": "Bigger",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-71.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-71.mp3"
         },
         {
           "title": "Shape of My Heart",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-72.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-72.mp3"
         },
         {
           "title": "Inconsolable",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-73.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-73.mp3"
         },
         {
           "title": "Bye Bye Love",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-74.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-74.mp3"
         },
         {
           "title": "More Than That",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-75.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-75.mp3"
         },
         {
           "title": "Larger Than Life",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-76.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-76.mp3"
         }
       ]
     },
@@ -1394,62 +1394,62 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Rebecca Pidgeon - Grandmother",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-17.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-17.mp3"
         },
         {
           "title": "The Persuasions - Eight Days a Week",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-18.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-18.mp3"
         },
         {
           "title": "Astor Piazzolla - Muerte Del Angel",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-19.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-19.mp3"
         },
         {
           "title": "Rosa Passos and Ron Carter - Garota De Ipanema",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-20.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-20.mp3"
         },
         {
           "title": "Bob Mintzer, Giovanni Hidalgo, Andy Gonzales, David Chesky, Randy Brecker - Club",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-21.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-21.mp3"
         },
         {
           "title": "Oregon - Rewind",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-22.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-22.mp3"
         },
         {
           "title": "Marta Gomez - La Finca",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-23.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-23.mp3"
         },
         {
           "title": "Paquito D'Rivera - The Peanut Vendor",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-24.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-24.mp3"
         },
         {
           "title": "Livingston Taylor - Isn't She Lovely",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-25.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-25.mp3"
         },
         {
           "title": "Tom Chui, Anthony Aibel - Allegro Molto - Concerto for Violin and Orchestra",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-26.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-26.mp3"
         },
         {
           "title": "Billy Burnette - Oh Well",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-27.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-27.mp3"
         },
         {
           "title": "Valerie Joyce - Fever",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-28.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-28.mp3"
         }
       ]
     },
@@ -1501,17 +1501,17 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Mua Bong Bong-Quoc Dai",
           "src": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/track-08.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/track-08.mp3"
         },
         {
           "title": "Mat Dang Tinh Yeu-Quoc Dai",
           "src": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/track-09.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/track-09.mp3"
         },
         {
           "title": "Doan Cuoi Tinh Yeu-Quoc Dai & Cam Ly",
           "src": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/track-10.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/track-10.mp3"
         }
       ]
     },
@@ -1563,57 +1563,57 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Scherzo in d minor Op.10",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-08.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-08.mp3"
         },
         {
           "title": "Deuxieme Scherzo in c minor Op.14",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-09.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-09.mp3"
         },
         {
           "title": "Praludium in f minor",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-10.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-10.mp3"
         },
         {
           "title": "Soirees musicales Op.6 - 1. Toccatina in a minor",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-11.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-11.mp3"
         },
         {
           "title": "Soirees musicales Op.6 - 2. Notturno in F major",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-12.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-12.mp3"
         },
         {
           "title": "Soirees musicales Op.6 - 3. Mazurka in g minor",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-13.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-13.mp3"
         },
         {
           "title": "Soirees musicales Op.6 - 4. Ballade in d minor",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-14.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-14.mp3"
         },
         {
           "title": "Soirees musicales Op.6 - 5. Mazurka in G major",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-15.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-15.mp3"
         },
         {
           "title": "Soirees musicales Op.6 - 6. Polonaise in a minor",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-16.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-16.mp3"
         },
         {
           "title": "Etude in A flat major",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-17.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-17.mp3"
         },
         {
           "title": "Marsch in E flat major",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-18.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-18.mp3"
         }
       ]
     },
@@ -1837,6 +1837,188 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "classical-anthology-35",
+      "title": "Classical anthology — 35 movements",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Thirty-five high-resolution FLAC movements.",
+      "category": "classical",
+      "cover": "https://archive.org/download/vn-audiophile-classical-anthology-35/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-classical-anthology-35",
+      "tracks": [
+        {
+          "title": "The 4 Seasons_ Violin Concerto in E Major, Op. 8, No. 1, RV 269, _La primavera_ (Spring)_ I. Allegro",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "The Butterfly Lovers Violin Concerto",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Piano Sonata No. 8 in C Minor, Op. 13, _Pathétique__ III. Rondo_ Allegro",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Symphony No. 7 in A Major, Op. 92_ I. Poco sostenuto - Vivace",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Così fan tutte, K. 588_ Aria_ Come scoglio",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Symphony No. 4 in E-Flat Major, WAB 104, _Romantic_ (1881 version, ed. R. Haas)_ III. Scherzo_ Bewegt",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "String Quartet No. 2 in A Minor_ IV. Epilogue_ Andante sostenuto",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Violin Sonata in D Major, Op. 8, No. 3_ Largo Espressivo",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "The Well-Tempered Clavier, Book 1, BWV 846-869_ No. 2 in C Minor, BWV 847",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Berceuse in D-Flat Major, Op. 57",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Cello Sonata No. 1_ I. Largo",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "String Quartet No. 53 in D Major, Op. 64, No. 5, Hob.III_63, _The Lark__ III. Menuetto_ Allegretto",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "24 Caprices, Op. 1_ No. 5 in A Minor",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Flute Concerto No. 2 in D Major, K. 314_ I. Allegro aperto",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Romance d_amour",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Carmen Fantasy, Op. 25 (after G. Bizet)_ I. Introduction_ Allegro moderato",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Piano Sonata_ II. Andante ben moderato",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Piano Concerto No. 1 in E-Flat Major, S124_R455_ Allegro maestoso - Tempo giusto -",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Grand Variations on Rule Britannia, Op. 116",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Manfred, Op. 58_ II. Vivace con spirito",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Symphony No. 8 in G Major, Op. 88, B. 163_ III. Allegretto grazioso - Molto vivace",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Swan Lake, Op. 20_ Act II  No. 14_ Scene",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Overture (Suite) in G Minor, TWV 55_g4_ III. Les Irresoluts",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Overture in D Major",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "A Midsummer Night_s Dream, Op. 61, MWV M13 (Sung in English)_ Act IV Scene 1_ Wedding March",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Symphony, _Humen 1839__ I. Andante luminoso",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Variations on a Rococo Theme in A Major, Op. 33_ Moderato quasi andante - Tema_ Moderato semplice",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Violin Concerto, Op. 28_ II. Andante sostenuto",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Piano Concerto No. 2 in C Minor, Op. 18_ I. Moderato - Allegro",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Symphony No. 9 in D Minor, Op. 125, _Choral__ IV. Finale_ Presto - Allegro assai",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Symphony No. 10 in E Minor, Op. 93_ II. Allegro",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Keyboard Sonata in D Major, Op. 25, No. 6_ I. Presto",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Piano Sonata No. 1 in F Minor, Op. 2, No. 1_ I. Allegro",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Oration, Concerto elegiaco_ Allegro giusto -",
+          "src": "https://archive.org/download/vn-audiophile-classical-anthology-35/track-34.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "duc-huy-dts51",
       "title": "The Best of Đức Huy — DTS 5.1",
       "creator": "Đức Huy",
@@ -1966,17 +2148,17 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "For The Good Times",
           "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-13.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-13.mp3"
         },
         {
           "title": "Young At Heart",
           "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-14.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-14.mp3"
         },
         {
           "title": "We_ll Meet Again",
           "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-15.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-15.mp3"
         }
       ]
     },
@@ -2060,22 +2242,22 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Duong xua loi cu",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-11.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-11.mp3"
         },
         {
           "title": "Tinh thu cua linh",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-12.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-12.mp3"
         },
         {
           "title": "Lang toi",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-13.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-13.mp3"
         },
         {
           "title": "Tinh sau",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-14.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-14.mp3"
         }
       ]
     },
@@ -2112,47 +2294,1143 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Tram nho ngan thuong",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-05.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-05.mp3"
         },
         {
           "title": "Nho mot chieu xuan",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-06.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-06.mp3"
         },
         {
           "title": "Ngay ay minh yeu nhau",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-07.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-07.mp3"
         },
         {
           "title": "Biet kinh ky",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-08.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-08.mp3"
         },
         {
           "title": "Chuyen hop tan",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-09.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-09.mp3"
         },
         {
           "title": "Ta ao cuoi",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-10.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-10.mp3"
         },
         {
           "title": "Nguoi em Vy Da",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-11.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-11.mp3"
         },
         {
           "title": "Ha Noi ngay thang cu",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-12.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-12.mp3"
         },
         {
           "title": "Instrumental - Dau chan dia dang",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-13.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-13.mp3"
+        }
+      ]
+    },
+    {
+      "id": "modern-talking",
+      "title": "Modern Talking",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Modern Talking.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-modern-talking/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-modern-talking",
+      "tracks": [
+        {
+          "title": "Track01",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-01.mp3"
+        },
+        {
+          "title": "Track01",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-02.mp3"
+        },
+        {
+          "title": "Track02",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-03.mp3"
+        },
+        {
+          "title": "Track02",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-04.mp3"
+        },
+        {
+          "title": "Track03",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-05.mp3"
+        },
+        {
+          "title": "Track03",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-06.mp3"
+        },
+        {
+          "title": "Track04",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-07.mp3"
+        },
+        {
+          "title": "Track04",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-08.mp3"
+        },
+        {
+          "title": "Track05",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-09.mp3"
+        },
+        {
+          "title": "Track05",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-10.mp3"
+        },
+        {
+          "title": "Track06",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-11.mp3"
+        },
+        {
+          "title": "Track06",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-12.mp3"
+        },
+        {
+          "title": "Track07",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-13.mp3"
+        },
+        {
+          "title": "Track07",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-14.mp3"
+        },
+        {
+          "title": "Track08",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-15.mp3"
+        },
+        {
+          "title": "Track08",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-16.mp3"
+        },
+        {
+          "title": "Track09",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-17.mp3"
+        },
+        {
+          "title": "Track09",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-18.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-18.mp3"
+        },
+        {
+          "title": "Track10",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-19.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-19.mp3"
+        },
+        {
+          "title": "Track10",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-20.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-20.mp3"
+        },
+        {
+          "title": "Track11",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-21.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-21.mp3"
+        },
+        {
+          "title": "Track11",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-22.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-22.mp3"
+        },
+        {
+          "title": "Track12",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-23.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-23.mp3"
+        },
+        {
+          "title": "Track12",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-24.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-24.mp3"
+        },
+        {
+          "title": "Track13",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-25.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-25.mp3"
+        },
+        {
+          "title": "Track13",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-26.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-26.mp3"
+        },
+        {
+          "title": "Track14",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-27.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-27.mp3"
+        },
+        {
+          "title": "Track14",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-28.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-28.mp3"
+        },
+        {
+          "title": "Track15",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-29.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-29.mp3"
+        },
+        {
+          "title": "Track15",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-30.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-30.mp3"
+        },
+        {
+          "title": "Track16",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-31.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-31.mp3"
+        },
+        {
+          "title": "Track16",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-32.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-32.mp3"
+        },
+        {
+          "title": "Track17",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-33.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-33.mp3"
+        },
+        {
+          "title": "Track17",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-34.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-34.mp3"
+        },
+        {
+          "title": "Track18",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-35.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-35.mp3"
+        },
+        {
+          "title": "Track18",
+          "src": "https://archive.org/download/vn-audiophile-modern-talking/track-36.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-modern-talking/track-36.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-1-chinese",
+      "title": "Nhac 1 — Chinese lossless songs",
+      "creator": "小钢刀",
+      "year": "",
+      "note": "Eleven FLAC tracks from a Chinese vocal collection.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-1-chinese/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-1-chinese",
+      "tracks": [
+        {
+          "title": "小钢刀 - 九十九道弯(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-01.mp3"
+        },
+        {
+          "title": "小钢刀 - 好人有好报(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-02.mp3"
+        },
+        {
+          "title": "小钢刀 - 归途回家乡(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-03.mp3"
+        },
+        {
+          "title": "小钢刀 - 愿你平安(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-04.mp3"
+        },
+        {
+          "title": "小钢刀 - 檐下的暖(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-05.mp3"
+        },
+        {
+          "title": "小钢刀 - 渡灵舟歌(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-06.mp3"
+        },
+        {
+          "title": "小钢刀 - 相伴(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-07.mp3"
+        },
+        {
+          "title": "小钢刀 - 草浪翻吉祥来(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-08.mp3"
+        },
+        {
+          "title": "小钢刀 - 藏家的歌(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-09.mp3"
+        },
+        {
+          "title": "小钢刀 - 这么好的晴空(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-10.mp3"
+        },
+        {
+          "title": "小钢刀 - 阿妹的情歌(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-1-chinese/track-11.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-10",
+      "title": "Nhac 10",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Nhac 10.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-10/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-10",
+      "tracks": [
+        {
+          "title": "杨小玉 - 不敢喊出你的名字(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-01.mp3"
+        },
+        {
+          "title": "杨小玉 - 你知不知道你对我很重要(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-02.mp3"
+        },
+        {
+          "title": "杨小玉 - 心上的姑娘(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-03.mp3"
+        },
+        {
+          "title": "杨小玉 - 情与寂寞(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-04.mp3"
+        },
+        {
+          "title": "杨小玉 - 把梦留住(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-05.mp3"
+        },
+        {
+          "title": "杨小玉 - 把茶喝完(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-06.mp3"
+        },
+        {
+          "title": "杨小玉 - 放不下的温柔(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-07.mp3"
+        },
+        {
+          "title": "杨小玉 - 梦醒留伤悲(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-08.mp3"
+        },
+        {
+          "title": "杨小玉 - 琵琶曲寄相思(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-09.mp3"
+        },
+        {
+          "title": "杨小玉 - 真心守护(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-10/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-10/track-10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-2-chinese",
+      "title": "Nhac 2 — Chinese lossless songs",
+      "creator": "梅小琴",
+      "year": "",
+      "note": "Twelve FLAC tracks from a Chinese vocal collection.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-2-chinese/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-2-chinese",
+      "tracks": [
+        {
+          "title": "梅小琴 - 不(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-01.mp3"
+        },
+        {
+          "title": "梅小琴 - 倩女幽魂(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-02.mp3"
+        },
+        {
+          "title": "梅小琴 - 做个真的我、笑红尘(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-03.mp3"
+        },
+        {
+          "title": "梅小琴 - 城市足印(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-04.mp3"
+        },
+        {
+          "title": "梅小琴 - 堆积情感(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-05.mp3"
+        },
+        {
+          "title": "梅小琴 - 天才白痴梦(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-06.mp3"
+        },
+        {
+          "title": "梅小琴 - 最爱是谁(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-07.mp3"
+        },
+        {
+          "title": "梅小琴 - 有谁共鸣(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-08.mp3"
+        },
+        {
+          "title": "梅小琴 - 梨涡浅笑(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-09.mp3"
+        },
+        {
+          "title": "梅小琴 - 浪子心声(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-10.mp3"
+        },
+        {
+          "title": "梅小琴 - 漫漫前路(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-11.mp3"
+        },
+        {
+          "title": "梅小琴 - 追梦人、天若有情(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-3-vietnamese",
+      "title": "Nhạc Việt — ten songs",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Ten WAV transfers of Vietnamese songs from a collected disc.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-3-vietnamese",
+      "tracks": [
+        {
+          "title": "Chiều một mình qua phố",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-01.mp3"
+        },
+        {
+          "title": "Nghìn trùng xa cách",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-02.mp3"
+        },
+        {
+          "title": "Bài Tình ca cho em",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-03.mp3"
+        },
+        {
+          "title": "Xin thời gian qua mau",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-04.mp3"
+        },
+        {
+          "title": "Biển nhớ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-05.mp3"
+        },
+        {
+          "title": "Tình khúc buồn",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-06.mp3"
+        },
+        {
+          "title": "Rôi mai tôi đưa em",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-07.mp3"
+        },
+        {
+          "title": "Một mai em đi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-08.mp3"
+        },
+        {
+          "title": "Hoài cảm",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-09.mp3"
+        },
+        {
+          "title": "Hẹn hò",
+          "src": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/track-10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-4-chinese",
+      "title": "Nhac 4 — Chinese instrumental dance",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Eight FLAC instrumental tracks plus one cover image.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-4-chinese/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-4-chinese",
+      "tracks": [
+        {
+          "title": "傈僳打跳DJ纯音旋律(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-01.mp3"
+        },
+        {
+          "title": "傈僳打跳婚跳DJ舞曲(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-02.mp3"
+        },
+        {
+          "title": "傈僳葫芦笙DJ小调嗨曲(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-03.mp3"
+        },
+        {
+          "title": "傈僳酒歌DJ纯音打跳(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-04.mp3"
+        },
+        {
+          "title": "纯音笛子打跳集合1段(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-05.mp3"
+        },
+        {
+          "title": "葫芦打跳音乐DJ艳艳(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-06.mp3"
+        },
+        {
+          "title": "葫芦笙打跳嗨曲1段(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-07.mp3"
+        },
+        {
+          "title": "超嗨葫芦节奏串烧嗨曲(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-4-chinese/track-08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-quoc-te-bat-hu-vol2",
+      "title": "Nhạc Quốc Tế Bất Hủ, Vol. 2",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Eighteen unnamed WAV tracks, sequenced as on the source disc.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-quoc-te-bat-hu-vol2",
+      "tracks": [
+        {
+          "title": "AudioTrack 01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-01.mp3"
+        },
+        {
+          "title": "AudioTrack 02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-02.mp3"
+        },
+        {
+          "title": "AudioTrack 03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-03.mp3"
+        },
+        {
+          "title": "AudioTrack 04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-04.mp3"
+        },
+        {
+          "title": "AudioTrack 05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-05.mp3"
+        },
+        {
+          "title": "AudioTrack 06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-06.mp3"
+        },
+        {
+          "title": "AudioTrack 07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-07.mp3"
+        },
+        {
+          "title": "AudioTrack 08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-08.mp3"
+        },
+        {
+          "title": "AudioTrack 09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-09.mp3"
+        },
+        {
+          "title": "AudioTrack 10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-10.mp3"
+        },
+        {
+          "title": "AudioTrack 11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-11.mp3"
+        },
+        {
+          "title": "AudioTrack 12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-12.mp3"
+        },
+        {
+          "title": "AudioTrack 13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-13.mp3"
+        },
+        {
+          "title": "AudioTrack 14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-14.mp3"
+        },
+        {
+          "title": "AudioTrack 15",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-15.mp3"
+        },
+        {
+          "title": "AudioTrack 16",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-16.mp3"
+        },
+        {
+          "title": "AudioTrack 17",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-17.mp3"
+        },
+        {
+          "title": "AudioTrack 18",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-18.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-18.mp3"
+        }
+      ]
+    },
+    {
+      "id": "rosanne-yesterday",
+      "title": "Yesterday",
+      "creator": "Rosanne",
+      "year": "2004",
+      "note": "Audiophile FLAC transfer from a private collection.",
+      "category": "jazz",
+      "cover": "https://archive.org/download/vn-audiophile-rosanne-yesterday/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-rosanne-yesterday",
+      "tracks": [
+        {
+          "title": "Rosanne - Yesterday",
+          "src": "https://archive.org/download/vn-audiophile-rosanne-yesterday/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-rosanne-yesterday/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "roxette-room-service",
+      "title": "Room Service (25th Anniversary Edition)",
+      "creator": "Roxette",
+      "year": "",
+      "note": "Two-disc FLAC edition with full artwork.",
+      "category": "pop",
+      "cover": "https://archive.org/download/vn-audiophile-roxette-room-service/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-roxette-room-service",
+      "tracks": [
+        {
+          "title": "Roxette - Room Service [25th Anniversary Edition] (CD1)",
+          "src": "https://archive.org/download/vn-audiophile-roxette-room-service/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-roxette-room-service/track-01.mp3"
+        },
+        {
+          "title": "Roxette - Room Service [25th Anniversary Edition] (CD2)",
+          "src": "https://archive.org/download/vn-audiophile-roxette-room-service/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-roxette-room-service/track-02.mp3"
+        }
+      ]
+    },
+    {
+      "id": "russian-piano-works",
+      "title": "Russian piano and orchestral works",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Fifteen 24-bit WAV transfers; source filenames garbled.",
+      "category": "classical",
+      "cover": "https://archive.org/download/vn-audiophile-russian-piano-works/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-russian-piano-works",
+      "tracks": [
+        {
+          "title": "享德尔《水上音乐》",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-01.mp3"
+        },
+        {
+          "title": "初次尝到寂寞",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-02.mp3"
+        },
+        {
+          "title": "凤阳花鼓",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-03.mp3"
+        },
+        {
+          "title": "天净沙.秋思",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-04.mp3"
+        },
+        {
+          "title": "《卡门组曲》场景",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-05.mp3"
+        },
+        {
+          "title": "红彩妹妹",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-06.mp3"
+        },
+        {
+          "title": "哥德堡变奏曲",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-07.mp3"
+        },
+        {
+          "title": "Korobeianiki",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-08.mp3"
+        },
+        {
+          "title": "红叶恋秋风",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-09.mp3"
+        },
+        {
+          "title": "哈巴涅拉舞曲",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-10.mp3"
+        },
+        {
+          "title": "一生不变",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-11.mp3"
+        },
+        {
+          "title": "童年时",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-12.mp3"
+        },
+        {
+          "title": "渔舟晚唱.归来去",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-13.mp3"
+        },
+        {
+          "title": "一帘幽梦",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-14.mp3"
+        },
+        {
+          "title": "门德尔松《第四交响曲》",
+          "src": "https://archive.org/download/vn-audiophile-russian-piano-works/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-russian-piano-works/track-15.mp3"
+        }
+      ]
+    },
+    {
+      "id": "saint-saens-la-muse-et-le-poete",
+      "title": "La Muse et le Poète, Op. 132",
+      "creator": "Camille Saint-Saëns",
+      "year": "",
+      "note": "Single high-resolution FLAC movement.",
+      "category": "classical",
+      "cover": "https://archive.org/download/vn-audiophile-saint-saens-la-muse-et-le-poete/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-saint-saens-la-muse-et-le-poete",
+      "tracks": [
+        {
+          "title": "La Muse et le Poète, Op. 132",
+          "src": "https://archive.org/download/vn-audiophile-saint-saens-la-muse-et-le-poete/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-saint-saens-la-muse-et-le-poete/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "simone-kopmajer-didnt-you-say",
+      "title": "Didn't You Say",
+      "creator": "Simone Kopmajer",
+      "year": "2013",
+      "note": "Audiophile vocal-jazz FLAC with booklet scans.",
+      "category": "jazz",
+      "cover": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-simone-kopmajer-didnt-you-say",
+      "tracks": [
+        {
+          "title": "Simone Kopmajer - Didn't You Say",
+          "src": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "tinh-thien-thu-pre75",
+      "title": "Tình Thiên Thu (Pre-75)",
+      "creator": "Chế Linh, Duy Khánh, Nhật Trung and others",
+      "year": "",
+      "note": "Twelve pre-1975 Vietnamese love-song transfers in WAV.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-tinh-thien-thu-pre75",
+      "tracks": [
+        {
+          "title": "Áo Em Chưa Mẳc Một Lần-Chế Linh",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-01.mp3"
+        },
+        {
+          "title": "Đêm Bơ Vơ-Duy Khánh",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-02.mp3"
+        },
+        {
+          "title": "Hận Đồ Bàn-Việt An",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-03.mp3"
+        },
+        {
+          "title": "Lời Tình Viế Vội-Nhật Trường",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-04.mp3"
+        },
+        {
+          "title": "Người Đầu Gió-Giang Tử",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-05.mp3"
+        },
+        {
+          "title": "Lời Kẻ Đăng Trình-Thanh Phong & Phương Đại",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-06.mp3"
+        },
+        {
+          "title": "Một Lần Vẫy Tay Chào-Chế Linh",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-07.mp3"
+        },
+        {
+          "title": "Tình Bạn Quang Trung-Phương Đại",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-08.mp3"
+        },
+        {
+          "title": "Đa Tạ-Duy Khánh",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-09.mp3"
+        },
+        {
+          "title": "Hoa Trinh Nữ-Nhật Trường",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-10.mp3"
+        },
+        {
+          "title": "Nó Và Tôi-Giang Tử",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-11.mp3"
+        },
+        {
+          "title": "Tình Thiên Thu-Nhật Trường",
+          "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "truyen-ca-10",
+      "title": "Truyện Ca — ten Vietnamese ballads",
+      "creator": "Trường Hải, Hương Lan and others",
+      "year": "",
+      "note": "Ten Vietnamese narrative songs tagged FLAC Lossless.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-truyen-ca-10/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-truyen-ca-10",
+      "tracks": [
+        {
+          "title": "Chuyen Tinh Mimosa - Huong Lan [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-01.mp3"
+        },
+        {
+          "title": "Hai Sac Hoa Tigon - Huyen Chau [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-02.mp3"
+        },
+        {
+          "title": "Hon Vong Phu 1 - Truong Hai [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-03.mp3"
+        },
+        {
+          "title": "Hon Vong Phu 2 - Xuan Thu [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-04.mp3"
+        },
+        {
+          "title": "Hon Vong Phu 3 - Truong Hai [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-05.mp3"
+        },
+        {
+          "title": "Lan Va Diep 1 - Truong Hai [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-06.mp3"
+        },
+        {
+          "title": "Lan Va Diep 2 - Bang Chau [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-07.mp3"
+        },
+        {
+          "title": "Thien Thai - Chau Dinh An [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-08.mp3"
+        },
+        {
+          "title": "Thieu Phu Nam Xuong - Mai Huong [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-09.mp3"
+        },
+        {
+          "title": "Trau Cau - Truong Hai_ Duy Quang_ Huong [FLAC Lossless]",
+          "src": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-truyen-ca-10/track-10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "tuan-khang-selected",
+      "title": "Selected songs",
+      "creator": "Tuấn Khang",
+      "year": "",
+      "note": "Nine WAV tracks from a Vietnamese singer's selection.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-tuan-khang-selected/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-tuan-khang-selected",
+      "tracks": [
+        {
+          "title": "I Hold My Breath",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-01.mp3"
+        },
+        {
+          "title": "Do You Remember",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-02.mp3"
+        },
+        {
+          "title": "Shadow",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-03.mp3"
+        },
+        {
+          "title": "Aeroplane",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-04.mp3"
+        },
+        {
+          "title": "True Colors",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-05.mp3"
+        },
+        {
+          "title": "Wings",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-06.mp3"
+        },
+        {
+          "title": "Silent Moon",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-07.mp3"
+        },
+        {
+          "title": "Memory Of A Lover",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-08.mp3"
+        },
+        {
+          "title": "Another Day in Paradise",
+          "src": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-tuan-khang-selected/track-09.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ulan-chinese",
+      "title": "Ulan — Chinese lossless songs",
+      "creator": "乌兰 Ulan",
+      "year": "",
+      "note": "Nine FLAC tracks from the Chinese singer Ulan.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-ulan-chinese/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-ulan-chinese",
+      "tracks": [
+        {
+          "title": "乌兰Ulan - 一生总有几道伤(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-01.mp3"
+        },
+        {
+          "title": "乌兰Ulan - 人世间这一趟(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-02.mp3"
+        },
+        {
+          "title": "乌兰Ulan - 人生何必争个强(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-03.mp3"
+        },
+        {
+          "title": "乌兰Ulan - 你给的爱难道只是说(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-04.mp3"
+        },
+        {
+          "title": "乌兰Ulan - 大雪山顶(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-05.mp3"
+        },
+        {
+          "title": "乌兰Ulan - 盼阿哥(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-06.mp3"
+        },
+        {
+          "title": "乌兰Ulan - 秋风慢慢吹(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-07.mp3"
+        },
+        {
+          "title": "乌兰Ulan - 草原啊草原(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-08.mp3"
+        },
+        {
+          "title": "乌兰Ulan - 边走边忘(1)",
+          "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-09.mp3"
+        }
+      ]
+    },
+    {
+      "id": "uyen-linh",
+      "title": "Uyen Linh",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Uyen Linh.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-uyen-linh/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-uyen-linh",
+      "tracks": [
+        {
+          "title": "Uyên Linh - Ngày Mưa(1)",
+          "src": "https://archive.org/download/vn-audiophile-uyen-linh/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-uyen-linh/track-01.mp3"
+        },
+        {
+          "title": "Uyên Linh - Như Cánh Hoa Đêm(1)",
+          "src": "https://archive.org/download/vn-audiophile-uyen-linh/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-uyen-linh/track-02.mp3"
+        },
+        {
+          "title": "Uyên Linh - Nơi Cuối Chân Trời(1)",
+          "src": "https://archive.org/download/vn-audiophile-uyen-linh/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-uyen-linh/track-03.mp3"
+        },
+        {
+          "title": "Uyên Linh - Trông Tình(1)",
+          "src": "https://archive.org/download/vn-audiophile-uyen-linh/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-uyen-linh/track-04.mp3"
+        },
+        {
+          "title": "Uyên Linh - Tình Lại Đến Như Vừa Bắt Đầu(1)",
+          "src": "https://archive.org/download/vn-audiophile-uyen-linh/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-uyen-linh/track-05.mp3"
+        },
+        {
+          "title": "Uyên Linh - Ước Muốn Phai Tàn(1)",
+          "src": "https://archive.org/download/vn-audiophile-uyen-linh/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-uyen-linh/track-06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "vietnamese-love-songs-5",
+      "title": "Năm bản tình ca Việt Nam",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Five WAV transfers of Vietnamese love songs.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-vietnamese-love-songs-5",
+      "tracks": [
+        {
+          "title": "Trong Tình Yêu Người Ta Nói",
+          "src": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-01.mp3"
+        },
+        {
+          "title": "Anh Sẽ Cố Quên Em",
+          "src": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-02.mp3"
+        },
+        {
+          "title": "Anh Muốn Nói Yêu Em",
+          "src": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-03.mp3"
+        },
+        {
+          "title": "Biệt Khúc Mùa Đông",
+          "src": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-04.mp3"
+        },
+        {
+          "title": "Vắng Nàng",
+          "src": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-05.mp3"
         }
       ]
     }
@@ -2222,6 +3500,40 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "headingVi": "Camille Saint-Saëns",
+      "headingEn": "Camille Saint-Saëns",
+      "search": "https://archive.org/advancedsearch.php?q=Camille%20Saint-Sa%C3%ABns&output=json",
+      "vi": [
+        "Camille Saint-Saëns là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 1 bản thu được sưu tầm. Các đĩa mang tựa đề như “La Muse et le Poète, Op. 132” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Camille Saint-Saëns appears on this high-fidelity shelf with 1 discs and 1 collected tracks. Titles such as “La Muse et le Poète, Op. 132” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Camille Saint-Saëns",
+      "releases": [
+        "saint-saens-la-muse-et-le-poete"
+      ]
+    },
+    {
+      "headingVi": "Chế Linh, Duy Khánh, Nhật Trung and others",
+      "headingEn": "Chế Linh, Duy Khánh, Nhật Trung and others",
+      "search": "https://archive.org/advancedsearch.php?q=Ch%E1%BA%BF%20Linh%2C%20Duy%20Kh%C3%A1nh%2C%20Nh%E1%BA%ADt%20Trung%20and%20others&output=json",
+      "vi": [
+        "Chế Linh, Duy Khánh, Nhật Trung and others là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 12 bản thu được sưu tầm. Các đĩa mang tựa đề như “Tình Thiên Thu (Pre-75)” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Chế Linh, Duy Khánh, Nhật Trung and others appears on this high-fidelity shelf with 1 discs and 12 collected tracks. Titles such as “Tình Thiên Thu (Pre-75)” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Chế Linh, Duy Khánh, Nhật Trung and others",
+      "releases": [
+        "tinh-thien-thu-pre75"
+      ]
+    },
+    {
       "headingVi": "Jozef de Beenhouwer · Clara Schumann",
       "headingEn": "Jozef de Beenhouwer · Clara Schumann",
       "search": "https://archive.org/advancedsearch.php?q=Jozef%20de%20Beenhouwer%20%C2%B7%20Clara%20Schumann&output=json",
@@ -2258,24 +3570,118 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "headingVi": "Rosanne",
+      "headingEn": "Rosanne",
+      "search": "https://archive.org/advancedsearch.php?q=Rosanne&output=json",
+      "vi": [
+        "Rosanne là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 1 bản thu được sưu tầm. Các đĩa mang tựa đề như “Yesterday” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2004.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Rosanne appears on this high-fidelity shelf with 1 discs and 1 collected tracks. Titles such as “Yesterday” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2004.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Rosanne",
+      "releases": [
+        "rosanne-yesterday"
+      ]
+    },
+    {
+      "headingVi": "Roxette",
+      "headingEn": "Roxette",
+      "search": "https://archive.org/advancedsearch.php?q=Roxette&output=json",
+      "vi": [
+        "Roxette là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 2 bản thu được sưu tầm. Các đĩa mang tựa đề như “Room Service (25th Anniversary Edition)” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Roxette appears on this high-fidelity shelf with 1 discs and 2 collected tracks. Titles such as “Room Service (25th Anniversary Edition)” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Roxette",
+      "releases": [
+        "roxette-room-service"
+      ]
+    },
+    {
+      "headingVi": "Simone Kopmajer",
+      "headingEn": "Simone Kopmajer",
+      "search": "https://archive.org/advancedsearch.php?q=Simone%20Kopmajer&output=json",
+      "vi": [
+        "Simone Kopmajer là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 1 bản thu được sưu tầm. Các đĩa mang tựa đề như “Didn't You Say” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2013.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Simone Kopmajer appears on this high-fidelity shelf with 1 discs and 1 collected tracks. Titles such as “Didn't You Say” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2013.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Simone Kopmajer",
+      "releases": [
+        "simone-kopmajer-didnt-you-say"
+      ]
+    },
+    {
+      "headingVi": "Trường Hải, Hương Lan and others",
+      "headingEn": "Trường Hải, Hương Lan and others",
+      "search": "https://archive.org/advancedsearch.php?q=Tr%C6%B0%E1%BB%9Dng%20H%E1%BA%A3i%2C%20H%C6%B0%C6%A1ng%20Lan%20and%20others&output=json",
+      "vi": [
+        "Trường Hải, Hương Lan and others là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 10 bản thu được sưu tầm. Các đĩa mang tựa đề như “Truyện Ca — ten Vietnamese ballads” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Trường Hải, Hương Lan and others appears on this high-fidelity shelf with 1 discs and 10 collected tracks. Titles such as “Truyện Ca — ten Vietnamese ballads” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Trường Hải, Hương Lan and others",
+      "releases": [
+        "truyen-ca-10"
+      ]
+    },
+    {
+      "headingVi": "Tuấn Khang",
+      "headingEn": "Tuấn Khang",
+      "search": "https://archive.org/advancedsearch.php?q=Tu%E1%BA%A5n%20Khang&output=json",
+      "vi": [
+        "Tuấn Khang là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 9 bản thu được sưu tầm. Các đĩa mang tựa đề như “Selected songs” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "Tuấn Khang appears on this high-fidelity shelf with 1 discs and 9 collected tracks. Titles such as “Selected songs” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "Tuấn Khang",
+      "releases": [
+        "tuan-khang-selected"
+      ]
+    },
+    {
       "headingVi": "Various Artists",
       "headingEn": "Various Artists",
       "search": "https://archive.org/advancedsearch.php?q=Various%20Artists&output=json",
       "vi": [
-        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 5 đĩa và 71 bản thu được sưu tầm. Các đĩa mang tựa đề như “20th Anniversary Chesky Records”, “Here Is the Best Part”, “Huyen - Randy” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
+        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 14 đĩa và 213 bản thu được sưu tầm. Các đĩa mang tựa đề như “20th Anniversary Chesky Records”, “Classical anthology — 35 movements”, “Here Is the Best Part” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
         "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
       ],
       "en": [
-        "Various Artists appears on this high-fidelity shelf with 5 discs and 71 collected tracks. Titles such as “20th Anniversary Chesky Records”, “Here Is the Best Part”, “Huyen - Randy” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
+        "Various Artists appears on this high-fidelity shelf with 14 discs and 213 collected tracks. Titles such as “20th Anniversary Chesky Records”, “Classical anthology — 35 movements”, “Here Is the Best Part” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
         "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
       ],
       "name": "Various Artists",
       "releases": [
         "chesky-20th-anniversary",
+        "classical-anthology-35",
         "here-is-the-best-part",
         "huyen-randy",
         "mac-thuy-hoai-niem-1-2018",
-        "mac-thuy-hoai-niem-3-2020"
+        "mac-thuy-hoai-niem-3-2020",
+        "modern-talking",
+        "nhac-10",
+        "nhac-3-vietnamese",
+        "nhac-4-chinese",
+        "nhac-quoc-te-bat-hu-vol2",
+        "russian-piano-works",
+        "uyen-linh",
+        "vietnamese-love-songs-5"
       ]
     },
     {
@@ -2293,6 +3699,57 @@ window.ARCHIVE_AUDIOPHILE = {
       "name": "Đức Huy",
       "releases": [
         "duc-huy-dts51"
+      ]
+    },
+    {
+      "headingVi": "乌兰 Ulan",
+      "headingEn": "乌兰 Ulan",
+      "search": "https://archive.org/advancedsearch.php?q=%E4%B9%8C%E5%85%B0%20Ulan&output=json",
+      "vi": [
+        "乌兰 Ulan là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 9 bản thu được sưu tầm. Các đĩa mang tựa đề như “Ulan — Chinese lossless songs” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "乌兰 Ulan appears on this high-fidelity shelf with 1 discs and 9 collected tracks. Titles such as “Ulan — Chinese lossless songs” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "乌兰 Ulan",
+      "releases": [
+        "ulan-chinese"
+      ]
+    },
+    {
+      "headingVi": "小钢刀",
+      "headingEn": "小钢刀",
+      "search": "https://archive.org/advancedsearch.php?q=%E5%B0%8F%E9%92%A2%E5%88%80&output=json",
+      "vi": [
+        "小钢刀 là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 11 bản thu được sưu tầm. Các đĩa mang tựa đề như “Nhac 1 — Chinese lossless songs” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "小钢刀 appears on this high-fidelity shelf with 1 discs and 11 collected tracks. Titles such as “Nhac 1 — Chinese lossless songs” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "小钢刀",
+      "releases": [
+        "nhac-1-chinese"
+      ]
+    },
+    {
+      "headingVi": "梅小琴",
+      "headingEn": "梅小琴",
+      "search": "https://archive.org/advancedsearch.php?q=%E6%A2%85%E5%B0%8F%E7%90%B4&output=json",
+      "vi": [
+        "梅小琴 là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 12 bản thu được sưu tầm. Các đĩa mang tựa đề như “Nhac 2 — Chinese lossless songs” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
+      ],
+      "en": [
+        "梅小琴 appears on this high-fidelity shelf with 1 discs and 12 collected tracks. Titles such as “Nhac 2 — Chinese lossless songs” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
+      ],
+      "name": "梅小琴",
+      "releases": [
+        "nhac-2-chinese"
       ]
     }
   ]
