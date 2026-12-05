@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/audiophile-player.js" defer></script>
+<script src="assets/js/lossless-data.js" defer></script>
+<script src="assets/js/lossless.js" defer></script>
 <style>
   .ap-player { background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.25rem; }
   .ap-now h3 { font-size: 1.15rem; margin: .25rem 0 .1rem; }
@@ -54,8 +56,8 @@
       <div class="breadcrumb"><a href="index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a> / <span data-lang="vi">Audiophile</span><span data-lang="en">Audiophile</span></div>
       <p class="eyebrow" data-lang="vi">Một chuyên mục · Chất lượng cao</p><p class="eyebrow" data-lang="en">One category · High fidelity</p>
       <h1 data-lang="vi">Kệ audiophile</h1><h1 data-lang="en">The audiophile shelf</h1>
-      <p class="dek" data-lang="vi">Một chuyên mục duy nhất, chỉ gồm bản thu chất lượng cao: đĩa audiophile từ dilib.vn, các bản FLAC/Lossless do người sưu tầm đăng trên SoundCloud và ba kênh lossless chính thức trên YouTube. Không có sách nói, không có nhạc thiền, không có bản remix hay AI cover.</p>
-      <p class="dek" data-lang="en">One category, high-fidelity recordings only: audiophile discs from dilib.vn, FLAC/Lossless-tagged uploads on SoundCloud, and three official lossless channels on YouTube. No audiobooks, no meditation music, no remixes or AI covers.</p>
+      <p class="dek" data-lang="vi">Một chuyên mục duy nhất, chỉ gồm bản thu chất lượng cao: đĩa audiophile từ dilib.vn, các bản FLAC/Lossless do người sưu tầm đăng trên SoundCloud và ba kênh lossless chính thức trên YouTube, và danh mục 1.887 đĩa lossless của một người sưu tầm Việt Nam. Không có sách nói, không có nhạc thiền, không có bản remix hay AI cover.</p>
+      <p class="dek" data-lang="en">One category, high-fidelity recordings only: audiophile discs from dilib.vn, FLAC/Lossless-tagged uploads on SoundCloud, three official lossless channels on YouTube, and a 1,887-disc catalogue from a Vietnamese collector. No audiobooks, no meditation music, no remixes or AI covers.</p>
       <label class="searchbar" for="site-search" style="margin-top:18px">
         <span aria-hidden="true">⌕</span>
         <input id="site-search" type="search" autocomplete="off" placeholder="Tìm nghệ sĩ, đĩa, bản thu / Search artists, discs, tracks…" aria-label="Search the audiophile shelf">
@@ -255,6 +257,36 @@
       </div>
     </div>
   </section>
+  <section class="section" id="lossless-vn">
+    <div class="wrap">
+      <div class="section-head"><div>
+        <p class="eyebrow" data-lang="vi">04 · Lossless Việt Nam</p><p class="eyebrow" data-lang="en">04 · Lossless Việt Nam</p>
+        <h2 data-lang="vi">Danh mục 1.887 đĩa lossless</h2><h2 data-lang="en">A catalogue of 1,887 lossless discs</h2>
+      </div><a class="section-link" href="https://losslessvietnam.blogspot.com/" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Blog gốc →</span><span data-lang="en">The source blog →</span></a></div>
+      <div class="article">
+        <p data-lang="vi">Từ năm 2018, một người sưu tầm ở Việt Nam ghi lại từng đĩa rip lossless mình có lên blog <em>Lossless Việt Nam</em>: gần tám trăm đĩa Thúy Nga và Trung Tâm ASIA, nhạc hòa tấu không lời, guitar – piano – violin, cùng các đĩa test và SACD của thế giới. Định dạng ghi ngay trong tên bài — WAV, FLAC, APE, NRG (ảnh đĩa Nero), SACD.ISO — đúng như cách dân chơi âm thanh vẫn trao đổi với nhau.</p>
+        <p data-lang="en">Since 2018 a collector in Vietnam has logged every lossless rip he owns on the blog <em>Lossless Việt Nam</em>: nearly eight hundred Thúy Nga and Trung Tâm ASIA discs, instrumental records, guitar, piano and violin, plus test discs and SACDs from around the world. The format sits in the post title — WAV, FLAC, APE, NRG (Nero disc images), SACD.ISO — the way audiophiles actually trade them.</p>
+        <p data-lang="vi">Danh mục dưới đây được lấy từ feed của blog rồi chuẩn hóa: tên đĩa, năm, định dạng, nhãn và ảnh bìa. Tìm theo tên đĩa hoặc lọc theo nhãn; bấm vào bìa để mở bài gốc. Cần nói rõ một điều: blog không lưu tệp audio — mỗi bài chỉ có ảnh bìa và một link rút gọn dẫn tới 4share.vn, nơi phải qua quảng cáo và thường cần tài khoản mới tải được. Vì vậy mục này là danh mục tra cứu, <strong>không phát trực tuyến</strong>; mười chín đĩa nghe được ngay vẫn nằm ở mục 01 phía trên.</p>
+        <p data-lang="en">The catalogue below was harvested from the blog's feed and normalised: title, year, format, label and cover. Search by title or filter by label; click a cover to open the original post. One thing needs saying plainly: the blog stores no audio — each post holds a cover and a shortened link to 4share.vn, which means ads and usually an account before a download. So this section is an index, <strong>not a stream</strong>; the nineteen discs you can play right now remain in section 01 above.</p>
+      </div>
+      <div class="ll-tools">
+        <div class="ll-search">
+          <svg class="ll-glass" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8 17 17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="ll-search" type="search" autocomplete="off" placeholder="Tìm đĩa, ca sĩ, định dạng / Search discs, artists, formats…" aria-label="Search the lossless catalogue">
+        </div>
+        <div class="ll-chips" id="ll-chips" role="group" aria-label="Nhãn / Labels"></div>
+        <p class="ll-count" id="ll-count"></p>
+        <p class="ll-legend" data-lang="vi"><strong>Định dạng:</strong> WAV không nén · FLAC nén không mất dữ liệu · APE (Monkey's Audio) · NRG ảnh đĩa Nero · SACD.ISO ảnh SACD · DSD/Hi-Res độ phân giải cao. Năm trong ngoặc là năm phát hành gốc của đĩa, không phải năm đăng bài.</p>
+        <p class="ll-legend" data-lang="en"><strong>Formats:</strong> WAV uncompressed · FLAC lossless compression · APE (Monkey's Audio) · NRG Nero disc image · SACD.ISO SACD image · DSD/Hi-Res high resolution. The year in brackets is the disc's original release year, not the posting date.</p>
+      </div>
+      <div class="ll-grid" id="ll-grid"></div>
+      <p class="empty" id="ll-empty" hidden><span data-lang="vi">Không có đĩa nào khớp.</span><span data-lang="en">No disc matches that search.</span></p>
+      <p class="ll-more-wrap"><button type="button" class="btn btn-ghost" id="ll-more"><span data-lang="vi">Xem thêm 48 đĩa</span><span data-lang="en">Show 48 more</span></button></p>
+      <p class="source-note" data-lang="vi"><strong>Về danh mục này:</strong> 1.887 mục sau khi gộp trùng từ 1.918 bài của blog; ảnh bìa tải trực tiếp từ Blogger, không lưu bản sao. Nhãn và cách ghi định dạng giữ nguyên như người sưu tầm đặt. Danh mục chỉ để tra cứu và dẫn về bài gốc — trang này không tải, không lưu và không phát lại bất kỳ tệp nào từ blog.</p>
+      <p class="source-note" data-lang="en"><strong>About this index:</strong> 1,887 entries after de-duplicating the blog's 1,918 posts; covers load from Blogger itself, no copies are stored. Labels and format notation are the collector's own. The index exists to look things up and point back to the original post — this site neither downloads, stores nor streams any file from the blog.</p>
+    </div>
+  </section>
+
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
