@@ -3,11 +3,13 @@
    coverTail  -> https://blogger.googleusercontent.com/img/b/<coverTail>
    (a coverTail starting with '/' is a site-absolute local file, e.g. /assets/covers/x.jpg)
    postPath   -> https://losslessvietnam.blogspot.com/<postPath>
+   (a postPath starting with 'http' is used as-is, e.g. a Facebook group post)
    The blog ships no audio: every file sits on 4share.vn behind an ad-gated link, so
    entries link out. Add a seventh field (a streamable audio URL) to make a card play inline. */
 window.LOSSLESS_VN = {
   labels: ["Violin","Nhạc Quốc Tế","Nhạc Hòa Tấu - Không Lời","AUDIOPHILE","Trung Tâm ASIA","Thúy Nga CD","Nhạc Việt Nam","Piano","DTS","ZEN","Hifi","Buddha - Phật giáo","DSD","Guitar","Saxophone","Tuyển tập album Quang Dũng","SPA","Kenny G","Yoga Sound","Celine Dion","EBOOK","Film Tuyển Chọn","","Tuyển tập Album Lệ Quyên","Nhạc Hải Ngoại","Richard Clayderman","Album Các Ca Sỉ","Album Đan Nguyên","Tuyển tập album Quang Lê","Paul Mauriat","Phần mềm","Tuyển tập album Ngọc Hạ","Yao Si Ting"],
   items: [
+    ["SooBin Hoàng Sơn — Tuyển Tập",2026,"FLAC",6,"/assets/covers/soobin-hoang-son-tuyen-tap.jpg","https://www.facebook.com/groups/1897261761247286/permalink/1963256547981140/"],
     ["Anatolia Amoretti — The Romantic Violin (2CD)",2018,"FLAC",0,"R29vZ2xl/AVvXsEiLwzfRHBm5SuASqYH3oHm-kz-D804t9ev5RnxH3TNIchn4fVvpgN2_OmTF8OwEfbbP8lj5ca5zCjdRe6OG_cbYdyInQOnLFujd_OiXxvhUro10crOZ7jcbsYF7PYJT_xs2YwOei3jraeQ/s320/Folder.jpg","2018/12/anatolia-amoretti-romantic-violin-2018.html"],
     ["Christmas collection",2018,"FLAC",1,"R29vZ2xl/AVvXsEjtDX6tBy4rTGUtsCspJnG7A-5O0xdm_wXOjPaQZQTkpw1TB092z6CzfNnJTxBFCYdG1Kr0yxIFFK7pEIEey2jRX1W1OlhAj4DaNApdtYt5lHyzQTILkfcpANo37ZM5W4CnXh9DRRgH1cY/s320/cover.jpg","2018/12/christmas-collection-2018-flac.html"],
     ["Céline Dion — The Best so Far...2018 Tour Edition",2018,"",3,"R29vZ2xl/AVvXsEjsSibhPgFF6gn-Z9DRIXFoGgQj8P9qFUnt2XKWZ-XPvvY5vGXh4elR3EAhYW0RTPi_YId7sHuWRldmroJiiDFDZxCSKwL024-_mCfUDDrnvb0vFGQw5g1D9c776d514l8iojMHhs-Qazg/s320/CV1.jpg","2018/11/celine-dion-best-so-far2018-tour.html"],

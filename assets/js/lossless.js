@@ -46,7 +46,7 @@
 
   function card(item) {
     var cover = item[4] ? (item[4].charAt(0) === '/' ? item[4] : COVER + item[4]) : '';
-    var url = POST + item[5];
+    var url = item[5].indexOf('http') === 0 ? item[5] : POST + item[5];
     var meta = [item[1] || '', item[2] || '', labels[item[3]] || ''].filter(Boolean).join(' · ');
 
     var el = document.createElement('article');
