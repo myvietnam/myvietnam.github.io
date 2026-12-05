@@ -23,11 +23,15 @@ music.html          Music library — 94-part song survey, albums, 78 rpm sides,
 audiophile.html     Audiophile-only category — 19 self-hosted playlist tracks, 20 FLAC/Lossless SoundCloud picks, 3 official lossless YouTube channels
 audiobooks.html     Audiobooks — 28 complete readings: Daoist and Buddhist works (archive.org) plus literature, history and folk tales (dilib.vn)
 collections.html    Redirect only — the three collections now live in library.html#bo-sach
-books.html          The twenty-seven source titles, grouped by subject
+books.html          The twenty-seven source titles, grouped by subject; each PDF title opens the site reader
+reader.html         The PDF reader — one book per load (?book=<slug>&page=<n>), page/zoom controls, one download button
 about.html          About the project and how sources were used
 topics/*.html       One page per cultural theme
 assets/css/        Styles
 assets/js/main.js   Language switcher, mobile nav, search filter
+assets/js/books-manifest.js Book manifest for reader.html: 21 titles, page counts, sizes, pdfs/ paths
+assets/vendor/pdfjs/       Vendored pdf.js 3.11.174 (pdf.min.js + pdf.worker.min.js)
+pdfs/              20 book PDFs served from this repo (233 MB) — the reader's source files
 assets/js/library-data.js  Book-list data for library.html (edit to update)
 assets/js/library.js       Renders book cards from library-data.js
 sources/           Source notes and reading log
@@ -38,6 +42,7 @@ sources/           Source notes and reading log
 - Each topic page summarises ideas from the books in the author's voice, with short attributed excerpts rather than long reproduction.
 - The Library page is original research prose only: it does not reproduce book text. Its six sections cover culture, literature/literacy, music, poetry, customs and pre-modern history. Book lists hold titles, authors, the source library and external reading links; politics, modern warfare, dissident memoirs and other sensitive topics are excluded.
 - The library draws on four open collections: Tiếu Lùn (tieulun.hd.free.fr), Dân Tộc King (dantocking.com), Việt Nam Thư Quán (vietnamthuquan.eu) and dilib.vn (antiquarian scans with downloadable PDF/EPUB). Each card names its source.
+- Book PDFs are different: 20 of the 21 downloadable titles sit in `pdfs/` inside this repo, because the reader (`reader.html`, pdf.js) needs same-origin or CORS-enabled files with range support, which GitHub Pages provides and release assets do not. Keep each file under 100 MB. The 945-page, 267 MB Thanh Lãng scan is the exception — it stays on Release `tieulun-pdfs` and the reader offers only the download. Every title also has a release fallback recorded in `assets/js/books-manifest.js`.
 - The Music and Audiobooks pages link to audio hosted on archive.org, Dân Tộc King and dilib.vn, plus embedded YouTube and SoundCloud players for official-channel recordings. No audio is stored in this repo. Album and archive.org audiobook cards use archive.org's embedded player; the dilib.vn readings stream through the browser's native audio player; track lists link to the files directly. The 19 audiophile discs are an exception: their MP3s live in GitHub Release `audiophile-mp3s` so the custom playlist player on `audiophile.html` (and the native players on `music.html`) work reliably.
 - Audiobooks were split out of the Music section into their own page.
 - Vietnamese and English versions sit side by side in the markup and are toggled with `data-lang`.

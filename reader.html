@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi" data-lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đọc sách — Văn hóa Việt</title>
+<meta name="description" content="Trình đọc PDF của Văn hóa Việt: mở trực tiếp hai mươi mốt đầu sách trong bộ sưu tập, có nút tải PDF.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/books-manifest.js" defer></script>
+<script src="assets/vendor/pdfjs/pdf.min.js" defer></script>
+<script src="assets/js/reader.js" defer></script>
+</head>
+<body class="reader">
+<a class="skip-link" href="#stage" data-lang-ui data-lang-ui-vi="Chuyển đến trang sách" data-lang-ui-en="Skip to the page">Chuyển đến trang sách</a>
+
+<header class="reader-bar">
+  <div class="reader-bar-main">
+    <a class="reader-back" href="books.html"><span aria-hidden="true">←</span><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a>
+    <div class="reader-id">
+      <h1><span id="title-vi" data-lang="vi">Đang mở sách…</span><span id="title-en" data-lang="en">Opening the book…</span></h1>
+      <p class="reader-meta"><span id="meta-vi" data-lang="vi"></span><span id="meta-en" data-lang="en"></span></p>
+    </div>
+    <a class="btn btn-primary reader-download" id="download" href="books.html" download>
+      <span data-lang="vi">Tải PDF</span><span data-lang="en">Download PDF</span>
+      <span class="reader-download-glyph" aria-hidden="true">↓</span>
+    </a>
+  </div>
+
+  <div class="reader-bar-tools">
+    <div class="reader-pager" role="group" aria-label="Trang / Page">
+      <button type="button" id="prev" data-i18n-aria data-i18n-aria-vi="Trang trước" data-i18n-aria-en="Previous page">‹</button>
+      <label class="reader-page-field">
+        <input id="page" type="number" min="1" value="1" inputmode="numeric" data-i18n-aria data-i18n-aria-vi="Số trang" data-i18n-aria-en="Page number">
+        <span class="reader-page-total" id="page-total">/ 1</span>
+      </label>
+      <button type="button" id="next" data-i18n-aria data-i18n-aria-vi="Trang sau" data-i18n-aria-en="Next page">›</button>
+    </div>
+    <div class="reader-zoom" role="group" aria-label="Thu phóng / Zoom">
+      <button type="button" id="zoom-out" data-i18n-aria data-i18n-aria-vi="Thu nhỏ" data-i18n-aria-en="Zoom out">−</button>
+      <button type="button" id="zoom-in" data-i18n-aria data-i18n-aria-vi="Phóng to" data-i18n-aria-en="Zoom in">+</button>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language / Ngôn ngữ">
+      <button type="button" data-lang-choice="vi" aria-pressed="true">VI</button>
+      <button type="button" data-lang-choice="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <div class="reader-progress" id="progress" hidden><i id="progress-fill"></i></div>
+</header>
+
+<main class="reader-stage" id="stage">
+  <div class="reader-page" id="page-wrap" hidden><canvas id="canvas"></canvas></div>
+  <div class="reader-overlay" id="overlay">
+    <div class="reader-overlay-card">
+      <p class="status-line" id="status-vi" data-lang="vi">Đang mở sách…</p>
+      <p class="status-line" id="status-en" data-lang="en">Opening the book…</p>
+      <div class="reader-loadbar" id="loadbar" hidden><i id="loadbar-fill"></i></div>
+      <a class="read-more" id="overlay-link" href="books.html" hidden><span data-lang="vi">Về trang Sách →</span><span data-lang="en">Back to Books →</span></a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

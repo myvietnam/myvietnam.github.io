@@ -6,3 +6,8 @@ __pycache__/
 
 # Never commit the source books; they stay in the parent folder.
 *.pdf
+# ...except the published reading copies in pdfs/: reader.html fetches them with
+# pdf.js, which needs same-origin files with range support (Pages has both).
+# Keep every file under 100 MB — the git and Pages per-file limit.
+!pdfs/
+!pdfs/*.pdf
