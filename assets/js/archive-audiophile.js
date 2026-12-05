@@ -142,6 +142,7 @@
     if (!artistBox) return;
     artistBox.innerHTML = '';
     (data.artists || []).forEach(function (artist) {
+      if (/^various artists/i.test(artist.name || '')) return;
       if (!artist.releases.some(function (id) { return visibleIds[id]; })) return;
       var box = el('div', 'arc-artist');
       var h = el('h3');

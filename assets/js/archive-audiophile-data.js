@@ -1077,192 +1077,192 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "That_s What She Said",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-32.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-32.mp3"
         },
         {
           "title": "That_s What She Said",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-33.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-33.mp3"
         },
         {
           "title": "We_ve Got It Goin_ On (radio edit)",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-34.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-34.mp3"
         },
         {
           "title": "Weird World",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-35.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-35.mp3"
         },
         {
           "title": "All I Have To Give (A Capella)",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-36.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-36.mp3"
         },
         {
           "title": "All I Have To Give (A Capella)",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-37.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-37.mp3"
         },
         {
           "title": "All I Have To Give (A Cappella)",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-38.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-38.mp3"
         },
         {
           "title": "All I Have to Give",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-39.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-39.mp3"
         },
         {
           "title": "I Want It That Way",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-40.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-40.mp3"
         },
         {
           "title": "All I Have to Give",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-41.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-41.mp3"
         },
         {
           "title": "Lose It All",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-42.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-42.mp3"
         },
         {
           "title": "bonus",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-43.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-43.mp3"
         },
         {
           "title": "Larger Than Life",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-44.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-44.mp3"
         },
         {
           "title": "My Religion (Krystal)",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-45.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-45.mp3"
         },
         {
           "title": "Show Me The Meaning Of Being Lonely",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-46.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-46.mp3"
         },
         {
           "title": "Inconsolable",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-47.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-47.mp3"
         },
         {
           "title": "The Call",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-48.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-48.mp3"
         },
         {
           "title": "I_ll Never Break Your Heart",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-49.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-49.mp3"
         },
         {
           "title": "Shape Of My Heart",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-50.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-50.mp3"
         },
         {
           "title": "Helpless When She Smiles (radio version)",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-51.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-51.mp3"
         },
         {
           "title": "I Want It That Way",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-52.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-52.mp3"
         },
         {
           "title": "More Than That",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-53.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-53.mp3"
         },
         {
           "title": "The Call",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-54.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-54.mp3"
         },
         {
           "title": "One in a Million",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-55.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-55.mp3"
         },
         {
           "title": "Show Me the Meaning of Being Lonely",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-56.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-56.mp3"
         },
         {
           "title": "Drowning",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-57.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-57.mp3"
         },
         {
           "title": "Shape of My Heart",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-58.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-58.mp3"
         },
         {
           "title": "Crawling Back to You",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-59.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-59.mp3"
         },
         {
           "title": "Get Down (You_re the One for Me) (LP edit)",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-60.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-60.mp3"
         },
         {
           "title": "Larger Than Life",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-61.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-61.mp3"
         },
         {
           "title": "The One",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-62.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-62.mp3"
         },
         {
           "title": "I Still...",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-63.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-63.mp3"
         },
         {
           "title": "If You Stay",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-64.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-64.mp3"
         },
         {
           "title": "Incomplete",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-65.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-65.mp3"
         },
         {
           "title": "More Than That",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-66.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-66.mp3"
         },
         {
           "title": "Straight Through My Heart",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-67.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-67.mp3"
         },
         {
           "title": "The One",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-68.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-68.mp3"
         },
         {
           "title": "Drowning",
           "src": "https://archive.org/download/vn-audiophile-bsb-compilations/track-69.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bsb-compilations/track-69.mp3"
         },
         {
           "title": "Just Want You To Know",
@@ -1374,22 +1374,22 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Sara K. - Miles Away",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-13.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-13.mp3"
         },
         {
           "title": "The Conga Kings - Manteca",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-14.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-14.mp3"
         },
         {
           "title": "Bucky Pizzarelli - Perdido",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-15.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-15.mp3"
         },
         {
           "title": "Ransom Wilson & Solisti New York - Three Dances- Tango, Valse, Ragtime",
           "src": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-16.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-chesky-20th-anniversary/track-16.mp3"
         },
         {
           "title": "Rebecca Pidgeon - Grandmother",
@@ -1496,7 +1496,7 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Tinh Doi-Quoc Dai",
           "src": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/track-07.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/track-07.mp3"
         },
         {
           "title": "Mua Bong Bong-Quoc Dai",
@@ -1538,27 +1538,27 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Sonata in g minor - 3. Scherzo",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-03.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-03.mp3"
         },
         {
           "title": "Sonata in g minor - 4. Rondo",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-04.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-04.mp3"
         },
         {
           "title": "Romanze in b minor",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-05.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-05.mp3"
         },
         {
           "title": "Impromptu in E major",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-06.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-06.mp3"
         },
         {
           "title": "Romanze in a minor",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-07.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd1/track-07.mp3"
         },
         {
           "title": "Scherzo in d minor Op.10",
@@ -1720,7 +1720,7 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Valses romantiques Op.4",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd2/track-19.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd2/track-19.mp3"
         }
       ]
     },
@@ -1762,77 +1762,77 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Quatre pieces caracteristiques Op.5 - 1. Impromptu. Le Sabbat (Allegro furioso)",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-06.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-06.mp3"
         },
         {
           "title": "Quatre pieces caracteristiques Op.5 - 2. Caprice a la bolero (Presto)",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-07.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-07.mp3"
         },
         {
           "title": "Quatre pieces caracteristiques Op.5 - 3. Romance (Andante con sentimento)",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-08.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-08.mp3"
         },
         {
           "title": "Quatre pieces caracteristiques Op.5 - 4. Scene fantastique. Le Ballet des revenants (Allegro ma non troppo)",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-09.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-09.mp3"
         },
         {
           "title": "Quatre pieces fugitives Op.15 - 1. Larghetto (F)",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-10.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-10.mp3"
         },
         {
           "title": "Quatre pieces fugitives Op.15 - 2. Un poco agitato (a minor)",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-11.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-11.mp3"
         },
         {
           "title": "Quatre pieces fugitives Op.15 - 3. Andante espressivo",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-12.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-12.mp3"
         },
         {
           "title": "Quatre pieces fugitives Op.15 - 4. Scherzo",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-13.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-13.mp3"
         },
         {
           "title": "Praludium and Fuge",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-14.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-14.mp3"
         },
         {
           "title": "Drei Fugen uber Themen von J.S.Bach - 1. Fuga a 4 voci in E-flat major",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-15.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-15.mp3"
         },
         {
           "title": "Drei Fugen uber Themen von J.S.Bach - 2. Fuga a 4 voci in E major",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-16.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-16.mp3"
         },
         {
           "title": "Drei Fugen uber Themen von J.S.Bach - 3. Fuga a 4 voci in g minor",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-17.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-17.mp3"
         },
         {
           "title": "Drei Romanzen Op.21 - 1. Andante, Sehr Innig Bewegt, Tempo 1",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-18.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-18.mp3"
         },
         {
           "title": "Drei Romanzen Op.21 - 2. Allegretto (Sehr zart zu spielen)",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-19.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-19.mp3"
         },
         {
           "title": "Drei Romanzen Op.21 - 3. Agitato, Langsamer, Tempo I",
           "src": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-20.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-clara-schumann-piano-cd3/track-20.mp3"
         }
       ]
     },
@@ -1849,46 +1849,309 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Va con tim da vui tro lai",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-01.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-01.mp3"
         },
         {
           "title": "Mau mat nhung",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-02.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-02.mp3"
         },
         {
           "title": "Mot tinh yeu",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-03.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-03.mp3"
         },
         {
           "title": "Nguoi tinh tram nam",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-04.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-04.mp3"
         },
         {
           "title": "Con Mua Phun",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-05.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-05.mp3"
         },
         {
           "title": "Tieng mua dem",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-06.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-06.mp3"
         },
         {
           "title": "Yeu em dai lau",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-07.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-07.mp3"
         },
         {
           "title": "Mua Dong sap den",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-08.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-08.mp3"
         },
         {
           "title": "Duong xa uot mua",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-09.mp3"
+        }
+      ]
+    },
+    {
+      "id": "here-is-the-best-part",
+      "title": "Here Is the Best Part",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Fifteen WAV transfers of classic Western ballads.",
+      "category": "vietnamese",
+      "cover": "https://archive.org/download/vn-audiophile-here-is-the-best-part/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-here-is-the-best-part",
+      "tracks": [
+        {
+          "title": "Tenneessee Waltz",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-01.mp3"
+        },
+        {
+          "title": "The End Of The World",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-02.mp3"
+        },
+        {
+          "title": "Someday",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-03.mp3"
+        },
+        {
+          "title": "Pretend",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-04.mp3"
+        },
+        {
+          "title": "You Belong to Me",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-05.mp3"
+        },
+        {
+          "title": "Seven Lonely Days",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-06.mp3"
+        },
+        {
+          "title": "We_ve Only Just Begun",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-07.mp3"
+        },
+        {
+          "title": "Let It Be Me",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-08.mp3"
+        },
+        {
+          "title": "Can_t Take My Eyes Off You",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-09.mp3"
+        },
+        {
+          "title": "You Don_t Have to Say You Love Me",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-10.mp3"
+        },
+        {
+          "title": "Crazy",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-11.mp3"
+        },
+        {
+          "title": "Jambalaya",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-12.mp3"
+        },
+        {
+          "title": "For The Good Times",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "Young At Heart",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "We_ll Meet Again",
+          "src": "https://archive.org/download/vn-audiophile-here-is-the-best-part/track-15.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "huyen-randy",
+      "title": "Huyen - Randy",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Huyen - Randy.",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-huyen-randy/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-huyen-randy",
+      "tracks": [
+        {
+          "title": "Ai Cho Tôi Tình Yêu - Mỹ Huyền & Randy",
+          "src": "https://archive.org/download/vn-audiophile-huyen-randy/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-huyen-randy/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "mac-thuy-hoai-niem-1-2018",
+      "title": "Mac Thuy - Hoai niem 1 (2018)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai niem 1 (2018).",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-1-2018",
+      "tracks": [
+        {
+          "title": "Ai len xu hoa dao",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-01.mp3"
+        },
+        {
+          "title": "Cay dan bo quen",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-02.mp3"
+        },
+        {
+          "title": "Chieu mua bien gioi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-03.mp3"
+        },
+        {
+          "title": "Ga chieu pho nho",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-04.mp3"
+        },
+        {
+          "title": "Khong bao gio ngan cach",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-05.mp3"
+        },
+        {
+          "title": "Pho vang em roi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-06.mp3"
+        },
+        {
+          "title": "Phan ma hong",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-07.mp3"
+        },
+        {
+          "title": "Tieng xua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-08.mp3"
+        },
+        {
+          "title": "Hai vi sao lac",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-09.mp3"
+        },
+        {
+          "title": "Mua xuan khong con nua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-10.mp3"
+        },
+        {
+          "title": "Duong xua loi cu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Tinh thu cua linh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Lang toi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "Tinh sau",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/track-14.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "mac-thuy-hoai-niem-3-2020",
+      "title": "Mac Thuy - Hoai Niem 3 (2020)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 3 (2020).",
+      "category": "other",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-3-2020",
+      "tracks": [
+        {
+          "title": "Tinh yeu mau tim",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-01.mp3"
+        },
+        {
+          "title": "Chieu hanh quan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-02.mp3"
+        },
+        {
+          "title": "Hoang hon tren song",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-03.mp3"
+        },
+        {
+          "title": "Neu doi khong co anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-04.mp3"
+        },
+        {
+          "title": "Tram nho ngan thuong",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Nho mot chieu xuan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Ngay ay minh yeu nhau",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Biet kinh ky",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Chuyen hop tan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Ta ao cuoi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Nguoi em Vy Da",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Ha Noi ngay thang cu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Instrumental - Dau chan dia dang",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/track-13.wav",
           "mp3": null
         }
       ]
@@ -1999,16 +2262,20 @@ window.ARCHIVE_AUDIOPHILE = {
       "headingEn": "Various Artists",
       "search": "https://archive.org/advancedsearch.php?q=Various%20Artists&output=json",
       "vi": [
-        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 1 đĩa và 28 bản thu được sưu tầm. Các đĩa mang tựa đề như “20th Anniversary Chesky Records” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
+        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 5 đĩa và 71 bản thu được sưu tầm. Các đĩa mang tựa đề như “20th Anniversary Chesky Records”, “Here Is the Best Part”, “Huyen - Randy” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 2006.",
         "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
       ],
       "en": [
-        "Various Artists appears on this high-fidelity shelf with 1 discs and 28 collected tracks. Titles such as “20th Anniversary Chesky Records” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
+        "Various Artists appears on this high-fidelity shelf with 5 discs and 71 collected tracks. Titles such as “20th Anniversary Chesky Records”, “Here Is the Best Part”, “Huyen - Randy” point to a themed run of songs rather than a chart-led selection; the collector's dates: 2006.",
         "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
       ],
       "name": "Various Artists",
       "releases": [
-        "chesky-20th-anniversary"
+        "chesky-20th-anniversary",
+        "here-is-the-best-part",
+        "huyen-randy",
+        "mac-thuy-hoai-niem-1-2018",
+        "mac-thuy-hoai-niem-3-2020"
       ]
     },
     {
