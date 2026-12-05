@@ -19,7 +19,7 @@ You can also open `index.html` directly in a browser; the site uses relative pat
 index.html          Home — 12 gateways, featured books and a 9-video source-checked shelf (#video)
 history.html        Lịch Sử section — three history sources
 library.html        Curated research index with links to relevant books, plus the folded Bộ Sách downloadable collections (anchor #bo-sach)
-music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records, Thúy Nga Paris TNCD catalogue, voices of the north, 19 audiophile streams, 11 official YouTube and 30 SoundCloud picks
+music.html          Music library — 94-part song survey, albums, 78 rpm sides, Trang Mỹ Dung discography, 44 composer records, Thúy Nga Paris TNCD catalogue, voices of the north, 19 audiophile streams, 11 official YouTube and 30 SoundCloud picks, plus section 10: 10 performances from the television wave (Rap Việt, Anh Trai Say Hi, Anh Trai Vượt Ngàn Chông Gai, Ca Sĩ Mặt Nạ, Giọng Ải Giọng Ai)
 audiophile.html     Audiophile-only category — 19 self-hosted playlist tracks, 20 FLAC/Lossless SoundCloud picks, 3 official lossless YouTube channels
 audiobooks.html     Audiobooks — 28 complete readings: Daoist and Buddhist works (archive.org) plus literature, history and folk tales (dilib.vn)
 collections.html    Redirect only — the three collections now live in library.html#bo-sach
