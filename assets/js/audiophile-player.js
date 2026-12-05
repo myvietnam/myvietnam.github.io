@@ -7,17 +7,30 @@
   var title = root.querySelector('[data-ap="title"]');
   var artist = root.querySelector('[data-ap="artist"]');
   var play = root.querySelector('[data-ap="play"]');
+  var status = root.querySelector('[data-ap="status"]');
   var prev = root.querySelector('[data-ap="prev"]');
   var next = root.querySelector('[data-ap="next"]');
   var seek = root.querySelector('[data-ap="seek"]');
   var time = root.querySelector('[data-ap="time"]');
   var buttons = Array.prototype.slice.call(root.querySelectorAll('[data-ap-track]'));
   var index = 0;
+  var started = false;
 
   function fmt(s) {
     if (!isFinite(s)) return '0:00';
     var m = Math.floor(s / 60), r = Math.floor(s % 60);
     return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function setPlayUi(playing) {
+    play.textContent = playing ? '❚❚' : '▶';
+    play.setAttribute('aria-label', playing ? 'Pause / Tạm dừng' : 'Play / Phát');
+    play.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    play.classList.toggle('is-playing', playing);
+    if (status) {
+      status.textContent = playing ? 'Đang phát / Playing'
+        : (started ? 'Tạm dừng / Paused' : 'Sẵn sàng / Ready');
+    }
   }
 
   function load(i, autoplay) {
@@ -34,6 +47,7 @@
     });
     seek.value = 0;
     time.textContent = '0:00 / 0:00';
+    setPlayUi(false);
     if (autoplay) {
       var p = audio.play();
       if (p && p.catch) p.catch(function () { /* user can press play */ });
@@ -44,8 +58,10 @@
     if (audio.paused) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
     else audio.pause();
   });
-  audio.addEventListener('play', function () { play.textContent = '❚❚'; });
-  audio.addEventListener('pause', function () { play.textContent = '▶'; });
+  audio.addEventListener('play', function () { started = true; setPlayUi(true); });
+  audio.addEventListener('pause', function () { setPlayUi(false); });
+  audio.addEventListener('ended', function () { setPlayUi(false); });
+  audio.addEventListener('emptied', function () { setPlayUi(false); });
   audio.addEventListener('ended', function () { load(index + 1, true); });
   audio.addEventListener('timeupdate', function () {
     if (isFinite(audio.duration)) {

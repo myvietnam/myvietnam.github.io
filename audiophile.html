@@ -19,6 +19,7 @@
   .ap-controls { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: 1rem 0 1.25rem; }
   .ap-controls button { min-width: 44px; padding: .45rem .7rem; border-radius: 8px; border: 1px solid var(--line, #ddd); background: var(--card, #fff); cursor: pointer; }
   .ap-controls input[type="range"] { flex: 1 1 220px; }
+  .play-state { min-width: 8.5rem; font-size: .84rem; color: var(--muted, #666); font-variant-numeric: tabular-nums; }
   .ap-tracklist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: .5rem; }
   .ap-tracklist button { width: 100%; text-align: left; display: grid; grid-template-columns: 2rem 1fr; gap: 0 .5rem; padding: .6rem .7rem; border: 1px solid var(--line, #ddd); border-radius: 9px; background: var(--card, #fff); cursor: pointer; }
   .ap-tracklist button.is-current { border-color: var(--teal-dark, #0f766e); background: #eefbf8; }
@@ -89,7 +90,8 @@
             <audio preload="none" src="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiophile-mp3s/01-century-love.mp3"></audio>
             <div class="ap-controls">
               <button type="button" data-ap="prev" aria-label="Previous / Bài trước">◀◀</button>
-              <button type="button" data-ap="play" aria-label="Play or pause / Phát hoặc tạm dừng">▶</button>
+              <button type="button" data-ap="play" aria-label="Play / Phát" aria-pressed="false">▶</button>
+              <span class="play-state" data-ap="status" aria-live="polite">Sẵn sàng / Ready</span>
               <button type="button" data-ap="next" aria-label="Next / Bài sau">▶▶</button>
               <input type="range" data-ap="seek" min="0" max="100" value="0" aria-label="Seek / Tìm đoạn">
               <span data-ap="time">0:00 / 0:00</span>
@@ -309,7 +311,8 @@
           <audio id="arc-audio" preload="none"></audio>
           <div class="ap-controls">
             <button type="button" data-arc="prev" aria-label="Previous / Bài trước">◀◀</button>
-            <button type="button" data-arc="play" aria-label="Play or pause / Phát hoặc tạm dừng">▶</button>
+            <button type="button" data-arc="play" aria-label="Play / Phát" aria-pressed="false">▶</button>
+            <span class="play-state" data-arc="status" aria-live="polite">Sẵn sàng / Ready</span>
             <button type="button" data-arc="next" aria-label="Next / Bài sau">▶▶</button>
             <input type="range" data-arc="seek" min="0" max="100" value="0" aria-label="Seek / Tìm đoạn">
             <span data-arc="time">0:00 / 0:00</span>
@@ -358,6 +361,7 @@
   .arc-tracks button.is-current { background: var(--teal-dark, #0f766e); color: #fff; border-color: var(--teal-dark, #0f766e); }
   .arc-actions { display: flex; align-items: center; gap: 10px; margin-top: .6rem; flex-wrap: wrap; }
   .arc-play { padding: .35rem .8rem; font-size: .85rem; cursor: pointer; }
+  .arc-play.is-playing { background: var(--teal-dark, #0f766e); color: #fff; border-color: var(--teal-dark, #0f766e); }
   .arc-open { color: var(--teal-dark, #0f766e); font-size: .82rem; text-decoration: none; }
   .arc-open:hover { text-decoration: underline; }
   @media (max-width: 640px) { .arc-player { flex-direction: column; } .arc-player > img { width: 96px; height: 96px; flex-basis: 96px; } }

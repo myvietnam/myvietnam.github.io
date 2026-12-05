@@ -19,9 +19,12 @@
   var chips = document.getElementById('arc-chips');
   var artistBox = document.getElementById('arc-artists');
   var countEl = document.getElementById('arc-total');
+  var playBtn = document.querySelector('[data-arc="play"]');
+  var playState = document.querySelector('[data-arc="status"]');
 
   var state = { release: -1, track: 0, category: 'all', query: '' };
   var cardEls = [];
+  var started = false;
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -39,6 +42,35 @@
   function fold(s) {
     return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
       .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+  }
+
+  function isEnglish() {
+    return document.documentElement.getAttribute('lang') === 'en';
+  }
+
+  function setPlayUi(playing) {
+    if (playBtn) {
+      playBtn.textContent = playing ? '❚❚' : '▶';
+      playBtn.setAttribute('aria-label', playing ? 'Pause / Tạm dừng' : 'Play / Phát');
+      playBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+      playBtn.classList.toggle('is-playing', playing);
+    }
+    if (playState) {
+      playState.textContent = playing ? 'Đang phát / Playing'
+        : (started ? 'Tạm dừng / Paused' : 'Sẵn sàng / Ready');
+    }
+    cardEls.forEach(function (card) {
+      var btn = card.querySelector('.arc-play');
+      if (!btn) return;
+      var isCurrent = Number(card.getAttribute('data-release')) === state.release;
+      var active = isCurrent && playing;
+      btn.textContent = active
+        ? (isEnglish() ? '❚❚ Pause' : '❚❚ Tạm dừng')
+        : (isEnglish() ? '▶ Play' : '▶ Nghe');
+      btn.classList.toggle('is-playing', active);
+      btn.classList.toggle('is-current', isCurrent);
+      btn.setAttribute('aria-label', active ? 'Pause / Tạm dừng' : 'Play / Phát');
+    });
   }
 
   function renderTracks() {
@@ -69,7 +101,10 @@
     if (nowArtist) nowArtist.textContent = rel.creator;
     if (nowCount) nowCount.textContent = (j + 1) + ' / ' + rel.tracks.length;
     renderTracks();
-    cardEls.forEach(function (card, k) { card.classList.toggle('is-current', k === i); });
+    cardEls.forEach(function (card) {
+      card.classList.toggle('is-current', Number(card.getAttribute('data-release')) === i);
+    });
+    setPlayUi(false);
     if (autoplay) {
       var p = audio.play();
       if (p && p.catch) p.catch(function () { /* autoplay blocked */ });
@@ -92,13 +127,15 @@
   }
 
   if (audio) {
-    audio.addEventListener('ended', function () { step(1); });
+    audio.addEventListener('play', function () { started = true; setPlayUi(true); });
+    audio.addEventListener('pause', function () { setPlayUi(false); });
+    audio.addEventListener('ended', function () { setPlayUi(false); step(1); });
+    audio.addEventListener('emptied', function () { setPlayUi(false); });
     audio.addEventListener('timeupdate', function () {
       if (seek && audio.duration) seek.value = Math.round(audio.currentTime / audio.duration * 100);
       if (timeEl) timeEl.textContent = fmt(audio.currentTime) + ' / ' + fmt(audio.duration);
     });
   }
-  var playBtn = document.querySelector('[data-arc="play"]');
   if (playBtn) playBtn.addEventListener('click', function () {
     if (state.release < 0) { load(0, 0, true); return; }
     if (audio.paused) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
@@ -165,6 +202,7 @@
 
   function card(rel, i) {
     var a = el('article', 'card arc-card');
+    a.setAttribute('data-release', String(i));
     a.setAttribute('data-searchable', fold(rel.title + ' ' + rel.creator + ' ' + rel.category));
     var link = el('a', 'arc-thumb');
     link.href = rel.item;
@@ -194,8 +232,12 @@
     var btns = el('div', 'arc-actions');
     var play = el('button', 'btn btn-ghost arc-play');
     play.type = 'button';
-    play.textContent = '▶ ' + (document.documentElement.getAttribute('lang') === 'en' ? 'Play' : 'Nghe');
-    play.addEventListener('click', function () { load(i, 0, true); });
+    play.textContent = isEnglish() ? '▶ Play' : '▶ Nghe';
+    play.setAttribute('aria-label', 'Play / Phát');
+    play.addEventListener('click', function () {
+      if (state.release === i && audio && !audio.paused) { audio.pause(); return; }
+      load(i, 0, true);
+    });
     btns.appendChild(play);
     var open = el('a', 'arc-open');
     open.href = rel.item;
@@ -225,9 +267,10 @@
     renderArtists(visibleIds);
     if (countEl) countEl.textContent = hits + ' / ' + releases.length;
     if (state.release >= 0 && releases[state.release]) {
-      var idx = cardEls.indexOf(releases[state.release]);
-      if (idx >= 0) cardEls[idx].classList.add('is-current');
+      var curCard = grid.querySelector('.arc-card[data-release="' + state.release + '"]');
+      if (curCard) curCard.classList.add('is-current');
     }
+    setPlayUi(audio ? !audio.paused : false);
   }
 
   render();
