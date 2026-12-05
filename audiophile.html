@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Audiophile — Thư viện Âm Thanh Chất Lượng Cao | Vietnam Culture Library</title>
-<meta name="description" content="A single audiophile category: high-fidelity Vietnamese love songs, instrumental records and a 1,886-disc lossless catalogue from dilib.vn and a Vietnamese collector, plus FLAC/WAV discs from the collection on archive.org.">
+<meta name="description" content="A single audiophile category: high-fidelity Vietnamese love songs, instrumental records and a 2,041-disc lossless catalogue from dilib.vn and a Vietnamese collector, plus FLAC/WAV discs from the collection on archive.org.">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/audiophile-player.js" defer></script>
@@ -17,10 +17,14 @@
   .ap-player { background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.25rem; }
   .ap-now h3 { font-size: 1.15rem; margin: .25rem 0 .1rem; }
   .ap-now audio { display: none; }
-  .ap-controls { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: 1rem 0 1.25rem; }
+  .ap-controls { display: grid; grid-template-columns: auto auto 1fr auto; gap: .6rem; align-items: center; margin: 1rem 0 1.25rem; }
   .ap-controls button { min-width: 44px; padding: .45rem .7rem; border-radius: 8px; border: 1px solid var(--line, #ddd); background: var(--card, #fff); cursor: pointer; }
-  .ap-controls input[type="range"] { flex: 1 1 220px; }
-  .play-state { min-width: 8.5rem; font-size: .84rem; color: var(--muted, #666); font-variant-numeric: tabular-nums; }
+  /* Row 1: prev / play / status / next. Row 2: seek + time. A fixed two-row
+     grid (not viewport media queries): the archive player lives inside a
+     narrow card, so it wraps even on wide screens. */
+  .ap-controls input[type="range"] { grid-column: 1 / 4; grid-row: 2; width: 100%; min-width: 0; }
+  .ap-controls [data-ap="time"], .ap-controls [data-arc="time"] { grid-column: 4; grid-row: 2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .play-state { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .84rem; color: var(--muted, #666); font-variant-numeric: tabular-nums; }
   .ap-tracklist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: .5rem; }
   .ap-tracklist button { width: 100%; text-align: left; display: grid; grid-template-columns: 2rem 1fr; gap: 0 .5rem; padding: .6rem .7rem; border: 1px solid var(--line, #ddd); border-radius: 9px; background: var(--card, #fff); cursor: pointer; }
   .ap-tracklist button.is-current { border-color: var(--teal-dark, #0f766e); background: #eefbf8; }
@@ -58,9 +62,9 @@
   <nav class="page-nav" data-i18n-aria-vi="Điều hướng trong trang" data-i18n-aria-en="On this page" aria-label="Điều hướng trong trang">
     <div class="wrap page-nav-inner">
       <span class="page-nav-title"><span data-lang="vi">Kệ audiophile</span><span data-lang="en">Audiophile shelf</span></span>
-      <a href="#dilib-audiophile" data-nav="dilib-audiophile"><span data-lang="vi">▶ Nghe ngay</span><span data-lang="en">▶ Listen now</span></a>
-      <a href="#lossless-vn" data-nav="lossless-vn"><span data-lang="vi">Danh mục 1.886 đĩa</span><span data-lang="en">1,886-disc catalogue</span></a>
-      <a href="#archive-releases" data-nav="archive-releases"><span data-lang="vi">Kệ archive.org</span><span data-lang="en">archive.org shelf</span></a>
+      <a href="#dilib-audiophile" data-nav="dilib-audiophile"><span class="nav-long"><span data-lang="vi">▶ Nghe ngay</span><span data-lang="en">▶ Listen now</span></span><span class="nav-short"><span data-lang="vi">▶ Nghe</span><span data-lang="en">▶ Listen</span></span></a>
+      <a href="#lossless-vn" data-nav="lossless-vn"><span class="nav-long"><span data-lang="vi">Danh mục 2.041 đĩa</span><span data-lang="en">2,041-disc catalogue</span></span><span class="nav-short"><span data-lang="vi">Danh mục</span><span data-lang="en">Catalogue</span></span></a>
+      <a href="#archive-releases" data-nav="archive-releases"><span class="nav-long"><span data-lang="vi">Kệ archive.org</span><span data-lang="en">archive.org shelf</span></span><span class="nav-short"><span data-lang="vi">Archive</span><span data-lang="en">Archive</span></span></a>
       <a class="page-nav-top" href="#top"><span data-lang="vi">↑ Đầu trang</span><span data-lang="en">↑ Top</span></a>
     </div>
   </nav>
@@ -69,8 +73,8 @@
       <div class="breadcrumb"><a href="index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a> / <span data-lang="vi">Audiophile</span><span data-lang="en">Audiophile</span></div>
       <p class="eyebrow" data-lang="vi">Một chuyên mục · Chất lượng cao</p><p class="eyebrow" data-lang="en">One category · High fidelity</p>
       <h1 data-lang="vi">Kệ audiophile</h1><h1 data-lang="en">The audiophile shelf</h1>
-      <p class="dek" data-lang="vi">Một chuyên mục duy nhất, chỉ gồm bản thu chất lượng cao: đĩa audiophile từ dilib.vn, danh mục 1.886 đĩa lossless của một người sưu tầm Việt Nam, cùng các đĩa FLAC/WAV từ bộ sưu tập được đăng trên archive.org và phát trực tiếp ở đây. Không có sách nói, không có nhạc thiền, không có bản remix hay AI cover.</p>
-      <p class="dek" data-lang="en">One category, high-fidelity recordings only: audiophile discs from dilib.vn, a 1,886-disc catalogue from a Vietnamese collector, plus FLAC/WAV discs from the collection uploaded to archive.org and played directly here. No audiobooks, no meditation music, no remixes or AI covers.</p>
+      <p class="dek" data-lang="vi">Một chuyên mục duy nhất, chỉ gồm bản thu chất lượng cao: đĩa audiophile từ dilib.vn, danh mục 2.041 đĩa lossless của một người sưu tầm Việt Nam, cùng các đĩa FLAC/WAV từ bộ sưu tập được đăng trên archive.org và phát trực tiếp ở đây. Không có sách nói, không có nhạc thiền, không có bản remix hay AI cover.</p>
+      <p class="dek" data-lang="en">One category, high-fidelity recordings only: audiophile discs from dilib.vn, a 2,041-disc catalogue from a Vietnamese collector, plus FLAC/WAV discs from the collection uploaded to archive.org and played directly here. No audiobooks, no meditation music, no remixes or AI covers.</p>
       <label class="searchbar" for="site-search" style="margin-top:18px">
         <span aria-hidden="true">⌕</span>
         <input id="site-search" type="search" autocomplete="off" placeholder="Tìm nghệ sĩ, đĩa / Search artists, discs…" aria-label="Search the audiophile shelf">
@@ -136,7 +140,7 @@
     <div class="wrap">
       <div class="section-head"><div>
         <p class="eyebrow" data-lang="vi">03 · Lossless Việt Nam</p><p class="eyebrow" data-lang="en">03 · Lossless Việt Nam</p>
-        <h2 data-lang="vi">Danh mục 1.886 đĩa lossless</h2><h2 data-lang="en">A catalogue of 1,886 lossless discs</h2>
+        <h2 data-lang="vi">Danh mục 2.041 đĩa lossless</h2><h2 data-lang="en">A catalogue of 2,041 lossless discs</h2>
       </div><a class="section-link" href="https://losslessvietnam.blogspot.com/" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Blog gốc →</span><span data-lang="en">The source blog →</span></a></div>
       <div class="article">
         <p data-lang="vi">Từ năm 2018, một người sưu tầm ở Việt Nam ghi lại từng đĩa rip lossless mình có lên blog <em>Lossless Việt Nam</em>: gần tám trăm đĩa Thúy Nga và Trung Tâm ASIA, nhạc hòa tấu không lời, guitar – piano – violin, cùng các đĩa test và SACD của thế giới. Định dạng ghi ngay trong tên bài — WAV, FLAC, APE, NRG (ảnh đĩa Nero), SACD.ISO — đúng như cách dân chơi âm thanh vẫn trao đổi với nhau.</p>
@@ -157,8 +161,8 @@
       <div class="ll-grid" id="ll-grid"></div>
       <p class="empty" id="ll-empty" hidden><span data-lang="vi">Không có đĩa nào khớp.</span><span data-lang="en">No disc matches that search.</span></p>
       <p class="ll-more-wrap"><button type="button" class="btn btn-ghost" id="ll-more"><span data-lang="vi">Xem thêm 48 đĩa</span><span data-lang="en">Show 48 more</span></button></p>
-      <p class="source-note" data-lang="vi"><strong>Về danh mục này:</strong> 1.886 mục sau khi gộp trùng từ 1.918 bài của blog, cộng một tuyển tập từ nhóm Facebook; ảnh bìa tải trực tiếp từ Blogger, trừ bảy bìa lưu trong kho này. Nhãn và cách ghi định dạng giữ nguyên như người sưu tầm đặt. Danh mục chỉ để tra cứu và dẫn về bài gốc — trang này không tải, không lưu và không phát lại bất kỳ tệp nào từ blog.</p>
-      <p class="source-note" data-lang="en"><strong>About this index:</strong> 1,886 entries after de-duplicating the blog's 1,918 posts, plus one compilation from the Facebook group; covers load from Blogger itself, except seven covers stored in this repo. Labels and format notation are the collector's own. The index exists to look things up and point back to the original post — this site neither downloads, stores nor streams any file from the blog.</p>
+      <p class="source-note" data-lang="vi"><strong>Về danh mục này:</strong> 2.041 mục sau khi gộp trùng từ 1.918 bài của blog, cộng 156 tuyển tập từ nhóm Facebook; ảnh bìa tải trực tiếp từ Blogger, trừ bảy bìa lưu trong kho này. Nhãn và cách ghi định dạng giữ nguyên như người sưu tầm đặt. Danh mục chỉ để tra cứu và dẫn về bài gốc — trang này không tải, không lưu và không phát lại bất kỳ tệp nào từ blog.</p>
+      <p class="source-note" data-lang="en"><strong>About this index:</strong> 2,041 entries after de-duplicating the blog's 1,918 posts, plus 156 compilations from the Facebook group; covers load from Blogger itself, except seven covers stored in this repo. Labels and format notation are the collector's own. The index exists to look things up and point back to the original post — this site neither downloads, stores nor streams any file from the blog.</p>
     </div>
   </section>
 
