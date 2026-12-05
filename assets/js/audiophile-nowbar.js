@@ -187,6 +187,21 @@
     });
   }
 
+  // Fade cue only when the section nav actually overflows. The short
+  // labels fit on most phones, so a permanent fade would dim the Top
+  // link for nothing. Re-check on resize and after a language switch
+  // (labels change width then).
+  var navInner = document.querySelector('.page-nav-inner');
+  function syncNavFade() {
+    if (!navInner) return;
+    navInner.classList.toggle('is-scrollable', navInner.scrollWidth > navInner.clientWidth + 1);
+  }
+  window.addEventListener('resize', syncNavFade);
+  Array.prototype.forEach.call(document.querySelectorAll('.lang-toggle button'), function (b) {
+    b.addEventListener('click', function () { setTimeout(syncNavFade, 0); });
+  });
+  syncNavFade();
+
   // Scroll-spy: highlight the section link for the section in view.
   var links = Array.prototype.slice.call(document.querySelectorAll('.page-nav [data-nav]'));
   var sections = links

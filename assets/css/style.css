@@ -761,6 +761,9 @@ section[id] { scroll-margin-top: 144px; }
 .page-nav a[aria-current="true"] { background: var(--red); border-color: var(--red); color: #fdf6e8; }
 .page-nav a.page-nav-top { margin-left: auto; }
 .page-nav a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+/* Short nav labels, shown on narrower screens so all four links fit
+   without scrolling. The long labels stay the default. */
+.nav-short { display: none; }
 
 /* Persistent now-playing bar (fixed bottom). Hidden until the first
    track plays; a body class reserves space so it never covers content. */
@@ -810,6 +813,10 @@ body.has-nowbar { padding-bottom: 96px; }
 .ll-chip { padding: 7px 13px; font-size: 12.5px; min-height: 34px; }
 .ll-search input { padding: 13px 0; }
 .ll-more-wrap .btn { padding: 13px 30px; }
+/* .btn sets display:inline-flex, which beats the UA [hidden] rule —
+   without this the "Show more" button stays visible after a search
+   that returns fewer than a page of results. */
+#ll-more[hidden] { display: none; }
 .ll-thumb:focus-visible, .ll-info h3 a:focus-visible, .ll-chip:focus-visible, #ll-more:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 
 /* Archive shelf: three columns on wide screens, tighter cards, bigger play buttons.
@@ -836,16 +843,25 @@ body.has-nowbar { padding-bottom: 96px; }
 .ap-player .ap-tracklist button:hover { border-color: rgba(155, 47, 40, 0.4); }
 .ap-player .ap-tracklist button:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 
+@media (max-width: 900px) {
+  .page-nav-title { display: none; }
+  .page-nav .nav-long { display: none; }
+  .page-nav .nav-short { display: inline; }
+  .page-nav-inner { gap: 6px; }
+  .page-nav a { padding: 6px 10px; font-size: 12.5px; }
+}
+
 @media (max-width: 860px) {
   html { scroll-padding-top: 150px; }
   section[id] { scroll-margin-top: 150px; }
-  .page-nav-title { display: none; }
   .arc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 640px) {
-  .page-nav-inner { gap: 6px; -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%); mask-image: linear-gradient(to right, #000 88%, transparent 100%); }
-  .page-nav a { padding: 6px 10px; font-size: 12.5px; }
+  /* Fade cue only when the nav actually overflows (JS toggles
+     .is-scrollable); a permanent fade would dim the Top link now that
+     the short labels fit. */
+  .page-nav-inner.is-scrollable { -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%); mask-image: linear-gradient(to right, #000 88%, transparent 100%); }
   .nowbar { flex-wrap: wrap; gap: 8px 10px; padding: 10px 14px; }
   .nowbar-cover { flex-basis: 40px; width: 40px; height: 40px; }
   .nowbar-controls button, .nowbar > button { width: 36px; height: 36px; }
@@ -856,9 +872,6 @@ body.has-nowbar { padding-bottom: 96px; }
   body.has-nowbar { padding-bottom: 140px; }
   .ll-grid { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 20px 14px; }
   .ll-info h3 { font-size: 13.5px; }
-  /* Player controls: buttons + status on row one, seek + time on row two. */
-  .ap-controls [data-arc="seek"], .ap-controls [data-ap="seek"] { flex: 1 1 auto; order: 10; }
-  .ap-controls [data-arc="time"], .ap-controls [data-ap="time"] { order: 11; }
 }
 
 @media (max-width: 600px) {
