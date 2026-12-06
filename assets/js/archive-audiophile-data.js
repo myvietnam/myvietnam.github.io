@@ -3111,6 +3111,63 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "huong-lan-nguoi-da-quen",
+      "title": "Người Đã Quên",
+      "creator": "Hương Lan",
+      "year": "",
+      "note": "Golden-age Vietnamese songbook.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-huong-lan-nguoi-da-quen",
+      "tracks": [
+        {
+          "title": "10 Năm Vẫn Đợi",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-01.mp3"
+        },
+        {
+          "title": "Cánh Cò Và Dòng Sông",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-02.mp3"
+        },
+        {
+          "title": "Duyên Phận",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-03.mp3"
+        },
+        {
+          "title": "Gió Thổi Bên Sông",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-04.mp3"
+        },
+        {
+          "title": "Người Đã Quên",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-05.mp3"
+        },
+        {
+          "title": "Sao Lòng Còn Thương",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-06.mp3"
+        },
+        {
+          "title": "Sầu Rưng",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-07.mp3"
+        },
+        {
+          "title": "Thương Nhớ",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-08.mp3"
+        },
+        {
+          "title": "Tơ Duyên",
+          "src": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/track-09.mp3"
+        }
+      ]
+    },
+    {
       "id": "huyen-randy",
       "title": "Huyen - Randy",
       "creator": "Various Artists",
@@ -3350,8 +3407,8 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "m-c-th-y-ho-i-ni-m-7",
-      "title": "Mạc Thủy - Hoài niệm 7",
-      "creator": "Various Artists",
+      "title": "Hoài Niệm 7",
+      "creator": "Mạc Thủy",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Mạc Thủy - Hoài niệm 7.",
       "category": "nhac-vang",
@@ -3432,9 +3489,9 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "mac-thuy-hoai-niem-1-2018",
-      "title": "Mac Thuy - Hoai niem 1 (2018)",
-      "creator": "Various Artists",
-      "year": "",
+      "title": "Hoài Niệm 1",
+      "creator": "Mạc Thủy",
+      "year": "2018",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai niem 1 (2018).",
       "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/cover.jpg",
@@ -3513,10 +3570,92 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "mac-thuy-hoai-niem-2-2019",
+      "title": "Hoài Niệm 2",
+      "creator": "Mạc Thủy",
+      "year": "2019",
+      "note": "Bolero standards from the Hoài Niệm series, recorded at Phòng trà Quang Nguyên.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-2-2019",
+      "tracks": [
+        {
+          "title": "Gui nguoi em gai",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-01.mp3"
+        },
+        {
+          "title": "Mo hoa",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-02.mp3"
+        },
+        {
+          "title": "Noi long nguoi di",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-03.mp3"
+        },
+        {
+          "title": "Tra lai em yeu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-04.mp3"
+        },
+        {
+          "title": "Co lang gieng",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-05.mp3"
+        },
+        {
+          "title": "Bien man",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-06.mp3"
+        },
+        {
+          "title": "Thoi doi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-07.mp3"
+        },
+        {
+          "title": "Dem bo vo",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-08.mp3"
+        },
+        {
+          "title": "Anh ve voi em",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-09.mp3"
+        },
+        {
+          "title": "Nang chieu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-10.mp3"
+        },
+        {
+          "title": "Chieu tim",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-11.mp3"
+        },
+        {
+          "title": "Qua con me",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-12.mp3"
+        },
+        {
+          "title": "Dau chan dia dang",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-13.mp3"
+        },
+        {
+          "title": "Mua xuan khong con nua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/track-14.mp3"
+        }
+      ]
+    },
+    {
       "id": "mac-thuy-hoai-niem-3-2020",
-      "title": "Mac Thuy - Hoai Niem 3 (2020)",
-      "creator": "Various Artists",
-      "year": "",
+      "title": "Hoài Niệm 3",
+      "creator": "Mạc Thủy",
+      "year": "2020",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 3 (2020).",
       "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/cover.jpg",
@@ -3590,10 +3729,92 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "mac-thuy-hoai-niem-4-2020",
+      "title": "Hoài Niệm 4",
+      "creator": "Mạc Thủy",
+      "year": "2020",
+      "note": "Ballads from the Hoài Niệm series, recorded at Phòng trà Quang Nguyên.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-4-2020",
+      "tracks": [
+        {
+          "title": "Gui ve anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-01.mp3"
+        },
+        {
+          "title": "Pho dem",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-02.mp3"
+        },
+        {
+          "title": "Phien gac dem xuan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-03.mp3"
+        },
+        {
+          "title": "Mong chieu xuan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-04.mp3"
+        },
+        {
+          "title": "Nhat ky hai dua minh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-05.mp3"
+        },
+        {
+          "title": "Hoa trinh nu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-06.mp3"
+        },
+        {
+          "title": "Tam su cua em",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-07.mp3"
+        },
+        {
+          "title": "Hue xua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-08.mp3"
+        },
+        {
+          "title": "Tinh hau phuong",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-09.mp3"
+        },
+        {
+          "title": "Hay tra loi em di anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-10.mp3"
+        },
+        {
+          "title": "Thuong ve mien dat lanh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-11.mp3"
+        },
+        {
+          "title": "Son nu ca",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-12.mp3"
+        },
+        {
+          "title": "Mua thu trong con mua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-13.mp3"
+        },
+        {
+          "title": "Con chut gi de nho",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/track-14.mp3"
+        }
+      ]
+    },
+    {
       "id": "mac-thuy-hoai-niem-5-2021",
-      "title": "Mac Thuy - Hoai Niem 5 (2021)",
-      "creator": "Various Artists",
-      "year": "",
+      "title": "Hoài Niệm 5",
+      "creator": "Mạc Thủy",
+      "year": "2021",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 5 (2021).",
       "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/cover.jpg",
@@ -3678,9 +3899,9 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "mac-thuy-hoai-niem-6-2022",
-      "title": "Mac Thuy - Hoai Niem 6 (2022)",
-      "creator": "Various Artists",
-      "year": "",
+      "title": "Hoài Niệm 6",
+      "creator": "Mạc Thủy",
+      "year": "2022",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 6 (2022).",
       "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/cover.jpg",
@@ -4203,6 +4424,23 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "阿爸原谅我(1)",
           "src": "https://archive.org/download/vn-audiophile-nhac-11/track-16.flac",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-11/track-16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-13-jin-zhi-miao-tan-vol1",
+      "title": "金指妙弹 — 电子琴演奏 Vol. 1",
+      "creator": "电子琴演奏",
+      "year": "",
+      "note": "Electronic keyboard instrumentals, volume one.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-13-jin-zhi-miao-tan-vol1/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-13-jin-zhi-miao-tan-vol1",
+      "tracks": [
+        {
+          "title": "金指妙弹VOL",
+          "src": "https://archive.org/download/vn-audiophile-nhac-13-jin-zhi-miao-tan-vol1/track-01.flac",
+          "mp3": null
         }
       ]
     },
@@ -4850,6 +5088,158 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "quoc-thien-chia-cach-binh-yen",
+      "title": "Chia Cách Bình Yên",
+      "creator": "Quốc Thiên",
+      "year": "",
+      "note": "Studio album of Vietnamese ballads and pop.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-quoc-thien-chia-cach-binh-yen",
+      "tracks": [
+        {
+          "title": "Dù Sao Anh Vẫn Yêu Em",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-01.mp3"
+        },
+        {
+          "title": "Ghen Ghen Ghen",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-02.mp3"
+        },
+        {
+          "title": "Khi Anh Lặng Im",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-03.mp3"
+        },
+        {
+          "title": "Lạc Trong Nỗi Đau",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-04.mp3"
+        },
+        {
+          "title": "Lạc",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-05.mp3"
+        },
+        {
+          "title": "Mong Manh Tình Về",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-06.mp3"
+        },
+        {
+          "title": "Môi Xinh Nụ Cười",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-07.mp3"
+        },
+        {
+          "title": "Mẹ Nơi Xa",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-08.mp3"
+        },
+        {
+          "title": "Rừng Xưa Đã Khép",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-09.mp3"
+        },
+        {
+          "title": "Tan Vào Nhau Mãi",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-10.mp3"
+        },
+        {
+          "title": "Tình Đầu Tình Cuối",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-11.mp3"
+        },
+        {
+          "title": "Vui Với Đời",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-12.mp3"
+        },
+        {
+          "title": "Vì Ta Quá Yêu",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-13.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-13.mp3"
+        },
+        {
+          "title": "Về Đi Em",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-14.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-14.mp3"
+        },
+        {
+          "title": "Xin Chào! Xin Chào!",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-15.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-15.mp3"
+        },
+        {
+          "title": "Đánh Rơi Bên Hồ",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-16.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-16.mp3"
+        },
+        {
+          "title": "Đông Dịu Ngọt",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-17.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-17.mp3"
+        },
+        {
+          "title": "Nếu Biết Xa Em",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-18.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-18.mp3"
+        },
+        {
+          "title": "Tình Như Lá Bay Xa",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-19.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-19.mp3"
+        },
+        {
+          "title": "Mưa Trên Biển Vắng",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Chợt Như Năm Mười Tám",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Hạt Mưa Và Nỗi Nhớ",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Em Đã Thấy Mùa Xuân Chưa",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Đường Xưa",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quên Đi Tình Yêu Cũ",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Lối Thu Em Về",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nếu Xa Nhau",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Tiếng Mưa Đêm",
+          "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-28.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "rosanne-yesterday",
       "title": "Yesterday",
       "creator": "Rosanne",
@@ -4890,10 +5280,10 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "russian-piano-works",
-      "title": "Russian piano and orchestral works",
+      "title": "2026 广州国际音响唱片展 — 纪念 CD",
       "creator": "Various Artists",
-      "year": "",
-      "note": "Fifteen 24-bit WAV transfers; source filenames garbled.",
+      "year": "2026",
+      "note": "Official commemorative disc of the 2026 Guangzhou High End Show (广州国际音响唱片展), produced by Pacific Audio & Video. Fifteen 24-bit demonstration tracks spanning Handel, Bizet, Bach, Mendelssohn and Cantopop.",
       "category": "classical",
       "cover": "https://archive.org/download/vn-audiophile-russian-piano-works/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-russian-piano-works",
