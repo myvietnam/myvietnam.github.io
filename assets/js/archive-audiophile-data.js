@@ -4645,7 +4645,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo- Tình đơn phương.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-t-nh-d-n-ph-ng/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-t-nh-d-n-ph-ng/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-t-nh-d-n-ph-ng",
       "tracks": [
         {
@@ -5168,7 +5168,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Ten Vietnamese narrative songs tagged FLAC Lossless.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-truyen-ca-10/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-truyen-ca-10/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-truyen-ca-10",
       "tracks": [
         {
@@ -5386,7 +5386,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Five WAV transfers of Vietnamese love songs.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-vietnamese-love-songs-5",
       "tracks": [
         {
@@ -5423,7 +5423,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Twenty 24-bit WAV violin encores.",
       "category": "classical",
-      "cover": "https://archive.org/download/vn-audiophile-violin-encores/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-violin-encores/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-violin-encores",
       "tracks": [
         {
