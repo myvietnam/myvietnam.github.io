@@ -12904,6 +12904,95 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "acct-vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4",
+      "title": "Cincinnati Symphony Orchestra - Tchaikovsky: 1812 Overture, Op. 49, TH 49; Capriccio italien, Op. 45, TH 47 & Cossack Dance from Mazeppa, TH 7",
+      "creator": "Cincinnati Symphony Orchestra",
+      "year": "",
+      "note": "Vietnamese CD uploaded to the phamduchai2025 archive.org account.",
+      "category": "classical",
+      "cover": "https://archive.org/download/vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4/track-03.mp3"
+        }
+      ]
+    },
+    {
+      "id": "acct-vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di",
+      "title": "Hoạ Mi Lê Tấn Quốc Một mai em đi",
+      "creator": "Hoạ Mi Lê Tấn Quốc Một mai em đi",
+      "year": "",
+      "note": "Vietnamese CD uploaded to the phamduchai2025 archive.org account.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-06.mp3"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-07.mp3"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-09.mp3"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-10.mp3"
+        }
+      ]
+    },
+    {
       "id": "acct-vn-audiophile-world-of-warcraft-20-years-of-music",
       "title": "World of Warcraft 20 Years of Music",
       "creator": "World of Warcraft 20 Years of Music",
@@ -12972,68 +13061,6 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-12.wav",
           "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-12.mp3"
-        }
-      ]
-    },
-    {
-      "id": "acct-vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di",
-      "title": "Hoạ Mi Lê Tấn Quốc Một mai em đi",
-      "creator": "Hoạ Mi Lê Tấn Quốc Một mai em đi",
-      "year": "",
-      "note": "Vietnamese CD uploaded to the phamduchai2025 archive.org account.",
-      "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/cover.jpg",
-      "item": "https://archive.org/details/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di",
-      "tracks": [
-        {
-          "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-01.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-01.mp3"
-        },
-        {
-          "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-02.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-02.mp3"
-        },
-        {
-          "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-03.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-03.mp3"
-        },
-        {
-          "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-04.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-04.mp3"
-        },
-        {
-          "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-05.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-05.mp3"
-        },
-        {
-          "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-06.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-06.mp3"
-        },
-        {
-          "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-07.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-07.mp3"
-        },
-        {
-          "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-08.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-08.mp3"
-        },
-        {
-          "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-09.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-09.mp3"
-        },
-        {
-          "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-10.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di/track-10.mp3"
         }
       ]
     }
