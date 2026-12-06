@@ -44,6 +44,14 @@
   var started = false;
   var dismissed = false;
 
+  /* The page opens on the audiobook: ten spoken chapters hosted on GitHub
+     Releases (see music-player-data.js). Everything else stays a click away. */
+  var BOOT_ITEM = {
+    id: 'audiobook-nghe-lai-mot-the-ky',
+    title: 'Nghe lại một thế kỷ',
+    artist: 'Sách nói · mười chương'
+  };
+
   function isEnglish() {
     return document.documentElement.getAttribute('lang') === 'en';
   }
@@ -315,7 +323,11 @@
 
   var first = document.querySelector('[data-embed]');
   initDocks();
-  if (first) {
+  if (item(BOOT_ITEM.id)) {
+    state.title = BOOT_ITEM.title;
+    state.artist = BOOT_ITEM.artist;
+    play(BOOT_ITEM.id, 0, false);
+  } else if (first) {
     state.title = first.getAttribute('data-title') || '';
     state.artist = artistOf(first);
     if (!play(first.getAttribute('data-embed'), 0, false)) {
