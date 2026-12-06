@@ -149,12 +149,18 @@
     if (audio.duration) audio.currentTime = audio.duration * seek.value / 100;
   });
 
+  var categoryNames = {
+    'nhac-vang': 'Nhạc Vàng / Golden Age',
+    'vietnam-1975': 'VN sau 1975 · Trữ Tình & Bolero / Modern Vietnam',
+    'quoc-te': 'Nhạc Quốc Tế / International',
+    'classical': 'Cổ điển & Giao hưởng / Classical & Symphony'
+  };
   var categories = [
     ['all', 'Tất cả / All'],
-    ['vietnamese', 'Việt Nam / Vietnamese'],
-    ['classical', 'Cổ điển / Classical'],
-    ['jazz', 'Jazz'],
-    ['pop', 'Pop'],
+    ['nhac-vang', categoryNames['nhac-vang']],
+    ['vietnam-1975', categoryNames['vietnam-1975']],
+    ['quoc-te', categoryNames['quoc-te']],
+    ['classical', categoryNames['classical']],
   ];
   if (chips) {
     categories.forEach(function (pair, idx) {
@@ -227,7 +233,7 @@
     info.appendChild(el('p', 'card-index', rel.creator));
     var meta = el('p', 'arc-meta');
     meta.textContent = rel.tracks.length + ' track' + (rel.tracks.length === 1 ? '' : 's') +
-      (rel.year ? ' · ' + rel.year : '') + ' · ' + rel.category;
+      (rel.year ? ' · ' + rel.year : '') + ' · ' + (categoryNames[rel.category] || rel.category);
     info.appendChild(meta);
     var btns = el('div', 'arc-actions');
     var play = el('button', 'btn btn-ghost arc-play');

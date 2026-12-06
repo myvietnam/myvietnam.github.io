@@ -6,7 +6,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/6 CD Tran Thai Hoa.",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-6-cd-tran-thai-hoa",
       "tracks": [
@@ -368,7 +368,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Akira Phan",
       "year": "2010",
       "note": "Seven FLAC tracks; original folder name garbled, repaired in metadata.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-akira-phan-bai-toan-tinh-yeu/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-akira-phan-bai-toan-tinh-yeu",
       "tracks": [
@@ -415,7 +415,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Akira Phan",
       "year": "2010",
       "note": "Ten FLAC tracks; original folder name garbled, repaired in metadata.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-akira-phan-dieu-uoc-gian-don/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-akira-phan-dieu-uoc-gian-don",
       "tracks": [
@@ -477,7 +477,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Akira Phan",
       "year": "2008",
       "note": "Nine FLAC tracks; original folder name garbled, repaired in metadata.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-akira-phan-dung-day-vuon-vai/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-akira-phan-dung-day-vuon-vai",
       "tracks": [
@@ -534,7 +534,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Alexis Cole",
       "year": "2014",
       "note": "Vocal jazz, 24-bit FLAC transfer with booklet.",
-      "category": "jazz",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-alexis-cole-a-kiss-in-the-dark/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-alexis-cole-a-kiss-in-the-dark",
       "tracks": [
@@ -616,7 +616,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Tracks 62–100 of the ten-disc Bolero compilation; the first 61 tracks are in the companion item.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-bolero-100-part2/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bolero-100-part2",
       "tracks": [
@@ -823,7 +823,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "1996",
       "note": "FLAC rips of the debut-era collector set.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-1996-backstreet-boys/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-1996-backstreet-boys",
       "tracks": [
@@ -925,7 +925,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "1997",
       "note": "FLAC disc rip.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-1997-backstreets-back/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-1997-backstreets-back",
       "tracks": [
@@ -992,7 +992,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "1999",
       "note": "FLAC disc rip.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-1999-millennium/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-1999-millennium",
       "tracks": [
@@ -1074,7 +1074,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "2000",
       "note": "FLAC rip with high-resolution booklet scans.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-2000-black-and-blue/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-2000-black-and-blue",
       "tracks": [
@@ -1161,7 +1161,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "2005",
       "note": "FLAC disc rip.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-2005-never-gone/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-2005-never-gone",
       "tracks": [
@@ -1233,7 +1233,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "2007",
       "note": "FLAC disc rip.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-2007-unbreakable/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-2007-unbreakable",
       "tracks": [
@@ -1325,7 +1325,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "2009",
       "note": "FLAC rip of the Japanese edition.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-2009-this-is-us/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-2009-this-is-us",
       "tracks": [
@@ -1402,7 +1402,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "2013",
       "note": "FLAC rip with complete booklet scans.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-2013-in-a-world-like-this/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-2013-in-a-world-like-this",
       "tracks": [
@@ -1484,7 +1484,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Backstreet Boys",
       "year": "2000–2013",
       "note": "FLAC tracks from four compilation albums, merged into one shelf.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-bsb-compilations/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-bsb-compilations",
       "tracks": [
@@ -1876,7 +1876,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Canh Thiep Dau Xuan-Guitar.",
-      "category": "other",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-canh-thiep-dau-xuan-guitar",
       "tracks": [
@@ -2090,7 +2090,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Quốc Đại & Cẩm Ly",
       "year": "",
       "note": "Ten 24-bit WAV tracks from the Vietnamese duet album.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-cl-qd-mua-bui",
       "tracks": [
@@ -2655,7 +2655,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Đức Huy",
       "year": "",
       "note": "Eleven multichannel WAV transfers of Đức Huy songs.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-duc-huy-dts51/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-duc-huy-dts51",
       "tracks": [
@@ -2712,7 +2712,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Hợp tuyển 100 ca khúc Bolero hay nhất. Tracks 62–100 are in the companion item bolero-100-part2.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t",
       "tracks": [
@@ -3029,7 +3029,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Fifteen WAV transfers of classic Western ballads.",
-      "category": "vietnamese",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-here-is-the-best-part/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-here-is-the-best-part",
       "tracks": [
@@ -3116,7 +3116,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Huyen - Randy.",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-huyen-randy/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-huyen-randy",
       "tracks": [
@@ -3133,7 +3133,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Bên đời hưu quạnh.",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh",
       "tracks": [
@@ -3195,7 +3195,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Như cánh vạc bay.",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay",
       "tracks": [
@@ -3272,7 +3272,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Thương một người.",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i",
       "tracks": [
@@ -3354,7 +3354,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Mạc Thủy - Hoài niệm 7.",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-m-c-th-y-ho-i-ni-m-7",
       "tracks": [
@@ -3436,7 +3436,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai niem 1 (2018).",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-1-2018",
       "tracks": [
@@ -3518,7 +3518,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 3 (2020).",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-3-2020",
       "tracks": [
@@ -3595,7 +3595,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 5 (2021).",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-5-2021",
       "tracks": [
@@ -3682,7 +3682,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 6 (2022).",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-6-2022",
       "tracks": [
@@ -3799,7 +3799,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Modern Talking.",
-      "category": "other",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-modern-talking/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-modern-talking",
       "tracks": [
@@ -3991,7 +3991,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "小钢刀",
       "year": "",
       "note": "Eleven FLAC tracks from a Chinese vocal collection.",
-      "category": "vietnamese",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-1-chinese/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-1-chinese",
       "tracks": [
@@ -4058,7 +4058,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Nhac 10.",
-      "category": "vietnamese",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-10/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-10",
       "tracks": [
@@ -4120,7 +4120,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Nhac 11.",
-      "category": "vietnamese",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-11/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-11",
       "tracks": [
@@ -4212,7 +4212,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "梅小琴",
       "year": "",
       "note": "Twelve FLAC tracks from a Chinese vocal collection.",
-      "category": "vietnamese",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-2-chinese/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-2-chinese",
       "tracks": [
@@ -4284,7 +4284,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Ten WAV transfers of Vietnamese songs from a collected disc.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-nhac-3-vietnamese/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-3-vietnamese",
       "tracks": [
@@ -4346,7 +4346,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Eight FLAC instrumental tracks plus one cover image.",
-      "category": "vietnamese",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-4-chinese/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-4-chinese",
       "tracks": [
@@ -4398,7 +4398,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Eighteen unnamed WAV tracks, sequenced as on the source disc.",
-      "category": "vietnamese",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-quoc-te-bat-hu-vol2",
       "tracks": [
@@ -4500,7 +4500,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo - chill ACOUSTIC.",
-      "category": "other",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic",
       "tracks": [
@@ -4572,7 +4572,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo - Cho người tình lỡ.",
-      "category": "other",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l",
       "tracks": [
@@ -4644,7 +4644,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo- Tình đơn phương.",
-      "category": "other",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-t-nh-d-n-ph-ng/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-t-nh-d-n-ph-ng",
       "tracks": [
@@ -4706,7 +4706,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo-Yêu anh một đời CD1&CD2.",
-      "category": "other",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2",
       "tracks": [
@@ -4828,7 +4828,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Rosanne",
       "year": "2004",
       "note": "Audiophile FLAC transfer from a private collection.",
-      "category": "jazz",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-rosanne-yesterday/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-rosanne-yesterday",
       "tracks": [
@@ -4845,7 +4845,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Roxette",
       "year": "",
       "note": "Two-disc FLAC edition with full artwork.",
-      "category": "pop",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-roxette-room-service/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-roxette-room-service",
       "tracks": [
@@ -4971,7 +4971,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Simone Kopmajer",
       "year": "2013",
       "note": "Audiophile vocal-jazz FLAC with booklet scans.",
-      "category": "jazz",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-simone-kopmajer-didnt-you-say",
       "tracks": [
@@ -4988,7 +4988,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Tiếng hát Duy Khánh.",
-      "category": "other",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ti-ng-h-t-duy-kh-nh",
       "tracks": [
@@ -5095,7 +5095,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Chế Linh, Duy Khánh, Nhật Trung and others",
       "year": "",
       "note": "Twelve pre-1975 Vietnamese love-song transfers in WAV.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-tinh-thien-thu-pre75",
       "tracks": [
@@ -5167,7 +5167,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Trường Hải, Hương Lan and others",
       "year": "",
       "note": "Ten Vietnamese narrative songs tagged FLAC Lossless.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vn-audiophile-truyen-ca-10/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-truyen-ca-10",
       "tracks": [
@@ -5229,7 +5229,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Tuấn Khang",
       "year": "",
       "note": "Nine WAV tracks from a Vietnamese singer's selection.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-tuan-khang-selected/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-tuan-khang-selected",
       "tracks": [
@@ -5286,7 +5286,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "乌兰 Ulan",
       "year": "",
       "note": "Nine FLAC tracks from the Chinese singer Ulan.",
-      "category": "vietnamese",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-ulan-chinese/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ulan-chinese",
       "tracks": [
@@ -5343,7 +5343,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Uyen Linh.",
-      "category": "other",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-uyen-linh/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-uyen-linh",
       "tracks": [
@@ -5385,7 +5385,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Five WAV transfers of Vietnamese love songs.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-vietnamese-love-songs-5",
       "tracks": [
@@ -5534,7 +5534,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1997",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-kiep-hoa/PGPCD010-KiepHoa-1.jpg",
       "item": "https://archive.org/details/cd-kiep-hoa",
       "tracks": [
@@ -5596,7 +5596,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thanh Lam",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-la-thu-thanh-lam/a-lathu-1.jpg",
       "item": "https://archive.org/details/cd-la-thu-thanh-lam",
       "tracks": [
@@ -5658,7 +5658,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/MotThuoYeuNguoi-PGPCD1.jpg",
       "item": "https://archive.org/details/cd-mot-thuo-yeu-nguoi_202308",
       "tracks": [
@@ -5720,7 +5720,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Quang Linh & Vân Khánh",
       "year": "2000",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/TiengDaTiengThuong-QuangLinhVanKhanh1.jpg",
       "item": "https://archive.org/details/cd-tieng-da-tieng-thuong-quang-linh-van-khanh",
       "tracks": [
@@ -5782,7 +5782,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-xuan-ve-tren-lang-que/XuanVeTrenLangQue-1.jpg",
       "item": "https://archive.org/details/cd-xuan-ve-tren-lang-que",
       "tracks": [
@@ -5844,7 +5844,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Phương Thanh",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/ConYeuNhau-1.jpg",
       "item": "https://archive.org/details/cd-con-yeu-nhau-phuong-thanh",
       "tracks": [
@@ -5906,7 +5906,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-khi-mua-xuan-den/KhiMuaXuanDen-1.jpg",
       "item": "https://archive.org/details/cd-khi-mua-xuan-den",
       "tracks": [
@@ -5963,7 +5963,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1997",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-ve-day-nghe-em/VeDayNgheEm-TranQuangLocLaVanCuong-1.jpg",
       "item": "https://archive.org/details/cd-ve-day-nghe-em",
       "tracks": [
@@ -6025,7 +6025,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bằng Kiều",
       "year": "1999",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/EmDauYeu-BangKieu-1.jpg",
       "item": "https://archive.org/details/cd-em-dau-yeu-bang-kieu",
       "tracks": [
@@ -6087,7 +6087,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1997",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-huong-co-nhan/HuongCoNhan-4.jpg",
       "item": "https://archive.org/details/cd-huong-co-nhan",
       "tracks": [
@@ -6149,7 +6149,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-hay-den-ben-doi-nhau/HayDenBenDoiNhau-1.jpg",
       "item": "https://archive.org/details/cd-hay-den-ben-doi-nhau",
       "tracks": [
@@ -6211,7 +6211,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Yến Khoa",
       "year": "1996",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/07-ngau-hung-ru-con/download.jpg",
       "item": "https://archive.org/details/07-ngau-hung-ru-con",
       "tracks": [
@@ -6273,7 +6273,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Quang Dũng",
       "year": "2004",
       "note": "Viết Tân Studio CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/DemThanhPhoDaySao-QuangDung%20front.jpg",
       "item": "https://archive.org/details/cd-dem-thanh-pho-day-sao-quang-dung-320kbps",
       "tracks": [
@@ -6335,7 +6335,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Lệ Quyên",
       "year": "",
       "note": "Viết Tân Studio CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-tim-lai-lan-nua/DeNhoMotThoiTaDaYeu-LeQuyenV4%20front.jpg",
       "item": "https://archive.org/details/04-tim-lai-lan-nua",
       "tracks": [
@@ -6392,7 +6392,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Lệ Quyên",
       "year": "",
       "note": "Viết Tân Studio CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/Untitled-15.jpg",
       "item": "https://archive.org/details/09-neu-anh-dung-hen-lo-yeu-roi",
       "tracks": [
@@ -6459,7 +6459,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1997",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-album-2-mot-dai-kho-mot-toi-320kbps/cover.JPG",
       "item": "https://archive.org/details/cd-album-2-mot-dai-kho-mot-toi-320kbps",
       "tracks": [
@@ -6521,7 +6521,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Mỹ Dung",
       "year": "2005",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/album-cd-chuyen-nguoi-con-gai-my-dung-320kbps/front.jpg",
       "item": "https://archive.org/details/album-cd-chuyen-nguoi-con-gai-my-dung-320kbps",
       "tracks": [
@@ -6598,7 +6598,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Mỹ Linh",
       "year": "1996",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-album-1-cho-mot-nguoi-tinh-xa-tieng-hat-my-linh-320kbps/Phu%20Quang%20%28Vol.1%29%20-%20Front.JPG",
       "item": "https://archive.org/details/cd-album-1-cho-mot-nguoi-tinh-xa-tieng-hat-my-linh-320kbps",
       "tracks": [
@@ -6660,7 +6660,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Phú Quang & Ngọc Anh",
       "year": "2003",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-phu-quang-gui-mot-tinh-yeu-ngoc-anh-320kbps/Ngoc%20Anh%20%28GMTY%29%20-%20Front.jpg",
       "item": "https://archive.org/details/cd-phu-quang-gui-mot-tinh-yeu-ngoc-anh-320kbps",
       "tracks": [
@@ -6737,7 +6737,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "2004",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-album-8-13-chuyen-binh-thuong-320kbps/folder.jpg",
       "item": "https://archive.org/details/cd-album-8-13-chuyen-binh-thuong-320kbps",
       "tracks": [
@@ -6819,7 +6819,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Ngọc Anh",
       "year": "2005",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-album-11-ngoc-anh-69-59-320kbps/Ngoc%20Anh%20%28PQVol.11-69_59__%29%20-%20Front.jpg",
       "item": "https://archive.org/details/cd-album-11-ngoc-anh-69-59-320kbps",
       "tracks": [
@@ -6916,7 +6916,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1997",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-album-3-trong-anh-chop-so-phan-320kbps/pq33.jpg",
       "item": "https://archive.org/details/cd-album-3-trong-anh-chop-so-phan-320kbps",
       "tracks": [
@@ -6978,7 +6978,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "1995",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-lien-khuc-chang-trai-beijing/LienKhucChangTraiBeijing-Dihavina-1.jpg",
       "item": "https://archive.org/details/cd-lien-khuc-chang-trai-beijing",
       "tracks": [
@@ -7010,7 +7010,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "2003",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-album-6-dieu-gian-di-320kbps/Cover.jpg",
       "item": "https://archive.org/details/cd-album-6-dieu-gian-di-320kbps",
       "tracks": [
@@ -7072,7 +7072,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Lan Anh",
       "year": "2009",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-hay-yeu-nhau-di-lan-anh-320kbps/L.A_HayYeNhaDi_Front.jpg",
       "item": "https://archive.org/details/cd-hay-yeu-nhau-di-lan-anh-320kbps",
       "tracks": [
@@ -7119,7 +7119,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Quang Lý & Quỳnh Liên",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-chan-dung-thoi-gian-quang-ly-quynh-lien-320kbps/ChanDungThoiGian1.jpg",
       "item": "https://archive.org/details/cd-chan-dung-thoi-gian-quang-ly-quynh-lien-320kbps",
       "tracks": [
@@ -7171,7 +7171,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "2005",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-album-10-pho-cu-cua-toi-320kbps/Phu%20Quang%20%28Vol.10-PCCT%29%20-%20Front.jpg",
       "item": "https://archive.org/details/cd-album-10-pho-cu-cua-toi-320kbps",
       "tracks": [
@@ -7248,7 +7248,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "2001",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-album-5-ve-lai-pho-xua-320kbps/Phu%20Quang%20%28Vol.5-VLPX%29%20-%20Front.jpg",
       "item": "https://archive.org/details/cd-album-5-ve-lai-pho-xua-320kbps",
       "tracks": [
@@ -7310,7 +7310,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bằng Kiều",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/06-mua-buon-bang-kieu/AnhSeNhoMai-BangKieu%20front.jpg",
       "item": "https://archive.org/details/06-mua-buon-bang-kieu",
       "tracks": [
@@ -7382,7 +7382,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Trung Đức",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/02-tren-nhip-cau-tre/CoLangGieng-TrungDuc%20front.jpg",
       "item": "https://archive.org/details/02-tren-nhip-cau-tre",
       "tracks": [
@@ -7444,7 +7444,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Tân Nhàn & Tuấn Anh",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/cd-tinh-ta-bien-bac-dong-xanh-tan-nhan-tuan-anh-320kbps/Front.jpg",
       "item": "https://archive.org/details/cd-tinh-ta-bien-bac-dong-xanh-tan-nhan-tuan-anh-320kbps",
       "tracks": [
@@ -7516,7 +7516,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thu Hiền",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/08.-hue-tinh-yeu-cua-toi-thu-hien/front.jpeg",
       "item": "https://archive.org/details/08.-hue-tinh-yeu-cua-toi-thu-hien",
       "tracks": [
@@ -7588,7 +7588,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/02-quy-trang-lay-chi-lam-thu-giai-phien/front%20%26%20inlay.jpg",
       "item": "https://archive.org/details/02-quy-trang-lay-chi-lam-thu-giai-phien",
       "tracks": [
@@ -7655,7 +7655,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Tran Manh Tuan",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/01-ru-rung/Cover.JPG",
       "item": "https://archive.org/details/01-ru-rung",
       "tracks": [
@@ -7702,7 +7702,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Toan Nguyen",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-ha-noi-dem-tro-gio/cover.JPG",
       "item": "https://archive.org/details/04-ha-noi-dem-tro-gio",
       "tracks": [
@@ -7779,7 +7779,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thanh Hieu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-tim-nguoi/front%20%26%20inlay.png",
       "item": "https://archive.org/details/09-tim-nguoi",
       "tracks": [
@@ -7846,7 +7846,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Kim Loi",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/02-nho-em-ly-bong-mai-ha-phuong/Front.jpg",
       "item": "https://archive.org/details/02-nho-em-ly-bong-mai-ha-phuong",
       "tracks": [
@@ -7908,7 +7908,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Hoa Tau",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/09-goi-gio-cho-may-ngan-bay-doan-chuan-tu-linh/Cover.jpg",
       "item": "https://archive.org/details/09-goi-gio-cho-may-ngan-bay-doan-chuan-tu-linh",
       "tracks": [
@@ -7970,7 +7970,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Hoa Tau",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/10-goc-pho-diu-dang/Front.jpg",
       "item": "https://archive.org/details/10-goc-pho-diu-dang",
       "tracks": [
@@ -8032,7 +8032,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-hong-nhung-tinh-khuc-24/cover.JPG",
       "item": "https://archive.org/details/04-hong-nhung-tinh-khuc-24",
       "tracks": [
@@ -8094,7 +8094,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Phu Quang",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/10-my-linh-cho-mot-nguoi-tinh-xa/Phu%20Quang%20%28Vol.1%29%20-%20Front.JPG",
       "item": "https://archive.org/details/10-my-linh-cho-mot-nguoi-tinh-xa",
       "tracks": [
@@ -8156,7 +8156,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-ngoc-anh-trong-anh-chop-so-phan-loi-y-nhi/pq3.jpg",
       "item": "https://archive.org/details/09-ngoc-anh-trong-anh-chop-so-phan-loi-y-nhi",
       "tracks": [
@@ -8218,7 +8218,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhung Tinh Khuc Bat Tu Vol.19-Nhu Canh Vac Bay [FLAC]",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/10-vu-hong-khanh-em-con-nho-hay-em-da-quen/Cover.jpg",
       "item": "https://archive.org/details/10-vu-hong-khanh-em-con-nho-hay-em-da-quen",
       "tracks": [
@@ -8280,7 +8280,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Phuong Nam Film-Tuyet Loan-Thuo Ay Co Jazz [WAV]",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/06-thuo-ay-co-em/Front.jpg",
       "item": "https://archive.org/details/06-thuo-ay-co-em",
       "tracks": [
@@ -8332,7 +8332,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-uwhat-child-is-this-tam-ca-the-he-moi/Hatmunggiangsinh.jpg",
       "item": "https://archive.org/details/04-uwhat-child-is-this-tam-ca-the-he-moi",
       "tracks": [
@@ -8399,7 +8399,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/03-tinh-dong-chi-cao-minh-tan-dat/Front.JPG",
       "item": "https://archive.org/details/03-tinh-dong-chi-cao-minh-tan-dat",
       "tracks": [
@@ -8461,7 +8461,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-tamca-the-he-moi-hai-nhi-la-ai/Front.jpg",
       "item": "https://archive.org/details/04-tamca-the-he-moi-hai-nhi-la-ai",
       "tracks": [
@@ -8533,7 +8533,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Khanh Ly-Trinh Cong Son",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/02.-toi-oi-dung-tuyet-vong-trinh-cong-son/Cover.jpg",
       "item": "https://archive.org/details/02.-toi-oi-dung-tuyet-vong-trinh-cong-son",
       "tracks": [
@@ -8595,7 +8595,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Tuan Vu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-tinh-nhu-may-khoi/Front.JPG",
       "item": "https://archive.org/details/04-tinh-nhu-may-khoi",
       "tracks": [
@@ -8667,7 +8667,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thu Trang",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/02-con-say-tinh-ai/ThuTrang-CoSayTinhAi_1.jpg",
       "item": "https://archive.org/details/02-con-say-tinh-ai",
       "tracks": [
@@ -8719,7 +8719,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/06.-gui-gio-cho-may-ngan-bay-thu-ha/MHCD070%20-%20Thu%20Ha_Loi%20Cuoi%20Cho%20Em_Front.jpg",
       "item": "https://archive.org/details/06.-gui-gio-cho-may-ngan-bay-thu-ha",
       "tracks": [
@@ -8781,7 +8781,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thanh Tuyen",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-que-huong/Cover.jpg",
       "item": "https://archive.org/details/04-que-huong",
       "tracks": [
@@ -8843,7 +8843,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "CD2",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/05-khong-ten-tiep-noi-28-tuan-ngoc/Front.jpg",
       "item": "https://archive.org/details/05-khong-ten-tiep-noi-28-tuan-ngoc",
       "tracks": [
@@ -8895,7 +8895,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "CD1",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/01-huong-ve-ha-noi-tuan-ngoc/Front.jpg",
       "item": "https://archive.org/details/01-huong-ve-ha-noi-tuan-ngoc",
       "tracks": [
@@ -8957,7 +8957,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thu Phuong & Huy MC",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/03-chieu-nho/front.jpg",
       "item": "https://archive.org/details/03-chieu-nho",
       "tracks": [
@@ -9019,7 +9019,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-ai-se-yeu-em-phuong-thanh/Front.jpg",
       "item": "https://archive.org/details/04-ai-se-yeu-em-phuong-thanh",
       "tracks": [
@@ -9081,7 +9081,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-dam-vinh-hung-ky-tuc-xa-chieu-vang-em/front.png",
       "item": "https://archive.org/details/04-dam-vinh-hung-ky-tuc-xa-chieu-vang-em",
       "tracks": [
@@ -9148,7 +9148,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Phu Quang",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/07-my-linh-chieu-dong-matxcova/CD2.jpg",
       "item": "https://archive.org/details/07-my-linh-chieu-dong-matxcova",
       "tracks": [
@@ -9235,7 +9235,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/02-tuyet-thanh-im-lang-dem-ha-noi/cover.JPG",
       "item": "https://archive.org/details/02-tuyet-thanh-im-lang-dem-ha-noi",
       "tracks": [
@@ -9302,7 +9302,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/11.-tat-nuoc-dau-dinh-top-ca/Front.jpg",
       "item": "https://archive.org/details/11.-tat-nuoc-dau-dinh-top-ca",
       "tracks": [
@@ -9369,7 +9369,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/01.-chim-sao-ngay-xua-quang-linh/Chieu%20Ha%20Vang%20%281%29.jpg",
       "item": "https://archive.org/details/01.-chim-sao-ngay-xua-quang-linh",
       "tracks": [
@@ -9431,7 +9431,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Vo Thuong",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-den-khuya/cover.JPG",
       "item": "https://archive.org/details/09-den-khuya",
       "tracks": [
@@ -9508,7 +9508,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Vo Thuong",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/12-anh-ve-voi-em/cover.JPG",
       "item": "https://archive.org/details/12-anh-ve-voi-em",
       "tracks": [
@@ -9590,7 +9590,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Lan Anh",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/05.-toi-ve-voi-toi-lan-anh/Front.jpg",
       "item": "https://archive.org/details/05.-toi-ve-voi-toi-lan-anh",
       "tracks": [
@@ -9647,7 +9647,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Vafaco-Nhu Y Toc Tien [WAV]",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/09-dieu-chua-noi-karaoke/Front.jpg",
       "item": "https://archive.org/details/09-dieu-chua-noi-karaoke",
       "tracks": [
@@ -9709,7 +9709,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bang Nhac Tre: Van Khanh",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-tieng-coi-trong-suong-dem/DemPhuongNamNgheCauHoHue-VanKhanh%20front.jpg",
       "item": "https://archive.org/details/04-tieng-coi-trong-suong-dem",
       "tracks": [
@@ -9771,7 +9771,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Phu Quang",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/15-ngoc-anh-romance-1/Front.jpg",
       "item": "https://archive.org/details/15-ngoc-anh-romance-1",
       "tracks": [
@@ -9858,7 +9858,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Asia 044",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/02-goc-mit/Front.jpg",
       "item": "https://archive.org/details/02-goc-mit",
       "tracks": [
@@ -9905,7 +9905,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Ben Thanh-Mat Biec (2007) [WAV]",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/03.-la-thu-xuan-phu/Cover.jpg",
       "item": "https://archive.org/details/03.-la-thu-xuan-phu",
       "tracks": [
@@ -9967,7 +9967,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/06-manh-quynh-phi-nhung-don-xuan-nay-nho-xuan-xua-tan-nhac-chau-ky-vong-co-manh-quynh/front.png",
       "item": "https://archive.org/details/06-manh-quynh-phi-nhung-don-xuan-nay-nho-xuan-xua-tan-nhac-chau-ky-vong-co-manh-quynh",
       "tracks": [
@@ -10044,7 +10044,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/11-giao-linh-cau-chuyen-dau-nam/front.png",
       "item": "https://archive.org/details/11-giao-linh-cau-chuyen-dau-nam",
       "tracks": [
@@ -10116,7 +10116,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/07-nha-ca-khuc-nhac-ngay-xuan/Front.jpg",
       "item": "https://archive.org/details/07-nha-ca-khuc-nhac-ngay-xuan",
       "tracks": [
@@ -10188,7 +10188,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/10-quang-binh-ru-em-mua-xuan/front.jpg",
       "item": "https://archive.org/details/10-quang-binh-ru-em-mua-xuan",
       "tracks": [
@@ -10250,7 +10250,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/08-ho-hoang-yen-lam-nhat-tien-xin-thoi-gian-qua-mau-co-lang-gieng/front.jpg",
       "item": "https://archive.org/details/08-ho-hoang-yen-lam-nhat-tien-xin-thoi-gian-qua-mau-co-lang-gieng",
       "tracks": [
@@ -10317,7 +10317,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/02-thanh-mai-ai-len-xu-hoa-anh-dao/Front.jpg",
       "item": "https://archive.org/details/02-thanh-mai-ai-len-xu-hoa-anh-dao",
       "tracks": [
@@ -10404,7 +10404,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/14-thanh-thao-tet-nguyen-dan/cover.jpg",
       "item": "https://archive.org/details/14-thanh-thao-tet-nguyen-dan",
       "tracks": [
@@ -10486,7 +10486,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "TTBNTRE",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/11.-song-hien-luong/NgotNgaoKhucHatMienTrung-CamTu%20cover.jpg",
       "item": "https://archive.org/details/11.-song-hien-luong",
       "tracks": [
@@ -10553,7 +10553,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thai Hoa",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-ban-tinh-cuoi-hat-voi-nhom-be-nu-mpu/cover.JPG",
       "item": "https://archive.org/details/09-ban-tinh-cuoi-hat-voi-nhom-be-nu-mpu",
       "tracks": [
@@ -10615,7 +10615,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thu Hien",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/08-noi-trong-len-nui-rung-oi-hoang-van/cover.jpg",
       "item": "https://archive.org/details/08-noi-trong-len-nui-rung-oi-hoang-van",
       "tracks": [
@@ -10677,7 +10677,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "THANGLONG",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/thanglong-ut-mai-sao-khong-la-bai-ca-wav/SaoKhongLaBaiCa-UtMai%20cover.jpg",
       "item": "https://archive.org/details/thanglong-ut-mai-sao-khong-la-bai-ca-wav",
       "tracks": [
@@ -10734,7 +10734,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/01-top-ca-nam-hon-vong-phu-1-2-3/CoHangCaPhe-MauThoiGianV3%20front.jpg",
       "item": "https://archive.org/details/01-top-ca-nam-hon-vong-phu-1-2-3",
       "tracks": [
@@ -10796,7 +10796,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/03-chau-khanh-ha-cau-chuyen-dau-nam-tran-thien-thanh/Front.jpg",
       "item": "https://archive.org/details/03-chau-khanh-ha-cau-chuyen-dau-nam-tran-thien-thanh",
       "tracks": [
@@ -10868,7 +10868,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Cảnh Hàn, Cẩm Ly",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/06.-trang-son-cuoc-canh-han-cam-ly/Front.jpg",
       "item": "https://archive.org/details/06.-trang-son-cuoc-canh-han-cam-ly",
       "tracks": [
@@ -10930,7 +10930,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-lk-lang-nghe-mua-xuan-ve-xuan-da-ve-ngay-tet-que-em/Front.jpg",
       "item": "https://archive.org/details/09-lk-lang-nghe-mua-xuan-ve-xuan-da-ve-ngay-tet-que-em",
       "tracks": [
@@ -10987,7 +10987,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Anh Tho & Ho Quang 8",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/11.-dau-chan-ky-niem-ho-quang-8/Front.jpg",
       "item": "https://archive.org/details/11.-dau-chan-ky-niem-ho-quang-8",
       "tracks": [
@@ -11059,7 +11059,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thu Hien",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/10-qua-ngo-nha-em-vinh-su-co-phuong/cover.jpg",
       "item": "https://archive.org/details/10-qua-ngo-nha-em-vinh-su-co-phuong",
       "tracks": [
@@ -11126,7 +11126,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "THANGLONG",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/DepNhatTenNguoi-PhamPhuongThao%20cover.jpg",
       "item": "https://archive.org/details/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav",
       "tracks": [
@@ -11188,7 +11188,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Mot Thuo Hoc Tro-CD2",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/08-luu-but-ngay-xanh-bang-tam/MotifCD-MotThuoHocTro-6.jpg",
       "item": "https://archive.org/details/08-luu-but-ngay-xanh-bang-tam",
       "tracks": [
@@ -11250,7 +11250,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Mot Thuo Hoc Tro-CD1",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/05-vuon-tao-ngo-hoang-thuc-linh/MotifCD-MotThuoHocTro-6.jpg",
       "item": "https://archive.org/details/05-vuon-tao-ngo-hoang-thuc-linh",
       "tracks": [
@@ -11317,7 +11317,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Hoa Tau Co Nhac Cung Thuong Hoa Dieu 2",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/saigon-audio-hoa-tau-co-nhac-cung-thuong-hoa-dieu-2-wav/CungThuongHoaDieu2-SaigonAudio%20front.jpg",
       "item": "https://archive.org/details/saigon-audio-hoa-tau-co-nhac-cung-thuong-hoa-dieu-2-wav",
       "tracks": [
@@ -11464,7 +11464,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "CD Phuong Linh",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/07.-tu-giong-hat-em/TiengHotTuBuiManGai-PhuongLinh%20front.jpg",
       "item": "https://archive.org/details/07.-tu-giong-hat-em",
       "tracks": [
@@ -11526,7 +11526,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Ben Thanh AV",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/06.-buon-minh-en/EmMoTrangMuoiSau-KhanhAnh%20front.jpg",
       "item": "https://archive.org/details/06.-buon-minh-en",
       "tracks": [
@@ -11573,7 +11573,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Tieng Hat Viet CD",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/tieng-hat-viet-cd-dam-vinh-hung-buoc-chan-mua-xuan-wav/BuocChanMuaXuan-DamVinhHung%20cover.jpg",
       "item": "https://archive.org/details/tieng-hat-viet-cd-dam-vinh-hung-buoc-chan-mua-xuan-wav",
       "tracks": [
@@ -11645,7 +11645,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bang Kieu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/01-bai-khong-ten-so-7/front.jpg",
       "item": "https://archive.org/details/01-bai-khong-ten-so-7",
       "tracks": [
@@ -11712,7 +11712,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Dan Truong",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/10-con-mai-tieng-hat-toi/Front.jpg",
       "item": "https://archive.org/details/10-con-mai-tieng-hat-toi",
       "tracks": [
@@ -11784,7 +11784,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bang Kieu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-bai-ngoi-ca-tinh-yeu/cover.jpg",
       "item": "https://archive.org/details/09-bai-ngoi-ca-tinh-yeu",
       "tracks": [
@@ -11846,7 +11846,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Vinh Tam",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/vinh-tam-vol-5-hoa-tau-guitar-chuyen-tinh-buon-nhung-tinh-khuc-pham-duy-wav/ChuyenTinhBuon-GuitarVinhTam%20front.jpg",
       "item": "https://archive.org/details/vinh-tam-vol-5-hoa-tau-guitar-chuyen-tinh-buon-nhung-tinh-khuc-pham-duy-wav",
       "tracks": [
@@ -11908,7 +11908,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Duong Trieu Vu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/13-mai-mai-ben-em/CD.jpg",
       "item": "https://archive.org/details/13-mai-mai-ben-em",
       "tracks": [
@@ -12010,7 +12010,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/06-cho-vua-long-em-dam-vinh-hung/Front.jpg",
       "item": "https://archive.org/details/06-cho-vua-long-em-dam-vinh-hung",
       "tracks": [
@@ -12067,7 +12067,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-han-mac-tu-dam-vinh-hung/Front.jpg",
       "item": "https://archive.org/details/09-han-mac-tu-dam-vinh-hung",
       "tracks": [
@@ -12124,7 +12124,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Dam Vinh Hung & Hong Ngoc",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/13-dem-dong-thai-chau/Front.jpg",
       "item": "https://archive.org/details/13-dem-dong-thai-chau",
       "tracks": [
@@ -12206,7 +12206,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Cam Ly",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-chim-trang-mo-coi-cam-ly-dan-truong/Front.jpg",
       "item": "https://archive.org/details/09-chim-trang-mo-coi-cam-ly-dan-truong",
       "tracks": [
@@ -12278,7 +12278,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/04-huong-ngoc-lan/20TK1-1.jpg",
       "item": "https://archive.org/details/04-huong-ngoc-lan",
       "tracks": [
@@ -12390,7 +12390,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Phuong Thanh Vol.02",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/phuong-thanh-vol.-2-khi-giac-mo-ve-2002-09-lk-remix/Front.jpg",
       "item": "https://archive.org/details/phuong-thanh-vol.-2-khi-giac-mo-ve-2002-09-lk-remix",
       "tracks": [
@@ -12462,7 +12462,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "THANGLONG",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/thanglong-pham-phuong-thao-loi-ru-dat-nuoc-wav/LoiRuDatNuoc-PhamPhuongThao%20cover.jpg",
       "item": "https://archive.org/details/thanglong-pham-phuong-thao-loi-ru-dat-nuoc-wav",
       "tracks": [
@@ -12519,7 +12519,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/03-phuong-thanh-nho-sai-gon/Front.jpg",
       "item": "https://archive.org/details/03-phuong-thanh-nho-sai-gon",
       "tracks": [
@@ -12606,7 +12606,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Thanh Thao",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/01-lk-khong-bao-gio-quen-anh-dung-noi-xa-nhau-thanh-thao-quang-linh/HoangTuTrongMo-ThanhThao%20front1.jpg",
       "item": "https://archive.org/details/01-lk-khong-bao-gio-quen-anh-dung-noi-xa-nhau-thanh-thao-quang-linh",
       "tracks": [
@@ -12678,7 +12678,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Tran Manh Tuan",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "nhac-vang",
       "cover": "https://archive.org/download/07.-cat-bui-tinh-xa/NhuCanhVacBay-TranManhTuan%20front.jpg",
       "item": "https://archive.org/details/07.-cat-bui-tinh-xa",
       "tracks": [
@@ -12735,7 +12735,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/09-chieu-dong-nguyen-khang/BanTinhCaMuaDong1%2004.jpg",
       "item": "https://archive.org/details/09-chieu-dong-nguyen-khang",
       "tracks": [
@@ -12797,7 +12797,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
+      "category": "vietnam-1975",
       "cover": "https://archive.org/download/16-ganh-tuong-tu-phuong-thanh/USAByNight10-Collection2%2001.jpg",
       "item": "https://archive.org/details/16-ganh-tuong-tu-phuong-thanh",
       "tracks": [
