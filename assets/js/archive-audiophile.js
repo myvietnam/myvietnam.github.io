@@ -226,6 +226,40 @@
     open.textContent = 'archive.org →';
     btns.appendChild(open);
     info.appendChild(btns);
+    var bios = window.ARCHIVE_SINGER_BIOS;
+    var bio = bios && bios[fold(rel.creator)];
+    if (bio) {
+      var det = el('details', 'arc-bio');
+      var sum = el('summary');
+      var sumVi = el('span', null, 'Tiểu sử');
+      sumVi.setAttribute('data-lang', 'vi');
+      var sumEn = el('span', null, 'Biography');
+      sumEn.setAttribute('data-lang', 'en');
+      sum.appendChild(sumVi);
+      sum.appendChild(sumEn);
+      det.appendChild(sum);
+      var pVi = el('p', null, bio.vi);
+      pVi.setAttribute('data-lang', 'vi');
+      var pEn = el('p', null, bio.en);
+      pEn.setAttribute('data-lang', 'en');
+      det.appendChild(pVi);
+      det.appendChild(pEn);
+      var src = el('p', 'arc-bio-src');
+      var srcVi = el('a', null, 'Nguồn: Wikipedia');
+      srcVi.href = bio.url;
+      srcVi.target = '_blank';
+      srcVi.rel = 'noopener noreferrer';
+      srcVi.setAttribute('data-lang', 'vi');
+      var srcEn = el('a', null, 'Source: Wikipedia');
+      srcEn.href = bio.url;
+      srcEn.target = '_blank';
+      srcEn.rel = 'noopener noreferrer';
+      srcEn.setAttribute('data-lang', 'en');
+      src.appendChild(srcVi);
+      src.appendChild(srcEn);
+      det.appendChild(src);
+      info.appendChild(det);
+    }
     a.appendChild(info);
     return a;
   }

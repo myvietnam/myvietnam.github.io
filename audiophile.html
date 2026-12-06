@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/archive-audiophile-data.js" defer></script>
+<script src="assets/js/archive-singer-bios.js" defer></script>
 <script src="assets/js/archive-audiophile.js" defer></script>
 <script src="assets/js/audiophile-nowbar.js" defer></script>
 <style>
@@ -130,6 +131,12 @@
   .arc-play.is-playing { background: var(--teal-dark, #0f766e); color: #fff; border-color: var(--teal-dark, #0f766e); }
   .arc-open { color: var(--teal-dark, #0f766e); font-size: .82rem; text-decoration: none; }
   .arc-open:hover { text-decoration: underline; }
+  .arc-bio { margin-top: .7rem; border-top: 1px solid var(--line, #ddd); padding-top: .55rem; }
+  .arc-bio summary { cursor: pointer; color: var(--teal-dark, #0f766e); font-size: .85rem; font-weight: 600; list-style-position: inside; }
+  .arc-bio p { font-size: .85rem; line-height: 1.55; color: var(--muted, #666); margin: .5rem 0 0; }
+  .arc-bio-src { font-size: .78rem !important; }
+  .arc-bio-src a { color: var(--teal-dark, #0f766e); text-decoration: none; }
+  .arc-bio-src a:hover { text-decoration: underline; }
   @media (max-width: 640px) { .arc-player { flex-direction: column; } .arc-player > img { width: 96px; height: 96px; flex-basis: 96px; } }
   </style>
 <!-- ARCHIVE_SECTION_END -->
