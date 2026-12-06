@@ -4823,6 +4823,33 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "pops-of-the-80s-vol-1-3",
+      "title": "Pops of the 80s — Volumes 1–3",
+      "creator": "Various Artists",
+      "year": "1980s",
+      "note": "Three continuous 80s pop mixes, each volume a single uninterrupted program.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-pops-of-the-80s-vol-1-3/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-pops-of-the-80s-vol-1-3",
+      "tracks": [
+        {
+          "title": "Volume 1 — continuous mix (78:13)",
+          "src": "https://archive.org/download/vn-audiophile-pops-of-the-80s-vol-1-3/track-01.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-pops-of-the-80s-vol-1-3/track-01.mp3"
+        },
+        {
+          "title": "Volume 2 — continuous mix (76:53)",
+          "src": "https://archive.org/download/vn-audiophile-pops-of-the-80s-vol-1-3/track-02.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-pops-of-the-80s-vol-1-3/track-02.mp3"
+        },
+        {
+          "title": "Volume 3 — continuous mix (80:33)",
+          "src": "https://archive.org/download/vn-audiophile-pops-of-the-80s-vol-1-3/track-03.mp3",
+          "mp3": "https://archive.org/download/vn-audiophile-pops-of-the-80s-vol-1-3/track-03.mp3"
+        }
+      ]
+    },
+    {
       "id": "rosanne-yesterday",
       "title": "Yesterday",
       "creator": "Rosanne",
