@@ -824,7 +824,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "1996",
       "note": "FLAC rips of the debut-era collector set.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-bsb-1996-backstreet-boys/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bsb-1996-backstreet-boys/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bsb-1996-backstreet-boys",
       "tracks": [
         {
@@ -926,7 +926,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "1997",
       "note": "FLAC disc rip.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-bsb-1997-backstreets-back/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bsb-1997-backstreets-back/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bsb-1997-backstreets-back",
       "tracks": [
         {
@@ -993,7 +993,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "1999",
       "note": "FLAC disc rip.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-bsb-1999-millennium/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bsb-1999-millennium/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bsb-1999-millennium",
       "tracks": [
         {
@@ -1162,7 +1162,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2005",
       "note": "FLAC disc rip.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-bsb-2005-never-gone/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bsb-2005-never-gone/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bsb-2005-never-gone",
       "tracks": [
         {
