@@ -611,6 +611,78 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "bao-thy-ky-uc-cua-mua",
+      "title": "Ký Ức Của Mùa (Vol. 2)",
+      "creator": "Bảo Thy",
+      "year": "2010",
+      "note": "Vietnamese pop.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-bao-thy-ky-uc-cua-mua",
+      "tracks": [
+        {
+          "title": "Anh mat am ap",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Chi em voi mua",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Co don tim den",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Em muon chia tay",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Em yeu anh nhieu lam",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ich ki",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ki uc cua mua",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Lat lai ki uc",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ngoc nghech",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhung hat nang sau mua",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Song trong qua khu",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Tin vao mot loi hua",
+          "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-12.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "bolero-100-part2",
       "title": "Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)",
       "creator": "Various Artists",
@@ -2707,6 +2779,130 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "guitar-hai-ngoai-nhac-khong-loi",
+      "title": "Nhạc Không Lời Thư Giãn — Guitar Hải Ngoại",
+      "creator": "Hòa Tấu",
+      "year": "",
+      "note": "Instrumental guitar arrangements of Vietnamese melodies.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi",
+      "tracks": [
+        {
+          "title": "Căn Nhà Màu Tím (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Giọt Buồn Không Tên (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Hai Mái Nhà Tranh (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Hai Mùa Mưa (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Hoa Nở Về Đêm (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Kẻ Ở Miền Xa (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quán Nửa Khuya (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Sương Lạnh Chiều Đông (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Đoạn Tuyệt (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Đường Tím Bằng Lăng (Hòa Tấu Guitar)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "guitar-hoa-tau-nhac-ru",
+      "title": "Hòa Tấu Guitar Không Lời — Nhạc Ru",
+      "creator": "Hòa Tấu",
+      "year": "",
+      "note": "Instrumental guitar lullabies and gentle arrangements.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-guitar-hoa-tau-nhac-ru",
+      "tracks": [
+        {
+          "title": "Tình Ngăn Đôi Bờ (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-01.mp3"
+        },
+        {
+          "title": "Tôi Chưa Có Mùa Xuân (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-02.mp3"
+        },
+        {
+          "title": "Tương Tư Nàng Ca Sĩ (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Tội Tình (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xin Gọi Nhau Là Cố Nhân (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xin Làm Người Xa Lạ (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xin Thời Gian Qua Mau (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xin Trả Lại Thời Gian (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xóm Đêm (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Đồi Thông Hai Mộ (Nhạc Không Lời)",
+          "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t",
       "title": "Hợp tuyển 100 ca khúc Bolero hay nhất — phần 1 (1–61)",
       "creator": "Various Artists",
@@ -4207,6 +4403,23 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "my-tam-chuyen-de-danh-live",
+      "title": "Chuyện Để Dành (Live)",
+      "creator": "Mỹ Tâm",
+      "year": "",
+      "note": "Live single.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-my-tam-chuyen-de-danh-live/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-my-tam-chuyen-de-danh-live",
+      "tracks": [
+        {
+          "title": "Chuyện Để Dành (Live)",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-chuyen-de-danh-live/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-my-tam-chuyen-de-danh-live/track-01.mp3"
+        }
+      ]
+    },
+    {
       "id": "nhac-1-chinese",
       "title": "Nhac 1 — Chinese lossless songs",
       "creator": "小钢刀",
@@ -4440,7 +4653,118 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "金指妙弹VOL",
           "src": "https://archive.org/download/vn-audiophile-nhac-13-jin-zhi-miao-tan-vol1/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-13-jin-zhi-miao-tan-vol1/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-14-liu-yifei",
+      "title": "刘亦菲 首张国语专辑",
+      "creator": "刘亦菲",
+      "year": "",
+      "note": "Debut Mandarin album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-14-liu-yifei",
+      "tracks": [
+        {
+          "title": "一克拉的眼泪",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-01.flac",
           "mp3": null
+        },
+        {
+          "title": "世界的秘密",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "做你的秒钟",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "就要我滋味",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "幸运草",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "心悸",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "放飞美丽",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "毛毛雨",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "泡芙女孩",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "爱的延长赛",
+          "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "nhac-15-chen-hao-2005",
+      "title": "陈好",
+      "creator": "陈好",
+      "year": "2005",
+      "note": "Self-titled 2005 Mandarin pop album, single-file WAV transfer.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-15-chen-hao-2005/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-15-chen-hao-2005",
+      "tracks": [
+        {
+          "title": "首张同名专辑",
+          "src": "https://archive.org/download/vn-audiophile-nhac-15-chen-hao-2005/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-15-chen-hao-2005/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-16-wu-sikai-gushi",
+      "title": "小伍，歌 — 故事的第一行",
+      "creator": "伍思凯 / 胡军",
+      "year": "",
+      "note": "Mandarin pop collaboration.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-16-wu-sikai-gushi",
+      "tracks": [
+        {
+          "title": "喝酒歌",
+          "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-01.mp3"
+        },
+        {
+          "title": "江湖笑",
+          "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-02.mp3"
+        },
+        {
+          "title": "小情人",
+          "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-03.mp3"
+        },
+        {
+          "title": "大哥搭档",
+          "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-04.mp3"
         }
       ]
     },
@@ -5195,47 +5519,47 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Mưa Trên Biển Vắng",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-20.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-20.mp3"
         },
         {
           "title": "Chợt Như Năm Mười Tám",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-21.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-21.mp3"
         },
         {
           "title": "Hạt Mưa Và Nỗi Nhớ",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-22.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-22.mp3"
         },
         {
           "title": "Em Đã Thấy Mùa Xuân Chưa",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-23.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-23.mp3"
         },
         {
           "title": "Đường Xưa",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-24.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-24.mp3"
         },
         {
           "title": "Quên Đi Tình Yêu Cũ",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-25.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-25.mp3"
         },
         {
           "title": "Lối Thu Em Về",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-26.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-26.mp3"
         },
         {
           "title": "Nếu Xa Nhau",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-27.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-27.mp3"
         },
         {
           "title": "Tiếng Mưa Đêm",
           "src": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-28.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/track-28.mp3"
         }
       ]
     },
@@ -5396,6 +5720,78 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Simone Kopmajer - Didn't You Say",
           "src": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/track-01.flac",
           "mp3": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-men-tuyen-tap",
+      "title": "Tuyển Tập Của The Men",
+      "creator": "The Men",
+      "year": "",
+      "note": "Vietnamese vocal group collection.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-the-men-tuyen-tap",
+      "tracks": [
+        {
+          "title": "Anh Lại Nhớ Mùa Đông Năm Ấy",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Anh Muốn",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Hạnh Phúc Chia Đôi",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Kể Từ Hôm Nay",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Là Một Tổ Ấm",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Mãi Thuộc Về Nhau",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Mất Anh Em Có Buồn (New Version)",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Mất Anh Em Có Buồn",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xin Lỗi Em",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Có Khi Ta Đã Yêu (feat. Hiền Thục)(New Version)",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Có Khi Ta Đã Yêu (feat. Hiền Thục)",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Có Yêu Thật Lòng (feat. Hải Băng)",
+          "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-12.flac",
+          "mp3": null
         }
       ]
     },
