@@ -7,6 +7,8 @@
 <meta name="description" content="A bilingual music library of Vietnamese song: a 94-part history of the Vietnamese love song, album shelves, 78 rpm field recordings, a Trang My Dung discography, 44 composer records, the Thuy Nga Paris TNCD catalogue and the voices of northern Vietnam.">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/music-player-data.js" defer></script>
+<script src="assets/js/music-player.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main" data-lang-ui data-lang-ui-vi="Chuyển đến nội dung" data-lang-ui-en="Skip to content">Chuyển vào nội dung</a>
@@ -47,6 +49,30 @@
       </label>
       <p class="empty" hidden data-lang="vi">Không có mục nào khớp.</p>
       <p class="empty" hidden data-lang="en">Nothing matches that search.</p>
+    </div>
+  </section>
+
+  <section class="section-tight" id="trinh-phat">
+    <div class="wrap">
+      <div class="arc-player mp-player" id="mp-player">
+        <img id="mp-cover" src="" alt="" width="120" height="120">
+        <div class="arc-now">
+          <p class="eyebrow" data-lang="vi">Đang phát</p><p class="eyebrow" data-lang="en">Now playing</p>
+          <h3 id="mp-title">—</h3>
+          <p class="card-index" id="mp-artist"></p>
+          <p class="arc-meta" id="mp-count"></p>
+          <div id="mp-tracks" class="arc-tracks" role="group" aria-label="Danh sách bản nhạc / Track list"></div>
+          <audio id="mp-audio" preload="none"></audio>
+          <div class="ap-controls">
+            <button type="button" data-mp="prev" aria-label="Bài trước / Previous track">◀◀</button>
+            <button type="button" data-mp="play" aria-label="Phát / Play" aria-pressed="false">▶</button>
+            <span class="play-state" data-mp="status" aria-live="polite">Sẵn sàng / Ready</span>
+            <button type="button" data-mp="next" aria-label="Bài sau / Next track">▶▶</button>
+            <input type="range" data-mp="seek" min="0" max="100" value="0" aria-label="Tìm đoạn / Seek">
+            <span data-mp="time">0:00 / 0:00</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -280,8 +306,8 @@
         <p data-lang="en">Trang Mỹ Dung belongs to the overseas generation that sings nhạc vàng — the commercial love song of southern Vietnam before 1975 — but her choice of material leans to the quieter side of it. Across the roughly four hundred and sixty tracks below, the names that recur most are not the genre's most celebrated composers but its most prolific: Anh Bằng, Lê Dinh, Trúc Phương, Lam Phương, Minh Kỳ, Anh Hoài, Hoài Linh, Trần Thiện Thanh, Mạnh Phát, Song Ngọc. These are songs about bus stations, railway platforms, night rain and partings nobody explains.</p>
         <p data-lang="vi">Kho đĩa gồm mười tám bản phát hành, chia bốn nhóm. Nhóm lớn nhất là loạt <em>Các nhạc phẩm mới thu âm</em> — năm tuyển tập theo năm, từ 2013 đến 2019, cộng lại hơn ba trăm bài; đây là nhật ký thu âm hơn là album, mỗi tập ghi lại những gì cô hát trong khoảng thời gian đó. Nhóm thứ hai là năm CD chủ đề, trong đó <em>Hai Chuyến Tàu Đêm</em> dành riêng cho Trúc Phương. Nhóm thứ ba là bốn hợp tuyển sắp theo mưa và chia ly. Nhóm thứ tư là nhạc đạo và một đĩa tân cổ ghi lại những bài trước 1975.</p>
         <p data-lang="en">The shelf holds eighteen releases in four groups. The largest is the <em>Newly Recorded</em> series — five annual volumes from 2013 to 2019, over three hundred tracks between them; these are recording journals rather than albums, each one gathering what she sang that year. The second group is five themed CDs, one of them, <em>Hai Chuyến Tàu Đêm</em>, devoted entirely to Trúc Phương. The third is four compilations arranged around rain and parting. The fourth is sacred music, plus a disc of tân cổ songs recorded before 1975.</p>
-        <p data-lang="vi">Mỗi đĩa dưới đây phát được ngay trong trang: trình phát là của archive.org, tệp nằm trên máy chủ của họ. Các bản tải lên do Jeffrey Thai Blog thực hiện và được gắn thẻ <em>Trang Mỹ Dung Collection</em>; chúng tôi chỉ sắp xếp lại thứ tự, viết phần dẫn này và không giữ bản sao nào.</p>
-        <p data-lang="en">Every release below plays inside this page: the player belongs to archive.org and the files sit on their servers. The uploads were made by the Jeffrey Thai Blog and tagged <em>Trang Mỹ Dung Collection</em>; we have only rearranged them, written this introduction and kept no copies.</p>
+        <p data-lang="vi">Mỗi đĩa dưới đây phát được ngay trong trang: bấm “Nghe đĩa này” để nạp đĩa vào trình phát ở đầu trang, rồi bấm các nút số để đổi bài. Tệp vẫn nằm trên máy chủ archive.org, không có bản sao nào ở đây. Các bản tải lên do Jeffrey Thai Blog thực hiện và được gắn thẻ <em>Trang Mỹ Dung Collection</em>; chúng tôi chỉ sắp xếp lại thứ tự, viết phần dẫn này và không giữ bản sao nào.</p>
+        <p data-lang="en">Every release below plays inside this page: press “Play this disc” to load it into the player at the top, then use the numbered chips to change track. The files still sit on archive.org's servers; no copies are kept here. The uploads were made by the Jeffrey Thai Blog and tagged <em>Trang Mỹ Dung Collection</em>; we have only rearranged them, written this introduction and kept no copies.</p>
       </div>
       <div class="disc-group">
         <h3><span data-lang="vi">Loạt “Các nhạc phẩm mới thu âm”, 2013–2019</span><span data-lang="en">The “newly recorded” series, 2013–2019</span></h3>
@@ -289,31 +315,41 @@
         <article class="card disc-card" data-searchable="trang my dung các nhạc phẩm mới thu âm 2013–2014">
           <h3>Các Nhạc Phẩm Mới Thu Âm 2013–2014</h3>
           <p class="card-index"><span data-lang="vi">26 bài</span><span data-lang="en">26 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCacNhacPhamMoiThuAm20132014" title="Các Nhạc Phẩm Mới Thu Âm 2013–2014 — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCacNhacPhamMoiThuAm20132014" data-title="Các Nhạc Phẩm Mới Thu Âm 2013–2014" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCacNhacPhamMoiThuAm20132014" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung các nhạc phẩm mới thu âm 2015">
           <h3>Các Nhạc Phẩm Mới Thu Âm 2015</h3>
           <p class="card-index"><span data-lang="vi">63 bài</span><span data-lang="en">63 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TrangMyDungCacNhacPhamMoiThuAm2015_201611" title="Các Nhạc Phẩm Mới Thu Âm 2015 — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TrangMyDungCacNhacPhamMoiThuAm2015_201611" data-title="Các Nhạc Phẩm Mới Thu Âm 2015" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TrangMyDungCacNhacPhamMoiThuAm2015_201611" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung các nhạc phẩm mới thu âm 2016">
           <h3>Các Nhạc Phẩm Mới Thu Âm 2016</h3>
           <p class="card-index"><span data-lang="vi">54 bài</span><span data-lang="en">54 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TrangMyDungCacNhacPhamMoiThuAm2016_201611" title="Các Nhạc Phẩm Mới Thu Âm 2016 — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TrangMyDungCacNhacPhamMoiThuAm2016_201611" data-title="Các Nhạc Phẩm Mới Thu Âm 2016" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TrangMyDungCacNhacPhamMoiThuAm2016_201611" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung các nhạc phẩm mới thu âm 2017">
           <h3>Các Nhạc Phẩm Mới Thu Âm 2017</h3>
           <p class="card-index"><span data-lang="vi">74 bài</span><span data-lang="en">74 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCacNhacPhamMoiThuAm2017" title="Các Nhạc Phẩm Mới Thu Âm 2017 — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCacNhacPhamMoiThuAm2017" data-title="Các Nhạc Phẩm Mới Thu Âm 2017" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCacNhacPhamMoiThuAm2017" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung các nhạc phẩm mới thu âm 2018–2019">
           <h3>Các Nhạc Phẩm Mới Thu Âm 2018–2019</h3>
           <p class="card-index"><span data-lang="vi">84 bài</span><span data-lang="en">84 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCACNHACPHAMMOITHUAM2018" title="Các Nhạc Phẩm Mới Thu Âm 2018–2019 — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCACNHACPHAMMOITHUAM2018" data-title="Các Nhạc Phẩm Mới Thu Âm 2018–2019" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCACNHACPHAMMOITHUAM2018" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         </div>
@@ -324,31 +360,41 @@
         <article class="card disc-card" data-searchable="trang my dung giọt buồn trong mưa">
           <h3>Giọt Buồn Trong Mưa</h3>
           <p class="card-index"><span data-lang="vi">12 bài · 2013</span><span data-lang="en">12 tracks · 2013</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCDGiotBuonTrongMua" title="Giọt Buồn Trong Mưa — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCDGiotBuonTrongMua" data-title="Giọt Buồn Trong Mưa" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCDGiotBuonTrongMua" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung hai chuyến tàu đêm — trúc phương">
           <h3>Hai Chuyến Tàu Đêm — Trúc Phương</h3>
           <p class="card-index"><span data-lang="vi">11 bài</span><span data-lang="en">11 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCDHaiChuyenTauDem" title="Hai Chuyến Tàu Đêm — Trúc Phương — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCDHaiChuyenTauDem" data-title="Hai Chuyến Tàu Đêm" data-artist="Trúc Phương — Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCDHaiChuyenTauDem" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung lời tạ từ">
           <h3>Lời Tạ Từ</h3>
           <p class="card-index"><span data-lang="vi">11 bài</span><span data-lang="en">11 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCDLoiTaTu" title="Lời Tạ Từ — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCDLoiTaTu" data-title="Lời Tạ Từ" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCDLoiTaTu" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung mưa chiều kỷ niệm">
           <h3>Mưa Chiều Kỷ Niệm</h3>
           <p class="card-index"><span data-lang="vi">11 bài</span><span data-lang="en">11 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCDMuaChieuKyNiem" title="Mưa Chiều Kỷ Niệm — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCDMuaChieuKyNiem" data-title="Mưa Chiều Kỷ Niệm" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCDMuaChieuKyNiem" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung trả lại thời gian">
           <h3>Trả Lại Thời Gian</h3>
           <p class="card-index"><span data-lang="vi">10 bài</span><span data-lang="en">10 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCDTraLaiThoiGian" title="Trả Lại Thời Gian — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCDTraLaiThoiGian" data-title="Trả Lại Thời Gian" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCDTraLaiThoiGian" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         </div>
@@ -359,25 +405,33 @@
         <article class="card disc-card" data-searchable="trang my dung hợp tuyển hai lối mộng">
           <h3>Hợp Tuyển Hai Lối Mộng</h3>
           <p class="card-index"><span data-lang="vi">16 bài</span><span data-lang="en">16 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDHopTuyenHaiLoiMong" title="Hợp Tuyển Hai Lối Mộng — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDHopTuyenHaiLoiMong" data-title="Hợp Tuyển Hai Lối Mộng" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDHopTuyenHaiLoiMong" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung hợp tuyển hai mùa mưa">
           <h3>Hợp Tuyển Hai Mùa Mưa</h3>
           <p class="card-index"><span data-lang="vi">29 bài</span><span data-lang="en">29 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDHopTuyenHaiMuaMua" title="Hợp Tuyển Hai Mùa Mưa — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDHopTuyenHaiMuaMua" data-title="Hợp Tuyển Hai Mùa Mưa" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDHopTuyenHaiMuaMua" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung hợp tuyển mùa ly biệt">
           <h3>Hợp Tuyển Mùa Ly Biệt</h3>
           <p class="card-index"><span data-lang="vi">11 bài</span><span data-lang="en">11 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDHopTuyenMuaLyBiet" title="Hợp Tuyển Mùa Ly Biệt — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDHopTuyenMuaLyBiet" data-title="Hợp Tuyển Mùa Ly Biệt" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDHopTuyenMuaLyBiet" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung hợp tuyển nước mắt một kỷ niệm">
           <h3>Hợp Tuyển Nước Mắt Một Kỷ Niệm</h3>
           <p class="card-index"><span data-lang="vi">11 bài</span><span data-lang="en">11 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/HopTuyenNuocMatMotKyNiem" title="Hợp Tuyển Nước Mắt Một Kỷ Niệm — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="HopTuyenNuocMatMotKyNiem" data-title="Hợp Tuyển Nước Mắt Một Kỷ Niệm" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/HopTuyenNuocMatMotKyNiem" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         </div>
@@ -388,25 +442,33 @@
         <article class="card disc-card" data-searchable="trang my dung nhạc đạo — la tuấn dzũng">
           <h3>Nhạc Đạo — La Tuấn Dzũng</h3>
           <p class="card-index"><span data-lang="vi">13 bài</span><span data-lang="en">13 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDNhacDaoLaTuanDzung" title="Nhạc Đạo — La Tuấn Dzũng — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDNhacDaoLaTuanDzung" data-title="Nhạc Đạo" data-artist="La Tuấn Dzũng — Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDNhacDaoLaTuanDzung" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung đạo và mẹ">
           <h3>Đạo Và Mẹ</h3>
           <p class="card-index"><span data-lang="vi">11 bài</span><span data-lang="en">11 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDDaoVaMe" title="Đạo Và Mẹ — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDDaoVaMe" data-title="Đạo Và Mẹ" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDDaoVaMe" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung cám ơn phật">
           <h3>Cám Ơn Phật</h3>
           <p class="card-index"><span data-lang="vi">12 bài</span><span data-lang="en">12 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDCamOnPhat" title="Cám Ơn Phật — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDCamOnPhat" data-title="Cám Ơn Phật" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDCamOnPhat" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         <article class="card disc-card" data-searchable="trang my dung những bài tân cổ trước năm 1975">
           <h3>Những Bài Tân Cổ Trước Năm 1975</h3>
           <p class="card-index"><span data-lang="vi">6 bài</span><span data-lang="en">6 tracks</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/TMDNhungBaiTaCoTruoc1975" title="Những Bài Tân Cổ Trước Năm 1975 — Trang Mỹ Dung" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+          <div class="disc-player disc-player--native">
+            <button type="button" class="disc-play" data-embed="TMDNhungBaiTaCoTruoc1975" data-title="Những Bài Tân Cổ Trước Năm 1975" data-artist="Trang Mỹ Dung"><span class="disc-play-icon" aria-hidden="true">▶</span><span data-lang="vi">Nghe đĩa này</span><span data-lang="en">Play this disc</span></button>
+          </div>
           <p class="audio-meta"><a href="https://archive.org/details/TMDNhungBaiTaCoTruoc1975" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
         </article>
         </div>
@@ -435,8 +497,8 @@
 
       <div class="jukebox" id="jukebox-ns" data-jukebox="ns">
         <div class="jukebox-bar">
-          <div class="jukebox-frame">
-            <iframe id="jb-frame-ns" src="https://archive.org/embed/03-my-le-dan-chim-viet" title="Archive.org player" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+          <div class="jukebox-frame jukebox-frame--cover">
+            <img class="jb-cover" id="jb-cover-ns" alt="" width="130" height="130" hidden>
           </div>
           <div class="jukebox-now">
             <p class="jukebox-label"><span data-lang="vi">Đang phát</span><span data-lang="en">Now playing</span></p>
@@ -930,8 +992,8 @@
 
       <div class="jukebox" id="jukebox-tn" data-jukebox="tn">
         <div class="jukebox-bar">
-          <div class="jukebox-frame">
-            <iframe id="jb-frame-tn" src="https://archive.org/embed/tncd-201-tren-da-tinh-yeu" title="Archive.org player" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+          <div class="jukebox-frame jukebox-frame--cover">
+            <img class="jb-cover" id="jb-cover-tn" alt="" width="130" height="130" hidden>
           </div>
           <div class="jukebox-now">
             <p class="jukebox-label"><span data-lang="vi">Đang phát</span><span data-lang="en">Now playing</span></p>
@@ -974,14 +1036,14 @@
           <h4>Duy Trác</h4>
           <ul class="jb-list jb-list--stack">
           <li class="jb-row" data-searchable="còn tiếng hát gửi người duy trác">
-            <button type="button" class="jb-play" data-box="tn" data-embed="tncd-043-con-tieng-hat-gui-nguoi" data-title="Còn Tiếng Hát Gửi Người">
+            <button type="button" class="jb-play" data-box="tn" data-embed="tncd-043-con-tieng-hat-gui-nguoi-duy-trac" data-title="Còn Tiếng Hát Gửi Người">
               <span class="jb-no">03</span>
               <span class="jb-body">
                 <span class="jb-name">Còn Tiếng Hát Gửi Người</span>
                 <span class="jb-writer"><span data-lang="vi">Duy Trác · TNCD 043 · 10 bài</span><span data-lang="en">Duy Trác · TNCD 043 · 10 tracks</span></span>
               </span>
             </button>
-            <a class="jb-src" href="https://archive.org/details/tncd-043-con-tieng-hat-gui-nguoi" target="_blank" rel="noopener noreferrer" aria-label="Open Còn Tiếng Hát Gửi Người on archive.org"><span aria-hidden="true">↗</span></a>
+            <a class="jb-src" href="https://archive.org/details/tncd-043-con-tieng-hat-gui-nguoi-duy-trac" target="_blank" rel="noopener noreferrer" aria-label="Open Còn Tiếng Hát Gửi Người on archive.org"><span aria-hidden="true">↗</span></a>
           </li>
           </ul>
         </div>
@@ -1775,14 +1837,14 @@
             <a class="jb-src" href="https://archive.org/details/tncd-244-co-lang-gieng-tran-thai-hoa" target="_blank" rel="noopener noreferrer" aria-label="Open Có Láng Giềng on archive.org"><span aria-hidden="true">↗</span></a>
           </li>
           <li class="jb-row" data-searchable="khắc khoải buồn tàn thu trần thái hòa">
-            <button type="button" class="jb-play" data-box="tn" data-embed="tncd-282-khac-khoai-buon-tan-thu-ngoc-ha-tran-thai-hoa" data-title="Khắc Khoải Buồn Tàn Thu">
+            <button type="button" class="jb-play" data-box="tn" data-embed="tncd-282-khac-khoai-buon-tan-thu-ngoc-ha-tran-thai-hoa_202511" data-title="Khắc Khoải Buồn Tàn Thu">
               <span class="jb-no">71</span>
               <span class="jb-body">
                 <span class="jb-name">Khắc Khoải Buồn Tàn Thu</span>
                 <span class="jb-writer"><span data-lang="vi">Trần Thái Hòa · TNCD 282 · 10 bài</span><span data-lang="en">Trần Thái Hòa · TNCD 282 · 10 tracks</span></span>
               </span>
             </button>
-            <a class="jb-src" href="https://archive.org/details/tncd-282-khac-khoai-buon-tan-thu-ngoc-ha-tran-thai-hoa" target="_blank" rel="noopener noreferrer" aria-label="Open Khắc Khoải Buồn Tàn Thu on archive.org"><span aria-hidden="true">↗</span></a>
+            <a class="jb-src" href="https://archive.org/details/tncd-282-khac-khoai-buon-tan-thu-ngoc-ha-tran-thai-hoa_202511" target="_blank" rel="noopener noreferrer" aria-label="Open Khắc Khoải Buồn Tàn Thu on archive.org"><span aria-hidden="true">↗</span></a>
           </li>
           </ul>
         </div>
@@ -2581,8 +2643,8 @@
 
       <div class="jukebox" id="jukebox-nn" data-jukebox="nn">
         <div class="jukebox-bar">
-          <div class="jukebox-frame">
-            <iframe id="jb-frame-nn" src="https://archive.org/embed/cd-la-thu-thanh-lam" title="Archive.org player" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+          <div class="jukebox-frame jukebox-frame--cover">
+            <img class="jb-cover" id="jb-cover-nn" alt="" width="130" height="130" hidden>
           </div>
           <div class="jukebox-now">
             <p class="jukebox-label"><span data-lang="vi">Đang phát</span><span data-lang="en">Now playing</span></p>
@@ -3544,5 +3606,24 @@
     <div class="footer-links"><a href="library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a><a href="library.html#bo-sach"><span data-lang="vi">Bộ sách</span><span data-lang="en">Collections</span></a><a href="about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a></div>
   </div>
 </footer>
+<div class="nowbar" id="nowbar" hidden>
+  <div class="nowbar-cover" id="nowbar-cover"><span aria-hidden="true">♪</span><img id="nowbar-img" alt="" hidden></div>
+  <div class="nowbar-info">
+    <p class="nowbar-label"><span data-lang="vi">Đang phát</span><span data-lang="en">Now playing</span></p>
+    <p class="nowbar-title" id="nowbar-title">—</p>
+    <p class="nowbar-artist" id="nowbar-artist"></p>
+  </div>
+  <div class="nowbar-controls">
+    <button type="button" id="nowbar-prev" aria-label="Bài trước">◀◀</button>
+    <button type="button" id="nowbar-play" aria-label="Phát" aria-pressed="false">▶</button>
+    <button type="button" id="nowbar-next" aria-label="Bài sau">▶▶</button>
+  </div>
+  <div class="nowbar-seek">
+    <input type="range" id="nowbar-seek" min="0" max="100" value="0" step="1" aria-label="Tìm đoạn">
+    <span id="nowbar-time">0:00 / 0:00</span>
+  </div>
+  <button type="button" id="nowbar-top" aria-label="Lên đầu trang">↑</button>
+  <button type="button" id="nowbar-close" aria-label="Đóng thanh phát nhạc">×</button>
+</div>
 </body>
 </html>

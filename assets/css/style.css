@@ -877,3 +877,121 @@ body.has-nowbar { padding-bottom: 96px; }
 @media (max-width: 600px) {
   .arc-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------------------------------------------------------------
+   Shared archive player (music.html panel + audiophile.html).
+   One component, two hosts: the panel at the top of music.html and
+   the shelf player on audiophile.html use the same markup, so the
+   rules live here instead of inline on each page.
+   --------------------------------------------------------------- */
+.arc-player {
+  --player-accent: #0f766e;
+  --player-accent-soft: #eefbf8;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  background: var(--paper-deep);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.1rem;
+  margin: 18px 0;
+}
+.arc-player > img {
+  width: 120px; height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: 0 0 120px;
+  background: var(--card);
+}
+.arc-now { flex: 1 1 auto; min-width: 0; }
+.arc-now h3 { font-size: 1.15rem; margin: .2rem 0 .1rem; font-family: var(--serif); line-height: 1.3; }
+.arc-now audio { display: none; }
+.arc-meta { color: var(--muted); font-size: .82rem; margin: .15rem 0; font-variant-numeric: tabular-nums; }
+.arc-tracks {
+  display: flex; gap: 6px; flex-wrap: wrap;
+  max-height: 74px; overflow-y: auto;
+  margin: .7rem 0 .3rem;
+}
+.arc-tracks button {
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 7px;
+  padding: .2rem .5rem;
+  font-size: .76rem;
+  line-height: 1.45;
+  cursor: pointer;
+  color: inherit;
+  font-family: inherit;
+}
+.arc-tracks button:hover { border-color: var(--player-accent); }
+.arc-tracks button.is-current {
+  background: var(--player-accent);
+  color: #fff;
+  border-color: var(--player-accent);
+}
+.ap-controls {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  gap: .6rem;
+  align-items: center;
+  margin: 1rem 0 .25rem;
+}
+.ap-controls button {
+  min-width: 44px;
+  padding: .45rem .7rem;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: .95rem;
+  line-height: 1.2;
+}
+.ap-controls button:hover { border-color: var(--player-accent); color: var(--player-accent); }
+.ap-controls button.is-playing { background: var(--player-accent); border-color: var(--player-accent); color: #fff; }
+.ap-controls input[type="range"] { grid-column: 1 / 4; grid-row: 2; width: 100%; min-width: 0; cursor: pointer; }
+.ap-controls [data-mp="time"], .ap-controls [data-arc="time"] {
+  grid-column: 4; grid-row: 2;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-size: .85rem;
+  color: var(--muted);
+}
+.play-state {
+  min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font-size: .84rem; color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.ap-controls button:focus-visible, .arc-tracks button:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+/* Jukebox dock: the cover of whatever disc is loaded in that section. */
+.jukebox-frame--cover { flex: 0 0 130px; max-width: 130px; display: flex; align-items: center; justify-content: center; }
+.jukebox-frame--cover .jb-cover { width: 130px; height: 130px; object-fit: cover; display: block; }
+.jukebox-frame--cover .jb-cover[hidden] { display: none; }
+
+/* Disc card: native play button in place of the archive.org iframe. */
+.disc-player--native { padding: 0; }
+.disc-play {
+  display: flex; align-items: center; gap: .45rem;
+  width: 100%;
+  padding: .7rem .9rem;
+  border: 0;
+  background: transparent;
+  color: var(--red-dark);
+  font-family: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+  text-align: left;
+}
+.disc-play:hover { background: var(--paper-deep); color: var(--red); }
+.disc-play.is-current { background: var(--paper-deep); color: var(--red); font-weight: 600; }
+.disc-play-icon { font-size: .8rem; }
+.disc-card.is-current { border-color: var(--red); box-shadow: 0 0 0 2px rgba(155, 47, 40, .12); }
+
+@media (max-width: 640px) {
+  .arc-player { flex-direction: column; gap: 12px; }
+  .arc-player > img { width: 96px; height: 96px; flex-basis: 96px; }
+  .arc-tracks { max-height: 96px; }
+  .ap-controls { grid-template-columns: auto auto 1fr auto; }
+  .jukebox-frame--cover, .jukebox-frame--cover .jb-cover { flex: 0 0 72px; width: 72px; height: 72px; }
+}
