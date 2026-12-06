@@ -17,7 +17,6 @@
   var timeEl = document.querySelector('[data-arc="time"]');
   var search = document.getElementById('arc-search');
   var chips = document.getElementById('arc-chips');
-  var artistBox = document.getElementById('arc-artists');
   var countEl = document.getElementById('arc-total');
   var playBtn = document.querySelector('[data-arc="play"]');
   var playState = document.querySelector('[data-arc="status"]');
@@ -181,31 +180,6 @@
     render();
   });
 
-  function renderArtists(visibleIds) {
-    if (!artistBox) return;
-    artistBox.innerHTML = '';
-    (data.artists || []).forEach(function (artist) {
-      if (/^various artists/i.test(artist.name || '')) return;
-      if (!artist.releases.some(function (id) { return visibleIds[id]; })) return;
-      var box = el('div', 'arc-artist');
-      var h = el('h3');
-      h.appendChild(el('span', null, artist.headingVi));
-      h.appendChild(el('span', null, artist.headingEn));
-      h.children[0].setAttribute('data-lang', 'vi');
-      h.children[1].setAttribute('data-lang', 'en');
-      box.appendChild(h);
-      ['vi', 'en'].forEach(function (lang) {
-        (artist[lang] || []).forEach(function (text) {
-          var p = el('p');
-          p.setAttribute('data-lang', lang);
-          p.textContent = text;
-          box.appendChild(p);
-        });
-      });
-      artistBox.appendChild(box);
-    });
-  }
-
   function card(rel, i) {
     var a = el('article', 'card arc-card');
     a.setAttribute('data-release', String(i));
@@ -260,17 +234,14 @@
     grid.innerHTML = '';
     cardEls = [];
     var hits = 0;
-    var visibleIds = {};
     releases.forEach(function (rel, i) {
       if (state.category !== 'all' && rel.category !== state.category) return;
       if (state.query && fold(rel.title + ' ' + rel.creator + ' ' + rel.note).indexOf(state.query) === -1) return;
       var c = card(rel, i);
       grid.appendChild(c);
       cardEls.push(c);
-      visibleIds[rel.id] = true;
       hits++;
     });
-    renderArtists(visibleIds);
     if (countEl) countEl.textContent = hits + ' / ' + releases.length;
     if (state.release >= 0 && releases[state.release]) {
       var curCard = grid.querySelector('.arc-card[data-release="' + state.release + '"]');
