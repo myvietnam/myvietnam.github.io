@@ -995,3 +995,8 @@ body.has-nowbar { padding-bottom: 96px; }
   .ap-controls { grid-template-columns: auto auto 1fr auto; }
   .jukebox-frame--cover, .jukebox-frame--cover .jb-cover { flex: 0 0 72px; width: 72px; height: 72px; }
 }
+
+/* Chapter rows on audiobooks.html reuse the jukebox list styles. */
+.jb-play.is-current .jb-name { color: var(--red-dark); font-weight: 650; }
+.jb-play.is-current .jb-no { color: var(--red); }
+.ab-list { margin-top: 18px; border-top: 1px solid var(--line); }

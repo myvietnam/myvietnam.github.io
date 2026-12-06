@@ -3,10 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sách nói — Vietnam Culture Library</title>
-<meta name="description" content="Vietnamese audiobooks on Daoist and Buddhist thought, Laozi, the Yijing and how to live, read in full.">
+<title>Sách nói — Nghe lại một thế kỷ | Vietnam Culture Library</title>
+<meta name="description" content="The library's own audiobook: Nghe lại một thế kỷ, ten chapters narrating how this Vietnamese music library was assembled — read by an OmniVoice-cloned voice.">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/music-player-data.js" defer></script>
+<script src="assets/js/music-player.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main" data-lang-ui data-lang-ui-vi="Chuyển đến nội dung" data-lang-ui-en="Skip to content">Chuyển vào nội dung</a>
@@ -39,281 +41,159 @@
       <div class="breadcrumb"><a href="index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a> / <span data-lang="vi">Sách nói</span><span data-lang="en">Audiobooks</span></div>
       <p class="eyebrow" data-lang="vi">Nghe · Sách nói</p><p class="eyebrow" data-lang="en">Listening · Audiobooks</p>
       <h1 data-lang="vi">Nghe thay vì đọc</h1><h1 data-lang="en">Listening instead of reading</h1>
-      <p class="dek" data-lang="vi">Hai mươi tám bản đọc trọn tác phẩm: mười bảy cuốn về Đạo giáo, Phật học và tư tưởng phương Đông — chủ yếu qua bản dịch và chú giải của Nguyễn Duy Cần, khoảng sáu mươi tám giờ nghe — cùng mười một bản đọc mới lấy từ thư viện dilib.vn, từ Kiều đến Chí Phèo.</p>
-      <p class="dek" data-lang="en">Twenty-eight complete readings: seventeen works on Daoism, Buddhism and East Asian thought — mostly through Nguyễn Duy Cần's translations and commentaries, about sixty-eight hours of listening — plus eleven new recordings from the dilib.vn library, from Kiều to Chí Phèo.</p>
-      <label class="searchbar" for="site-search" style="margin-top:18px">
-        <span aria-hidden="true">⌕</span>
-        <input id="site-search" type="search" autocomplete="off" placeholder="Tìm tựa sách, tác giả / Search titles, authors…" aria-label="Search audiobooks">
-      </label>
-      <p class="empty" hidden data-lang="vi">Không có mục nào khớp.</p>
-      <p class="empty" hidden data-lang="en">Nothing matches that search.</p>
+      <p class="dek" data-lang="vi">Bản đọc đầu tiên của mục này: <em>Nghe lại một thế kỷ</em> — mười chương, khoảng mười phút, kể lại cách thư viện âm nhạc ở trang Âm nhạc được góp lại: từ tiếng ru và điệu lý, qua bảy mươi năm tình ca, những đĩa 78 vòng phút, đến những tiết mục truyền hình của thập niên này.</p>
+      <p class="dek" data-lang="en">The first title in this section: <em>Nghe lại một thế kỷ</em> — ten chapters, about ten minutes, telling how the music library on the Music page came together: from lullabies and work songs, through seventy years of the love song and 78 rpm shellac, to this decade's television stage.</p>
     </div>
   </section>
 
-  <section class="section" id="gioi-thieu">
-    <div class="wrap article">
-      <div class="section-head"><div>
-        <p class="eyebrow" data-lang="vi">Dẫn nhập</p><p class="eyebrow" data-lang="en">Introduction</p>
-        <h2 data-lang="vi">Đọc to là một cách đọc khác</h2><h2 data-lang="en">Reading aloud is a different way of reading</h2>
-      </div></div>
-      <p data-lang="vi">Đọc to là một cách đọc khác. Ở Việt Nam, văn học từng được truyền bằng miệng trước khi được chép lại: ngâm Kiều, kể chuyện cổ tích bên bếp lửa, tụng kinh trong chùa, hát ru con. Sách nói không phải phát minh của thế kỷ XX; nó chỉ đổi vật mang — từ giọng người sang tệp âm thanh, và giờ là trình phát trong trang web.</p>
-      <p data-lang="en">Reading aloud is a different way of reading. In Vietnam, literature travelled by mouth long before it was written down: reciting Kiều, telling folk tales beside the kitchen fire, chanting sutras in the pagoda, singing a child to sleep. The audiobook is not a twentieth-century invention; it only changed the carrier — from a human voice to an audio file, and now to a player inside a web page.</p>
-      <p data-lang="vi">Những bản thu dưới đây chủ yếu là tác phẩm về Đạo giáo, Phật học và tư tưởng phương Đông, phần lớn qua bản dịch và chú giải của Nguyễn Duy Cần (1907–1997). Ông là người đã dành phần lớn cuộc đời viết lại Lão Tử, Trang Tử, Kinh Dịch và kinh Phật cho người đọc Việt Nam bình thường — không phải cho giới chuyên môn, mà cho người muốn hiểu cách sống.</p>
-      <p data-lang="en">The recordings below are mostly works on Daoism, Buddhism and East Asian thought, largely through the translations and commentaries of Nguyễn Duy Cần (1907–1997), who spent most of his working life rewriting Laozi, Zhuangzi, the Yijing and the Buddhist canon for ordinary Vietnamese readers — not for specialists, but for people trying to work out how to live.</p>
-      <p data-lang="vi">Sách được xếp thành bảy nhóm. Nhóm Lão Tử và Đạo gia gồm Đạo Đức Kinh, hai tập tiểu luận của Nguyễn Duy Cần, một nghiên cứu về hệ thống Đạo gia và một tuyển truyện Đạo giáo. Nhóm Kinh Dịch gồm hai cách đọc: một bản dẫn giải triết học và một bản giảng giải huyền học. Nhóm Phật học và thiền gồm một tổng quan, một khảo cứu lịch sử của Trần Trọng Kim, hai tuyển truyện thiền và một tập về phép thở. Nhóm Sống và xử thế gồm bốn cuốn bàn về hài hước, can đảm, sáng suốt và cách ứng xử. Tiếp theo là một hồi ký âm nhạc — nửa thế kỷ mê hát kể lại bằng giọng đọc. Cuối cùng là hai nhóm mới lấy từ dilib.vn: văn chương và sử đọc to — Kiều, Số Đỏ, Chí Phèo, Việt Nam Sử Lược, Cổ Học Tinh Hoa — và truyện dân gian cùng một cuốn về âm nhạc truyền thống.</p>
-      <p data-lang="en">The books fall into seven groups. Laozi and the Daoist school holds the Đạo Đức Kinh, two volumes of Nguyễn Duy Cần's essays, a study of Daoist thought and a collection of Daoist stories. The Yijing group offers two readings: a philosophical commentary and a metaphysical one. Buddhist thought and Zen holds an overview, Trần Trọng Kim's historical study, two collections of Zen stories and a volume on breathing. Living and conduct holds four books on humour, courage, clear thinking and behaviour. Next is a music memoir — half a century of loving song, told aloud. Last come two new groups from dilib.vn: literature and history read aloud — Kiều, Số Đỏ, Chí Phèo, Việt Nam Sử Lược, Cổ Học Tinh Hoa — and folk tales alongside a book on traditional music.</p>
-      <p class="source-note" data-lang="vi"><strong>Lưu ý:</strong> Mười bảy bản thu đầu nằm trên archive.org, do Dân Tộc King đăng tải; mười một bản sau lấy từ dilib.vn và phát trực tiếp từ máy chủ của thư viện đó. Trang này không lưu bản sao. Các đầu sách về bói toán, tướng số, luyện đan và xuất hồn trong hai bộ sưu tập đã được loại ra ngoài phạm vi biên soạn.</p>
-      <p class="source-note" data-lang="en"><strong>Note:</strong> The first seventeen recordings sit on archive.org, uploaded by Dân Tộc King; the following eleven come from dilib.vn and stream from that library's own server. This page keeps no copies. Titles on divination, physiognomy, alchemy and out-of-body travel from both collections were left outside the site's editorial scope.</p>
+  <section class="section-tight" id="sach-noi">
+    <div class="wrap">
+      <div class="arc-player mp-player" id="mp-player">
+        <img id="mp-cover" src="" alt="" width="120" height="120">
+        <div class="arc-now">
+          <p class="eyebrow" data-lang="vi">Đang phát</p><p class="eyebrow" data-lang="en">Now playing</p>
+          <h3 id="mp-title">—</h3>
+          <p class="card-index" id="mp-artist"></p>
+          <p class="arc-meta" id="mp-count"></p>
+          <div id="mp-tracks" class="arc-tracks" role="group" aria-label="Danh sách chương / Chapter list"></div>
+          <audio id="mp-audio" preload="none"></audio>
+          <div class="ap-controls">
+            <button type="button" data-mp="prev" aria-label="Chương trước / Previous chapter">◀◀</button>
+            <button type="button" data-mp="play" aria-label="Phát / Play" aria-pressed="false">▶</button>
+            <span class="play-state" data-mp="status" aria-live="polite">Sẵn sàng / Ready</span>
+            <button type="button" data-mp="next" aria-label="Chương sau / Next chapter">▶▶</button>
+            <input type="range" data-mp="seek" min="0" max="100" value="0" aria-label="Tìm đoạn / Seek">
+            <span data-mp="time">0:00 / 0:00</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="sach-noi">
+  <section class="section" id="chapters">
     <div class="wrap">
       <div class="section-head"><div>
-        <p class="eyebrow" data-lang="vi">Toàn bộ 28 bản thu</p><p class="eyebrow" data-lang="en">All 28 recordings</p>
-        <h2 data-lang="vi">Nghe theo nhóm</h2><h2 data-lang="en">Listen by group</h2>
-      </div><a class="section-link" href="https://www.dantocking.com/p/sach-noi-audio-books.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Kho gốc của Dân Tộc King →</span><span data-lang="en">The Dân Tộc King source shelf →</span></a></div>
-      <div class="disc-group">
-        <h3><span data-lang="vi">Lão Tử và Đạo gia</span><span data-lang="en">Laozi and the Daoist school</span></h3>
-        <div class="disc-grid">
-        <article class="card audio-card" data-searchable="lão tử — đạo đức kinh nguyễn duy cần sách nói audiobook">
-          <h3>Lão Tử — Đạo Đức Kinh</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 05:25:29</span><span data-lang="en">Nguyễn Duy Cần · 05:25:29</span></p>
-          <p class="audio-meta"><span data-lang="vi">Bản dịch và chú giải của Nguyễn Duy Cần, đọc trọn.</span><span data-lang="en">Nguyễn Duy Cần's translation and commentary, read in full.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/lao-tu-dao-duc-kinh-nguyen-duy-can-full-audio" title="Lão Tử — Đạo Đức Kinh" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/lao-tu-dao-duc-kinh-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="lão tử tinh hoa nguyễn duy cần sách nói audiobook">
-          <h3>Lão Tử Tinh Hoa</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 04:45:55</span><span data-lang="en">Nguyễn Duy Cần · 04:45:55</span></p>
-          <p class="audio-meta"><span data-lang="vi">Tập tiểu luận dẫn vào tư tưởng Lão Tử.</span><span data-lang="en">Essays introducing Laozi's thought.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/lao-tu-tinh-hoa-nguyen-duy-can-full-audio" title="Lão Tử Tinh Hoa" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/lao-tu-tinh-hoa-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="tinh hoa đạo học đông phương nguyễn duy cần sách nói audiobook">
-          <h3>Tinh Hoa Đạo Học Đông Phương</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 02:18:24</span><span data-lang="en">Nguyễn Duy Cần · 02:18:24</span></p>
-          <p class="audio-meta"><span data-lang="vi">Khảo sát chung về Đạo học Trung Hoa và Việt Nam.</span><span data-lang="en">A general survey of East Asian Daoist thought.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/tinh-hoa-dao-hoc-dong-phuong-nguyen-duy-can-full-audio" title="Tinh Hoa Đạo Học Đông Phương" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/tinh-hoa-dao-hoc-dong-phuong-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="tư tưởng đạo gia hàn sinh tuyên sách nói audiobook">
-          <h3>Tư Tưởng Đạo Gia</h3>
-          <p class="card-index"><span data-lang="vi">Hàn Sinh Tuyên · 05:38:55</span><span data-lang="en">Hàn Sinh Tuyên · 05:38:55</span></p>
-          <p class="audio-meta"><span data-lang="vi">Nghiên cứu về hệ thống tư tưởng Đạo gia.</span><span data-lang="en">A study of the Daoist intellectual system.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/tu-tuong-dao-gia-han-sinh-tuyen-full-audio" title="Tư Tưởng Đạo Gia" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/tu-tuong-dao-gia-han-sinh-tuyen-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="100 câu chuyện về đạo giáo nhiều tác giả sách nói audiobook">
-          <h3>100 Câu Chuyện Về Đạo Giáo</h3>
-          <p class="card-index"><span data-lang="vi">Nhiều tác giả · 09:51:22</span><span data-lang="en">Nhiều tác giả · 09:51:22</span></p>
-          <p class="audio-meta"><span data-lang="vi">Truyện kể về các nhân vật và tích cũ của Đạo giáo.</span><span data-lang="en">Stories about Daoist figures and legends.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/100-cau-chuyen-ve-dao-giao-full-audio" title="100 Câu Chuyện Về Đạo Giáo" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/100-cau-chuyen-ve-dao-giao-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        </div>
+        <p class="eyebrow" data-lang="vi">Mười chương · 10:01</p><p class="eyebrow" data-lang="en">Ten chapters · 10:01</p>
+        <h2 data-lang="vi">Nghe lại một thế kỷ</h2><h2 data-lang="en">Listening back across a century</h2>
+      </div><a class="section-link" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/audiobook.m4b" download><span data-lang="vi">Tải cả cuốn (m4b, có marker chương) →</span><span data-lang="en">Download the whole book (m4b, chaptered) →</span></a></div>
+      <div class="article">
+        <p data-lang="vi">Kịch bản của bản đọc này viết từ phần dẫn nhập và mười phần của trang Âm nhạc — mỗi chương một phần, cộng lời mở và lời kết. Giọng đọc không phải của một diễn viên: nó được tổng hợp bằng OmniVoice, một mô hình clone giọng zero-shot, học từ một mẫu thu âm ngắn đã được chủ giọng cho phép. Bấm vào tên một chương để nghe ngay trong trình phát phía trên; mũi tên bên phải tải chương đó về máy.</p>
+        <p data-lang="en">This reading's script comes from the Music page — its introduction and its ten parts, one chapter each, plus an opening and a closing word. The voice is not an actor's: it is synthesised with OmniVoice, a zero-shot voice-cloning model, fitted to a short recording made with the owner's consent. Click a chapter to hear it in the player above; the arrow on the right downloads that chapter.</p>
+        <p data-lang="vi">Mỗi chương là một tệp MP3 riêng, phát trực tiếp từ GitHub Releases — cùng một nguồn với các đĩa dilib.vn ở trang Âm nhạc. File <a href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/audiobook.m4b" download>audiobook.m4b</a> gộp cả mười chương và có marker chương, nên trên điện thoại bạn có thể tua theo chương như một sách nói thật.</p>
+        <p data-lang="en">Every chapter is its own MP3, streamed from GitHub Releases — the same host as the dilib.vn discs on the Music page. The <a href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/audiobook.m4b" download>audiobook.m4b</a> file gathers all ten with chapter markers, so a phone player can skip between chapters like any store-bought audiobook.</p>
+        <p class="source-note" data-lang="vi"><strong>Ghi nhận:</strong> giọng đọc do AI tổng hợp (OmniVoice · k2-fsa, mô hình Apache-2.0) từ mẫu giọng của chủ sở hữu trang, đã được cho phép sử dụng. Kịch bản là văn tự của trang này; âm nhạc được nhắc đến nằm trên archive.org và dilib.vn.</p>
+        <p class="source-note" data-lang="en"><strong>Disclosure:</strong> the narration is AI-synthesised (OmniVoice · k2-fsa, an Apache-2.0 model) from the site owner's own voice sample, used with consent. The script is this site's own writing; the music it describes lives on archive.org and dilib.vn.</p>
       </div>
-      <div class="disc-group">
-        <h3><span data-lang="vi">Kinh Dịch</span><span data-lang="en">The Yijing</span></h3>
-        <div class="disc-grid">
-        <article class="card audio-card" data-searchable="dịch học tinh hoa nguyễn duy cần sách nói audiobook">
-          <h3>Dịch Học Tinh Hoa</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 05:47:25</span><span data-lang="en">Nguyễn Duy Cần · 05:47:25</span></p>
-          <p class="audio-meta"><span data-lang="vi">Dẫn giải Kinh Dịch như một văn bản triết học.</span><span data-lang="en">Reading the Yijing as a philosophical text.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/dich-hoc-tinh-hoa-nguyen-duy-can-full-audio" title="Dịch Học Tinh Hoa" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/dich-hoc-tinh-hoa-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="chu dịch huyền giải nguyễn duy cần sách nói audiobook">
-          <h3>Chu Dịch Huyền Giải</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 04:03:00</span><span data-lang="en">Nguyễn Duy Cần · 04:03:00</span></p>
-          <p class="audio-meta"><span data-lang="vi">Giảng giải 64 quẻ theo lối huyền học.</span><span data-lang="en">A metaphysical commentary on the sixty-four hexagrams.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/chu-dich-huyen-giai-nguyen-duy-can-full-audio" title="Chu Dịch Huyền Giải" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/chu-dich-huyen-giai-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        </div>
-      </div>
-      <div class="disc-group">
-        <h3><span data-lang="vi">Phật học và thiền</span><span data-lang="en">Buddhist thought and Zen</span></h3>
-        <div class="disc-grid">
-        <article class="card audio-card" data-searchable="phật học tinh hoa nguyễn duy cần sách nói audiobook">
-          <h3>Phật Học Tinh Hoa</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 04:51:23</span><span data-lang="en">Nguyễn Duy Cần · 04:51:23</span></p>
-          <p class="audio-meta"><span data-lang="vi">Tổng quan Phật học cho người đọc phổ thông.</span><span data-lang="en">An overview of Buddhist thought for general readers.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/phat-hoc-tinh-hoa-nguyen-duy-can-full-audio" title="Phật Học Tinh Hoa" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/phat-hoc-tinh-hoa-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="phật lục trần trọng kim sách nói audiobook">
-          <h3>Phật Lục</h3>
-          <p class="card-index"><span data-lang="vi">Trần Trọng Kim · 02:18:40</span><span data-lang="en">Trần Trọng Kim · 02:18:40</span></p>
-          <p class="audio-meta"><span data-lang="vi">Khảo cứu của Trần Trọng Kim về lịch sử Phật giáo.</span><span data-lang="en">Trần Trọng Kim's study of Buddhist history.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/phat-luc-tran-trong-kim-full-audio" title="Phật Lục" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/phat-luc-tran-trong-kim-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="101 câu chuyện thiền nhiều tác giả sách nói audiobook">
-          <h3>101 Câu Chuyện Thiền</h3>
-          <p class="card-index"><span data-lang="vi">Nhiều tác giả · 02:17:30</span><span data-lang="en">Nhiều tác giả · 02:17:30</span></p>
-          <p class="audio-meta"><span data-lang="vi">Tuyển tập công án và truyện thiền.</span><span data-lang="en">A collection of Zen koans and stories.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/101-cau-chuyen-thien-full-audio" title="101 Câu Chuyện Thiền" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/101-cau-chuyen-thien-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="thở và thiền nhiều tác giả sách nói audiobook">
-          <h3>Thở Và Thiền</h3>
-          <p class="card-index"><span data-lang="vi">Nhiều tác giả · 04:56:05</span><span data-lang="en">Nhiều tác giả · 04:56:05</span></p>
-          <p class="audio-meta"><span data-lang="vi">Phương pháp thở trong thực hành thiền.</span><span data-lang="en">Breathing practice within Zen training.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/tho-va-thien-full-audio" title="Thở Và Thiền" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/tho-va-thien-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="liễu phàm tứ huấn viên liễu phàm sách nói audiobook">
-          <h3>Liễu Phàm Tứ Huấn</h3>
-          <p class="card-index"><span data-lang="vi">Viên Liễu Phàm · 01:59:27</span><span data-lang="en">Viên Liễu Phàm · 01:59:27</span></p>
-          <p class="audio-meta"><span data-lang="vi">Bốn bài huấn thị của Viên Liễu Phàm.</span><span data-lang="en">The four instructions of Yuan Liaofan.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/lieu-pham-tu-huan-full-audio" title="Liễu Phàm Tứ Huấn" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/lieu-pham-tu-huan-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        </div>
-      </div>
-      <div class="disc-group">
-        <h3><span data-lang="vi">Sống và xử thế</span><span data-lang="en">Living and conduct</span></h3>
-        <div class="disc-grid">
-        <article class="card audio-card" data-searchable="cái cười của thánh nhân nguyễn duy cần sách nói audiobook">
-          <h3>Cái Cười Của Thánh Nhân</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 05:58:35</span><span data-lang="en">Nguyễn Duy Cần · 05:58:35</span></p>
-          <p class="audio-meta"><span data-lang="vi">Khảo luận về óc hài hước trong triết học Đông phương.</span><span data-lang="en">On humour in East Asian philosophy.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/cai-cuoi-cua-thanh-nhan-nguyen-duy-can-full-audio" title="Cái Cười Của Thánh Nhân" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/cai-cuoi-cua-thanh-nhan-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="cái dũng của thánh nhân nguyễn duy cần sách nói audiobook">
-          <h3>Cái Dũng Của Thánh Nhân</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 01:55:52</span><span data-lang="en">Nguyễn Duy Cần · 01:55:52</span></p>
-          <p class="audio-meta"><span data-lang="vi">Bàn về lòng can đảm theo quan niệm cổ điển.</span><span data-lang="en">On courage in the classical sense.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/cai-dung-cua-thanh-nhan-nguyen-duy-can-full-audio" title="Cái Dũng Của Thánh Nhân" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/cai-dung-cua-thanh-nhan-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="óc sáng suốt nguyễn duy cần sách nói audiobook">
-          <h3>Óc Sáng Suốt</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 03:49:01</span><span data-lang="en">Nguyễn Duy Cần · 03:49:01</span></p>
-          <p class="audio-meta"><span data-lang="vi">Rèn luyện cách suy nghĩ và quan sát.</span><span data-lang="en">Training judgement and observation.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/oc-sang-suot-nguyen-duy-can-full-audio" title="Óc Sáng Suốt" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/oc-sang-suot-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="thuật xử thế của người xưa nguyễn duy cần sách nói audiobook">
-          <h3>Thuật Xử Thế Của Người Xưa</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Duy Cần · 02:10:54</span><span data-lang="en">Nguyễn Duy Cần · 02:10:54</span></p>
-          <p class="audio-meta"><span data-lang="vi">Cách người xưa ứng xử trong đời sống.</span><span data-lang="en">How people of the past conducted themselves.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/thuat-xu-the-cua-nguoi-xua-nguyen-duy-can-full-audio" title="Thuật Xử Thế Của Người Xưa" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/thuat-xu-the-cua-nguoi-xua-nguyen-duy-can-full-audio" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        </div>
-      </div>
-      <div class="disc-group">
-        <h3><span data-lang="vi">Hồi ký âm nhạc</span><span data-lang="en">A music memoir</span></h3>
-        <div class="disc-grid">
-        <article class="card audio-card" data-searchable="hồi ký 50 năm mê hát vương hồng sen sách nói audiobook">
-          <h3>Hồi Ký 50 Năm Mê Hát</h3>
-          <p class="card-index"><span data-lang="vi">Vương Hồng Sen</span><span data-lang="en">Vương Hồng Sen</span></p>
-          <p class="audio-meta"><span data-lang="vi">Hồi ký của một người yêu hát, kể lại nửa thế kỷ ca nhạc.</span><span data-lang="en">The memoir of a lifelong listener, recalling half a century of song.</span></p>
-          <div class="disc-player"><iframe src="https://archive.org/embed/HOIKY50NAMMEHATVUONGHONGSEN_201903" title="Hồi Ký 50 Năm Mê Hát" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
-          <p class="audio-meta"><a href="https://archive.org/details/HOIKY50NAMMEHATVUONGHONGSEN_201903" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Mở trang gốc →</span><span data-lang="en">Open original page →</span></a></p>
-        </article>
-        </div>
-      </div>
-      <div class="disc-group">
-        <h3><span data-lang="vi">Văn chương và sử đọc to — từ dilib.vn</span><span data-lang="en">Literature and history read aloud — from dilib.vn</span></h3>
-        <div class="disc-grid">
-        <article class="card audio-card" data-searchable="truyện kiều nguyễn du sách nói audiobook dilib">
-          <h3>Truyện Kiều</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Du · bản đọc dilib.vn</span><span data-lang="en">Nguyễn Du · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Truyện Kiều đọc trọn, kèm bản PDF chú giải trên trang sách của dilib.</span><span data-lang="en">The Tale of Kiều read in full, with an annotated PDF on the matching dilib book page.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/2127-truyen-kieu-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/truyen-kieu-2127.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="cổ học tinh hoa ôn như sách nói audiobook dilib">
-          <h3>Cổ Học Tinh Hoa</h3>
-          <p class="card-index"><span data-lang="vi">Ôn Như · bản đọc dilib.vn</span><span data-lang="en">Ôn Như · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Tuyển triết học cổ Đông phương của Ôn Như và Nguyễn Hiến Lê.</span><span data-lang="en">Ôn Như and Nguyễn Hiến Lê's anthology of classical Eastern thought.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/1056-co-hoc-tinh-hoa-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/co-hoc-tinh-hoa-1056.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="bách gia chư tử chương sách nói audiobook dilib">
-          <h3>Bách Gia Chư Tử</h3>
-          <p class="card-index"><span data-lang="vi">Nhiều tác giả · bản đọc dilib.vn</span><span data-lang="en">Various authors · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Gióng thép của các trường phái cổ Trung Hoa: Nho, Đạo, Mặc, Pháp.</span><span data-lang="en">The voices of China's classical schools: Confucian, Daoist, Mohist, Legalist.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/861-bach-gia-chu-tu-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/bach-gia-chu-tu-861.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="số đỏ vũ trọng phụng sách nói audiobook dilib">
-          <h3>Số Đỏ</h3>
-          <p class="card-index"><span data-lang="vi">Vũ Trọng Phụng · bản đọc dilib.vn</span><span data-lang="en">Vũ Trọng Phụng · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Tiểu thuyết châm biếm nổi tiếng về nền văn minh Âu hóa.</span><span data-lang="en">The celebrated satirical novel of would-be European civilisation.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/7817-so-do-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/so-do-7817.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="chí phèo nam cao sách nói audiobook dilib">
-          <h3>Chí Phèo</h3>
-          <p class="card-index"><span data-lang="vi">Nam Cao · bản đọc dilib.vn</span><span data-lang="en">Nam Cao · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Truyện ngắn kinh điển về người nông dân bị làng đẩy ra rìa.</span><span data-lang="en">The classic short story of a peasant pushed to the village's edge.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/8701-chi-pheo-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/chi-pheo-8701.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="việt nam sử lược trần trọng kim sách nói audiobook dilib">
-          <h3>Việt Nam Sử Lược</h3>
-          <p class="card-index"><span data-lang="vi">Trần Trọng Kim · bản đọc dilib.vn</span><span data-lang="en">Trần Trọng Kim · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Lược sử Việt Nam bằng chữ Quốc ngữ, in lần đầu năm 1920.</span><span data-lang="en">Vietnam's history in the national script, first printed in 1920.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/1748-viet-nam-su-luoc-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/viet-nam-su-luoc-1748.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="danh ngôn cổ học sách nói audiobook dilib">
-          <h3>Danh Ngôn Cổ Học</h3>
-          <p class="card-index"><span data-lang="vi">Nhiều tác giả · bản đọc dilib.vn</span><span data-lang="en">Various authors · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Tuyển câu nói của bậc hiền triết Đông Tây để nhâm nhi.</span><span data-lang="en">Sayings of Eastern and Western sages, gathered for slow reading.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/9804-danh-ngon-co-hoc-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/danh-ngon-co-hoc-9804.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="lời dậy cổ nhân sách nói audiobook dilib">
-          <h3>Lời Dậy Cổ Nhân</h3>
-          <p class="card-index"><span data-lang="vi">Nhiều tác giả · bản đọc dilib.vn</span><span data-lang="en">Various authors · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Đạo lý và kinh nghiệm sống truyền lại từ đời xưa.</span><span data-lang="en">Moral counsel and lived experience handed down from the past.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/12743-loi-day-co-nhan-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/loi-day-co-nhan-12743.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        </div>
-      </div>
-      <div class="disc-group">
-        <h3><span data-lang="vi">Truyện dân gian và âm nhạc — từ dilib.vn</span><span data-lang="en">Folk tales and music — from dilib.vn</span></h3>
-        <div class="disc-grid">
-        <article class="card audio-card" data-searchable="kho tàng truyện cổ tích việt nam nguyễn đổng chi sách nói audiobook dilib">
-          <h3>Kho Tàng Truyện Cổ Tích Việt Nam</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Đổng Chi · bản đọc dilib.vn</span><span data-lang="en">Nguyễn Đổng Chi · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Tuyển cổ tích Việt Nam kinh điển của Nguyễn Đổng Chi, đọc thành tiếng.</span><span data-lang="en">Nguyễn Đổng Chi's canonical Vietnamese tale collection, read aloud.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/14229-kho-tang-truyen-co-tich-viet-nam-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/kho-tang-truyen-co-tich-viet-nam-14229.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="108 truyện dân gian hay nhất thế giới ngọc khánh sách nói audiobook dilib">
-          <h3>108 Truyện Dân Gian Hay Nhất Thế Giới</h3>
-          <p class="card-index"><span data-lang="vi">Ngọc Khánh · bản đọc dilib.vn</span><span data-lang="en">Ngọc Khánh · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Truyện dân gian nhiều nước kể lại bằng tiếng Việt.</span><span data-lang="en">Folk tales from many countries retold in Vietnamese.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/6070-108-truyen-dan-gian-hay-nhat-the-gioi-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/108-truyen-dan-gian-hay-nhat-the-gioi-6070.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        <article class="card audio-card" data-searchable="âm nhạc truyền thống việt nam nguyễn thị mỹ linh sách nói audiobook dilib">
-          <h3>Âm Nhạc Truyền Thống Việt Nam</h3>
-          <p class="card-index"><span data-lang="vi">Nguyễn Thị Mỹ Linh · bản đọc dilib.vn</span><span data-lang="en">Nguyễn Thị Mỹ Linh · dilib.vn reading</span></p>
-          <p class="audio-meta"><span data-lang="vi">Cuốn sách về âm nhạc truyền thống đọc thành tiếng — cầu nối trực tiếp sang mục Âm nhạc của trang này.</span><span data-lang="en">The book on traditional music read aloud — a direct bridge to this site's music section.</span></p>
-          <audio controls preload="none" src="https://dilib.vn/img/audio/15908-am-nhac-truyen-thong-viet-nam-thuviensach.vn.mp3"></audio>
-          <p class="audio-meta"><a href="https://dilib.vn/am-nhac-truyen-thong-viet-nam-15908.html" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Trang sách gốc →</span><span data-lang="en">Open original book page →</span></a></p>
-        </article>
-        </div>
-      </div>
+      <ul class="jb-list jb-list--stack ab-list">
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="0" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">01</span>
+            <span class="jb-body"><span class="jb-name" data-lang="vi">Lời mở</span><span class="jb-name" data-lang="en">Opening word</span>
+            <span class="jb-writer">0:48</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/01-loi-mo.mp3" download aria-label="Tải chương 1 / Download chapter 1"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="1" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">02</span>
+            <span class="jb-body"><span class="jb-name">Một dòng chảy bị cắt khúc, rồi tự nối lại</span>
+            <span class="jb-writer">1:03</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/02-mot-dong-chay-bi-cat-khuc.mp3" download aria-label="Tải chương 2 / Download chapter 2"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="2" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">03</span>
+            <span class="jb-body"><span class="jb-name">Bảy mươi năm tình ca</span>
+            <span class="jb-writer">0:48</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/03-bay-muoi-nam-tinh-ca.mp3" download aria-label="Tải chương 3 / Download chapter 3"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="3" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">04</span>
+            <span class="jb-body"><span class="jb-name">Kệ đĩa hải ngoại</span>
+            <span class="jb-writer">0:39</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/04-ke-dia-hai-ngoai.mp3" download aria-label="Tải chương 4 / Download chapter 4"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="4" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">05</span>
+            <span class="jb-body"><span class="jb-name">Trước khi có phòng thu</span>
+            <span class="jb-writer">0:51</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/05-truoc-khi-co-phong-thu.mp3" download aria-label="Tải chương 5 / Download chapter 5"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="5" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">06</span>
+            <span class="jb-body"><span class="jb-name">Trang Mỹ Dung — mưa, bến xe và những cuộc chia tay</span>
+            <span class="jb-writer">1:18</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/06-trang-my-dung.mp3" download aria-label="Tải chương 6 / Download chapter 6"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="6" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">07</span>
+            <span class="jb-body"><span class="jb-name">Đĩa của người viết bài hát</span>
+            <span class="jb-writer">1:19</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/07-dia-cua-nguoi-viet-bai-hat.mp3" download aria-label="Tải chương 7 / Download chapter 7"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="7" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">08</span>
+            <span class="jb-body"><span class="jb-name">Hai hãng đĩa, hai nửa đất nước</span>
+            <span class="jb-writer">1:18</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/08-hai-hang-hai-nua-dat-nuoc.mp3" download aria-label="Tải chương 8 / Download chapter 8"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="8" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">09</span>
+            <span class="jb-body"><span class="jb-name">Nghe trên trang</span>
+            <span class="jb-writer">1:14</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/09-nghe-tren-trang.mp3" download aria-label="Tải chương 9 / Download chapter 9"><span aria-hidden="true">↓</span></a>
+        </li>
+        <li class="jb-row">
+          <button type="button" class="jb-play" data-mp-item="audiobook-nghe-lai-mot-the-ky" data-mp-jump="9" data-title="Nghe lại một thế kỷ">
+            <span class="jb-no">10</span>
+            <span class="jb-body"><span class="jb-name" data-lang="vi">Kết — một dòng nhạc sống vì còn người nghe</span><span class="jb-name" data-lang="en">Closing — a music that lives because someone listens</span>
+            <span class="jb-writer">0:44</span></span>
+          </button>
+          <a class="jb-src" href="https://github.com/myvietnam/myvietnam.github.io/releases/download/audiobook-nghe-lai-mot-the-ky/10-ket.mp3" download aria-label="Tải chương 10 / Download chapter 10"><span aria-hidden="true">↓</span></a>
+        </li>
+      </ul>
     </div>
   </section>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div><div class="footer-brand" data-lang="vi">Văn hóa Việt · Thư viện song ngữ</div><div class="footer-brand" data-lang="en">Vietnam Culture · Bilingual library</div>
-      <p data-lang="vi">Sách nói được lưu trên archive.org và phát trực tiếp từ dilib.vn. Trang web không lưu tệp âm thanh.</p><p data-lang="en">Audiobooks are hosted on archive.org and streamed from dilib.vn. The site stores no audio files.</p></div>
+      <p data-lang="vi">Sách nói được phát trực tiếp từ GitHub Releases. Trang web không lưu tệp âm thanh.</p><p data-lang="en">Audiobooks stream from GitHub Releases. The site stores no audio files.</p></div>
     <div class="footer-links"><a href="music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a><a href="library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a><a href="about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a></div>
   </div>
 </footer>
+<div class="nowbar" id="nowbar" hidden>
+  <div class="nowbar-cover" id="nowbar-cover"><span aria-hidden="true">♪</span><img id="nowbar-img" alt="" hidden></div>
+  <div class="nowbar-info">
+    <p class="nowbar-label"><span data-lang="vi">Đang phát</span><span data-lang="en">Now playing</span></p>
+    <p class="nowbar-title" id="nowbar-title">—</p>
+    <p class="nowbar-artist" id="nowbar-artist"></p>
+  </div>
+  <div class="nowbar-controls">
+    <button type="button" id="nowbar-prev" aria-label="Chương trước">◀◀</button>
+    <button type="button" id="nowbar-play" aria-label="Phát" aria-pressed="false">▶</button>
+    <button type="button" id="nowbar-next" aria-label="Chương sau">▶▶</button>
+  </div>
+  <div class="nowbar-seek">
+    <input type="range" id="nowbar-seek" min="0" max="100" value="0" step="1" aria-label="Tìm đoạn">
+    <span id="nowbar-time">0:00 / 0:00</span>
+  </div>
+  <button type="button" id="nowbar-top" aria-label="Lên đầu trang">↑</button>
+  <button type="button" id="nowbar-close" aria-label="Đóng thanh phát nhạc">×</button>
+</div>
 </body>
 </html>
-

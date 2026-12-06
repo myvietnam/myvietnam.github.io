@@ -49,7 +49,8 @@
   var BOOT_ITEM = {
     id: 'audiobook-nghe-lai-mot-the-ky',
     title: 'Nghe lại một thế kỷ',
-    artist: 'Sách nói · mười chương'
+    artistVi: 'Sách nói · mười chương',
+    artistEn: 'Audiobook · ten chapters'
   };
 
   function isEnglish() {
@@ -171,6 +172,12 @@
       var card = n.closest ? n.closest('.disc-card') : null;
       if (card) card.classList.toggle('is-current', on);
     });
+    // Chapter rows (audiobooks.html): the loaded chapter is marked.
+    Array.prototype.forEach.call(document.querySelectorAll('[data-mp-jump]'), function (n) {
+      var on = (n.getAttribute('data-mp-item') || BOOT_ITEM.id) === state.id &&
+               Number(n.getAttribute('data-mp-jump')) === state.index;
+      n.classList.toggle('is-current', on);
+    });
   }
 
   function dockFor(node, id) {
@@ -274,6 +281,27 @@
   }
 
   document.addEventListener('click', function (ev) {
+    var jump = ev.target.closest ? ev.target.closest('[data-mp-jump]') : null;
+    if (jump) {
+      ev.preventDefault();
+      var jid = jump.getAttribute('data-mp-item') || BOOT_ITEM.id;
+      var jdx = parseInt(jump.getAttribute('data-mp-jump'), 10) || 0;
+      var jt = jump.getAttribute('data-title');
+      if (jt) state.title = jt;
+      var ja = jump.getAttribute('data-artist');
+      if (ja) state.artist = ja;
+      if (state.id === jid && state.index === jdx) {
+        if (audio.paused) {
+          var rp = audio.play();
+          if (rp && rp.catch) rp.catch(function () {});
+        } else {
+          audio.pause();
+        }
+        return;
+      }
+      play(jid, jdx, true);
+      return;
+    }
     var node = ev.target.closest ? ev.target.closest('[data-embed]') : null;
     if (!node) return;
     var id = node.getAttribute('data-embed');
@@ -325,7 +353,7 @@
   initDocks();
   if (item(BOOT_ITEM.id)) {
     state.title = BOOT_ITEM.title;
-    state.artist = BOOT_ITEM.artist;
+    state.artist = isEnglish() ? BOOT_ITEM.artistEn : BOOT_ITEM.artistVi;
     play(BOOT_ITEM.id, 0, false);
   } else if (first) {
     state.title = first.getAttribute('data-title') || '';
