@@ -7583,274 +7583,6 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
-      "id": "user-07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh",
-      "title": "TTBN Tre - VA - Ho Chi Minh dep nhat ten nguoi (1996) [FLAC]",
-      "creator": "Various Artists",
-      "year": "",
-      "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
-      "cover": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/HCM001-CD.jpg",
-      "item": "https://archive.org/details/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh",
-      "tracks": [
-        {
-          "title": "Tieng hat giua rung Pac Bo (Nguyen Tai Tue) - To Quyen",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/01.%20Tieng%20hat%20giua%20rung%20Pac%20Bo%20%28Nguyen%20Tai%20Tue%29%20-%20To%20Quyen.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/01.%20Tieng%20hat%20giua%20rung%20Pac%20Bo%20%28Nguyen%20Tai%20Tue%29%20-%20To%20Quyen.mp3"
-        },
-        {
-          "title": "Tieng hat tu Thanh pho mang ten Nguoi (Cao Viet Bach; Dang Trung) - Quang Ly",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/02.%20Tieng%20hat%20tu%20Thanh%20pho%20mang%20ten%20Nguoi%20%28Cao%20Viet%20Bach%3B%20Dang%20Trung%29%20-%20Quang%20Ly.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/02.%20Tieng%20hat%20tu%20Thanh%20pho%20mang%20ten%20Nguoi%20%28Cao%20Viet%20Bach%3B%20Dang%20Trung%29%20-%20Quang%20Ly.mp3"
-        },
-        {
-          "title": "Mien Trung nho Bac (Thuan Yen) - Thu Hien",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/03.%20Mien%20Trung%20nho%20Bac%20%28Thuan%20Yen%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/03.%20Mien%20Trung%20nho%20Bac%20%28Thuan%20Yen%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Nhung bong hoa trong vuon Bac (Van Dung) - Thuy Duong",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/04.%20Nhung%20bong%20hoa%20trong%20vuon%20Bac%20%28Van%20Dung%29%20-%20Thuy%20Duong.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/04.%20Nhung%20bong%20hoa%20trong%20vuon%20Bac%20%28Van%20Dung%29%20-%20Thuy%20Duong.mp3"
-        },
-        {
-          "title": "Mien Nam nho mai on Nguoi (Luu Cau) - Tai Linh",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/05.%20Mien%20Nam%20nho%20mai%20on%20Nguoi%20%28Luu%20Cau%29%20-%20Tai%20Linh.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/05.%20Mien%20Nam%20nho%20mai%20on%20Nguoi%20%28Luu%20Cau%29%20-%20Tai%20Linh.mp3"
-        },
-        {
-          "title": "Trong cay lai nho den Nguoi (Do Nhuan) - Hong Nam",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/06.%20Trong%20cay%20lai%20nho%20den%20Nguoi%20%28Do%20Nhuan%29%20-%20Hong%20Nam.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/06.%20Trong%20cay%20lai%20nho%20den%20Nguoi%20%28Do%20Nhuan%29%20-%20Hong%20Nam.mp3"
-        },
-        {
-          "title": "Ho Chi Minh dep nhat ten nguoi (Tran Kiet Tuong) - Cao Minh",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/07.%20Ho%20Chi%20Minh%20dep%20nhat%20ten%20nguoi%20%28Tran%20Kiet%20Tuong%29%20-%20Cao%20Minh.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/07.%20Ho%20Chi%20Minh%20dep%20nhat%20ten%20nguoi%20%28Tran%20Kiet%20Tuong%29%20-%20Cao%20Minh.mp3"
-        },
-        {
-          "title": "Giua Mac Tu Khoa nghe cau ho Nghe Tinh (Tran Hoan; Quy Doan) - Thu Hien",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/08.%20Giua%20Mac%20Tu%20Khoa%20nghe%20cau%20ho%20Nghe%20Tinh%20%28Tran%20Hoan%3B%20Quy%20Doan%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/08.%20Giua%20Mac%20Tu%20Khoa%20nghe%20cau%20ho%20Nghe%20Tinh%20%28Tran%20Hoan%3B%20Quy%20Doan%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Goi toi Bac Ho - Kakapui (Dan ca Tay Nguyen; Tuong Vi) - Ro Cham Phiang",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/09.%20Goi%20toi%20Bac%20Ho%20-%20Kakapui%20%28Dan%20ca%20Tay%20Nguyen%3B%20Tuong%20Vi%29%20-%20Ro%20Cham%20Phiang.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/09.%20Goi%20toi%20Bac%20Ho%20-%20Kakapui%20%28Dan%20ca%20Tay%20Nguyen%3B%20Tuong%20Vi%29%20-%20Ro%20Cham%20Phiang.mp3"
-        },
-        {
-          "title": "Loi Bac dan truoc luc di xa (Tran Hoan) - Ngoc Yen",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/10.%20Loi%20Bac%20dan%20truoc%20luc%20di%20xa%20%28Tran%20Hoan%29%20-%20Ngoc%20Yen.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/10.%20Loi%20Bac%20dan%20truoc%20luc%20di%20xa%20%28Tran%20Hoan%29%20-%20Ngoc%20Yen.mp3"
-        },
-        {
-          "title": "Lien khuc Ho Chi Minh (Huy Thuc; Hoang Ha; Trieu Dang) - Hop ca",
-          "src": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/11.%20Lien%20khuc%20Ho%20Chi%20Minh%20%28Huy%20Thuc%3B%20Hoang%20Ha%3B%20Trieu%20Dang%29%20-%20Hop%20ca.flac",
-          "mp3": "https://archive.org/download/07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh/11.%20Lien%20khuc%20Ho%20Chi%20Minh%20%28Huy%20Thuc%3B%20Hoang%20Ha%3B%20Trieu%20Dang%29%20-%20Hop%20ca.mp3"
-        }
-      ]
-    },
-    {
-      "id": "user-02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan",
-      "title": "Saigon Audio - VA - Loi Bac dan truoc luc di xa (1999) [WAV]",
-      "creator": "Various Artists",
-      "year": "",
-      "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
-      "cover": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/HCM008-Front.jpg",
-      "item": "https://archive.org/details/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan",
-      "tracks": [
-        {
-          "title": "Dau chan phia truoc (Pham Minh Tuan; Ho Thi Ca) - Top ca",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/01.%20Dau%20chan%20phia%20truoc%20%28Pham%20Minh%20Tuan%3B%20Ho%20Thi%20Ca%29%20-%20Top%20ca.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/01.%20Dau%20chan%20phia%20truoc%20%28Pham%20Minh%20Tuan%3B%20Ho%20Thi%20Ca%29%20-%20Top%20ca.mp3"
-        },
-        {
-          "title": "Loi Bac dan truoc luc di xa (Tran Hoan) - Ai Xuan",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/02.%20Loi%20Bac%20dan%20truoc%20luc%20di%20xa%20%28Tran%20Hoan%29%20-%20Ai%20Xuan.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/02.%20Loi%20Bac%20dan%20truoc%20luc%20di%20xa%20%28Tran%20Hoan%29%20-%20Ai%20Xuan.mp3"
-        },
-        {
-          "title": "Tinh Bac sang doi ta (Luu Huu Phuoc) - Quang Ly",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/03.%20Tinh%20Bac%20sang%20doi%20ta%20%28Luu%20Huu%20Phuoc%29%20-%20Quang%20Ly.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/03.%20Tinh%20Bac%20sang%20doi%20ta%20%28Luu%20Huu%20Phuoc%29%20-%20Quang%20Ly.mp3"
-        },
-        {
-          "title": "Mien Nam nho mai on Nguoi (Luu Cau) - Thanh Thuy",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/04.%20Mien%20Nam%20nho%20mai%20on%20Nguoi%20%28Luu%20Cau%29%20-%20Thanh%20Thuy.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/04.%20Mien%20Nam%20nho%20mai%20on%20Nguoi%20%28Luu%20Cau%29%20-%20Thanh%20Thuy.mp3"
-        },
-        {
-          "title": "Bac dang cung chung chau hanh quan (Huy Thuc) - Top ca QK7",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/05.%20Bac%20dang%20cung%20chung%20chau%20hanh%20quan%20%28Huy%20Thuc%29%20-%20Top%20ca%20QK7.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/05.%20Bac%20dang%20cung%20chung%20chau%20hanh%20quan%20%28Huy%20Thuc%29%20-%20Top%20ca%20QK7.mp3"
-        },
-        {
-          "title": "Ben tuong dai Bac Ho (Le Giang) - Lan Ngoc",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/06.%20Ben%20tuong%20dai%20Bac%20Ho%20%28Le%20Giang%29%20-%20Lan%20Ngoc.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/06.%20Ben%20tuong%20dai%20Bac%20Ho%20%28Le%20Giang%29%20-%20Lan%20Ngoc.mp3"
-        },
-        {
-          "title": "Nguoi song mai trong long Mien Nam (Nguyen Dong Nai) - Quang Ly",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/07.%20Nguoi%20song%20mai%20trong%20long%20Mien%20Nam%20%28Nguyen%20Dong%20Nai%29%20-%20Quang%20Ly.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/07.%20Nguoi%20song%20mai%20trong%20long%20Mien%20Nam%20%28Nguyen%20Dong%20Nai%29%20-%20Quang%20Ly.mp3"
-        },
-        {
-          "title": "Vieng lang Bac (Hoang Hiep; Vien Phuong) - Thanh Thuy",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/08.%20Vieng%20lang%20Bac%20%28Hoang%20Hiep%3B%20Vien%20Phuong%29%20-%20Thanh%20Thuy.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/08.%20Vieng%20lang%20Bac%20%28Hoang%20Hiep%3B%20Vien%20Phuong%29%20-%20Thanh%20Thuy.mp3"
-        },
-        {
-          "title": "Tieng hat tu Thanh pho mang ten Nguoi (Cao Viet Bach; Dang Trung) - Ta Minh Tam",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/09.%20Tieng%20hat%20tu%20Thanh%20pho%20mang%20ten%20Nguoi%20%28Cao%20Viet%20Bach%3B%20Dang%20Trung%29%20-%20Ta%20Minh%20Tam.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/09.%20Tieng%20hat%20tu%20Thanh%20pho%20mang%20ten%20Nguoi%20%28Cao%20Viet%20Bach%3B%20Dang%20Trung%29%20-%20Ta%20Minh%20Tam.mp3"
-        },
-        {
-          "title": "Ho Chi Minh dep nhat ten Nguoi (Tran Kiet Tuong) - Cao Minh",
-          "src": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/10.%20Ho%20Chi%20Minh%20dep%20nhat%20ten%20Nguoi%20%28Tran%20Kiet%20Tuong%29%20-%20Cao%20Minh.wav",
-          "mp3": "https://archive.org/download/02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan/10.%20Ho%20Chi%20Minh%20dep%20nhat%20ten%20Nguoi%20%28Tran%20Kiet%20Tuong%29%20-%20Cao%20Minh.mp3"
-        }
-      ]
-    },
-    {
-      "id": "user-01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy",
-      "title": "DIHAVINA - VA - Bac Ho mot tinh yeu bao la (2005) [FLAC]",
-      "creator": "Various Artists",
-      "year": "",
-      "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
-      "cover": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/HCM003-CD.jpg",
-      "item": "https://archive.org/details/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy",
-      "tracks": [
-        {
-          "title": "Xon xao ben cang Nha Rong (Ho Huu Thoi) - Trong Thuy",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/01.%20Xon%20xao%20ben%20cang%20Nha%20Rong%20%28Ho%20Huu%20Thoi%29%20-%20Trong%20Thuy.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/01.%20Xon%20xao%20ben%20cang%20Nha%20Rong%20%28Ho%20Huu%20Thoi%29%20-%20Trong%20Thuy.mp3"
-        },
-        {
-          "title": "Giua Mac Tu Khoa nghe cau ho Nghe Tinh (Tran Hoan; Quy Doan) - Thu Hien",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/02.%20Giua%20Mac%20Tu%20Khoa%20nghe%20cau%20ho%20Nghe%20Tinh%20%28Tran%20Hoan%3B%20Quy%20Doan%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/02.%20Giua%20Mac%20Tu%20Khoa%20nghe%20cau%20ho%20Nghe%20Tinh%20%28Tran%20Hoan%3B%20Quy%20Doan%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Dem nghe hat do dua nho Bac (An Thuyen) - Thanh Hoa",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/03.%20Dem%20nghe%20hat%20do%20dua%20nho%20Bac%20%28An%20Thuyen%29%20-%20Thanh%20Hoa.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/03.%20Dem%20nghe%20hat%20do%20dua%20nho%20Bac%20%28An%20Thuyen%29%20-%20Thanh%20Hoa.mp3"
-        },
-        {
-          "title": "Tieng hat giua rung Pac Bo (Nguyen Tai Tue) - Thanh Vinh; Top ca nu",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/04.%20Tieng%20hat%20giua%20rung%20Pac%20Bo%20%28Nguyen%20Tai%20Tue%29%20-%20Thanh%20Vinh%3B%20Top%20ca%20nu.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/04.%20Tieng%20hat%20giua%20rung%20Pac%20Bo%20%28Nguyen%20Tai%20Tue%29%20-%20Thanh%20Vinh%3B%20Top%20ca%20nu.mp3"
-        },
-        {
-          "title": "Viet Bac nho on Bac Ho (Pham Tuyen) - Tuyet Thanh; Top ca nu",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/05.%20Viet%20Bac%20nho%20on%20Bac%20Ho%20%28Pham%20Tuyen%29%20-%20Tuyet%20Thanh%3B%20Top%20ca%20nu.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/05.%20Viet%20Bac%20nho%20on%20Bac%20Ho%20%28Pham%20Tuyen%29%20-%20Tuyet%20Thanh%3B%20Top%20ca%20nu.mp3"
-        },
-        {
-          "title": "Bac Ho song mai voi Tay Nguyen (Le Loi) - Le Dung",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/06.%20Bac%20Ho%20song%20mai%20voi%20Tay%20Nguyen%20%28Le%20Loi%29%20-%20Le%20Dung.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/06.%20Bac%20Ho%20song%20mai%20voi%20Tay%20Nguyen%20%28Le%20Loi%29%20-%20Le%20Dung.mp3"
-        },
-        {
-          "title": "Trong cay lai nho den Nguoi (Dan Ca Nghẹ Tĩnh) - Thu Hien",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/07.%20Trong%20cay%20lai%20nho%20den%20Nguoi%20%28Dan%20Ca%20Nghe%CC%A3%20Ti%CC%83nh%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/07.%20Trong%20cay%20lai%20nho%20den%20Nguoi%20%28Dan%20Ca%20Nghe%CC%A3%20Ti%CC%83nh%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Ho Chi Minh dep nhat ten Nguoi (Tran Kiet Tuong) - Kieu Hung",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/08.%20Ho%20Chi%20Minh%20dep%20nhat%20ten%20Nguoi%20%28Tran%20Kiet%20Tuong%29%20-%20Kieu%20Hung.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/08.%20Ho%20Chi%20Minh%20dep%20nhat%20ten%20Nguoi%20%28Tran%20Kiet%20Tuong%29%20-%20Kieu%20Hung.mp3"
-        },
-        {
-          "title": "Nguoi la niem tin tat thang (Chu Minh) - Quang Tho",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/09.%20Nguoi%20la%20niem%20tin%20tat%20thang%20%28Chu%20Minh%29%20-%20Quang%20Tho.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/09.%20Nguoi%20la%20niem%20tin%20tat%20thang%20%28Chu%20Minh%29%20-%20Quang%20Tho.mp3"
-        },
-        {
-          "title": "Tieng hat tu Thanh pho mang ten Nguoi (Cao Viet Bach; Dang Trung) - Huu Noi; Dan HX",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/10.%20Tieng%20hat%20tu%20Thanh%20pho%20mang%20ten%20Nguoi%20%28Cao%20Viet%20Bach%3B%20Dang%20Trung%29%20-%20Huu%20Noi%3B%20Dan%20HX.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/10.%20Tieng%20hat%20tu%20Thanh%20pho%20mang%20ten%20Nguoi%20%28Cao%20Viet%20Bach%3B%20Dang%20Trung%29%20-%20Huu%20Noi%3B%20Dan%20HX.mp3"
-        },
-        {
-          "title": "Bac Ho mot tinh yeu bao la (Thuan Yen) - Thanh Hoa",
-          "src": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/11.%20Bac%20Ho%20mot%20tinh%20yeu%20bao%20la%20%28Thuan%20Yen%29%20-%20Thanh%20Hoa.flac",
-          "mp3": "https://archive.org/download/01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy/11.%20Bac%20Ho%20mot%20tinh%20yeu%20bao%20la%20%28Thuan%20Yen%29%20-%20Thanh%20Hoa.mp3"
-        }
-      ]
-    },
-    {
-      "id": "user-01.-tu-lang-sen-pham-tuyen-thu-hien",
-      "title": "Thu Hien - Loi ca dang Bac (2005) [FLAC] {TTBN Tre}",
-      "creator": "Thu Hien",
-      "year": "",
-      "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "vietnamese",
-      "cover": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/HCM004-Front.jpg",
-      "item": "https://archive.org/details/01.-tu-lang-sen-pham-tuyen-thu-hien",
-      "tracks": [
-        {
-          "title": "Tu lang Sen (Pham Tuyen) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/01.%20Tu%20lang%20Sen%20%28Pham%20Tuyen%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/01.%20Tu%20lang%20Sen%20%28Pham%20Tuyen%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Bac Ho mot tinh yeu bao la (Thuan Yen) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/02.%20Bac%20Ho%20mot%20tinh%20yeu%20bao%20la%20%28Thuan%20Yen%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/02.%20Bac%20Ho%20mot%20tinh%20yeu%20bao%20la%20%28Thuan%20Yen%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Nguoi ve tham que (Thuan Yen) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/03.%20Nguoi%20ve%20tham%20que%20%28Thuan%20Yen%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/03.%20Nguoi%20ve%20tham%20que%20%28Thuan%20Yen%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Hoa sen thap Muoi (Truong Quang Luc) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/04.%20Hoa%20sen%20thap%20Muoi%20%28Truong%20Quang%20Luc%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/04.%20Hoa%20sen%20thap%20Muoi%20%28Truong%20Quang%20Luc%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Loi Bac dan truoc luc di xa (Tran Hoan) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/05.%20Loi%20Bac%20dan%20truoc%20luc%20di%20xa%20%28Tran%20Hoan%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/05.%20Loi%20Bac%20dan%20truoc%20luc%20di%20xa%20%28Tran%20Hoan%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Ben lang Bac Ho (Dan Huyen) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/06.%20Ben%20lang%20Bac%20Ho%20%28Dan%20Huyen%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/06.%20Ben%20lang%20Bac%20Ho%20%28Dan%20Huyen%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Chung con canh giac ngu cua Nguoi (Nguyen Dang Nuoc) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/07.%20Chung%20con%20canh%20giac%20ngu%20cua%20Nguoi%20%28Nguyen%20Dang%20Nuoc%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/07.%20Chung%20con%20canh%20giac%20ngu%20cua%20Nguoi%20%28Nguyen%20Dang%20Nuoc%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Doi dep Bac Ho (Van An; Ta Huu Yen) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/08.%20Doi%20dep%20Bac%20Ho%20%28Van%20An%3B%20Ta%20Huu%20Yen%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/08.%20Doi%20dep%20Bac%20Ho%20%28Van%20An%3B%20Ta%20Huu%20Yen%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Mien Trung nho Bac (Thuan Yen) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/09.%20Mien%20Trung%20nho%20Bac%20%28Thuan%20Yen%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/09.%20Mien%20Trung%20nho%20Bac%20%28Thuan%20Yen%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Tham Ben Nha Rong (Tran Hoan) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/10.%20Tham%20Ben%20Nha%20Rong%20%28Tran%20Hoan%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/10.%20Tham%20Ben%20Nha%20Rong%20%28Tran%20Hoan%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Ho Chi Minh dep nhat ten Nguoi (Tran Kiet Tuong) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/11.%20Ho%20Chi%20Minh%20dep%20nhat%20ten%20Nguoi%20%28Tran%20Kiet%20Tuong%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/11.%20Ho%20Chi%20Minh%20dep%20nhat%20ten%20Nguoi%20%28Tran%20Kiet%20Tuong%29%20-%20Thu%20Hien.mp3"
-        },
-        {
-          "title": "Loi ca dang Bac (Trong Loan) - Thu Hien",
-          "src": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/12.%20Loi%20ca%20dang%20Bac%20%28Trong%20Loan%29%20-%20Thu%20Hien.flac",
-          "mp3": "https://archive.org/download/01.-tu-lang-sen-pham-tuyen-thu-hien/12.%20Loi%20ca%20dang%20Bac%20%28Trong%20Loan%29%20-%20Thu%20Hien.mp3"
-        }
-      ]
-    },
-    {
       "id": "user-02-quy-trang-lay-chi-lam-thu-giai-phien",
       "title": "Various Artists - Giua Toi Hom Ram (Dan ca Quan ho Bac Ninh) (2010) [FLAC]",
       "creator": "Various Artists",
@@ -14064,16 +13796,15 @@ window.ARCHIVE_AUDIOPHILE = {
       "headingVi": "Thu Hien",
       "headingEn": "Thu Hien",
       "vi": [
-        "Thu Hien là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 3 đĩa và 33 bản thu được sưu tầm. Các đĩa mang tựa đề như “Thu Hien - Loi ca dang Bac (2005) [FLAC] {TTBN Tre}”, “Thu Hien - Cau ho ben bo Hien Luong (2008) [FLAC]”, “Thu Hien - Tinh tham duyen que (1996) [FLAC]” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
+        "Thu Hien là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 2 đĩa và 21 bản thu được sưu tầm. Các đĩa mang tựa đề như “Thu Hien - Cau ho ben bo Hien Luong (2008) [FLAC]”, “Thu Hien - Tinh tham duyen que (1996) [FLAC]” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là không ghi năm cụ thể.",
         "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
       ],
       "en": [
-        "Thu Hien appears on this high-fidelity shelf with 3 discs and 33 collected tracks. Titles such as “Thu Hien - Loi ca dang Bac (2005) [FLAC] {TTBN Tre}”, “Thu Hien - Cau ho ben bo Hien Luong (2008) [FLAC]”, “Thu Hien - Tinh tham duyen que (1996) [FLAC]” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
+        "Thu Hien appears on this high-fidelity shelf with 2 discs and 21 collected tracks. Titles such as “Thu Hien - Cau ho ben bo Hien Luong (2008) [FLAC]”, “Thu Hien - Tinh tham duyen que (1996) [FLAC]” point to a themed run of songs rather than a chart-led selection; the collector's dates: no year given in the source.",
         "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
       ],
       "name": "Thu Hien",
       "releases": [
-        "user-01.-tu-lang-sen-pham-tuyen-thu-hien",
         "user-08-noi-trong-len-nui-rung-oi-hoang-van",
         "user-10-qua-ngo-nha-em-vinh-su-co-phuong"
       ]
@@ -14275,11 +14006,11 @@ window.ARCHIVE_AUDIOPHILE = {
       "headingVi": "Various Artists",
       "headingEn": "Various Artists",
       "vi": [
-        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 74 đĩa và 1073 bản thu được sưu tầm. Các đĩa mang tựa đề như “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 1995–2006.",
+        "Various Artists là một trong những giọng ca có mặt trong kệ âm thanh chất lượng cao này, với 71 đĩa và 1041 bản thu được sưu tầm. Các đĩa mang tựa đề như “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” cho thấy một dải tình ca được chọn theo chủ đề hơn là theo xu hướng; năm phát hành ghi trong bộ sưu tập là 1995–2006.",
         "Toàn bộ tệp được đăng trên archive.org dưới dạng FLAC hoặc WAV nguyên bản, có ảnh bìa và phát được ngay trong trang. Chúng tôi chỉ sắp xếp lại và viết phần dẫn; âm thanh nằm trên máy chủ archive.org."
       ],
       "en": [
-        "Various Artists appears on this high-fidelity shelf with 74 discs and 1073 collected tracks. Titles such as “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” point to a themed run of songs rather than a chart-led selection; the collector's dates: 1995–2006.",
+        "Various Artists appears on this high-fidelity shelf with 71 discs and 1041 collected tracks. Titles such as “6 CD Tran Thai Hoa”, “Hợp tuyển 100 ca khúc Bolero hay nhất — phần 2 (62–100)”, “Canh Thiep Dau Xuan-Guitar” point to a themed run of songs rather than a chart-led selection; the collector's dates: 1995–2006.",
         "All files are uploaded to archive.org as original FLAC or WAV transfers, with cover art and in-page playback. We have only rearranged them and written this introduction; the audio stays on archive.org's servers."
       ],
       "name": "Various Artists",
@@ -14329,9 +14060,6 @@ window.ARCHIVE_AUDIOPHILE = {
         "nxb-cd-album-6-dieu-gian-di-320kbps",
         "nxb-cd-album-10-pho-cu-cua-toi-320kbps",
         "nxb-cd-album-5-ve-lai-pho-xua-320kbps",
-        "user-07.-ho-chi-minh-dep-nhat-ten-nguoi-tran-kiet-tuong-cao-minh",
-        "user-02.-loi-bac-dan-truoc-luc-di-xa-tran-hoan-ai-xuan",
-        "user-01.-xon-xao-ben-cang-nha-rong-ho-huu-thoi-trong-thuy",
         "user-02-quy-trang-lay-chi-lam-thu-giai-phien",
         "user-04-hong-nhung-tinh-khuc-24",
         "user-09-ngoc-anh-trong-anh-chop-so-phan-loi-y-nhi",
