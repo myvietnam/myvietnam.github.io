@@ -4121,7 +4121,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Nhac 11.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-11/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-11/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-11",
       "tracks": [
         {
@@ -4213,7 +4213,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Twelve FLAC tracks from a Chinese vocal collection.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-2-chinese/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-2-chinese/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-2-chinese",
       "tracks": [
         {
