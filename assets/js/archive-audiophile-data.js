@@ -12904,6 +12904,78 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "acct-vn-audiophile-world-of-warcraft-20-years-of-music",
+      "title": "World of Warcraft 20 Years of Music",
+      "creator": "World of Warcraft 20 Years of Music",
+      "year": "",
+      "note": "Vietnamese CD uploaded to the phamduchai2025 archive.org account.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-world-of-warcraft-20-years-of-music",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-06.mp3"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-07.mp3"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-09.mp3"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-10.mp3"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-11.mp3"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-12.mp3"
+        }
+      ]
+    },
+    {
       "id": "acct-vn-audiophile-hoa-mi-le-tan-quoc-mot-mai-em-di",
       "title": "Hoạ Mi Lê Tấn Quốc Một mai em đi",
       "creator": "Hoạ Mi Lê Tấn Quốc Một mai em đi",
