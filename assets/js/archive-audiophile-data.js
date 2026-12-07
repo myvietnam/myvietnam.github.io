@@ -5175,7 +5175,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Bên đời hưu quạnh.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-b-n-d-i-h-u-qu-nh",
       "tracks": [
         {
@@ -5237,7 +5237,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Như cánh vạc bay.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-nh-c-nh-v-c-bay",
       "tracks": [
         {
@@ -5314,7 +5314,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Khánh Ly - Thương một người.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i",
       "tracks": [
         {
@@ -10391,7 +10391,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Tiếng hát Duy Khánh.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-ti-ng-h-t-duy-kh-nh/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ti-ng-h-t-duy-kh-nh",
       "tracks": [
         {
@@ -11892,7 +11892,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Vĩnh Thuyên Kim collection; 28 tracks.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-vinh-thuyen-kim",
       "tracks": [
         {
