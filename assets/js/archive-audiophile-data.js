@@ -2758,7 +2758,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Canh Thiep Dau Xuan-Guitar.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-canh-thiep-dau-xuan-guitar/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-canh-thiep-dau-xuan-guitar",
       "tracks": [
         {
@@ -3995,7 +3995,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Eleven multichannel WAV transfers of Đức Huy songs.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-duc-huy-dts51/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-duc-huy-dts51/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-duc-huy-dts51",
       "tracks": [
         {
@@ -4499,7 +4499,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Instrumental guitar lullabies and gentle arrangements.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-guitar-hoa-tau-nhac-ru",
       "tracks": [
         {
@@ -5054,7 +5054,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Huyen - Randy.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-huyen-randy/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-huyen-randy/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-huyen-randy",
       "tracks": [
         {
@@ -5483,7 +5483,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2025",
       "note": "Forty-track collection of Vietnamese ballads and acoustic arrangements.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-lan-nha-nha-2025",
       "tracks": [
         {
@@ -6162,7 +6162,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2018",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai niem 1 (2018).",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-1-2018/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-1-2018",
       "tracks": [
         {
@@ -6244,7 +6244,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2019",
       "note": "Bolero standards from the Hoài Niệm series, recorded at Phòng trà Quang Nguyên.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-2-2019/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-2-2019",
       "tracks": [
         {
@@ -6326,7 +6326,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2020",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 3 (2020).",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-3-2020/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-3-2020",
       "tracks": [
         {
@@ -6403,7 +6403,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2020",
       "note": "Ballads from the Hoài Niệm series, recorded at Phòng trà Quang Nguyên.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-4-2020/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-4-2020",
       "tracks": [
         {
@@ -6485,7 +6485,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2021",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 5 (2021).",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5-2021/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-5-2021",
       "tracks": [
         {
@@ -6572,7 +6572,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2022",
       "note": "Collected lossless transfer discovered in E:/Music/Mac Thuy - Hoai Niem 6 (2022).",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-6-2022",
       "tracks": [
         {
@@ -7306,7 +7306,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "DTS 5.1 drum showcase; 13 tracks of Chinese percussion recorded for surround playback.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-12-long-gu",
       "tracks": [
         {
@@ -7462,7 +7462,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2005",
       "note": "Self-titled 2005 Mandarin pop album, single-file WAV transfer.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-15-chen-hao-2005/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-15-chen-hao-2005/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-15-chen-hao-2005",
       "tracks": [
         {
@@ -7479,7 +7479,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Mandarin vocal album.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa",
       "tracks": [
         {
@@ -7546,7 +7546,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Yunnan-themed Mandarin folk-pop album.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-18-wan-xin-yunnan",
       "tracks": [
         {
@@ -7623,7 +7623,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Bamboo flute (dizi) instrumentals.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-19-chen-yue-yuanxing",
       "tracks": [
         {
@@ -7685,7 +7685,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Theme songs from TVB wuxia drama serials of the 1990s, including 笑傲江湖, 射雕英雄传, 天龙八部 and 神雕侠侣.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-20-tvb-drama-themes",
       "tracks": [
         {
@@ -7802,7 +7802,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "HQII reissue, 24-bit mastering; single-file WAV transfer.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-21-chen-guo-xiju-rensheng/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-21-chen-guo-xiju-rensheng/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-21-chen-guo-xiju-rensheng",
       "tracks": [
         {
@@ -8090,7 +8090,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Self-titled Mandarin vocal album.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-22-yang-manli",
       "tracks": [
         {
@@ -9568,7 +9568,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Career-spanning selection of Vietnamese pop and R&B.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-soobin-hoang-son-tuyen-tap",
       "tracks": [
         {
@@ -10130,7 +10130,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Vietnamese vocal group collection.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-the-men-tuyen-tap",
       "tracks": [
         {
@@ -11020,7 +11020,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Nine FLAC tracks from the Chinese singer Ulan.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-ulan-chinese/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-ulan-chinese/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ulan-chinese",
       "tracks": [
         {
