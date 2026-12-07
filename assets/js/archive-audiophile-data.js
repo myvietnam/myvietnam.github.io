@@ -623,62 +623,62 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Anh mat am ap",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-01.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-01.mp3"
         },
         {
           "title": "Chi em voi mua",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-02.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-02.mp3"
         },
         {
           "title": "Co don tim den",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-03.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-03.mp3"
         },
         {
           "title": "Em muon chia tay",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-04.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-04.mp3"
         },
         {
           "title": "Em yeu anh nhieu lam",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-05.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-05.mp3"
         },
         {
           "title": "Ich ki",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-06.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-06.mp3"
         },
         {
           "title": "Ki uc cua mua",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-07.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-07.mp3"
         },
         {
           "title": "Lat lai ki uc",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-08.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-08.mp3"
         },
         {
           "title": "Ngoc nghech",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-09.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-09.mp3"
         },
         {
           "title": "Nhung hat nang sau mua",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-10.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-10.mp3"
         },
         {
           "title": "Song trong qua khu",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-11.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-11.mp3"
         },
         {
           "title": "Tin vao mot loi hua",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-12.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-12.mp3"
         }
       ]
     },
@@ -2791,52 +2791,52 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Căn Nhà Màu Tím (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-01.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-01.mp3"
         },
         {
           "title": "Giọt Buồn Không Tên (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-02.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-02.mp3"
         },
         {
           "title": "Hai Mái Nhà Tranh (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-03.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-03.mp3"
         },
         {
           "title": "Hai Mùa Mưa (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-04.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-04.mp3"
         },
         {
           "title": "Hoa Nở Về Đêm (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-05.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-05.mp3"
         },
         {
           "title": "Kẻ Ở Miền Xa (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-06.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-06.mp3"
         },
         {
           "title": "Quán Nửa Khuya (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-07.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-07.mp3"
         },
         {
           "title": "Sương Lạnh Chiều Đông (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-08.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-08.mp3"
         },
         {
           "title": "Đoạn Tuyệt (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-09.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-09.mp3"
         },
         {
           "title": "Đường Tím Bằng Lăng (Hòa Tấu Guitar)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-10.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/track-10.mp3"
         }
       ]
     },
@@ -2863,42 +2863,42 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Tương Tư Nàng Ca Sĩ (Nhạc Không Lời)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-03.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-03.mp3"
         },
         {
           "title": "Tội Tình (Nhạc Không Lời)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-04.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-04.mp3"
         },
         {
           "title": "Xin Gọi Nhau Là Cố Nhân (Nhạc Không Lời)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-05.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-05.mp3"
         },
         {
           "title": "Xin Làm Người Xa Lạ (Nhạc Không Lời)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-06.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-06.mp3"
         },
         {
           "title": "Xin Thời Gian Qua Mau (Nhạc Không Lời)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-07.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-07.mp3"
         },
         {
           "title": "Xin Trả Lại Thời Gian (Nhạc Không Lời)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-08.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-08.mp3"
         },
         {
           "title": "Xóm Đêm (Nhạc Không Lời)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-09.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-09.mp3"
         },
         {
           "title": "Đồi Thông Hai Mộ (Nhạc Không Lời)",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-10.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-nhac-ru/track-10.mp3"
         }
       ]
     },
@@ -3598,6 +3598,218 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 14",
           "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-14.wav",
           "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "lan-nha-nha-2025",
+      "title": "Nhã 2025",
+      "creator": "Lân Nhã",
+      "year": "2025",
+      "note": "Forty-track collection of Vietnamese ballads and acoustic arrangements.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-lan-nha-nha-2025",
+      "tracks": [
+        {
+          "title": "Chớm Đông",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-01.mp3"
+        },
+        {
+          "title": "Câu Kinh Tình Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-02.mp3"
+        },
+        {
+          "title": "Có Những Phai Tàn",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-03.mp3"
+        },
+        {
+          "title": "Hoàng Hôn Buông Xuống",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-04.mp3"
+        },
+        {
+          "title": "Hết Ngày Hôm Nay",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-05.mp3"
+        },
+        {
+          "title": "Khi Mùa Đông Tàn Phai",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-06.mp3"
+        },
+        {
+          "title": "Kỷ Niệm Chiều Mưa",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-07.mp3"
+        },
+        {
+          "title": "Lối Cũ Ta Về",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-08.mp3"
+        },
+        {
+          "title": "Mong Manh Tình Về",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-09.mp3"
+        },
+        {
+          "title": "Mãi Yêu Mình Em (2025 Version)",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-10.mp3"
+        },
+        {
+          "title": "Mỗi Ngày Tôi Chọn Một Niềm Vui",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-11.mp3"
+        },
+        {
+          "title": "Một Lần Nữa Thôi",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-12.mp3"
+        },
+        {
+          "title": "Niềm Đau Chôn Giấu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-13.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-13.mp3"
+        },
+        {
+          "title": "Phượng Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-14.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-14.mp3"
+        },
+        {
+          "title": "Thời Gian Nào Phai Dấu (2025 Version)",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-15.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-15.mp3"
+        },
+        {
+          "title": "Trước Khi Ngày Mai Đến (2025 Version)",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-16.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-16.mp3"
+        },
+        {
+          "title": "Xin Cho Em",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-17.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-17.mp3"
+        },
+        {
+          "title": "Đón Em Về",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-18.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-18.mp3"
+        },
+        {
+          "title": "Đôi Bờ",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-19.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-19.mp3"
+        },
+        {
+          "title": "Để Gió Cuốn Đi",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-20.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-20.mp3"
+        },
+        {
+          "title": "Chiếc Lá Mùa Đông",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-21.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-21.mp3"
+        },
+        {
+          "title": "Có Nhớ Đêm Nào",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-22.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-22.mp3"
+        },
+        {
+          "title": "Mùa Hè Đẹp Nhất",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-23.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-23.mp3"
+        },
+        {
+          "title": "Như Đã Dấu Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-24.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-24.mp3"
+        },
+        {
+          "title": "Xa Em Kỉ Niệm",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-25.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-25.mp3"
+        },
+        {
+          "title": "Điều Gì Đó",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-26.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-26.mp3"
+        },
+        {
+          "title": "Bao Giờ Biết Tương Tư",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-27.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-27.mp3"
+        },
+        {
+          "title": "Rồi Mai Tôi Đưa Em",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-28.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-28.mp3"
+        },
+        {
+          "title": "Đường Xa Ướt Mưa",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-29.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-29.mp3"
+        },
+        {
+          "title": "Tình Nồng",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-30.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-30.mp3"
+        },
+        {
+          "title": "Chiều Một Mình Qua Phố",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-31.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-31.mp3"
+        },
+        {
+          "title": "Lại Gần Hôn Anh",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-32.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-32.mp3"
+        },
+        {
+          "title": "Mashup Kathy Kathy x Vì Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-33.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-33.mp3"
+        },
+        {
+          "title": "Mong Manh Tình Về",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-34.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-34.mp3"
+        },
+        {
+          "title": "Một Thuở Yêu Người",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-35.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-35.mp3"
+        },
+        {
+          "title": "Như Đã Dấu Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-36.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-36.mp3"
+        },
+        {
+          "title": "Bonjour Việt Nam",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-37.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-37.mp3"
+        },
+        {
+          "title": "Một Thời Để Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-38.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-38.mp3"
+        },
+        {
+          "title": "Người Tình Vạn Dặm",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-39.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-39.mp3"
+        },
+        {
+          "title": "Trời Còn Làm Mưa Mãi",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-40.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025/track-40.mp3"
         }
       ]
     },
@@ -4641,6 +4853,160 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "nhac-12-long-gu",
+      "title": "龙鼓",
+      "creator": "刘三藏",
+      "year": "",
+      "note": "DTS 5.1 drum showcase; 13 tracks of Chinese percussion recorded for surround playback.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-12-long-gu",
+      "tracks": [
+        {
+          "title": "01.篆音",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-01.mp3"
+        },
+        {
+          "title": "02.卫神",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-02.mp3"
+        },
+        {
+          "title": "03.醉童",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-03.mp3"
+        },
+        {
+          "title": "04.催征",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-04.mp3"
+        },
+        {
+          "title": "05.青花瓷",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-05.mp3"
+        },
+        {
+          "title": "06.金刚",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-06.mp3"
+        },
+        {
+          "title": "07.戏鼓",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-07.mp3"
+        },
+        {
+          "title": "08.东归",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-08.mp3"
+        },
+        {
+          "title": "09.箫舞",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-09.mp3"
+        },
+        {
+          "title": "10.黑白旗",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-10.mp3"
+        },
+        {
+          "title": "11.少林龙鼓",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-11.mp3"
+        },
+        {
+          "title": "12.破晓",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-12.mp3"
+        },
+        {
+          "title": "13.鼓破天",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu/track-13.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-12-long-gu-v2",
+      "title": "龙鼓",
+      "creator": "刘三藏",
+      "year": "",
+      "note": "DTS 5.1 drum showcase; 13 tracks of Chinese percussion recorded for surround playback. Re-uploaded under a fresh identifier after vn-audiophile-nhac-12-long-gu stopped persisting files.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-12-long-gu-v2",
+      "tracks": [
+        {
+          "title": "01.篆音",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-01.mp3"
+        },
+        {
+          "title": "02.卫神",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-02.mp3"
+        },
+        {
+          "title": "03.醉童",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-03.mp3"
+        },
+        {
+          "title": "04.催征",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-04.mp3"
+        },
+        {
+          "title": "05.青花瓷",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-05.mp3"
+        },
+        {
+          "title": "06.金刚",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-06.mp3"
+        },
+        {
+          "title": "07.戏鼓",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-07.mp3"
+        },
+        {
+          "title": "08.东归",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-08.mp3"
+        },
+        {
+          "title": "09.箫舞",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-09.mp3"
+        },
+        {
+          "title": "10.黑白旗",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-10.mp3"
+        },
+        {
+          "title": "11.少林龙鼓",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-11.mp3"
+        },
+        {
+          "title": "12.破晓",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-12.mp3"
+        },
+        {
+          "title": "13.鼓破天",
+          "src": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-12-long-gu-v2/track-13.mp3"
+        }
+      ]
+    },
+    {
       "id": "nhac-13-jin-zhi-miao-tan-vol1",
       "title": "金指妙弹 — 电子琴演奏 Vol. 1",
       "creator": "电子琴演奏",
@@ -4670,52 +5036,52 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "一克拉的眼泪",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-01.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-01.mp3"
         },
         {
           "title": "世界的秘密",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-02.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-02.mp3"
         },
         {
           "title": "做你的秒钟",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-03.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-03.mp3"
         },
         {
           "title": "就要我滋味",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-04.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-04.mp3"
         },
         {
           "title": "幸运草",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-05.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-05.mp3"
         },
         {
           "title": "心悸",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-06.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-06.mp3"
         },
         {
           "title": "放飞美丽",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-07.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-07.mp3"
         },
         {
           "title": "毛毛雨",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-08.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-08.mp3"
         },
         {
           "title": "泡芙女孩",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-09.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-09.mp3"
         },
         {
           "title": "爱的延长赛",
           "src": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-10.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-14-liu-yifei/track-10.mp3"
         }
       ]
     },
@@ -4765,6 +5131,212 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "大哥搭档",
           "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-04.flac",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi/track-04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-17-mei-xiaoqin-xiaosa",
+      "title": "潇洒",
+      "creator": "梅小琴",
+      "year": "",
+      "note": "Mandarin vocal album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa",
+      "tracks": [
+        {
+          "title": "刀剑如梦",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-01.mp3"
+        },
+        {
+          "title": "南屏晚钟",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-02.mp3"
+        },
+        {
+          "title": "夜来香 (国、粤)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-03.mp3"
+        },
+        {
+          "title": "心太软",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-04.mp3"
+        },
+        {
+          "title": "怨苍天变了心",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-05.mp3"
+        },
+        {
+          "title": "浪人情歌",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-06.mp3"
+        },
+        {
+          "title": "潇洒走一回",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-07.mp3"
+        },
+        {
+          "title": "爱之初体验",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-08.mp3"
+        },
+        {
+          "title": "耶利亚女郎",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-09.mp3"
+        },
+        {
+          "title": "贝加尔湖畔",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-10.mp3"
+        },
+        {
+          "title": "金风玉露",
+          "src": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-17-mei-xiaoqin-xiaosa/track-11.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-18-wan-xin-yunnan",
+      "title": "我要去云南",
+      "creator": "万昕",
+      "year": "",
+      "note": "Yunnan-themed Mandarin folk-pop album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-18-wan-xin-yunnan",
+      "tracks": [
+        {
+          "title": "云儿的去向",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-01.mp3"
+        },
+        {
+          "title": "你不会回来",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-02.mp3"
+        },
+        {
+          "title": "天空",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-03.mp3"
+        },
+        {
+          "title": "孔雀的故乡",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-04.mp3"
+        },
+        {
+          "title": "宽恕",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-05.mp3"
+        },
+        {
+          "title": "我是你身边的那片云",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-06.mp3"
+        },
+        {
+          "title": "我等你来云南",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-07.mp3"
+        },
+        {
+          "title": "烧不死的情歌",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-08.mp3"
+        },
+        {
+          "title": "牵绊",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-09.mp3"
+        },
+        {
+          "title": "穿越",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-10.mp3"
+        },
+        {
+          "title": "雪中莲",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-11.mp3"
+        },
+        {
+          "title": "雪域光芒",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-12.mp3"
+        },
+        {
+          "title": "香奇",
+          "src": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-13.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-18-wan-xin-yunnan/track-13.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-19-chen-yue-yuanxing",
+      "title": "远行",
+      "creator": "陈悦",
+      "year": "",
+      "note": "Bamboo flute (dizi) instrumentals.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-19-chen-yue-yuanxing",
+      "tracks": [
+        {
+          "title": "云踪",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-01.mp3"
+        },
+        {
+          "title": "古刹",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-02.mp3"
+        },
+        {
+          "title": "吉尔拉",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-03.mp3"
+        },
+        {
+          "title": "岛歌",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-04.mp3"
+        },
+        {
+          "title": "桃花渡",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-05.mp3"
+        },
+        {
+          "title": "神邸",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-06.mp3"
+        },
+        {
+          "title": "稻穗",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-07.mp3"
+        },
+        {
+          "title": "莫日格勒",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-08.mp3"
+        },
+        {
+          "title": "雨之灵",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-09.mp3"
+        },
+        {
+          "title": "风情少女",
+          "src": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-19-chen-yue-yuanxing/track-10.mp3"
         }
       ]
     },
@@ -4837,6 +5409,483 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "梅小琴 - 追梦人、天若有情(1)",
           "src": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-12.flac",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-2-chinese/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-20-tvb-drama-themes",
+      "title": "无线电视剧主题曲精选",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Theme songs from TVB wuxia drama serials of the 1990s, including 笑傲江湖, 射雕英雄传, 天龙八部 and 神雕侠侣.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-20-tvb-drama-themes",
+      "tracks": [
+        {
+          "title": "理想(无线电视剧「洪熙官」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-01.mp3"
+        },
+        {
+          "title": "风起云涌(无线电视剧「倚天屠龙记」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-02.mp3"
+        },
+        {
+          "title": "清心明月照(无线电视剧「小李飞刀」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-03.mp3"
+        },
+        {
+          "title": "清者自清(无线电视剧「小李飞刀」插曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-04.mp3"
+        },
+        {
+          "title": "笑问谁做到(无线电视剧「金毛狮王」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-05.mp3"
+        },
+        {
+          "title": "活得潇洒(无线电视剧「笑傲江湖」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-06.mp3"
+        },
+        {
+          "title": "当我眼前只有你(无线电视剧「笑傲江湖」插曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-07.mp3"
+        },
+        {
+          "title": "绝世绝招(无线电视剧「94版射雕英雄传」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-08.mp3"
+        },
+        {
+          "title": "难得糊涂(无线电视剧「94版射雕英雄传」插曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-09.mp3"
+        },
+        {
+          "title": "正义柔情永在(无线电视剧「蜀山奇侠之仙侣奇缘」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-10.mp3"
+        },
+        {
+          "title": "凄凄烟雨(无线电视剧「蜀山奇侠之仙侣奇缘」插曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-11.mp3"
+        },
+        {
+          "title": "年少无情(无线电视剧「蜀山奇侠之紫青双剑」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-12.mp3"
+        },
+        {
+          "title": "不愿再缠绵(无线电视剧「蜀山奇侠之紫青双剑」插曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-13.mp3"
+        },
+        {
+          "title": "天地豪情(无线电视剧「南拳北腿」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-14.mp3"
+        },
+        {
+          "title": "无梦的诗(无线电视剧「金蛇郎君」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-15.mp3"
+        },
+        {
+          "title": "飘(无线电视剧「金蛇郎君」插曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-16.mp3"
+        },
+        {
+          "title": "仍是深爱你(无线电视剧「魔刀侠情」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-17.mp3"
+        },
+        {
+          "title": "想你的日子(无线电视剧「魔刀侠情」插曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-18.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-18.mp3"
+        },
+        {
+          "title": "神话.情话(无线电视剧「神雕侠侣」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-19.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-19.mp3"
+        },
+        {
+          "title": "难念的经(无线电视剧「天龙八部」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-20.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-20.mp3"
+        },
+        {
+          "title": "沧海一声笑(电影「笑傲江湖」主题曲)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-21.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-20-tvb-drama-themes/track-21.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-21-chen-guo-xiju-rensheng",
+      "title": "戲劇人生",
+      "creator": "陈果",
+      "year": "",
+      "note": "HQII reissue, 24-bit mastering; single-file WAV transfer.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-21-chen-guo-xiju-rensheng/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-21-chen-guo-xiju-rensheng",
+      "tracks": [
+        {
+          "title": "│┬╣¹ - ¤À¥þ╚╦╔· HQII",
+          "src": "https://archive.org/download/vn-audiophile-nhac-21-chen-guo-xiju-rensheng/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-21-chen-guo-xiju-rensheng/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-22-dan-dan-you-qing",
+      "title": "淡淡幽情",
+      "creator": "杨曼莉",
+      "year": "",
+      "note": "Mandarin vocal album, a song-for-song tribute to the Teresa Teng classic.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-22-dan-dan-you-qing",
+      "tracks": [
+        {
+          "title": "万叶千声",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-01.mp3"
+        },
+        {
+          "title": "人约黄昏后",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-02.mp3"
+        },
+        {
+          "title": "人面桃花",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-03.mp3"
+        },
+        {
+          "title": "但愿人长久",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-04.mp3"
+        },
+        {
+          "title": "几多愁",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-05.mp3"
+        },
+        {
+          "title": "思君",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-06.mp3"
+        },
+        {
+          "title": "有谁知我此时情",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-07.mp3"
+        },
+        {
+          "title": "清夜悠悠",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-08.mp3"
+        },
+        {
+          "title": "独上西楼",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-09.mp3"
+        },
+        {
+          "title": "相思泪",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-10.mp3"
+        },
+        {
+          "title": "相看泪眼",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-11.mp3"
+        },
+        {
+          "title": "胭脂泪",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-22-nan-ren-xin-sheng",
+      "title": "男人心声",
+      "creator": "杨曼莉",
+      "year": "",
+      "note": "Mandarin vocal album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-22-nan-ren-xin-sheng",
+      "tracks": [
+        {
+          "title": "一场游戏一场梦",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-01.mp3"
+        },
+        {
+          "title": "其实你不懂我的心",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-02.mp3"
+        },
+        {
+          "title": "原来的我",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-03.mp3"
+        },
+        {
+          "title": "外面的世界",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-04.mp3"
+        },
+        {
+          "title": "大约在冬季",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-05.mp3"
+        },
+        {
+          "title": "明天你是否依然爱我",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-06.mp3"
+        },
+        {
+          "title": "晚秋",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-07.mp3"
+        },
+        {
+          "title": "爱在深秋",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-08.mp3"
+        },
+        {
+          "title": "爱如潮水",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-09.mp3"
+        },
+        {
+          "title": "相思河畔",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-10.mp3"
+        },
+        {
+          "title": "花心",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-11.mp3"
+        },
+        {
+          "title": "迟到",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-12.mp3"
+        },
+        {
+          "title": "驿动的心",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-13.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nan-ren-xin-sheng/track-13.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-22-nong-qing-xi-yu",
+      "title": "浓情细雨",
+      "creator": "杨曼莉",
+      "year": "",
+      "note": "Mandarin vocal album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-22-nong-qing-xi-yu",
+      "tracks": [
+        {
+          "title": "Fall in love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-01.mp3"
+        },
+        {
+          "title": "一场游戏一场梦",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-02.mp3"
+        },
+        {
+          "title": "今后陪伴你",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-03.mp3"
+        },
+        {
+          "title": "侬本多情",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-04.mp3"
+        },
+        {
+          "title": "其实你不懂我的心",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-05.mp3"
+        },
+        {
+          "title": "原来的我",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-06.mp3"
+        },
+        {
+          "title": "城里的月光",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-07.mp3"
+        },
+        {
+          "title": "夜机",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-08.mp3"
+        },
+        {
+          "title": "大约在冬季",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-09.mp3"
+        },
+        {
+          "title": "岁月轻狂",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-10.mp3"
+        },
+        {
+          "title": "当你老了",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-11.mp3"
+        },
+        {
+          "title": "掌声响起来",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-12.mp3"
+        },
+        {
+          "title": "星",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-13.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-13.mp3"
+        },
+        {
+          "title": "星语心愿",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-14.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-14.mp3"
+        },
+        {
+          "title": "晚秋",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-15.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-15.mp3"
+        },
+        {
+          "title": "爱在深秋",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-16.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-16.mp3"
+        },
+        {
+          "title": "爱如潮水",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-17.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-17.mp3"
+        },
+        {
+          "title": "相思河畔",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-18.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-18.mp3"
+        },
+        {
+          "title": "迟到",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-19.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-19.mp3"
+        },
+        {
+          "title": "问",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-20.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-20.mp3"
+        },
+        {
+          "title": "驿动的心",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-21.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-21.mp3"
+        },
+        {
+          "title": "魂萦旧梦",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-22.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-nong-qing-xi-yu/track-22.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-22-yang-manli",
+      "title": "杨曼莉",
+      "creator": "杨曼莉",
+      "year": "",
+      "note": "Self-titled Mandarin vocal album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-22-yang-manli",
+      "tracks": [
+        {
+          "title": "万般情",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-01.mp3"
+        },
+        {
+          "title": "两忘烟水里",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-02.mp3"
+        },
+        {
+          "title": "心债",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-03.mp3"
+        },
+        {
+          "title": "忘尽心中情",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-04.mp3"
+        },
+        {
+          "title": "忘记他",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-05.mp3"
+        },
+        {
+          "title": "旧梦不须记",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-06.mp3"
+        },
+        {
+          "title": "明星",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-07.mp3"
+        },
+        {
+          "title": "晚风",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-08.mp3"
+        },
+        {
+          "title": "狮子山下",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-09.mp3"
+        },
+        {
+          "title": "让一切随风",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-10.mp3"
+        },
+        {
+          "title": "问我",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-11.mp3"
+        },
+        {
+          "title": "黎明不要来",
+          "src": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-22-yang-manli/track-12.mp3"
         }
       ]
     },
@@ -5724,6 +6773,282 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "soobin-hoang-son-tuyen-tap",
+      "title": "Tuyển Tập",
+      "creator": "Soobin Hoàng Sơn",
+      "year": "",
+      "note": "Career-spanning selection of Vietnamese pop and R&B.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-soobin-hoang-son-tuyen-tap",
+      "tracks": [
+        {
+          "title": "Ngày Mai Em Đi",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-01.mp3"
+        },
+        {
+          "title": "I Like U",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-02.mp3"
+        },
+        {
+          "title": "Tung Ngay Em Mo Ve Anh",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-03.mp3"
+        },
+        {
+          "title": "Chưa Có Người Yêu",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-04.mp3"
+        },
+        {
+          "title": "Ai Khổ Vì Ai",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-05.mp3"
+        },
+        {
+          "title": "Anh Da Quen Voi Co Don",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-06.mp3"
+        },
+        {
+          "title": "Lalala",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-07.mp3"
+        },
+        {
+          "title": "Phía Sau Một Cô Gái",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-08.mp3"
+        },
+        {
+          "title": "Say Goodbye",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-09.mp3"
+        },
+        {
+          "title": "Trò Chơi",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-10.mp3"
+        },
+        {
+          "title": "Và Thế Là Hết (Lalala Version 2)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-11.mp3"
+        },
+        {
+          "title": "Vài Lần Đón Đưa",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-12.mp3"
+        },
+        {
+          "title": "Vẫn Nhớ",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-13.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-13.mp3"
+        },
+        {
+          "title": "Vụt Tan",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-14.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-14.mp3"
+        },
+        {
+          "title": "Đã Đến Lúc",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-15.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-15.mp3"
+        },
+        {
+          "title": "Blackjack (Fireprox Remix)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-16.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-16.mp3"
+        },
+        {
+          "title": "Daydreams (The Remix 2016)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-17.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-17.mp3"
+        },
+        {
+          "title": "Vụt Tan",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-18.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-18.mp3"
+        },
+        {
+          "title": "Chuyện Chàng Cô Đơn",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-19.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-19.mp3"
+        },
+        {
+          "title": "Daydreams",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-20.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-20.mp3"
+        },
+        {
+          "title": "Mashup: Rêu Phong & Tìm Lại",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-21.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-21.mp3"
+        },
+        {
+          "title": "Vui Đi Em",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-22.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-22.mp3"
+        },
+        {
+          "title": "Đi và Yêu",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-23.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-23.mp3"
+        },
+        {
+          "title": "Daydreams",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-24.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-24.mp3"
+        },
+        {
+          "title": "Tháng Năm (Cukak Remix)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-25.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-25.mp3"
+        },
+        {
+          "title": "Vẽ Khói",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-26.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-26.mp3"
+        },
+        {
+          "title": "The Playah (feat. SlimV)(Special Performance)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-27.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-27.mp3"
+        },
+        {
+          "title": "Phía sau 1 cô gái Trendy Nhân (Explicit)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-28.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-28.mp3"
+        },
+        {
+          "title": "Đẹp Nhất Là Em (Between us)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-29.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-29.mp3"
+        },
+        {
+          "title": "우리사이 (Between us)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-30.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-tuyen-tap/track-30.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ta-quang-thang-country-rock",
+      "title": "Country Rock",
+      "creator": "Tạ Quang Thắng",
+      "year": "",
+      "note": "Country-rock arrangements of Vietnamese songs.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-ta-quang-thang-country-rock",
+      "tracks": [
+        {
+          "title": "Ngay Tho",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-01.mp3"
+        },
+        {
+          "title": "La Co",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-02.mp3"
+        },
+        {
+          "title": "Ngoi Sao Trong Dem",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-03.mp3"
+        },
+        {
+          "title": "Ha Noi Niu Bong Em",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-04.mp3"
+        },
+        {
+          "title": "Chiec La Hy Vong",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-05.mp3"
+        },
+        {
+          "title": "Song Rieng Minh",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-06.mp3"
+        },
+        {
+          "title": "Chuyen Nguoi Danh Ca",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-07.mp3"
+        },
+        {
+          "title": "Viet Tinh Ca",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/track-08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ta-quang-thang-mot-toi-rat-moi",
+      "title": "Một Tôi Rất Mới",
+      "creator": "Tạ Quang Thắng",
+      "year": "",
+      "note": "Vietnamese singer-songwriter album.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-ta-quang-thang-mot-toi-rat-moi",
+      "tracks": [
+        {
+          "title": "I Love Country Rock",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-01.mp3"
+        },
+        {
+          "title": "Ngay Hom Nay",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-02.mp3"
+        },
+        {
+          "title": "Bong Da",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-03.mp3"
+        },
+        {
+          "title": "Mot Toi Rat Moi",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-04.mp3"
+        },
+        {
+          "title": "Cuoc Doi La Nhung Chuyen Di",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-05.mp3"
+        },
+        {
+          "title": "Hanh Phuc ",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-06.mp3"
+        },
+        {
+          "title": "Duyen",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-07.mp3"
+        },
+        {
+          "title": "Neu Cuoc Doi La Mot Bo Phim",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-08.mp3"
+        },
+        {
+          "title": "Cuoi Len",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-09.mp3"
+        },
+        {
+          "title": "Toi, Cau Vong Va Nhung Anh Trang",
+          "src": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/track-10.mp3"
+        }
+      ]
+    },
+    {
       "id": "the-men-tuyen-tap",
       "title": "Tuyển Tập Của The Men",
       "creator": "The Men",
@@ -5736,62 +7061,62 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Anh Lại Nhớ Mùa Đông Năm Ấy",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-01.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-01.mp3"
         },
         {
           "title": "Anh Muốn",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-02.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-02.mp3"
         },
         {
           "title": "Hạnh Phúc Chia Đôi",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-03.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-03.mp3"
         },
         {
           "title": "Kể Từ Hôm Nay",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-04.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-04.mp3"
         },
         {
           "title": "Là Một Tổ Ấm",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-05.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-05.mp3"
         },
         {
           "title": "Mãi Thuộc Về Nhau",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-06.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-06.mp3"
         },
         {
           "title": "Mất Anh Em Có Buồn (New Version)",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-07.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-07.mp3"
         },
         {
           "title": "Mất Anh Em Có Buồn",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-08.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-08.mp3"
         },
         {
           "title": "Xin Lỗi Em",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-09.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-09.mp3"
         },
         {
           "title": "Có Khi Ta Đã Yêu (feat. Hiền Thục)(New Version)",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-10.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-10.mp3"
         },
         {
           "title": "Có Khi Ta Đã Yêu (feat. Hiền Thục)",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-11.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-11.mp3"
         },
         {
           "title": "Có Yêu Thật Lòng (feat. Hải Băng)",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-12.flac",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-12.mp3"
         }
       ]
     },
