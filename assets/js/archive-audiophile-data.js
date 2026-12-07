@@ -7,7 +7,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Vietnamese golden-era duets.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-1-tuyet-pham-song-ca",
       "tracks": [
         {
@@ -756,7 +756,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Armik flamenco guitar; 25th anniversary version.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-armik-rubia-25th-anniversary-version/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-armik-rubia-25th-anniversary-version",
       "tracks": [
         {
@@ -907,7 +907,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Khánh Ly sings Trịnh Công Sơn.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son",
       "tracks": [
         {
@@ -969,7 +969,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "1993 studio album; 19 tracks.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-billy-idol-cyberpunk-1993-589mb",
       "tracks": [
         {
@@ -3304,7 +3304,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Dương Thái Long album.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha",
       "tracks": [
         {
@@ -3341,7 +3341,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Trần Hảo debut album.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-chia-se-dau-tay-cua-tran-hao/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-chia-se-dau-tay-cua-tran-hao",
       "tracks": [
         {
@@ -3358,7 +3358,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Phương Phương Thảo album.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao",
       "tracks": [
         {
@@ -4226,7 +4226,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Jackson 5, Maybe Tomorrow (1971).",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified",
       "tracks": [
         {
@@ -4435,7 +4435,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Uyên Linh debut album, Vol. 1.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-giac-mo-toi-1-uyen-linh/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-giac-mo-toi-1-uyen-linh",
       "tracks": [
         {
@@ -4482,7 +4482,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Phương Phương Thảo collection.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao",
       "tracks": [
         {
@@ -5082,7 +5082,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Mandarin vocal album.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-ho-quan/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ho-quan",
       "tracks": [
         {
@@ -5188,7 +5188,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Khánh Ly sings Trịnh Công Sơn.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son",
       "tracks": [
         {
@@ -5513,7 +5513,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Khánh Ly sings Trịnh Công Sơn.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son",
       "tracks": [
         {
@@ -5672,7 +5672,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Bảo Thy studio album.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ky-uc-cua-mua-bao-thy",
       "tracks": [
         {
@@ -6235,7 +6235,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Chinese vocal compilation.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-11/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-lossless-11",
       "tracks": [
         {
@@ -6297,7 +6297,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Chinese stage-show album.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-22/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-lossless-22",
       "tracks": [
         {
@@ -6449,7 +6449,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Chinese drum showcase (Long Gu).",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-38/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-lossless-38",
       "tracks": [
         {
@@ -6526,7 +6526,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Chinese vocal compilation.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-4/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-lossless-4",
       "tracks": [
         {
@@ -6558,7 +6558,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Mandarin vocal album.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-52/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-lossless-52",
       "tracks": [
         {
@@ -7649,7 +7649,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Mạc Thủy folk songs; two-CD set.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2",
       "tracks": [
         {
@@ -7963,7 +7963,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Bolero compilation; CD 1 of the 10-CD set.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu",
       "tracks": [
         {
@@ -8025,7 +8025,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Bolero compilation; 10-CD set.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat",
       "tracks": [
         {
@@ -8296,7 +8296,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Huỳnh Phi Tiễn album.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien",
       "tracks": [
         {
@@ -8358,7 +8358,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Nguyệt Anh bolero collection.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nguyet-anh-bolero",
       "tracks": [
         {
@@ -9834,7 +9834,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Sleep music for children.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-ngu-sau-cho-tre",
       "tracks": [
         {
@@ -10018,7 +10018,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Overseas Vietnamese spring instrumentals.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay",
       "tracks": [
         {
@@ -10080,7 +10080,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Khánh Ly sings Trịnh Công Sơn.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son",
       "tracks": [
         {
@@ -10485,7 +10485,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Phương Phương Thảo acoustic session.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-phuong-phuong-thao-chill-acoustic",
       "tracks": [
         {
@@ -11045,7 +11045,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "SooBin Hoàng Sơn collection; 53 tracks.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-soobin-hoang-son/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-soobin-hoang-son",
       "tracks": [
         {
@@ -11760,7 +11760,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Thái Y Lâm album.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-thai-y-lam/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-thai-y-lam",
       "tracks": [
         {
@@ -12063,7 +12063,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Khánh Ly sings Trịnh Công Sơn.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son",
       "tracks": [
         {
@@ -12252,7 +12252,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Duy Khánh golden-era vocals.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-tieng-hat-duy-khanh",
       "tracks": [
         {
@@ -12359,7 +12359,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Lưu Diệc Phi Mandarin debut album.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi",
       "tracks": [
         {
@@ -12421,7 +12421,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Phương Phương Thảo album.",
       "category": "nhac-vang",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-tinh-don-phuong-phuong-phuong-thao",
       "tracks": [
         {
@@ -12483,7 +12483,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Mỹ Huyền & Randy duet album.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-tinh-nho-my-huyen-randy/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-tinh-nho-my-huyen-randy",
       "tracks": [
         {
@@ -12572,7 +12572,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Vietnamese love-song compilation; 22 tracks.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai",
       "tracks": [
         {
@@ -12694,7 +12694,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Film soundtrack.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture",
       "tracks": [
         {
@@ -13683,7 +13683,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Latin chill café compilation, Vol. 4.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-viet-nhac-latin-chill-cafe-04",
       "tracks": [
         {
