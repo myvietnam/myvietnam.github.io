@@ -146,7 +146,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/6 CD Tran Thai Hoa.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-6-cd-tran-thai-hoa/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-6-cd-tran-thai-hoa",
       "tracks": [
         {
@@ -835,7 +835,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2010",
       "note": "Vietnamese pop.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bao-thy-ky-uc-cua-mua",
       "tracks": [
         {
@@ -1317,7 +1317,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Tracks 62–100 of the ten-disc Bolero compilation; the first 61 tracks are in the companion item.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-bolero-100-part2/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bolero-100-part2/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bolero-100-part2",
       "tracks": [
         {
@@ -4437,7 +4437,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Instrumental guitar arrangements of Vietnamese melodies.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-guitar-hai-ngoai-nhac-khong-loi",
       "tracks": [
         {
@@ -4997,7 +4997,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Golden-age Vietnamese songbook.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-huong-lan-nguoi-da-quen/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-huong-lan-nguoi-da-quen",
       "tracks": [
         {
@@ -6080,7 +6080,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Mạc Thủy - Hoài niệm 7.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-m-c-th-y-ho-i-ni-m-7",
       "tracks": [
         {
@@ -7175,7 +7175,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Live single.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-my-tam-chuyen-de-danh-live/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-my-tam-chuyen-de-danh-live/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-my-tam-chuyen-de-danh-live",
       "tracks": [
         {
@@ -8475,7 +8475,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo - chill ACOUSTIC.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-chill-acoustic",
       "tracks": [
         {
@@ -8547,7 +8547,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo - Cho người tình lỡ.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-cho-ng-i-t-nh-l",
       "tracks": [
         {
@@ -9892,7 +9892,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Country-rock arrangements of Vietnamese songs.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-ta-quang-thang-country-rock/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ta-quang-thang-country-rock",
       "tracks": [
         {
@@ -9944,7 +9944,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Vietnamese singer-songwriter album.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-ta-quang-thang-mot-toi-rat-moi/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ta-quang-thang-mot-toi-rat-moi",
       "tracks": [
         {
@@ -11077,7 +11077,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Uyen Linh.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-uyen-linh/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-uyen-linh/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-uyen-linh",
       "tracks": [
         {
