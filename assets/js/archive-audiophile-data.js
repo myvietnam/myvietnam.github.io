@@ -3814,6 +3814,218 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "lan-nha-nha-2025-v2",
+      "title": "Nhã 2025",
+      "creator": "Lân Nhã",
+      "year": "2025",
+      "note": "Forty-track collection of Vietnamese ballads and acoustic arrangements.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-lan-nha-nha-2025-v2",
+      "tracks": [
+        {
+          "title": "Chớm Đông",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-01.mp3"
+        },
+        {
+          "title": "Câu Kinh Tình Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-02.mp3"
+        },
+        {
+          "title": "Có Những Phai Tàn",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-03.mp3"
+        },
+        {
+          "title": "Hoàng Hôn Buông Xuống",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-04.mp3"
+        },
+        {
+          "title": "Hết Ngày Hôm Nay",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-05.mp3"
+        },
+        {
+          "title": "Khi Mùa Đông Tàn Phai",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-06.mp3"
+        },
+        {
+          "title": "Kỷ Niệm Chiều Mưa",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-07.mp3"
+        },
+        {
+          "title": "Lối Cũ Ta Về",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-08.mp3"
+        },
+        {
+          "title": "Mong Manh Tình Về",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-09.mp3"
+        },
+        {
+          "title": "Mãi Yêu Mình Em (2025 Version)",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-10.mp3"
+        },
+        {
+          "title": "Mỗi Ngày Tôi Chọn Một Niềm Vui",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-11.mp3"
+        },
+        {
+          "title": "Một Lần Nữa Thôi",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-12.mp3"
+        },
+        {
+          "title": "Niềm Đau Chôn Giấu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-13.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-13.mp3"
+        },
+        {
+          "title": "Phượng Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-14.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-14.mp3"
+        },
+        {
+          "title": "Thời Gian Nào Phai Dấu (2025 Version)",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-15.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-15.mp3"
+        },
+        {
+          "title": "Trước Khi Ngày Mai Đến (2025 Version)",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-16.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-16.mp3"
+        },
+        {
+          "title": "Xin Cho Em",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-17.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-17.mp3"
+        },
+        {
+          "title": "Đón Em Về",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-18.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-18.mp3"
+        },
+        {
+          "title": "Đôi Bờ",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-19.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-19.mp3"
+        },
+        {
+          "title": "Để Gió Cuốn Đi",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-20.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-20.mp3"
+        },
+        {
+          "title": "Chiếc Lá Mùa Đông",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-21.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-21.mp3"
+        },
+        {
+          "title": "Có Nhớ Đêm Nào",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-22.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-22.mp3"
+        },
+        {
+          "title": "Mùa Hè Đẹp Nhất",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-23.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-23.mp3"
+        },
+        {
+          "title": "Như Đã Dấu Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-24.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-24.mp3"
+        },
+        {
+          "title": "Xa Em Kỉ Niệm",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-25.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-25.mp3"
+        },
+        {
+          "title": "Điều Gì Đó",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-26.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-26.mp3"
+        },
+        {
+          "title": "Bao Giờ Biết Tương Tư",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-27.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-27.mp3"
+        },
+        {
+          "title": "Rồi Mai Tôi Đưa Em",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-28.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-28.mp3"
+        },
+        {
+          "title": "Đường Xa Ướt Mưa",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-29.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-29.mp3"
+        },
+        {
+          "title": "Tình Nồng",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-30.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-30.mp3"
+        },
+        {
+          "title": "Chiều Một Mình Qua Phố",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-31.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-31.mp3"
+        },
+        {
+          "title": "Lại Gần Hôn Anh",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-32.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-32.mp3"
+        },
+        {
+          "title": "Mashup Kathy Kathy x Vì Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-33.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-33.mp3"
+        },
+        {
+          "title": "Mong Manh Tình Về",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-34.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-34.mp3"
+        },
+        {
+          "title": "Một Thuở Yêu Người",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-35.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-35.mp3"
+        },
+        {
+          "title": "Như Đã Dấu Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-36.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-36.mp3"
+        },
+        {
+          "title": "Bonjour Việt Nam",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-37.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-37.mp3"
+        },
+        {
+          "title": "Một Thời Để Yêu",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-38.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-38.mp3"
+        },
+        {
+          "title": "Người Tình Vạn Dặm",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-39.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-39.mp3"
+        },
+        {
+          "title": "Trời Còn Làm Mưa Mãi",
+          "src": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-40.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lan-nha-nha-2025-v2/track-40.mp3"
+        }
+      ]
+    },
+    {
       "id": "m-c-th-y-ho-i-ni-m-7",
       "title": "Hoài Niệm 7",
       "creator": "Mạc Thủy",
