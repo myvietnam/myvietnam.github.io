@@ -1,6 +1,145 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "1-tuyet-pham-song-ca",
+      "title": "吉马大对唱1 Tuyệt Phẩm Song Ca",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Vietnamese golden-era duets.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-1-tuyet-pham-song-ca",
+      "tracks": [
+        {
+          "title": "一杯美酒(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "你会后悔(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "可怜的人(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "可爱的马(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "妈妈请您也保重(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "嫁不对人(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "心情无人知(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "歌声恋情(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "漂泊的笑容(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "爱情的骗子我问你(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "田庄兄哥(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "码头惜别(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "等无人(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "老兄行酒楼(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "酒醉的探戈(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "阿爸原谅我(1)",
+          "src": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/track-16.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "2d-media-am-nhac-so-vn",
+      "title": "2D Media Âm Nhạc Số VN",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Vietnamese digital-music compilation.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/__ia_thumb.jpg",
+      "item": "https://archive.org/details/vn-audiophile-2d-media-am-nhac-so-vn",
+      "tracks": [
+        {
+          "title": "Bến Thượng Hải (Explicit)",
+          "src": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-01.mp3"
+        },
+        {
+          "title": "Chỉ Yêu Mình Em",
+          "src": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-02.mp3"
+        },
+        {
+          "title": "Người Đến Từ Triều Châu (Explicit)",
+          "src": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-03.mp3"
+        },
+        {
+          "title": "Nụ Hồng Mong Manh (Explicit)",
+          "src": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-04.mp3"
+        },
+        {
+          "title": "Nửa Vầng Trăng (Explicit)",
+          "src": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-05.mp3"
+        },
+        {
+          "title": "Vầng Trăng Khóc (Explicit)",
+          "src": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-06.mp3"
+        },
+        {
+          "title": "Yêu Thương Đã Nhạt Nhòa (Explicit)",
+          "src": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-2d-media-am-nhac-so-vn/track-07.mp3"
+        }
+      ]
+    },
+    {
       "id": "6-cd-tran-thai-hoa",
       "title": "6 CD Tran Thai Hoa",
       "creator": "Various Artists",
@@ -363,6 +502,368 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "6-cua-tran-thai-hoa",
+      "title": "6 Album Của Trần Thái Hoà",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Six albums by Trần Thái Hoà; 70 tracks.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-6-cua-tran-thai-hoa",
+      "tracks": [
+        {
+          "title": "Bao Giờ Biết Tương Tư(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Cuối Cùng Cho Một Tình Yêu(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Cô Hàng Nước(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Dạ Khúc Cuối(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Hương Giang LK Mắt Thu & Tuổi Xa Người(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Hương Mộc Lan(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Hạ Trắng(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Khoảng Cách(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Khánh Hà LK Đời Đá Vàng & Tưởng Niệm(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Lá Rơi Bên Thềm(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Mười Năm Yêu Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Một Mình(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ngoc Ha LK Còn Gì Nữa Đâu & Kiếp Nào Có Yêu Nhau(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ngoc Ha Trở Về Mái Nhà Xưa(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ngoc ̣ Hạ Ngày Đó Chúng Mình(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Người Đi Qua Đời Tôi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Niệm Khúc Cuối(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nắng Hạ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Rưng Rưng Lệ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ta(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thôi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Ao Anh Sut Chi Duong Ta",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Buồn Đến Bao Giờ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Cho Lần Cuối(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Chuyen Tinh Buon",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Coi Vang",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Con Đường Tình Ta Đi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Cây Đàn Bỏ Quên(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Có Bao Giờ Em Hỏi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Cô Láng Giềng(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Dạ Khúc Cho Tình Nhân(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Dạ Quỳnh Hương(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Dốc Mơ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Hai Nam Tinh Lan Dan",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Hat Mua Buon",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Hãy Ngồi Xuống Đây(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Hờn Ghen(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Không Nhìn Nhau Lần Cuối(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Mot Thoang Mo Phai",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Mua Hoa Bo Lai",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Màu Mắt Nhung(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Mơ Hoa(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Mưa Lệ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Mưa Tím(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Một Ngày Vui Mùa Đông(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Nghe Nhung Tan Phai",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Người Em Sáng Trong Cô Độc(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Ngồi Lại Trên Đồi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Những Chiều Không Có Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-49.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Nơi Nào Em Có Biết(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-50.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Nỗi Buồn Dâng Hiến(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-51.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Thuo Ay CO Em",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-52.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Tiếng Mưa Đêm(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-53.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Tra Lai Em",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-54.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Tình Khúc Cho Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-55.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Tình Rơi",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-56.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Vũng Lầy Của Chúng Ta(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-57.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Đá Xanh(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-58.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Đêm Chợ Phiên Mùa Đông(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-59.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Đêm Đông(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-60.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Đưa Người Tuyệt Vọng(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-61.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Đường Em Đi(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-62.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa Ở Nơi Nào Em Còn Nhớ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-63.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa、Ngoc Ha Trở Về Mái Nhà Xưa(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-64.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trần Thái Hòa、Thuy Tien Lời Gọi Chân Mây(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-65.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trở Về Bến Mơ(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-66.flac",
+          "mp3": null
+        },
+        {
+          "title": "Tình Rơi",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-67.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xin Còn Gọi Tên Nhau(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-68.flac",
+          "mp3": null
+        },
+        {
+          "title": "Xót Xa(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-69.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ở Đâu Cũng Có Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-6-cua-tran-thai-hoa/track-70.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "akira-phan-bai-toan-tinh-yeu",
       "title": "Bài Toán Tình Yêu (Vol. 3)",
       "creator": "Akira Phan",
@@ -611,6 +1112,85 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "armik-rubia-25th-anniversary-version",
+      "title": "Armik — Rubia (25th Anniversary Version)",
+      "creator": "Armik",
+      "year": "",
+      "note": "Armik flamenco guitar; 25th anniversary version.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-armik-rubia-25th-anniversary-version",
+      "tracks": [
+        {
+          "title": "Armik Rubia (25th Anniversary Version)",
+          "src": "https://archive.org/download/vn-audiophile-armik-rubia-25th-anniversary-version/track-01.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "art-of-noise-the-best-of-art-of-noise-1988-410mb",
+      "title": "Art Of Noise — The Best Of Art Of Noise [1988]",
+      "creator": "Art of Noise",
+      "year": "",
+      "note": "1988 greatest-hits collection.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb",
+      "tracks": [
+        {
+          "title": "01. Opus 4",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-01.mp3"
+        },
+        {
+          "title": "02. Beat Box (Diversion One)",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-02.mp3"
+        },
+        {
+          "title": "03. Moments In Love",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-03.mp3"
+        },
+        {
+          "title": "04. Close (To The Edit)",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-04.mp3"
+        },
+        {
+          "title": "05. Peter Gunn (The Twang Mix)",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-05.mp3"
+        },
+        {
+          "title": "06. Paranoimia",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-06.mp3"
+        },
+        {
+          "title": "07. Legacy",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-07.mp3"
+        },
+        {
+          "title": "08. Dragnet '88",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-08.mp3"
+        },
+        {
+          "title": "09. Kiss (Ft Tom Jones) (The AON Mix)",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-09.mp3"
+        },
+        {
+          "title": "10. Something Always Happens",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-10.mp3"
+        }
+      ]
+    },
+    {
       "id": "bao-thy-ky-uc-cua-mua",
       "title": "Ký Ức Của Mùa (Vol. 2)",
       "creator": "Bảo Thy",
@@ -679,6 +1259,416 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Tin vao mot loi hua",
           "src": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-12.flac",
           "mp3": "https://archive.org/download/vn-audiophile-bao-thy-ky-uc-cua-mua/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ben-doi-huu-quanh-khanh-ly-trinh-cong-son",
+      "title": "Bên đời hưu quạnh — Khánh Ly, Trịnh Công Sơn",
+      "creator": "Khánh Ly, Trịnh Công Sơn",
+      "year": "",
+      "note": "Khánh Ly sings Trịnh Công Sơn.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-ben-doi-huu-quanh-khanh-ly-trinh-cong-son/track-10.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "billy-idol-cyberpunk-1993-589mb",
+      "title": "Billy Idol — Cyberpunk [1993]",
+      "creator": "Billy Idol",
+      "year": "",
+      "note": "1993 studio album; 19 tracks.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-billy-idol-cyberpunk-1993-589mb",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-19.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "billy-idol-cyberpunk-1993-589mb-10",
+      "title": "Billy Idol — Cyberpunk [1993]",
+      "creator": "Billy Idol",
+      "year": "",
+      "note": "1993 studio album; 20 tracks.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10",
+      "tracks": [
+        {
+          "title": "01. Opening Manifesto",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Wasteland",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Segue L.A. Riots (Pre Shock)",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Shock To The System",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Tomorrow People",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Adam In Chains",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Neuromancer",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Power Junkie",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Segue Prayer (That Which Beareth Thorns)",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Love Labours On",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "11. Heroin",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "12. Segue Injection",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "13. Shangrila",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "14. Concrete Kingdom",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "15. Segue Virtual Reality (Galaxy Within)",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "16. Venus",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "17. Then The Night Comes",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "18. Segue Electronic Presence (Before Dawn)",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "19. Mother Dawn",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "20. Closing Manifesto (Hold Me)",
+          "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-20.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "black-box-dreamland-1990-333mb",
+      "title": "Black Box — Dreamland [1990]",
+      "creator": "Black Box",
+      "year": "",
+      "note": "1990 debut album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-black-box-dreamland-1990-333mb",
+      "tracks": [
+        {
+          "title": "01. Everybody Everybody",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. I Don't Know Anybody Else",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Open Your Eyes",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Fantasy",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Dreamland",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Ride On Time",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Hold On",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Ghost Box",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Strike It Up",
+          "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-09.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "blessid-union-of-souls-home",
+      "title": "Blessid Union of Souls — Home",
+      "creator": "Blessid Union of Souls",
+      "year": "",
+      "note": "Blessid Union of Souls debut album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-blessid-union-of-souls-home",
+      "tracks": [
+        {
+          "title": "01. Blessid Union of Souls I Believe",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Blessid Union of Souls Let Me Be the One",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Blessid Union of Souls All Along",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Blessid Union of Souls Oh Virginia",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Blessid Union of Souls Nora",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Blessid Union of Souls Would You Be There",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Blessid Union of Souls Home",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Blessid Union of Souls End of the World",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Blessid Union of Souls Heaven",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Blessid Union of Souls Forever for Tonight",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "11. Blessid Union of Souls Lucky to Be Here",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "12. Blessid Union of Souls I Believe (Reprise)",
+          "src": "https://archive.org/download/vn-audiophile-blessid-union-of-souls-home/track-12.flac",
+          "mp3": null
         }
       ]
     },
@@ -886,6 +1876,187 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-100.wav",
           "mp3": "https://archive.org/download/vn-audiophile-bolero-100-part2/track-100.mp3"
+        }
+      ]
+    },
+    {
+      "id": "boney-m-nightflight-to-venus-1978-340mb",
+      "title": "Boney M — Nightflight To Venus [1978]",
+      "creator": "Boney M",
+      "year": "",
+      "note": "1978 studio album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb",
+      "tracks": [
+        {
+          "title": "01. Nightflight To Venus",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Rasputin",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Painter Man",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. He Was A Steppenwolf",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. King Of The Road",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Rivers Of Babylon",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Voodoonight",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Brown Girl In The Ring",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Never Change Lovers In The Middle Of The Night",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Heart Of Gold",
+          "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "breakfast-club-breakfast-club-1987-283mb",
+      "title": "Breakfast Club — Breakfast Club [1987]",
+      "creator": "Breakfast Club",
+      "year": "",
+      "note": "1987 self-titled album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-breakfast-club-breakfast-club-1987-283mb",
+      "tracks": [
+        {
+          "title": "01. Never Be The Same",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-01.mp3"
+        },
+        {
+          "title": "02. Right On Track",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-02.mp3"
+        },
+        {
+          "title": "03. Kiss And Tell",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-03.mp3"
+        },
+        {
+          "title": "04. Always Be Like This",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-04.mp3"
+        },
+        {
+          "title": "05. Rico Mambo",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-05.mp3"
+        },
+        {
+          "title": "06. Expressway To Your Heart",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-06.mp3"
+        },
+        {
+          "title": "07. Specialty",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-07.mp3"
+        },
+        {
+          "title": "08. Standout",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-08.mp3"
+        },
+        {
+          "title": "09. Tongue Tied",
+          "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-09.mp3"
+        }
+      ]
+    },
+    {
+      "id": "bryan-adams-into-the-fire-1987-338mb",
+      "title": "Bryan Adams — Into The Fire [1987]",
+      "creator": "Bryan Adams",
+      "year": "",
+      "note": "1987 studio album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-bryan-adams-into-the-fire-1987-338mb",
+      "tracks": [
+        {
+          "title": "01. Heat Of The Night",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Into The Fire",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Victim Of Love",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Another Day",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Native Son",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Only The Strong Survive",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Rebel",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Remembrance Day",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Hearts On Fire",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Home Again",
+          "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-10.flac",
+          "mp3": null
         }
       ]
     },
@@ -2157,6 +3328,464 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "chia-se-6album-quoc-thien",
+      "title": "6 Album Quốc Thiên",
+      "creator": "Quốc Thiên",
+      "year": "",
+      "note": "Six Quốc Thiên albums; 64 tracks.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-chia-se-6album-quoc-thien",
+      "tracks": [
+        {
+          "title": "Quốc Thiên Anyway I Love You(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Dù Em Đã Xa",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Dù Sao Anh Vẫn Yêu Em",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Ghen Ghen Ghen",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Khi Anh Lặng Im(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Khi Anh Lặng Im",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Lạc Trong Nỗi Đau(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Lạc Trong Nỗi Đau",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Lạc",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Mong Manh Tình Về",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Môi Xinh Nụ Cười(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Môi Xinh Nụ Cười",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Mẹ Nơi Xa",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Người Lạ Thoáng Qua",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Rừng Xưa Đã Khép",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Tan Vào Nhau Mãi(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Tan Vào Nhau Mãi",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Tình Đầu Tình Cuối",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Vui Với Đời(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Vui Với Đời",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Vì Ta Quá Yêu",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Về Đi Em",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Xin Chào! Xin Chào!",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Đánh Rơi Bên Hồ",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên Đông Dịu Ngọt",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Hoàng Anh Chỉ Có Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Hoàng Anh Còn Đó(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Hoàng Anh Hát Cùng Tôi(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Hoàng Anh Tình Cờ(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Nhạc Hoa Lời Việt Nếu Biết Xa Em",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Nhạc Ngoại Lời Việt、Khúc Lan Tình Như Lá Bay Xa",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Nhạc Ngoại Lời Việt、Nhật Ngân Mưa Trên Biển Vắng",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Quốc Dũng Biển Mộng(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Quốc Dũng Chợt Như Năm Mười Tám",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Quốc Dũng Hạt Mưa Và Nỗi Nhớ",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Quốc Dũng、Nguyễn Đức Cường Em Đã Thấy Mùa Xuân Chưa",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Quốc Dũng、Nguyễn Đức Cường Đường Xưa",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Quốc Vượng Ngày Ấy Em Đi(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Tiên Cookie Chia Cách Bình Yên(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Trịnh Nam Sơn Quên Đi Tình Yêu Cũ",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Văn Mai Hương Lối Thu Em Về",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Đức Huy Nếu Xa Nhau",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Đức Huy Tiếng Mưa Đêm",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Quốc Thiên、Đức Trí Vội Vàng(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show Gặp Lại Ta Năm 60(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Orange Em Hát Ai Nghe",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Orange Nơi Pháo Hoa Rực Rỡ",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Quốc Thiên Khi Phải Quên Đi",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Quốc Thiên Khói Thuốc Đợi Chờ(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-49.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Quốc Thiên Kí Ức Của Người Say",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-50.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Quốc Thiên Phượng Yêu(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-51.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Quốc Thiên Trời Vẫn Còn Xanh Em Vẫn Còn Anh",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-52.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Quốc Thiên、Tung Duong Phượng Hồng(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-53.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong Chiếc Khăn Piêu",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-54.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong Khúc Mùa Thu",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-55.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong LK Ai Chung Tình Được Mãi",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-56.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong LK Cắt Đôi Nỗi Sầu Bên Trên Tầng Lầu",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-57.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong Một Mình(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-58.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong Một Vòng Việt Nam",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-59.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong Ngày Chưa Giông Bão",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-60.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong Sau Lời Từ Khước",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-61.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong、Quốc Thiên Sợ Yêu(1)",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-62.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Tung Duong、Ôn Vĩnh Quang You Raise Me Up",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-63.flac",
+          "mp3": null
+        },
+        {
+          "title": "Thăng Long Show、Ôn Vĩnh Quang Rong Rêu",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/track-64.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha",
+      "title": "1000 Con Hạc Giấy — Dương Thái Long",
+      "creator": "Dương Thái Long",
+      "year": "",
+      "note": "Dương Thái Long album.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-8x-cuc-hay-duong-thai-long-1000-con-ha/track-05.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "chia-se-dau-tay-cua-tran-hao",
+      "title": "Album Đầu Tay Của Trần Hảo 陈好",
+      "creator": "Trần Hảo",
+      "year": "",
+      "note": "Trần Hảo debut album.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-chia-se-dau-tay-cua-tran-hao",
+      "tracks": [
+        {
+          "title": "陈好. .[陈好](2005)[WAV]",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-dau-tay-cua-tran-hao/track-01.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "cho-nguoi-tinh-lo-phuong-phuong-thao",
+      "title": "Cho người tình lỡ — Phương Phương Thảo",
+      "creator": "Phương Phương Thảo",
+      "year": "",
+      "note": "Phương Phương Thảo album.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 11",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 12",
+          "src": "https://archive.org/download/vn-audiophile-cho-nguoi-tinh-lo-phuong-phuong-thao/track-12.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "cl-qd-mua-bui",
       "title": "Mua Bụi — Đoạn Cuối Tình Yêu",
       "creator": "Quốc Đại & Cẩm Ly",
@@ -2722,6 +4351,123 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe",
+      "title": "Mạc Thủy 6",
+      "creator": "Mạc Thủy",
+      "year": "",
+      "note": "Mạc Thủy songs; mixed WAV and MP3 sources.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe",
+      "tracks": [
+        {
+          "title": "01. Lời giới thiệu",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02. Mùa xuân của mẹ",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03. Mùa đông của anh",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04. Hàn Mặc Tử",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05. Ai nói với em",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06. Xin thời gian qua mau",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07. Huyền thoại một chiều mưa",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "8. Trả lại thoáng mây bay",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-08.mp3",
+          "mp3": null
+        },
+        {
+          "title": "8. Trả lại thoáng mây bay",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-09.mp3",
+          "mp3": null
+        },
+        {
+          "title": "9. Chờ người",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-10.mp3",
+          "mp3": null
+        },
+        {
+          "title": "9. Chờ người",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-11.mp3",
+          "mp3": null
+        },
+        {
+          "title": "10. Xin thời gian qua mau",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-12.mp3",
+          "mp3": null
+        },
+        {
+          "title": "10. Xin thời gian qua mau",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-13.mp3",
+          "mp3": null
+        },
+        {
+          "title": "11. Giọt mưa thu",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-14.mp3",
+          "mp3": null
+        },
+        {
+          "title": "11. Giọt mưa thu",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-15.mp3",
+          "mp3": null
+        },
+        {
+          "title": "12. Nỗi buồn gác trọ",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-16.mp3",
+          "mp3": null
+        },
+        {
+          "title": "12. Nỗi buồn gác trọ",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-17.mp3",
+          "mp3": null
+        },
+        {
+          "title": "13. Bến giang đầu",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-18.mp3",
+          "mp3": null
+        },
+        {
+          "title": "13. Bến giang đầu",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-19.mp3",
+          "mp3": null
+        },
+        {
+          "title": "14. Đèn khuya",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-20.mp3",
+          "mp3": null
+        },
+        {
+          "title": "14. Đèn khuya",
+          "src": "https://archive.org/download/vn-audiophile-co-ban-nao-thich-mac-thuy-khong-minh-tang-mac-thuy-6-nhe/track-21.mp3",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "duc-huy-dts51",
       "title": "The Best of Đức Huy — DTS 5.1",
       "creator": "Đức Huy",
@@ -2775,6 +4521,391 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Duong xa uot mua",
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-09.wav",
           "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-09.mp3"
+        }
+      ]
+    },
+    {
+      "id": "duran-duran-duran-duran-1981-240mb",
+      "title": "Duran Duran — Duran Duran [1981]",
+      "creator": "Duran Duran",
+      "year": "",
+      "note": "1981 debut album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-duran-duran-duran-duran-1981-240mb",
+      "tracks": [
+        {
+          "title": "01. Girls On Film",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Planet Earth",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Anyone Out There",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. To The Shore",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Careless Memories",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Night Boat",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Sound Of Thunder",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Friends Of Mine",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Tel Aviv",
+          "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-09.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "entering-1971-michaeljackson-and-the-jackson-5ive-solidified",
+      "title": "Maybe Tomorrow — Jackson 5 (1971)",
+      "creator": "Jackson 5",
+      "year": "",
+      "note": "Jackson 5, Maybe Tomorrow (1971).",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-15.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-16.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-17.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-entering-1971-michaeljackson-and-the-jackson-5ive-solidified/track-18.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "enya-the-very-best-of-enya-2009",
+      "title": "Enya — The Very Best of Enya (2009)",
+      "creator": "Enya",
+      "year": "",
+      "note": "2009 greatest-hits collection.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-enya-the-very-best-of-enya-2009",
+      "tracks": [
+        {
+          "title": "01. Enya Orinoco Flow",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Enya Aníron (I Desire) (Theme for Aragorn & Arwen)",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Enya Storms in Africa",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Enya Caribbean Blue",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Enya Book of Days",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Enya The Celts",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Enya Only Time",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Enya Wild Child",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Enya Water Shows the Hidden Heart",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Enya Anywhere Is",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "11. Enya Cursum Perficio",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "12. Enya Amarantine",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "13. Enya Aldebaran",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "14. Enya Trains and Winter Rains",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "15. Enya Watermark",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "16. Enya Boadicea",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "17. Enya A Day Without Rain",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "18. Enya May It Be",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "19. Enya Oíche Chiúin (Chorale)",
+          "src": "https://archive.org/download/vn-audiophile-enya-the-very-best-of-enya-2009/track-19.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "giac-mo-toi-1-uyen-linh",
+      "title": "Giấc Mơ Tôi Vol.1 Uyên Linh",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Uyên Linh debut album, Vol. 1.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-giac-mo-toi-1-uyen-linh",
+      "tracks": [
+        {
+          "title": "Uyên Linh、Kim Ngọc Chỉ Là Giấc Mơ(1)",
+          "src": "https://archive.org/download/vn-audiophile-giac-mo-toi-1-uyen-linh/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Uyên Linh、Lưu Thiên Hương Mượn(1)",
+          "src": "https://archive.org/download/vn-audiophile-giac-mo-toi-1-uyen-linh/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Uyên Linh、Lưu Thiên Hương Người Hát Tình Ca(1)",
+          "src": "https://archive.org/download/vn-audiophile-giac-mo-toi-1-uyen-linh/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Uyên Linh、Nhạc Ngoại Take Me to the River(1)",
+          "src": "https://archive.org/download/vn-audiophile-giac-mo-toi-1-uyen-linh/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Uyên Linh、Quốc Trung Giấc Mơ Tôi(1)",
+          "src": "https://archive.org/download/vn-audiophile-giac-mo-toi-1-uyen-linh/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Uyên Linh、Quốc Trung Sao Chẳng Về Với Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-giac-mo-toi-1-uyen-linh/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Uyên Linh、Trung Quân Idol Nơi Ấy Có Cha",
+          "src": "https://archive.org/download/vn-audiophile-giac-mo-toi-1-uyen-linh/track-07.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao",
+      "title": "Phương Phương Thảo — Tuyển Tập",
+      "creator": "Phương Phương Thảo",
+      "year": "",
+      "note": "Phương Phương Thảo collection.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 11",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 12",
+          "src": "https://archive.org/download/vn-audiophile-gioi-thuong-ngoan-nhan-xet-giong-hat-cua-phuong-phuong-thao/track-12.wav",
+          "mp3": null
         }
       ]
     },
@@ -3307,6 +5438,38 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "ho-quan",
+      "title": "Hồ Quân (胡军)",
+      "creator": "Hồ Quân",
+      "year": "",
+      "note": "Mandarin vocal album.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-ho-quan",
+      "tracks": [
+        {
+          "title": "伍思凯、胡军 喝酒歌(1)",
+          "src": "https://archive.org/download/vn-audiophile-ho-quan/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "周华健、黄晓明、胡军、小虫、张纪中 江湖笑",
+          "src": "https://archive.org/download/vn-audiophile-ho-quan/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "胡军、刘波儿 小情人(1)",
+          "src": "https://archive.org/download/vn-audiophile-ho-quan/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "胡军、李乃文 大哥搭档",
+          "src": "https://archive.org/download/vn-audiophile-ho-quan/track-04.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "huong-lan-nguoi-da-quen",
       "title": "Người Đã Quên",
       "creator": "Hương Lan",
@@ -3377,6 +5540,110 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ai Cho Tôi Tình Yêu - Mỹ Huyền & Randy",
           "src": "https://archive.org/download/vn-audiophile-huyen-randy/track-01.wav",
           "mp3": "https://archive.org/download/vn-audiophile-huyen-randy/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "im-lang-tho-dai-khanh-ly-trinh-cong-son",
+      "title": "Im lặng thở dài — Khánh Ly, Trịnh Công Sơn",
+      "creator": "Khánh Ly, Trịnh Công Sơn",
+      "year": "",
+      "note": "Khánh Ly sings Trịnh Công Sơn.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-im-lang-tho-dai-khanh-ly-trinh-cong-son/track-10.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e",
+      "title": "Jean Michel Jarre — Oxygene [1976] '50th Anniversary Remastered Edition' [2026]",
+      "creator": "Jean Michel Jarre",
+      "year": "",
+      "note": "Oxygène 50th anniversary remaster (2026).",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e",
+      "tracks": [
+        {
+          "title": "01. Oxygène Pt. 1 (2026 Remaster)",
+          "src": "https://archive.org/download/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Oxygène Pt. 2 (2026 Remaster)",
+          "src": "https://archive.org/download/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Oxygène Pt. 3 (2026 Remaster)",
+          "src": "https://archive.org/download/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Oxygène Pt. 4 (2026 Remaster)",
+          "src": "https://archive.org/download/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Oxygène Pt. 5 (2026 Remaster)",
+          "src": "https://archive.org/download/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Oxygène Pt. 6 (2026 Remaster)",
+          "src": "https://archive.org/download/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e/track-06.flac",
+          "mp3": null
         }
       ]
     },
@@ -3598,6 +5865,237 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 14",
           "src": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-14.wav",
           "mp3": "https://archive.org/download/vn-audiophile-kh-nh-ly-th-ng-m-t-ng-i/track-14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "kinh-kho-khanh-ly-trinh-cong-son",
+      "title": "Kinh khổ — Khánh Ly, Trịnh Công Sơn",
+      "creator": "Khánh Ly, Trịnh Công Sơn",
+      "year": "",
+      "note": "Khánh Ly sings Trịnh Công Sơn.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 11",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 12",
+          "src": "https://archive.org/download/vn-audiophile-kinh-kho-khanh-ly-trinh-cong-son/track-12.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "kraftwerk-the-mix-2017-463mb",
+      "title": "Kraftwerk — The Mix [2017]",
+      "creator": "Kraftwerk",
+      "year": "",
+      "note": "The Mix (2017).",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-kraftwerk-the-mix-2017-463mb",
+      "tracks": [
+        {
+          "title": "01. The Robots",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Computer Love",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Pocket Calculator",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Dentaku",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Autobahn",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Geiger Counter",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Radioactivity",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Trans Europe Express",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Metal On Metal",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Abzug",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "11. Home Computer",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "12. Boing Boom Tschak",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "13. Techno Pop",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "14. Music Non Stop",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "15. Planet Of Visions",
+          "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-15.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "ky-uc-cua-mua-bao-thy",
+      "title": "Ký Ức Của Mưa Bảo Thy",
+      "creator": "Bảo Thy",
+      "year": "",
+      "note": "Bảo Thy studio album.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-ky-uc-cua-mua-bao-thy",
+      "tracks": [
+        {
+          "title": "Anh Mat Am Ap Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Chi Em Voi Mua Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Co Don Tim Den Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Em Muon Chia Tay Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Em Yeu Anh Nhieu Lam Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ich Ky Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ki Uc Cua Mua Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Lat Lai Ki Uc Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Ngoc Nghech Stupid Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhung Hat Nang Sau Mua Bao Thy Quang Vinh",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Song Trong Qua Khu Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Tin Vao Mot Loi Hua Bao Thy",
+          "src": "https://archive.org/download/vn-audiophile-ky-uc-cua-mua-bao-thy/track-12.flac",
+          "mp3": null
         }
       ]
     },
@@ -4026,6 +6524,468 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "lossless-1",
+      "title": "小钢刀 Tuyển Tập",
+      "creator": "小钢刀",
+      "year": "",
+      "note": "Chinese vocal compilation.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-1/__ia_thumb.jpg",
+      "item": "https://archive.org/details/vn-audiophile-lossless-1",
+      "tracks": [
+        {
+          "title": "小钢刀 九十九道弯(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-01.mp3"
+        },
+        {
+          "title": "小钢刀 好人有好报(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-02.mp3"
+        },
+        {
+          "title": "小钢刀 归途回家乡(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-03.mp3"
+        },
+        {
+          "title": "小钢刀 愿你平安(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-04.mp3"
+        },
+        {
+          "title": "小钢刀 檐下的暖(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-05.mp3"
+        },
+        {
+          "title": "小钢刀 渡灵舟歌(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-06.mp3"
+        },
+        {
+          "title": "小钢刀 相伴(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-07.mp3"
+        },
+        {
+          "title": "小钢刀 草浪翻吉祥来(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-08.mp3"
+        },
+        {
+          "title": "小钢刀 藏家的歌(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-09.mp3"
+        },
+        {
+          "title": "小钢刀 这么好的晴空(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-10.mp3"
+        },
+        {
+          "title": "小钢刀 阿妹的情歌(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-1/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-lossless-1/track-11.mp3"
+        }
+      ]
+    },
+    {
+      "id": "lossless-11",
+      "title": "杨小玉 Tuyển Tập",
+      "creator": "杨小玉",
+      "year": "",
+      "note": "Chinese vocal compilation.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lossless-11",
+      "tracks": [
+        {
+          "title": "杨小玉 不敢喊出你的名字(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 你知不知道你对我很重要(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 心上的姑娘(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 情与寂寞(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 把梦留住(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 把茶喝完(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 放不下的温柔(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 梦醒留伤悲(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 琵琶曲寄相思(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "杨小玉 真心守护(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-11/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "lossless-22",
+      "title": "美女舞台秀",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Chinese stage-show album.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lossless-22",
+      "tracks": [
+        {
+          "title": "为你唱一首歌(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "为你打拼(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "人生的第一步(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "免失志(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "初恋(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "可怜的人(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "奋斗的歌手(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "干一杯(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "心痛(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "心花为你开(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "思慕的形影(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "情泪(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "故乡(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "无彩我爱你(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "朋友情(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "杯中影(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "欢喜干一杯(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "浪子的心情(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "烧酒话(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "爱人跟人走",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "爱情一阵风(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "爱情的骗子我问你(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "爱情骗子我问你",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "爱拼才会赢(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "男儿的心情(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "男性的本领(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "痴情花(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "真情放水流(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-22/track-28.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "lossless-38",
+      "title": "刘三藏《龙鼓》",
+      "creator": "刘三藏",
+      "year": "",
+      "note": "Chinese drum showcase (Long Gu).",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lossless-38",
+      "tracks": [
+        {
+          "title": "01.篆音",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02.卫神",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03.醉童",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04.催征",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05.青花瓷",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06.金刚",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07.戏鼓",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08.东归",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09.箫舞",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10.黑白旗",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11.少林龙鼓",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12.破晓",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "13.鼓破天",
+          "src": "https://archive.org/download/vn-audiophile-lossless-38/track-13.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "lossless-4",
+      "title": "华蓝 Tuyển Tập",
+      "creator": "华蓝",
+      "year": "",
+      "note": "Chinese vocal compilation.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lossless-4",
+      "tracks": [
+        {
+          "title": "华蓝 如今酒杯不装酒(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-4/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "华蓝 山青青水长长(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-4/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "华蓝 爱情像碗迷魂汤(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-4/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "吴俊杰、华蓝 和妹牵手共九州(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-4/track-04.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "lossless-52",
+      "title": "共鸣 [梅小琴]",
+      "creator": "梅小琴",
+      "year": "",
+      "note": "Mandarin vocal album.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lossless-52",
+      "tracks": [
+        {
+          "title": "梅小琴 不(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 倩女幽魂(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 做个真的我、笑红尘(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 城市足印(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 堆积情感(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 天才白痴梦(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 最爱是谁(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 有谁共鸣(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 梨涡浅笑(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 浪子心声(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 漫漫前路(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "梅小琴 追梦人、天若有情(1)",
+          "src": "https://archive.org/download/vn-audiophile-lossless-52/track-12.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "m-c-th-y-ho-i-ni-m-7",
       "title": "Hoài Niệm 7",
       "creator": "Mạc Thủy",
@@ -4104,6 +7064,329 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 14",
           "src": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-14.wav",
           "mp3": "https://archive.org/download/vn-audiophile-m-c-th-y-ho-i-ni-m-7/track-14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "mac-thuy-hoai-niem-01",
+      "title": "Mạc Thủy Hoài niệm 01",
+      "creator": "Mạc Thủy",
+      "year": "",
+      "note": "Mạc Thủy folk songs, volume 1.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-01",
+      "tracks": [
+        {
+          "title": "02 Ai len xu hoa dao",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Cay dan bo quen",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Chieu mua bien gioi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Ga chieu pho nho",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Khong bao gio ngan cach",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Pho vang em roi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Phan ma hong",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Tieng xua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Hai vi sao lac",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Mua xuan khong con nua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Duong xua loi cu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Tinh thu cua linh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "14 Lang toi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "15 Tinh sau",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-01/track-14.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "mac-thuy-hoai-niem-02",
+      "title": "Mạc Thủy Hoài niệm 02",
+      "creator": "Mạc Thủy",
+      "year": "",
+      "note": "Mạc Thủy folk songs, volume 2.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-02",
+      "tracks": [
+        {
+          "title": "02 Gui nguoi em gai",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Mo hoa",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Noi long nguoi di",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Tra lai em yeu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Co lang gieng",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Bien man",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Thoi doi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Dem bo vo",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Anh ve voi em",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Nang chieu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Chieu tim",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Qua con me",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "14 Dau chan dia dang",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "15 Mua xuan khong con nua (Instrumental)",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-02/track-14.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "mac-thuy-hoai-niem-03",
+      "title": "Mạc Thủy Hoài niệm 03",
+      "creator": "Mạc Thủy",
+      "year": "",
+      "note": "Mạc Thủy folk songs, volume 3.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-03",
+      "tracks": [
+        {
+          "title": "01 Tinh yeu mau tim",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Chieu hanh quan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Hoang hon tren song",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Neu doi khong co anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Tram nho ngan thuong",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Nho mot chieu xuan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Ngay ay minh yeu nhau",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Biet kinh ky",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Chuyen hop tan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Ta ao cuoi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Nguoi em Vy Da",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Ha Noi ngay thang cu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Instrumental Dau chan dia dang",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-03/track-13.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "mac-thuy-hoai-niem-04",
+      "title": "Mạc Thủy Hoài niệm 04",
+      "creator": "Mạc Thủy",
+      "year": "",
+      "note": "Mạc Thủy folk songs, volume 4.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-04",
+      "tracks": [
+        {
+          "title": "02 Gui ve anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Pho dem",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Phien gac dem xuan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Mong chieu xuan",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Nhat ky hai dua minh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Hoa trinh nu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Tam su cua em",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Hue xua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Tinh hau phuong",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Hay tra loi em di anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Thuong ve mien dat lanh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Son nu ca",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "14 Mua thu trong con mua",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "15 Con chut gi de nho",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-04/track-14.wav",
+          "mp3": null
         }
       ]
     },
@@ -4431,6 +7714,93 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "mac-thuy-hoai-niem-5",
+      "title": "Mạc Thủy, Hoài niệm 5",
+      "creator": "Mạc Thủy",
+      "year": "",
+      "note": "Mạc Thủy folk songs, volume 5.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-5",
+      "tracks": [
+        {
+          "title": "01. Lời giới thiệu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02. Kỷ niệm nào buồn",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03. Một đời yêu anh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04. Bóng chiều xưa",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05. Nghìn trùng xa cách",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06. Biết nói gì đây",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07. Cô lái đò",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08. Trăng Sơn cước",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09. Khi đã yêu",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10. Mấy độ thu về",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11. Ngậm ngùi",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12. Định mệnh",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "13. Nhạt nhoà",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "14. Trên đỉnh mùa đông",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "15. Thu vàng",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-5/track-15.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "mac-thuy-hoai-niem-5-2021",
       "title": "Hoài Niệm 5",
       "creator": "Mạc Thủy",
@@ -4631,6 +8001,444 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Đèn khuya",
           "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-21.mp3",
           "mp3": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-6-2022/track-21.mp3"
+        }
+      ]
+    },
+    {
+      "id": "mac-thuy-hoai-niem-7-day-du-2",
+      "title": "Mạc Thủy, Hoài niệm 7 (Đầy đủ 2 CD)",
+      "creator": "Mạc Thủy",
+      "year": "",
+      "note": "Mạc Thủy folk songs; two-CD set.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 11",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 12",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Track 13",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "14 Track 14",
+          "src": "https://archive.org/download/vn-audiophile-mac-thuy-hoai-niem-7-day-du-2/track-14.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "midge-ure-chapters-the-best-of-2026-1-61gb",
+      "title": "Midge Ure — Chapters – The Best Of [2026]",
+      "creator": "Midge Ure",
+      "year": "",
+      "note": "2026 best-of collection; 44 tracks.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb",
+      "tracks": [
+        {
+          "title": "track 01",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 02",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 03",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 04",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 05",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 06",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 07",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 08",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 09",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 10",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 11",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 12",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 13",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 14",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 15",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 16",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 17",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 18",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 19",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 20",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 21",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 22",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 23",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 24",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 25",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 26",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 27",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 28",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 29",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 30",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 31",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 32",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 33",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 34",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 35",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 36",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 37",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 38",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 39",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 40",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 41",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 42",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 43",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "track 44",
+          "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-44.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu",
+      "title": "Hợp Tuyển 100 Ca Khúc Bolero Hay Nhất — CD 1",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Bolero compilation; CD 1 of the 10-CD set.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu",
+      "tracks": [
+        {
+          "title": "CD01 01 LK Dem Tam Su Hai Loi Mong Thanh Thuy",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 02 LK Chuyen chung minh Hoang Oanh Trung Chinh",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 03 Chuyen di ve sang Giang Tu Huong Lan",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 04 Bong co may Truong Vu",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 05 Phut cuoi Che Linh Thanh Tuyen",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 06 Can nha mau tim Quang Le Mai Thien Van",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 07 Hoa trinh nu Nhu Quynh",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 08 Thuong hoai ngan nam Phuong Diem Hanh",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 09 Hoa su nha nang Dan Nguyen",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "CD01 10 Ao cuoi mau hoa ca Quang Le",
+          "src": "https://archive.org/download/vn-audiophile-minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu/track-10.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat",
+      "title": "Hợp Tuyển 100 Ca Khúc Bolero Hay Nhất — 10 CD",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Bolero compilation; 10-CD set.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-minh-xin-chia-se-10-hop-100-ca-khuc-bolero-hay-nhat/track-10.wav",
+          "mp3": null
         }
       ]
     },
@@ -4840,6 +8648,120 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Chuyện Để Dành (Live)",
           "src": "https://archive.org/download/vn-audiophile-my-tam-chuyen-de-danh-live/track-01.flac",
           "mp3": "https://archive.org/download/vn-audiophile-my-tam-chuyen-de-danh-live/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "ngoai-o-den-vang-huynh-phi-tien",
+      "title": "Ngoại Ô đèn Vàng — Huỳnh Phi Tiễn",
+      "creator": "Huỳnh Phi Tiễn",
+      "year": "",
+      "note": "Huỳnh Phi Tiễn album.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien",
+      "tracks": [
+        {
+          "title": "Huynh Phi Tien Gõ cửa trái tim",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Hận đồ bàn",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Liên khúc： Linh hồn tượng đá Mười năm tình cũ",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Lá thư cuối cùng",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Ngoại ô đèn vàng",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Sáu tháng quân trường",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Xót xa",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Đoạn buồn cho tôi",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Đoạn cuối tình yêu",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Huynh Phi Tien Đêm cuối",
+          "src": "https://archive.org/download/vn-audiophile-ngoai-o-den-vang-huynh-phi-tien/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "nguyet-anh-bolero",
+      "title": "Nguyệt Anh Bolero Tuyển Tập",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Nguyệt Anh bolero collection.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-nguyet-anh-bolero",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-nguyet-anh-bolero/track-08.flac",
+          "mp3": null
         }
       ]
     },
@@ -6216,6 +10138,140 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu",
+      "title": "Nhạc Dân Ca Vân Nam phiên bản DJ Cực Phiêu",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Yunnan folk songs, DJ remix.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/__ia_thumb.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu",
+      "tracks": [
+        {
+          "title": "傈僳打跳DJ纯音旋律(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-01.mp3"
+        },
+        {
+          "title": "傈僳打跳婚跳DJ舞曲(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-02.mp3"
+        },
+        {
+          "title": "傈僳葫芦笙DJ小调嗨曲(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-03.mp3"
+        },
+        {
+          "title": "傈僳酒歌DJ纯音打跳(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-04.mp3"
+        },
+        {
+          "title": "纯音笛子打跳集合1段(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-05.mp3"
+        },
+        {
+          "title": "葫芦打跳音乐DJ艳艳(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-06.mp3"
+        },
+        {
+          "title": "葫芦笙打跳嗨曲1段(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-07.mp3"
+        },
+        {
+          "title": "超嗨葫芦节奏串烧嗨曲(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-dan-ca-van-nam-phien-ban-dj-cuc-phieu/track-08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-ngu-sau-cho-tre",
+      "title": "Nhạc Ngủ Sâu Cho Trẻ",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Sleep music for children.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-nhac-ngu-sau-cho-tre",
+      "tracks": [
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Bên trên những đám mây",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Bình minh tĩnh lặng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Không gian yên bình xung quanh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Nhạc giúp giảm căng thẳng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Nhạc giúp ngủ sâu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Nhạc nền cho giấc mơ đẹp",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Nhạc ru ngủ Ngủ sâu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Nhạc thiền và cho giấc ngủ êm đềm",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Nhạc yên bình",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Nhạc êm dịu cho giấc ngủ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Những đêm mơ mộng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Âm nhạc không gian ru ngủ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Âm thanh của đại dương",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Đáy đại dương",
+          "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-14.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "nhac-quoc-te-bat-hu-vol2",
       "title": "Nhạc Quốc Tế Bất Hủ, Vol. 2",
       "creator": "Various Artists",
@@ -6314,6 +10370,145 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "That's Why (You Go Away) — Michael Learns to Rock",
           "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-18.wav",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-18.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-xuan-hoa-tau-hai-ngoai-cuc-hay",
+      "title": "Nhạc Xuân Hoà Tấu Hải Ngoại Cực Hay",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Overseas Vietnamese spring instrumentals.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay",
+      "tracks": [
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Bài Ca Tết Cho Em Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Cánh Thiệp Đầu Xuân Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Câu Chuyện Đầu Năm Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Mùa Xuân Đó Có Em Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Nếu Xuân Này Vắng Anh Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Thì Thầm Mùa Xuân Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Tâm Sự Nàng Xuân Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Đoản Xuân Ca Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Đêm Giao Thừa Nghe Một Khúc Dân Ca Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Nhạc Không Lời Hải Ngoại Đón Xuân Này Nhớ Xuân Xưa Hòa Tấu Guitar Không Lời(1)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-xuan-hoa-tau-hai-ngoai-cuc-hay/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "nhu-canh-vac-bay-khanh-ly-trinh-cong-son",
+      "title": "Như cánh vạc bay — Khánh Ly, Trịnh Công Sơn",
+      "creator": "Khánh Ly, Trịnh Công Sơn",
+      "year": "",
+      "note": "Khánh Ly sings Trịnh Công Sơn.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 11",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 12",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Track 13",
+          "src": "https://archive.org/download/vn-audiophile-nhu-canh-vac-bay-khanh-ly-trinh-cong-son/track-13.wav",
+          "mp3": null
         }
       ]
     },
@@ -6646,6 +10841,78 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "phuong-phuong-thao-chill-acoustic",
+      "title": "Phương Phương Thảo — Chill Acoustic",
+      "creator": "Phương Phương Thảo",
+      "year": "",
+      "note": "Phương Phương Thảo acoustic session.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-phuong-phuong-thao-chill-acoustic",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 11",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 12",
+          "src": "https://archive.org/download/vn-audiophile-phuong-phuong-thao-chill-acoustic/track-12.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "pops-of-the-80s-vol-1-3",
       "title": "Pops of the 80s — Volumes 1–3",
       "creator": "Various Artists",
@@ -6968,6 +11235,53 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "shallou-souls-2018",
+      "title": "Shallou — Souls (2018)",
+      "creator": "Shallou",
+      "year": "",
+      "note": "2018 album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-shallou-souls-2018/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-shallou-souls-2018",
+      "tracks": [
+        {
+          "title": "01. Shallou Sigh",
+          "src": "https://archive.org/download/vn-audiophile-shallou-souls-2018/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Shallou You and Me",
+          "src": "https://archive.org/download/vn-audiophile-shallou-souls-2018/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Shallou Find (feat. Kasbo & Cody Lovaas)",
+          "src": "https://archive.org/download/vn-audiophile-shallou-souls-2018/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Shallou Vignette",
+          "src": "https://archive.org/download/vn-audiophile-shallou-souls-2018/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Shallou ...Lost",
+          "src": "https://archive.org/download/vn-audiophile-shallou-souls-2018/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Shallou Lie (feat. Riah)",
+          "src": "https://archive.org/download/vn-audiophile-shallou-souls-2018/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Shallou Skin",
+          "src": "https://archive.org/download/vn-audiophile-shallou-souls-2018/track-07.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "simone-kopmajer-didnt-you-say",
       "title": "Didn't You Say",
       "creator": "Simone Kopmajer",
@@ -6981,6 +11295,385 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Simone Kopmajer - Didn't You Say",
           "src": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/track-01.flac",
           "mp3": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/track-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "since-the-complete-anthology-will-take-a-while-to-get-to-mic",
+      "title": "Michael Jackson — Most Popular Songs",
+      "creator": "Michael Jackson",
+      "year": "",
+      "note": "Michael Jackson most-played songs.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic",
+      "tracks": [
+        {
+          "title": "01 Michael Jackson Billie Jean (Single Version)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Michael Jackson Beat It",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Michael Jackson Smooth Criminal (2012 Remaster)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Michael Jackson Thriller (Radio Edit)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Michael Jackson They Don't Care About Us (Edit)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Michael Jackson Don't Stop 'Til You Get Enough (2003 Edit)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Michael Jackson Rock With You (Single Version)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 I Want You Back (Album Version)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Michael Jackson Remember the Time (Album Version)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Michael Jackson Bad (2012 Remaster)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Michael Jackson Black or White (Single Version)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Michael Jackson Chicago",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "14 Michael Jackson Love Never Felt So Good",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "15 Michael Jackson You Rock My World (Radio Edit)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "16 Michael Jackson Man in the Mirror (Radio Edit)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-15.wav",
+          "mp3": null
+        },
+        {
+          "title": "17 Michael Jackson Earth Song (Radio Edit)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-16.wav",
+          "mp3": null
+        },
+        {
+          "title": "18 Michael Jackson P.Y.T. (Pretty Young Thing) (Album Version)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-17.wav",
+          "mp3": null
+        },
+        {
+          "title": "19 Michael Jackson Human Nature (Album Version)",
+          "src": "https://archive.org/download/vn-audiophile-since-the-complete-anthology-will-take-a-while-to-get-to-mic/track-18.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "soobin-hoang-son",
+      "title": "SooBin Hoàng Sơn Tuyển Tập",
+      "creator": "SooBin Hoàng Sơn",
+      "year": "",
+      "note": "SooBin Hoàng Sơn collection; 53 tracks.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-soobin-hoang-son",
+      "tracks": [
+        {
+          "title": "Chuyen Di Cua Nam Di De Tro Ve 2 SOOBIN",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Di De Tro Ve SOOBIN",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Lê Hiếu、Soobin Hoang Son、Touliver Ngày Mai Em Đi(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "MLee I Like U",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "MLee、Soobin Hoang Son Tung Ngay Em Mo Ve Anh",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Phan Manh Quynh、Soobin Hoang Son Chưa Có Người Yêu(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Ai Kho Vi Ai(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Ai Khổ Vì Ai",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Anh Da Quen Voi Co Don",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Chi Toi(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Chuyen Chang Co Don(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Day Dream(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Lalala(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Phía Sau Một Cô Gái(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Say Goodbye(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Sorry(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Tim Lai Reu Phong(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Trò Chơi",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Ve Khoi(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Vui Di Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Vut Tan(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Và Thế Là Hết(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Vài Lần Đón Đưa",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Vẫn Nhớ(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Vụt Tan",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son Đã Đến Lúc(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son、Binz Blackjack (Fireprox Remix)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son、DJ Gin、Rhymastic Daydreams(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoang Son、JustaTee Vụt Tan(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn Chuyện Chàng Cô Đơn",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn Daydreams",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn Mashup： Rêu Phong & Tìm Lại",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn Vui Đi Em",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn Đi và Yêu",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn、Bigdaddy、Touliver Daydreams",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn、Cukak Tháng Năm (Cukak Remix)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn、Rhymastic Vẽ Khói",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Soobin Hoàng Sơn、SlimV The Playah(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Trendy Nhân、Soobin Hoàng Sơn Phía sau 1 cô gái Trendy Nhân (Explicit)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Anh Đã Quen Với Cô Đơn (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Chuyến Đi Của Năm (Đi Để Trở Về 2)(feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Chờ Em Trong Đêm (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Daydream (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son I Don't Know You (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Ngày Mai Em Đi (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Phía Sau Một Cô Gái (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Và Thế Là Hết (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Vài Lần Đón Đưa (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Vụt Tan (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-49.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Xin Đừng Lặng Im (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-50.flac",
+          "mp3": null
+        },
+        {
+          "title": "Truyền Hình FPT、Soobin Hoang Son Đi Để Trở Về (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-51.flac",
+          "mp3": null
+        },
+        {
+          "title": "智妍、Soobin Hoang Son Đẹp Nhất Là Em(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-52.flac",
+          "mp3": null
+        },
+        {
+          "title": "智妍、Soobin Hoang Son 우리사이(1)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son/track-53.flac",
+          "mp3": null
         }
       ]
     },
@@ -7147,6 +11840,168 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "stereophonics-tune-ultimate-collection-96-26",
+      "title": "Stereophonics — Tune! Ultimate Collection, 96 — 26",
+      "creator": "Stereophonics",
+      "year": "",
+      "note": "Ultimate collection, 1996–2026; 30 tracks.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-stereophonics-tune-ultimate-collection-96-26",
+      "tracks": [
+        {
+          "title": "01. Stereophonics Dakota",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Stereophonics I Wanna Get Lost With You",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Stereophonics Have A Nice Day",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Stereophonics Maybe Tomorrow",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Stereophonics There’s Always Gonna Be Something",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Stereophonics C'est La Vie",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Stereophonics White Lies",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Stereophonics Fly Like An Eagle",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Stereophonics The Bartender And The Thief",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Stereophonics Mr. Writer",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "11. Stereophonics A Thousand Trees",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "12. Stereophonics Local Boy In The Photograph",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "13. Stereophonics Just Looking",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "14. Stereophonics Graffiti On The Train",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "15. Stereophonics Indian Summer",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "16. Stereophonics Vegas Two Times",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "17. Stereophonics It Means Nothing",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "18. Stereophonics Song For the Summer",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "19. Stereophonics Handbags And Gladrags",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "20. Stereophonics Geronimo",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "21. Stereophonics All In One Night",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "22. Stereophonics Seems Like You Don’t Know Me",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "23. Stereophonics Hurry Up And Wait",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "24. Stereophonics Pick A Part That's New",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "25. Stereophonics Step On My Old Size Nines",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "26. Stereophonics Superman",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "27. Stereophonics You're My Star",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "28. Stereophonics Do Ya Feel My Love",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "29. Stereophonics Traffic",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "30. Stereophonics Mr And Mrs Smith",
+          "src": "https://archive.org/download/vn-audiophile-stereophonics-tune-ultimate-collection-96-26/track-30.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "ta-quang-thang-country-rock",
       "title": "Country Rock",
       "creator": "Tạ Quang Thắng",
@@ -7261,6 +12116,130 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "thai-y-lam",
+      "title": "野蛮游戏 Thái Y lâm",
+      "creator": "Thái Y Lâm",
+      "year": "",
+      "note": "Thái Y Lâm album.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-thai-y-lam",
+      "tracks": [
+        {
+          "title": "蔡依林 OH! OH!(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 反覆记号(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 天空(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 好想你(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 开场白(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 独占神话(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 睁一只眼闭一只眼(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 许愿池的希腊少女(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 追杀邱比特(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 酸甜(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "蔡依林 野蛮游戏(1)",
+          "src": "https://archive.org/download/vn-audiophile-thai-y-lam/track-11.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "the-cars-the-cars-1978",
+      "title": "The Cars — The Cars (1978)",
+      "creator": "The Cars",
+      "year": "",
+      "note": "1978 debut album.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-the-cars-the-cars-1978",
+      "tracks": [
+        {
+          "title": "01. The Cars Good Times Roll",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. The Cars My Best Friend's Girl",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. The Cars Just What I Needed",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. The Cars I'm In Touch With Your World",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. The Cars Don't Cha Stop",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. The Cars You're All I've Got Tonight",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. The Cars Bye Bye Love",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. The Cars Moving In Stereo",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. The Cars All Mixed Up",
+          "src": "https://archive.org/download/vn-audiophile-the-cars-the-cars-1978/track-09.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "the-men-tuyen-tap",
       "title": "Tuyển Tập Của The Men",
       "creator": "The Men",
@@ -7329,6 +12308,195 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Có Yêu Thật Lòng (feat. Hải Băng)",
           "src": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-12.flac",
           "mp3": "https://archive.org/download/vn-audiophile-the-men-tuyen-tap/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-rolling-stones-foreign-tongues-loose-lips-2026",
+      "title": "The Rolling Stones — Foreign Tongues, Loose Lips (2026)",
+      "creator": "The Rolling Stones",
+      "year": "",
+      "note": "2026 Rolling Stones collection.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026",
+      "tracks": [
+        {
+          "title": "01. The Rolling Stones Where There's A Will",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. The Rolling Stones Who You Callin' Crazy",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. The Rolling Stones Human Tide",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. The Rolling Stones Bad Luck Hideaway",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. The Rolling Stones She Still Comes Around",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. The Rolling Stones Rough And Twisted",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. The Rolling Stones In The Stars",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. The Rolling Stones Jealous Lover",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. The Rolling Stones Mr Charm",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. The Rolling Stones Divine Intervention",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "11. The Rolling Stones Ringing Hollow",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "12. The Rolling Stones Never Wanna Lose You",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "13. The Rolling Stones Hit Me In The Head",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "14. The Rolling Stones You Know I'm No Good",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "15. The Rolling Stones Some Of Us",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "16. The Rolling Stones Covered In You",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "17. The Rolling Stones Side Effects",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "18. The Rolling Stones Back In Your Life",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "19. The Rolling Stones Beautiful Delilah",
+          "src": "https://archive.org/download/vn-audiophile-the-rolling-stones-foreign-tongues-loose-lips-2026/track-19.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "thuong-mot-nguoi-khanh-ly-trinh-cong-son",
+      "title": "Thương một người — Khánh Ly, Trịnh Công Sơn",
+      "creator": "Khánh Ly, Trịnh Công Sơn",
+      "year": "",
+      "note": "Khánh Ly sings Trịnh Công Sơn.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 11",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 12",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Track 13",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "14 Track 14",
+          "src": "https://archive.org/download/vn-audiophile-thuong-mot-nguoi-khanh-ly-trinh-cong-son/track-14.wav",
+          "mp3": null
         }
       ]
     },
@@ -7440,6 +12608,254 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "tieng-hat-duy-khanh",
+      "title": "Tiếng hát Duy Khanh",
+      "creator": "Duy Khánh",
+      "year": "",
+      "note": "Duy Khánh golden-era vocals.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-tieng-hat-duy-khanh",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "14 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "15 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-15.wav",
+          "mp3": null
+        },
+        {
+          "title": "16 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-16.wav",
+          "mp3": null
+        },
+        {
+          "title": "17 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-17.wav",
+          "mp3": null
+        },
+        {
+          "title": "18 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-18.wav",
+          "mp3": null
+        },
+        {
+          "title": "19 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-tieng-hat-duy-khanh/track-19.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "tieng-quan-thoai-dau-tien-cua-luu-diec-phi",
+      "title": "Tiếng Quan Thoại Đầu Tiên Của Lưu Diệc Phi",
+      "creator": "Lưu Diệc Phi",
+      "year": "",
+      "note": "Lưu Diệc Phi Mandarin debut album.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi",
+      "tracks": [
+        {
+          "title": "刘亦菲 一克拉的眼泪",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 世界的秘密",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 做你的秒钟",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 就要我滋味",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 幸运草",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 心悸",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 放飞美丽",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 毛毛雨",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 泡芙女孩",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "刘亦菲 爱的延长赛",
+          "src": "https://archive.org/download/vn-audiophile-tieng-quan-thoai-dau-tien-cua-luu-diec-phi/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "tinh-don-phuong-phuong-phuong-thao",
+      "title": "Tình đơn phương — Phương Phương Thảo",
+      "creator": "Phương Phương Thảo",
+      "year": "",
+      "note": "Phương Phương Thảo album.",
+      "category": "nhac-vang",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-tinh-don-phuong-phuong-phuong-thao",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-tinh-don-phuong-phuong-phuong-thao/track-10.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "tinh-nho-my-huyen-randy",
+      "title": "Tình Nhớ — Mỹ Huyền & Randy",
+      "creator": "Mỹ Huyền & Randy",
+      "year": "",
+      "note": "Mỹ Huyền & Randy duet album.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-tinh-nho-my-huyen-randy",
+      "tracks": [
+        {
+          "title": "Ai Cho Tôi Tình Yêu Mỹ Huyền & Randy",
+          "src": "https://archive.org/download/vn-audiophile-tinh-nho-my-huyen-randy/track-01.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "tinh-thien-thu-pre75",
       "title": "Tình Thiên Thu (Pre-75)",
       "creator": "Chế Linh, Duy Khánh, Nhật Trung and others",
@@ -7508,6 +12924,275 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Tình Thiên Thu-Nhật Trường",
           "src": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-12.wav",
           "mp3": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai",
+      "title": "Tình yêu là lời hứa của những trái tim khờ dại",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Vietnamese love-song compilation; 22 tracks.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai",
+      "tracks": [
+        {
+          "title": "01 Track 1",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "02 Track 2",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "03 Track 3",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "04 Track 4",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "05 Track 5",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "06 Track 6",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "07 Track 7",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "08 Track 8",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "09 Track 9",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "10 Track 10",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "11 Track 11",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "12 Track 12",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "13 Track 13",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "14 Track 14",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "15 Track 15",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-15.wav",
+          "mp3": null
+        },
+        {
+          "title": "16 Track 16",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-16.wav",
+          "mp3": null
+        },
+        {
+          "title": "17 Track 17",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-17.wav",
+          "mp3": null
+        },
+        {
+          "title": "18 Track 18",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-18.wav",
+          "mp3": null
+        },
+        {
+          "title": "18 Track 19",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-19.wav",
+          "mp3": null
+        },
+        {
+          "title": "20 Track 20",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-20.wav",
+          "mp3": null
+        },
+        {
+          "title": "21 Track 21",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-21.wav",
+          "mp3": null
+        },
+        {
+          "title": "22 Track 22",
+          "src": "https://archive.org/download/vn-audiophile-tinh-yeu-la-loi-hua-cua-nhung-trai-tim-kho-dai/track-22.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "transformers-age-of-extinction-music-from-the-motion-picture",
+      "title": "Transformers: Age of Extinction (Music from the Motion Picture)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Film soundtrack.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture",
+      "tracks": [
+        {
+          "title": "Steve Jablonsky Autobots Reunite",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Best Thing That Ever Happened",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Cemetery Wind",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Decision",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Dinobot Charge",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Drive Backwards",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Galvatron Is Active",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Galvatron Is Online",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Hacking The Drone",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Have Faith Prime",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky His Name Is Shane and He Drives",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Hong Kong Chase",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Honor To The End",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Hunted",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky I'm an Autobot",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Leave Planet Earth Alone",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Lockdown",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Optimus Is Alive",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Punch Hold Slide Repeat",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Tessa",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky That's A Big Magnet",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky The Final Knight",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky The Knight Ship",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky The Legend Exists",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky The Presence Of Megatron",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Transformium",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Steve Jablonsky Your Creators Want You Back",
+          "src": "https://archive.org/download/vn-audiophile-transformers-age-of-extinction-music-from-the-motion-picture/track-27.flac",
+          "mp3": null
         }
       ]
     },
@@ -7730,6 +13415,742 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
+      "id": "various-artists-certified-bangers-00s",
+      "title": "Various Artists — Certified Bangers, 00s",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "2000s hits compilation; 70 tracks.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-various-artists-certified-bangers-00s",
+      "tracks": [
+        {
+          "title": "01. Coldplay Sparks",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. B.O.B Feat. Bruno Mars Nothin’ on You",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Red Hot Chili Peppers Can’t Stop",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Daniel Powter Bad Day",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. LINKIN PARK Numb",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. David Guetta Feat. Kid Cudi Memories",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Jason Mraz I’m Yours",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Gorillaz Feel Good Inc",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Uncle Kracker Follow Me",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Madonna Die Another Day (From Die Another Day)",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "11. James Blunt You’re Beautiful",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "12. Green Day Wake Me Up When September Ends",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "13. Gym Class Heroes Cupid’s Chokehold Breakfast in America",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "14. Paramore The Only Exception",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "15. All Saints Pure Shores",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "16. Kid Rock All Summer Long",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "17. Flo Rida Feat. Ke$ha Right Round",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "18. The Corrs Breathless",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "19. Jason DeRulo Whatcha Say",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "20. 3OH!3 Feat. Katy Perry STARSTRUKK",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "21. Michael Bublé Feeling Good",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "22. Iyaz Feat. Flo Rida Replay",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "23. The Goo Goo Dolls Sympathy",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "24. Lily Allen Smile",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "25. Matchbox Twenty If You're Gone",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "26. Brandy Full Moon",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "27. A Rocket To The Moon Like We Used To",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "28. Cassie Me & U",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "29. The Darkness I Believe in a Thing Called Love",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "30. Blake Shelton She Wouldn't Be Gone",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "31. Panic! At The Disco I Write Sins Not Tragedies",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "32. Dante Thomas Miss California",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "33. Simple Plan I’m Just a Kid",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "34. Cobra Starship Good Girls Go Bad",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "35. Missy Elliott Work It",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "36. Michelle Branch Everywhere",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "37. 112 Feat. Diddy Peaches & Cream",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "38. Biffy Clyro Many of Horror",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "39. Faith Hill There You’ll Be",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "40. Ryan Cabrera True",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "41. Lil' Kim Magic Stick",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "42. Hard FI Hard to Beat",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "43. Beverley Knight Shoulda Woulda Coulda",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "44. My Chemical Romance Teenagers",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "45. Jaheim Put That Woman First",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "46. Death Cab For Cutie I Will Follow You into the Dark",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "47. D4L Laffy Taffy",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "48. Roxette Milk and Toast and Honey",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "49. Danity Kane Damaged",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-49.flac",
+          "mp3": null
+        },
+        {
+          "title": "50. Jack's Mannequin Dark Blue",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-50.flac",
+          "mp3": null
+        },
+        {
+          "title": "51. Pretty Ricky Grind with Me",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-51.flac",
+          "mp3": null
+        },
+        {
+          "title": "52. Kevin Lyttle Turn Me On",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-52.flac",
+          "mp3": null
+        },
+        {
+          "title": "53. P.O.D. Youth of the Nation",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-53.flac",
+          "mp3": null
+        },
+        {
+          "title": "54. Diddy Feat. Keyshia Cole Last Night",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-54.flac",
+          "mp3": null
+        },
+        {
+          "title": "55. Nickelback How You Remind Me",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-55.flac",
+          "mp3": null
+        },
+        {
+          "title": "56. Rupee Tempted to Touch",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-56.flac",
+          "mp3": null
+        },
+        {
+          "title": "57. Fabolous & TAMIA Into You",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-57.flac",
+          "mp3": null
+        },
+        {
+          "title": "58. Paolo Nutini Last Request",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-58.flac",
+          "mp3": null
+        },
+        {
+          "title": "59. Lupe Fiasco Feat. Matthew Santos Superstar",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-59.flac",
+          "mp3": null
+        },
+        {
+          "title": "60. Paris Hilton Stars Are Blind",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-60.flac",
+          "mp3": null
+        },
+        {
+          "title": "61. Story Of The Year Until the Day I Die",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-61.flac",
+          "mp3": null
+        },
+        {
+          "title": "62. Musiq Soulchild sobeautiful",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-62.flac",
+          "mp3": null
+        },
+        {
+          "title": "63. M2M Pretty Boy",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-63.flac",
+          "mp3": null
+        },
+        {
+          "title": "64. Trey Songz Can’t Help but Wait",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-64.flac",
+          "mp3": null
+        },
+        {
+          "title": "65. The Veronicas Untouched",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-65.flac",
+          "mp3": null
+        },
+        {
+          "title": "66. Regina Spektor The Call",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-66.flac",
+          "mp3": null
+        },
+        {
+          "title": "67. Third Eye Blind Crystal Baller",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-67.flac",
+          "mp3": null
+        },
+        {
+          "title": "68. Twista Overnight Celebrity",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-68.flac",
+          "mp3": null
+        },
+        {
+          "title": "69. The Used The Taste of Ink",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-69.flac",
+          "mp3": null
+        },
+        {
+          "title": "70. Carl Thomas I Wish",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-certified-bangers-00s/track-70.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "various-artists-netflix-s-most-played-songs",
+      "title": "Various Artists — Netflix's Most Played Songs",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Netflix most-played songs; 50 tracks.",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-various-artists-netflix-s-most-played-songs",
+      "tracks": [
+        {
+          "title": "01. G Flip Be Your Man",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "02. Beyoncé CUFF IT",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "03. Beyoncé XO",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "04. Shoffy, Sarcastic Sounds, G Flip I Can't Help (G Flip Remix)",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "05. Whitney Houston I Wanna Dance With Somebody (Who Loves Me)",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "06. Robyn Dancing On My Own",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "07. Fred again.., Delilah Montagu Delilah (Pull Me Out Of This)",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "08. Fred again.., 070 Shake Danielle (Smile On My Face)",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "09. Tones And I Fly Away",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "10. Megan Thee Stallion Plan B",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "11. Lauren Sanderson crush!",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "12. G Flip, Lauren Sanderson GAY 4 ME",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "13. Peach PRC Blondes",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "14. Taylor Swift Cruel Summer",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "15. G Flip Drink Too Much",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "16. Dijon The Dress",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "17. Dijon Skin",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "18. Taylor Swift Betty",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "19. Incubus Are You In",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "20. Blind Melon No Rain",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "21. My Chemical Romance Helena",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "22. Paramore Looking Up",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "23. Paramore The Only Exception",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "24. G Flip Lover",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "25. Fall Out Boy Sugar, We're Goin Down",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "26. Korn Freak On a Leash",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "27. The Rolling Stones Beast Of Burden",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "28. Ice Spice, Nicki Minaj Princess Diana",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "29. UPSAHL Toast",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "30. Stormzy Hide & Seek",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "31. The 1975 All I Need To Hear",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "32. Post Malone Chemical",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "33. G Flip GET ME OUTTA HERE",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "34. Cardi B, Megan Thee Stallion WAP",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "35. Leon Bridges River",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "36. Khruangbin, Leon Bridges Texas Sun",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "37. Leon Bridges Beyond",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "38. Dobie Gray Drift Away (Single Version)",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "39. The Killers All These Things That I've Done",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "40. Foo Fighters Everlong",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "41. Beyoncé Blow",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "42. Doja Cat Vegas",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "43. FLETCHER, Hayley Kiyoko Cherry",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "44. G Flip Hyperfine",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "45. Olivia Rodrigo good 4 u",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "46. Janelle Monáe Make Me Feel",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "47. HAIM Forever",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "48. Tensnake, Cara Melín, LP Giobbi Antibodies (LP Giobbi Remix)",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "49. Doja Cat, Smino Won't Bite",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-49.flac",
+          "mp3": null
+        },
+        {
+          "title": "50. half•alive Nobody",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/track-50.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "viet-nhac-latin-chill-cafe-04",
+      "title": "Viet Nhac Latin Chill Cafe, Vol. 04",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Latin chill café compilation, Vol. 4.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-viet-nhac-latin-chill-cafe-04",
+      "tracks": [
+        {
+          "title": "Viet Nhac Station Anh Vẫn Vậy(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Bên Nhau(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Bến Sông Chiều Nay(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Chiều Qua Mái Phố(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Con Ngõ Biết Hết(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Cứ Làm Em Bối Rối(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Gần Bên Anh(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Mùi Cốm(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Người Giữ Vườn Yêu(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Người Lạ Cạnh Bên(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Những Nơi Anh Đã Qua(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Nắng Xanh Phố Quen(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Phút Giây Anh Trở Lại(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Se Nhầm Sợi Tơ(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Tiếng Hò Bên Kia Sông(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Tôi Muốn Nói Thật(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Vị Khổ Qua(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Điệu Valse Trong Ký Ức(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Đêm Nay Trời Rộng Thênh Thang(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Viet Nhac Station Đồng Hoa(1)",
+          "src": "https://archive.org/download/vn-audiophile-viet-nhac-latin-chill-cafe-04/track-20.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
       "id": "vietnamese-love-songs-5",
       "title": "Năm bản tình ca Việt Nam",
       "creator": "Various Artists",
@@ -7763,6 +14184,158 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Vắng Nàng",
           "src": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-05.wav",
           "mp3": "https://archive.org/download/vn-audiophile-vietnamese-love-songs-5/track-05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "vinh-thuyen-kim",
+      "title": "Vĩnh Thuyên Kim",
+      "creator": "Vĩnh Thuyên Kim",
+      "year": "",
+      "note": "Vĩnh Thuyên Kim collection; 28 tracks.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-vinh-thuyen-kim",
+      "tracks": [
+        {
+          "title": "It s Maybe Vinh Thuyen Kim",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Con rối",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Duyên Phận",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Giờ Phải Làm Sao",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Gọi Thầm Tên Anh",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Hãy Nói(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Hạt Cát Thời Gian(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Không thể sống thiếu anh",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Kỷ vật",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Mất Chiếc Nhẫn(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Người thứ ba",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Online Đúng Giờ(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Phận Mỏng Duyên Mờ",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Ta đã sai",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Tình yêu không tranh giành",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Tình yêu không đổi chác",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Tại sao anh gạt em",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim Ôn Lại Kỷ Niệm(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Huy Cường Miễn Cưỡng Không Hạnh Phúc(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Huy Cường Ta Đã Sai(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Huy Cường Yêu Người Muôn Đời(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Khánh Đơn Anh Chàng Thỏ Đế(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Khánh Đơn Nàng Khờ(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Nguyen Minh Anh Miệng Lưỡi Đàn Ông(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Nguyên Chấn Phong Con Rối(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Nguyên Chấn Phong Không Thể Sống Thiếu Anh(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Trường Huy Mình Chia Tay Đi(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Vĩnh Thuyên Kim、Tô Tài Năng Tình Yêu Không Tranh Giành(1)",
+          "src": "https://archive.org/download/vn-audiophile-vinh-thuyen-kim/track-28.flac",
+          "mp3": null
         }
       ]
     },
