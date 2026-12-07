@@ -1000,3 +1000,7 @@ body.has-nowbar { padding-bottom: 96px; }
 .jb-play.is-current .jb-name { color: var(--red-dark); font-weight: 650; }
 .jb-play.is-current .jb-no { color: var(--red); }
 .ab-list { margin-top: 18px; border-top: 1px solid var(--line); }
+
+/* Audiobooks: external chapter links */
+.jb-list--external .jb-play { text-decoration: none; }
+.jb-list--external a.jb-play:hover { color: var(--red-dark); }
