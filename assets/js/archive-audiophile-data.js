@@ -1956,7 +1956,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2000",
       "note": "FLAC rip with high-resolution booklet scans.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-bsb-2000-black-and-blue/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bsb-2000-black-and-blue/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bsb-2000-black-and-blue",
       "tracks": [
         {
@@ -2115,7 +2115,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2007",
       "note": "FLAC disc rip.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-bsb-2007-unbreakable/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bsb-2007-unbreakable/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bsb-2007-unbreakable",
       "tracks": [
         {
@@ -2207,7 +2207,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2009",
       "note": "FLAC rip of the Japanese edition.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-bsb-2009-this-is-us/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bsb-2009-this-is-us/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bsb-2009-this-is-us",
       "tracks": [
         {
@@ -2284,7 +2284,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2013",
       "note": "FLAC rip with complete booklet scans.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-bsb-2013-in-a-world-like-this/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-bsb-2013-in-a-world-like-this/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-bsb-2013-in-a-world-like-this",
       "tracks": [
         {
@@ -4561,7 +4561,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Hợp tuyển 100 ca khúc Bolero hay nhất. Tracks 62–100 are in the companion item bolero-100-part2.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-h-p-tuy-n-100-ca-kh-c-bolero-hay-nh-t",
       "tracks": [
         {
@@ -8982,7 +8982,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2004",
       "note": "Audiophile FLAC transfer from a private collection.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-rosanne-yesterday/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-rosanne-yesterday/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-rosanne-yesterday",
       "tracks": [
         {
@@ -8999,7 +8999,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Two-disc FLAC edition with full artwork.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-roxette-room-service/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-roxette-room-service/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-roxette-room-service",
       "tracks": [
         {
