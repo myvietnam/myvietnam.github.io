@@ -3430,7 +3430,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Ten 24-bit WAV tracks from the Vietnamese duet album.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-cl-qd-mua-bui/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-cl-qd-mua-bui",
       "tracks": [
         {
@@ -7819,7 +7819,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Mandarin vocal album, a song-for-song tribute to the Teresa Teng classic.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-22-dan-dan-you-qing/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-22-dan-dan-you-qing",
       "tracks": [
         {
@@ -9172,7 +9172,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2013",
       "note": "Audiophile vocal-jazz FLAC with booklet scans.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-simone-kopmajer-didnt-you-say/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-simone-kopmajer-didnt-you-say",
       "tracks": [
         {
