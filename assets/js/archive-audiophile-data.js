@@ -11481,7 +11481,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Netflix most-played songs; 50 tracks.",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-various-artists-netflix-s-most-played-songs/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-various-artists-netflix-s-most-played-songs",
       "tracks": [
         {
