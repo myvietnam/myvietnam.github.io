@@ -6,7 +6,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese golden-era duets.",
-      "category": "nhac-vang",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-1-tuyet-pham-song-ca/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-1-tuyet-pham-song-ca",
       "tracks": [
