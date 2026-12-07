@@ -555,7 +555,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2010",
       "note": "Ten FLAC tracks; original folder name garbled, repaired in metadata.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-akira-phan-dieu-uoc-gian-don/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-akira-phan-dieu-uoc-gian-don/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-akira-phan-dieu-uoc-gian-don",
       "tracks": [
         {
@@ -617,7 +617,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2008",
       "note": "Nine FLAC tracks; original folder name garbled, repaired in metadata.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-akira-phan-dung-day-vuon-vai/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-akira-phan-dung-day-vuon-vai/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-akira-phan-dung-day-vuon-vai",
       "tracks": [
         {
@@ -674,7 +674,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2014",
       "note": "Vocal jazz, 24-bit FLAC transfer with booklet.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-alexis-cole-a-kiss-in-the-dark/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-alexis-cole-a-kiss-in-the-dark/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-alexis-cole-a-kiss-in-the-dark",
       "tracks": [
         {
@@ -6983,7 +6983,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Modern Talking.",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-modern-talking/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-modern-talking/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-modern-talking",
       "tracks": [
         {
@@ -8681,7 +8681,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Collected lossless transfer discovered in E:/Music/Phương Phương Thảo-Yêu anh một đời CD1&CD2.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ph-ng-ph-ng-th-o-y-u-anh-m-t-d-i-cd1-cd2",
       "tracks": [
         {
@@ -8830,7 +8830,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Studio album of Vietnamese ballads and pop.",
       "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-quoc-thien-chia-cach-binh-yen/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-quoc-thien-chia-cach-binh-yen",
       "tracks": [
         {
@@ -9108,7 +9108,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Single high-resolution FLAC movement.",
       "category": "classical",
-      "cover": "https://archive.org/download/vn-audiophile-saint-saens-la-muse-et-le-poete/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-saint-saens-la-muse-et-le-poete/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-saint-saens-la-muse-et-le-poete",
       "tracks": [
         {
@@ -10560,7 +10560,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Twelve pre-1975 Vietnamese love-song transfers in WAV.",
       "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-tinh-thien-thu-pre75/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-tinh-thien-thu-pre75",
       "tracks": [
         {
