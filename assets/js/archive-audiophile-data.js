@@ -17556,68 +17556,6 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
-      "id": "user-thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav",
-      "title": "THANGLONG - Pham Phuong Thao - Dep Nhat Ten Nguoi [WAV]",
-      "creator": "THANGLONG",
-      "year": "",
-      "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
-      "category": "nhac-vang",
-      "cover": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/DepNhatTenNguoi-PhamPhuongThao%20cover.jpg",
-      "item": "https://archive.org/details/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav",
-      "tracks": [
-        {
-          "title": "Track01",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track01.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track01.mp3"
-        },
-        {
-          "title": "Track02",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track02.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track02.mp3"
-        },
-        {
-          "title": "Track03",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track03.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track03.mp3"
-        },
-        {
-          "title": "Track04",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track04.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track04.mp3"
-        },
-        {
-          "title": "Track05",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track05.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track05.mp3"
-        },
-        {
-          "title": "Track06",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track06.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track06.mp3"
-        },
-        {
-          "title": "Track07",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track07.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track07.mp3"
-        },
-        {
-          "title": "Track08",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track08.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track08.mp3"
-        },
-        {
-          "title": "Track09",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track09.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track09.mp3"
-        },
-        {
-          "title": "Track10",
-          "src": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track10.wav",
-          "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-dep-nhat-ten-nguoi-wav/Track10.mp3"
-        }
-      ]
-    },
-    {
       "id": "user-08-luu-but-ngay-xanh-bang-tam",
       "title": "Motif CD-Mot Thuo Hoc Tro-CD2",
       "creator": "Mot Thuo Hoc Tro-CD2",
