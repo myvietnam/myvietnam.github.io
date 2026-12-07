@@ -2972,7 +2972,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Six Quốc Thiên albums; 64 tracks.",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-chia-se-6album-quoc-thien/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-chia-se-6album-quoc-thien",
       "tracks": [
         {
