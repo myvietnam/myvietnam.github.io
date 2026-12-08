@@ -3988,7 +3988,7 @@ window.ARCHIVE_AUDIOPHILE = {
         }
       ]
     },
-        {
+    {
       "id": "duc-huy-dts51",
       "title": "The Best of Đức Huy — DTS 5.1",
       "creator": "Đức Huy",
@@ -6155,7 +6155,7 @@ window.ARCHIVE_AUDIOPHILE = {
         }
       ]
     },
-                    {
+    {
       "id": "mac-thuy-hoai-niem-1-2018",
       "title": "Hoài Niệm 1",
       "creator": "Mạc Thủy",
@@ -6478,7 +6478,7 @@ window.ARCHIVE_AUDIOPHILE = {
         }
       ]
     },
-        {
+    {
       "id": "mac-thuy-hoai-niem-5-2021",
       "title": "Hoài Niệm 5",
       "creator": "Mạc Thủy",
@@ -6682,7 +6682,7 @@ window.ARCHIVE_AUDIOPHILE = {
         }
       ]
     },
-        {
+    {
       "id": "midge-ure-chapters-the-best-of-2026-1-61gb",
       "title": "Midge Ure — Chapters – The Best Of [2026]",
       "creator": "Midge Ure",
@@ -19434,6 +19434,167 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-12.wav",
           "mp3": "https://archive.org/download/vn-audiophile-world-of-warcraft-20-years-of-music/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-16-wu-sikai-gushi-v2",
+      "title": "小伍，歌 — 故事的第一行",
+      "creator": "伍思凯 / 胡军",
+      "year": "",
+      "note": "Mandarin pop collaboration. Re-uploaded under a fresh identifier after the original item lost all files on archive.org.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-16-wu-sikai-gushi-v2",
+      "tracks": [
+        {
+          "title": "喝酒歌",
+          "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/track-01.mp3"
+        },
+        {
+          "title": "江湖笑",
+          "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/track-02.mp3"
+        },
+        {
+          "title": "小情人",
+          "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/track-03.mp3"
+        },
+        {
+          "title": "大哥搭档",
+          "src": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-16-wu-sikai-gushi-v2/track-04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "soobin-hoang-son-music-home",
+      "title": "Music Home Mùa 1 — Số 4",
+      "creator": "Truyền Hình FPT / Soobin Hoàng Sơn",
+      "year": "2017",
+      "note": "FPT Television's Music Home season 1, episode 4 — Soobin Hoàng Sơn feature session.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-soobin-hoang-son-music-home",
+      "tracks": [
+        {
+          "title": "Anh Đã Quen Với Cô Đơn (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-01.mp3"
+        },
+        {
+          "title": "Chuyến Đi Của Năm (Đi Để Trở Về 2)(feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-02.mp3"
+        },
+        {
+          "title": "Chờ Em Trong Đêm (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-03.mp3"
+        },
+        {
+          "title": "Daydream (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-04.mp3"
+        },
+        {
+          "title": "I Don't Know You (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-05.mp3"
+        },
+        {
+          "title": "Ngày Mai Em Đi (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-06.mp3"
+        },
+        {
+          "title": "Phía Sau Một Cô Gái (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-07.mp3"
+        },
+        {
+          "title": "Và Thế Là Hết (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-08.mp3"
+        },
+        {
+          "title": "Vài Lần Đón Đưa (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-09.mp3"
+        },
+        {
+          "title": "Vụt Tan (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-10.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-10.mp3"
+        },
+        {
+          "title": "Xin Đừng Lặng Im (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-11.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-11.mp3"
+        },
+        {
+          "title": "Đi Để Trở Về (feat. Soobin Hoàng Sơn)",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-12.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-music-home/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "soobin-hoang-son-the-remix-2016",
+      "title": "The Remix 2016",
+      "creator": "Soobin Hoàng Sơn",
+      "year": "2016",
+      "note": "Debut album from MTV Vietnam's The Remix (season 1, 2016), released on Mix166.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-soobin-hoang-son-the-remix-2016",
+      "tracks": [
+        {
+          "title": "Ai Kho Vi Ai",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-01.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-01.mp3"
+        },
+        {
+          "title": "Chi Toi",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-02.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-02.mp3"
+        },
+        {
+          "title": "Chuyen Chang Co Don",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-03.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-03.mp3"
+        },
+        {
+          "title": "Day Dream",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-04.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-04.mp3"
+        },
+        {
+          "title": "Sorry",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-05.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-05.mp3"
+        },
+        {
+          "title": "Tim Lai Reu Phong",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-06.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-06.mp3"
+        },
+        {
+          "title": "Ve Khoi",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-07.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-07.mp3"
+        },
+        {
+          "title": "Vui Di Em",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-08.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-08.mp3"
+        },
+        {
+          "title": "Vut Tan",
+          "src": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-09.flac",
+          "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-09.mp3"
         }
       ]
     }
