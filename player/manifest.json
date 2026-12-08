@@ -4,7 +4,7 @@
   "description": "Nghe sách nói và nhạc lossless từ myvietnam.github.io",
   "lang": "vi",
   "display": "standalone",
-  "orientation": "any",
+  "orientation": "portrait",
   "start_url": "/player/",
   "scope": "/player/",
   "theme_color": "#14100c",
