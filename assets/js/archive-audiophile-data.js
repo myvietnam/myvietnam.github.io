@@ -54089,6 +54089,4928 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--1e3762/track-11.m4a"
         }
       ]
+    },
+    {
+      "id": "lossless-54",
+      "title": "格桑曲珍 Tuyển Tập",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lossless-54",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-21.mp3",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 29",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 30",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 31",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 32",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-32.mp3",
+          "mp3": null
+        },
+        {
+          "title": "Track 33",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 34",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 35",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 36",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 37",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 38",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 39",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 40",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 41",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-41.mp3",
+          "mp3": null
+        },
+        {
+          "title": "Track 42",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 43",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 44",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 45",
+          "src": "https://archive.org/download/vn-audiophile-lossless-54/track-45.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "4-cua-day-a",
+      "title": "4 Album Của 杨曼莉 đây ạ",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-4-cua-day-a",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 29",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 30",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 31",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 32",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 33",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 34",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 35",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 36",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 37",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 38",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 39",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 40",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 41",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 42",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 43",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 44",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 45",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 46",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 47",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 48",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 49",
+          "src": "https://archive.org/download/vn-audiophile-4-cua-day-a/track-49.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "chia-se-mot-so-cua-chau-viet-cuong",
+      "title": "Chia Sẻ Một Số Album CD Của Châu Việt Cường",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 29",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 30",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 31",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 32",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 33",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 34",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 35",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 36",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 37",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 38",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 39",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 40",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 41",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 42",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 43",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 44",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 45",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 46",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 47",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 48",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 49",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-49.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "mot-so-cua-luu-bich",
+      "title": "Một Số Album Của Lưu Bích",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-mot-so-cua-luu-bich",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 29",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 30",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 31",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 32",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 33",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 34",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 35",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 36",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 37",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 38",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 39",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 40",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 41",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 42",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 43",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 44",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 45",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 46",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 47",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 48",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 49",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-49.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 50",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-50.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 51",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-51.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 52",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-52.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 53",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-53.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 54",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-54.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 55",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-55.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 56",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-56.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 57",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-57.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 58",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-58.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 59",
+          "src": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/track-59.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "qqmusic",
+      "title": "多情种- 胡杨林 QQmusic",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-qqmusic",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-qqmusic/track-01.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "lossless-64",
+      "title": "Album 七月九日,天气晴 — 林隆璇",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lossless-64",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-lossless-64/track-11.mp3",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau",
+      "title": "Như đã hứa. Em up 6 Album của Trần Quả theo yêu cầu... Wav +cue Flac",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-28.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "lam-hung-vol3-de-dau-thuong-lai-chinh-minh",
+      "title": "Lâm Hùng Vol3 Để Đau Thương Lại Chính Mình",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/track-11.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay",
+      "title": "Chia sẻ cho các bác 1 CD Hoà Tấu Organ thập niên 90 cực hay",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "nhac-khong-loi",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-14.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc",
+      "title": "Album đàn tranh cực hay cho các bác thưởng thức",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "nhac-khong-loi",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-12.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "3-cua-jennifer-lopez",
+      "title": "3 album của JENNIFER LOPEZ",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-3-cua-jennifer-lopez",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-07.mp3",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-08.mp3",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-11.mp3",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 29",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 30",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 31",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 32",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 33",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 34",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 35",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 36",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 37",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 38",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 39",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 40",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 41",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 42",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 43",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 44",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 45",
+          "src": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/track-45.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "high-dj",
+      "title": "让酷HIGH一族真正领略完美电音的 感听极限 [舞夜尖叫魅惑中文DJ]",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-high-dj",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-high-dj/track-13.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "xin-thoi-gian-ngung-troi-asia-280",
+      "title": "Xin Thời Gian Ngừng Trôi Asia CD 280",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "hat-cho-que-huong-4-han-chau-ngoc-son",
+      "title": "Album Hát Cho Quê Hương 4 — Hàn Châu - Ngọc Sơn",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-10.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "tong-hop-mot-so-ca-khuc-dj-cua",
+      "title": "Tổng hợp một số ca khúc DJ của 伊然",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/track-13.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "gui-cac-bac-ve-nghe-kha-quan-hi-hi",
+      "title": "Gửi Các Bác Về nghe Khá quấn hị hị",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-10.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "lossless-76",
+      "title": "Album DJ 深夜的酒醉了一宿",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lossless-76",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-lossless-76/track-28.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "hoa-tau-piano-cuc-hay",
+      "title": "Album Hoà Tấu Piano Cực Hay",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "nhac-khong-loi",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-hoa-tau-piano-cuc-hay",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/track-07.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "nhac-game-kiem-hiep-tong-hop",
+      "title": "CD Nhạc Game Kiếm Hiệp Tổng Hợp",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "nhac-khong-loi",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-nhac-game-kiem-hiep-tong-hop",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-12.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "ca-si-mat-na-2026-4",
+      "title": "Ca SĨ Mặt Nạ 2026 Tập 4",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-ca-si-mat-na-2026-4",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-2026-4/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-2026-4/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-2026-4/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-2026-4/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-2026-4/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-2026-4/track-06.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "10cd-nhac-organ-khong-loi-thap-nien-9x",
+      "title": "10CD NHẠC ORGAN KHÔNG LỜI THẬP NIÊN 9X",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "nhac-khong-loi",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-10cd-nhac-organ-khong-loi-thap-nien-9x",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-10cd-nhac-organ-khong-loi-thap-nien-9x/track-01.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh",
+      "title": "Chia Sẻ Cho Các Bác 1 Album Siêu Độc Lạ Của Em Gái Đến Từ Lưu Bình Thủy - Quý Châu (TQ)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/track-11.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "ca-si-mat-na-tap3",
+      "title": "Ca Sĩ Mặt Nạ Tập3",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-ca-si-mat-na-tap3",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-tap3/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-tap3/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-tap3/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-tap3/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-ca-si-mat-na-tap3/track-05.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "various-artists-indie-forever",
+      "title": "Various Artists — Indie Forever",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-various-artists-indie-forever",
+      "tracks": [
+        {
+          "title": "Track 001",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 002",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 003",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 004",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 005",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 006",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 007",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 008",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 009",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 010",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 011",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 012",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 013",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 014",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 015",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 016",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 017",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 018",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 019",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 020",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 021",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 022",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 023",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 024",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 025",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 026",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 027",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 028",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 029",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 030",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-30.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 031",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-31.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 032",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-32.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 033",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-33.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 034",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-34.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 035",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-35.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 036",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-36.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 037",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-37.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 038",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-38.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 039",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-39.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 040",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-40.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 041",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-41.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 042",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-42.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 043",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-43.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 044",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-44.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 045",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-45.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 046",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-46.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 047",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-47.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 048",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-48.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 049",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-49.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 050",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-50.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 051",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-51.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 052",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-52.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 053",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-53.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 054",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-54.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 055",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-55.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 056",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-56.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 057",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-57.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 058",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-58.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 059",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-59.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 060",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-60.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 061",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-61.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 062",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-62.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 063",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-63.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 064",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-64.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 065",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-65.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 066",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-66.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 067",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-67.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 068",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-68.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 069",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-69.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 070",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-70.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 071",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-71.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 072",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-72.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 073",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-73.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 074",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-74.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 075",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-75.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 076",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-76.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 077",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-77.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 078",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-78.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 079",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-79.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 080",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-80.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 081",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-81.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 082",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-82.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 083",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-83.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 084",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-84.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 085",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-85.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 086",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-86.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 087",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-87.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 088",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-88.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 089",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-89.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 090",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-90.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 091",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-91.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 092",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-92.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 093",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-93.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 094",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-94.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 095",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-95.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 096",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-96.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 097",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-97.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 098",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-98.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 099",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-99.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 100",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-100.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 101",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-101.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 102",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-102.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 103",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-103.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 104",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-104.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 105",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-105.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 106",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-106.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 107",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-107.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 108",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-108.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 109",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-109.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 110",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-110.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 111",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-111.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 112",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-112.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 113",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-113.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 114",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-114.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 115",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-115.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 116",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-116.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 117",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-117.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 118",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-118.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 119",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-119.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 120",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-120.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 121",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-121.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 122",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-122.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 123",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-123.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 124",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-124.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 125",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-125.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 126",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-126.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 127",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-127.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 128",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-128.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 129",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-129.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 130",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-130.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 131",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-131.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 132",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-132.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 133",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-133.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 134",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-134.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 135",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-135.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 136",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-136.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 137",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-137.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 138",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-138.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 139",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-139.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 140",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-140.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 141",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-141.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 142",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-142.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 143",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-143.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 144",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-144.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 145",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-145.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 146",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-146.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 147",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-147.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 148",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-148.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 149",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-149.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 150",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-150.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 151",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-151.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 152",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-152.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 153",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-153.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 154",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-154.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 155",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-155.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 156",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-156.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 157",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-157.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 158",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-158.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 159",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-159.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 160",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-160.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 161",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-161.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 162",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-162.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 163",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-163.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 164",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-164.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 165",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-165.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 166",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-166.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 167",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-167.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 168",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-168.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 169",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-169.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 170",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-170.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 171",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-171.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 172",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-172.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 173",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-173.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 174",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-174.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 175",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-175.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 176",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-176.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 177",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-177.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 178",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-178.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 179",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-179.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 180",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-180.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 181",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-181.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 182",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-182.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 183",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-183.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 184",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-184.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 185",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-185.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 186",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-186.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 187",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-187.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 188",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-188.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 189",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-189.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 190",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-190.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 191",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-191.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 192",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-192.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 193",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-193.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 194",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-194.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 195",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-195.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 196",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-196.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 197",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-197.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 198",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-198.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 199",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-199.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 200",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-200.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 201",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-201.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 202",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-202.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 203",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-203.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 204",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-204.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 205",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-205.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 206",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-206.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 207",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-207.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 208",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-208.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 209",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-209.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 210",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-210.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 211",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-211.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 212",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-212.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 213",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-213.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 214",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-214.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 215",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-215.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 216",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-216.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 217",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-217.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 218",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-218.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 219",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-219.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 220",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-220.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 221",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-221.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 222",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-222.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 223",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-223.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 224",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-224.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 225",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-225.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 226",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-226.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 227",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-227.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 228",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-228.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 229",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-229.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 230",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-230.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 231",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-231.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 232",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-232.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 233",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-233.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 234",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-234.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 235",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-235.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 236",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-236.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 237",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-237.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 238",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-238.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 239",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-239.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 240",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-240.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 241",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-241.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 242",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-242.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 243",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-243.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 244",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-244.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 245",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-245.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 246",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-246.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 247",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-247.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 248",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-248.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 249",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-249.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 250",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-250.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 251",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-251.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 252",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-252.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 253",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-253.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 254",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-254.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 255",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-255.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 256",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-256.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 257",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-257.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 258",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-258.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 259",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-259.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 260",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-260.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 261",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-261.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 262",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-262.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 263",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-263.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 264",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-264.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 265",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-265.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 266",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-266.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 267",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-267.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 268",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-268.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 269",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-269.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 270",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-270.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 271",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-271.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 272",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-272.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 273",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-273.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 274",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-274.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 275",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-275.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 276",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-276.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 277",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-277.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 278",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-278.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 279",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-279.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 280",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-280.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 281",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-281.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 282",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-282.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 283",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-283.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 284",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-284.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 285",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-285.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 286",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-286.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 287",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-287.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 288",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-288.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 289",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-289.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 290",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-290.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 291",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-291.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 292",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-292.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 293",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-293.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 294",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-294.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 295",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-295.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 296",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-296.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 297",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-297.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 298",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-298.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 299",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/track-299.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "it-s-that-time-again-and-here-s-michaeljackson-the-complete",
+      "title": "It's that time again, and here's #MichaelJackson The Complete Anthology Volume 6 covering the classic #Jackson5 Christmas Album!",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-15.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-16.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-17.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-18.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-19.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-20.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-21.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-22.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-23.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-24.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-25.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "michaeljackson-the-complete-anthology-volume-5-is-here-in-hi",
+      "title": "MichaelJackson The Complete Anthology VOLUME 5 is here!!! in Hi-Res Audio!",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-15.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-16.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-17.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-18.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-19.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-20.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-21.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-22.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-23.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum",
+      "title": "This is it #MichaelJackson fans! Volume 4 is here, covering SUMMER 1970, featuring LIVE at the Forum and more goodies!!!",
+      "creator": "Michael Jackson",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-15.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-16.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-17.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-18.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-19.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-20.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-21.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-22.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "various-artists-the-hunger-games-sunrise-on-the-reaping-the",
+      "title": "Various Artists — The Hunger Games-Sunrise on the Reaping - The Album",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 29",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-the-hunger-games-sunrise-on-the-reaping-the/track-29.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "various-artists-disco-soul",
+      "title": "Various Artists — Disco Soul",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-various-artists-disco-soul",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-01.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-02.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-03.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-04.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-05.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-06.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-07.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-08.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-09.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-10.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-11.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-12.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-13.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-14.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-15.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-16.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-17.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-18.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-19.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-20.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-21.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-22.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-23.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-24.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-25.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-26.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-27.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-28.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 29",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-29.flac",
+          "mp3": null
+        },
+        {
+          "title": "Track 30",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-disco-soul/track-30.flac",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "paradoxx-music-promo-4-5-promocional-invendavel",
+      "title": "Paradoxx Music — Promo 4 & 5 - Promocional Invendavel",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-paradoxx-music-promo-4-5-promocional-invendavel/track-14.wav",
+          "mp3": null
+        }
+      ]
+    },
+    {
+      "id": "here-is-volume-2-of-michaeljackson-the-complete-anthology-th",
+      "title": "Here is Volume 2 of #MichaelJackson the Complete Anthology. This one covers from 1969 to early 1970 including the album Diana Ross Presents The Jackson 5",
+      "creator": "Michael Jackson",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-01.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-02.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-03.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-04.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-05.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-06.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-07.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-08.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-09.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-10.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-11.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-12.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-13.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-14.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-15.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-16.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-17.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-18.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-19.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-20.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-21.wav",
+          "mp3": null
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-22.wav",
+          "mp3": null
+        }
+      ]
     }
   ]
 };
