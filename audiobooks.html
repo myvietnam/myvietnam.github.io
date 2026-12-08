@@ -3894,5 +3894,124 @@
   <button type="button" id="nowbar-top" aria-label="Lên đầu trang">↑</button>
   <button type="button" id="nowbar-close" aria-label="Đóng thanh phát nhạc">×</button>
 </div>
+<style>
+  /* App-style shelves: 4 cards in a row + "Xem tất cả" (see all). */
+  .disc-grid.kd-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .jb-list.book-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+  #truyen-tien-hiep .grid.grid-3 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 900px) {
+    .disc-grid.kd-grid, .jb-list.book-grid, #truyen-tien-hiep .grid.grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .shelf-collapsed.shelf-show-4 > :nth-child(n+5) { display: none; }
+  .shelf-collapsed.shelf-show-8 > :nth-child(n+9) { display: none; }
+  /* Calm placeholder cover tile for books with no cover art: quiet dark
+     gradient, thin ring, first letter of the title — like the app's tiles. */
+  .book-cover { display: block; width: 100%; aspect-ratio: 1; border-radius: 10px; background: linear-gradient(150deg, #4b3549 0%, #33252f 55%, #262030 100%); position: relative; overflow: hidden; flex: 0 0 auto; }
+  .book-cover::before { content: ""; position: absolute; inset: 24%; border: 1.5px solid rgba(242, 228, 238, .30); border-radius: 50%; }
+  .book-cover-initial { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--serif); font-size: 46px; line-height: 1; color: rgba(245, 233, 242, .88); }
+  .book-card { position: relative; display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; box-shadow: var(--shadow); }
+  .book-card .jb-play { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; flex: 1 1 auto; }
+  .book-card .jb-no { display: none; }
+  .book-card .jb-name { font-family: var(--serif); font-size: 16px; line-height: 1.35; margin-top: 12px; }
+  .book-card .jb-writer { margin-top: 4px; }
+  .book-card .jb-src { align-self: flex-end; margin-top: 10px; }
+  .shelf-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 20px auto 6px; padding: 10px 24px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; }
+  .shelf-toggle:hover { border-color: var(--red); color: var(--red-dark); }
+  .shelf-toggle:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+  .shelf-toggle .chev { transition: transform .2s ease; font-size: 12px; line-height: 1; }
+  .shelf-toggle.is-open .chev { transform: rotate(180deg); }
+  .shelf-toggle .lbl-less { display: none; }
+  .shelf-toggle.is-open .lbl-less { display: inline; }
+  .shelf-toggle.is-open .lbl-more { display: none; }
+</style>
+<script>
+  /* Shelf collapse, app-style: long shelves show 4 book cards (or the first
+     8 rows of a chapter list) plus a bilingual "Xem tất cả" toggle.
+     The play buttons themselves are never rebuilt or re-bound — they are
+     only moved inside their own card, and the player listens at document
+     level, so playback keeps working exactly as before. */
+  (function () {
+    'use strict';
+    function initialOf(title) {
+      var ch = (title || '').trim().charAt(0);
+      return ch ? ch.toUpperCase() : '\u266A';
+    }
+    function makeCover(title, tag) {
+      var el = document.createElement(tag || 'span');
+      el.className = 'book-cover';
+      el.setAttribute('aria-hidden', 'true');
+      var inner = document.createElement('span');
+      inner.className = 'book-cover-initial';
+      inner.textContent = initialOf(title);
+      el.appendChild(inner);
+      return el;
+    }
+    function addToggle(el, total) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'shelf-toggle';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.innerHTML = '<span class="lbl-more"><span data-lang="vi">Xem tất cả (' + total + ')</span>' +
+        '<span data-lang="en">See all (' + total + ')</span></span>' +
+        '<span class="lbl-less"><span data-lang="vi">Thu gọn</span>' +
+        '<span data-lang="en">Show less</span></span>' +
+        '<span class="chev" aria-hidden="true">\u2304</span>';
+      btn.addEventListener('click', function () {
+        var collapsed = el.classList.toggle('shelf-collapsed');
+        btn.classList.toggle('is-open', !collapsed);
+        btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      });
+      el.insertAdjacentElement('afterend', btn);
+    }
+    function collapsible(el, showN) {
+      var total = el.children.length;
+      if (total <= showN) return;
+      el.classList.add('shelf-collapsed', 'shelf-show-' + showN);
+      addToggle(el, total);
+    }
+    function toBookCards(ul) {
+      var rows = Array.prototype.slice.call(ul.children);
+      rows.forEach(function (li) {
+        var btn = li.querySelector('.jb-play');
+        if (!btn || btn.querySelector('.book-cover')) return;
+        var name = li.querySelector('.jb-name[data-lang="vi"]');
+        var title = name ? name.textContent : (btn.getAttribute('data-title') || '');
+        btn.insertBefore(makeCover(title, 'span'), btn.firstChild);
+        li.classList.add('book-card');
+      });
+      ul.classList.add('book-grid');
+    }
+    /* Book shelves (one book per row) become 4-card grids; chapter lists
+       (rows carry data-mp-jump, all part of one book) keep their rows and
+       collapse to the first 8. */
+    Array.prototype.forEach.call(document.querySelectorAll('ul.jb-list'), function (ul) {
+      var rows = Array.prototype.slice.call(ul.children);
+      if (!rows.length) return;
+      var isChapter = rows.every(function (li) {
+        var b = li.querySelector('.jb-play');
+        return b && b.hasAttribute('data-mp-jump');
+      });
+      if (isChapter) {
+        collapsible(ul, 8);
+      } else if (rows.length > 4) {
+        toBookCards(ul);
+        collapsible(ul, 4);
+      }
+    });
+    /* Kim Dung card grid: covers already exist, just collapse to 4. */
+    var kd = document.querySelector('.disc-grid.kd-grid');
+    if (kd) collapsible(kd, 4);
+    /* "Các truyện khác" grid: collapse to 4, add placeholder covers. */
+    var other = document.querySelector('#truyen-tien-hiep .grid.grid-3');
+    if (other) {
+      Array.prototype.forEach.call(other.children, function (card) {
+        if (card.querySelector('.book-cover')) return;
+        var h = card.querySelector('h3[data-lang="vi"]');
+        card.insertBefore(makeCover(h ? h.textContent : '', 'div'), card.firstChild);
+      });
+      collapsible(other, 4);
+    }
+  })();
+</script>
 </body>
 </html>
