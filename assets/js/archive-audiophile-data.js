@@ -8263,7 +8263,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Various Artists",
       "year": "",
       "note": "Eight FLAC instrumental tracks plus one cover image.",
-      "category": "quoc-te",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-4-chinese/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-4-chinese",
       "tracks": [
@@ -20120,7 +20120,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Michael Jackson",
       "year": "2009",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "quoc-te",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52",
       "tracks": [
@@ -20164,7 +20164,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "quoc-te",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-1999-the-beatles-on-guitar-699afd/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-1999-the-beatles-on-guitar-699afd",
       "tracks": [
@@ -20416,7 +20416,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "quoc-te",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe",
       "tracks": [
@@ -21208,7 +21208,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "quoc-te",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e",
       "tracks": [
@@ -21276,7 +21276,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Eva Cassidy",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "quoc-te",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41",
       "tracks": [
@@ -22500,7 +22500,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "quoc-te",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-vo-thuong-guitar-vol-123-the-best-son-64dc96/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-vo-thuong-guitar-vol-123-the-best-son-64dc96",
       "tracks": [
@@ -26012,7 +26012,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-hi-fi-sound-of-latin-g-23ea2c/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-hi-fi-sound-of-latin-g-23ea2c",
       "tracks": [
@@ -26028,7 +26028,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-this-is-it-other-great-mic-d093d5/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-this-is-it-other-great-mic-d093d5",
       "tracks": [
@@ -26092,7 +26092,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6",
       "tracks": [
@@ -26428,7 +26428,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "The Reggister's",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd-1-9-908db8/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd-1-9-908db8",
       "tracks": [
@@ -29904,7 +29904,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb",
       "tracks": [
@@ -33076,7 +33076,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "2014",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "quoc-te",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoatau-vothuongguitar-thebestsongofbeatles-d0a3f9/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoatau-vothuongguitar-thebestsongofbeatles-d0a3f9",
       "tracks": [
