@@ -54097,7 +54097,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-54/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-lossless-54",
       "tracks": [
         {
@@ -54334,7 +54334,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-4-cua-day-a/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-4-cua-day-a",
       "tracks": [
         {
@@ -54591,7 +54591,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong",
       "tracks": [
         {
@@ -54848,7 +54848,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-mot-so-cua-luu-bich/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-mot-so-cua-luu-bich",
       "tracks": [
         {
@@ -55155,7 +55155,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-qqmusic/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-qqmusic",
       "tracks": [
         {
@@ -55172,7 +55172,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-64/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-lossless-64",
       "tracks": [
         {
@@ -55391,7 +55391,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-lam-hung-vol3-de-dau-thuong-lai-chinh-minh",
       "tracks": [
         {
@@ -55458,7 +55458,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay",
       "tracks": [
         {
@@ -55540,7 +55540,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc",
       "tracks": [
         {
@@ -55612,7 +55612,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-3-cua-jennifer-lopez/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-3-cua-jennifer-lopez",
       "tracks": [
         {
@@ -55849,7 +55849,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-high-dj/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-high-dj",
       "tracks": [
         {
@@ -55926,7 +55926,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-xin-thoi-gian-ngung-troi-asia-280",
       "tracks": [
         {
@@ -55988,7 +55988,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son",
       "tracks": [
         {
@@ -56050,7 +56050,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-tong-hop-mot-so-ca-khuc-dj-cua",
       "tracks": [
         {
@@ -56189,7 +56189,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-lossless-76/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-lossless-76",
       "tracks": [
         {
@@ -56341,7 +56341,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-hoa-tau-piano-cuc-hay",
       "tracks": [
         {
@@ -56388,7 +56388,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-game-kiem-hiep-tong-hop",
       "tracks": [
         {
@@ -56460,7 +56460,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-ca-si-mat-na-2026-4/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ca-si-mat-na-2026-4",
       "tracks": [
         {
@@ -56502,7 +56502,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-10cd-nhac-organ-khong-loi-thap-nien-9x/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-10cd-nhac-organ-khong-loi-thap-nien-9x",
       "tracks": [
         {
@@ -56519,7 +56519,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh",
       "tracks": [
         {
@@ -56566,7 +56566,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-ca-si-mat-na-tap3/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-ca-si-mat-na-tap3",
       "tracks": [
         {
@@ -56603,7 +56603,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-various-artists-indie-forever/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-various-artists-indie-forever",
       "tracks": [
         {
