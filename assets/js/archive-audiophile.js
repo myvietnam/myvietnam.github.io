@@ -152,7 +152,8 @@
     'nhac-vang': 'Nhạc Vàng / Golden Age',
     'vietnam-1975': 'VN sau 1975 · Trữ Tình & Bolero / Modern Vietnam',
     'quoc-te': 'Nhạc Quốc Tế / International',
-    'classical': 'Cổ điển & Giao hưởng / Classical & Symphony'
+    'classical': 'Cổ điển & Giao hưởng / Classical & Symphony',
+    'nhac-khong-loi': 'Nhạc Không Lời / Instrumental'
   };
   var categories = [
     ['all', 'Tất cả / All'],
@@ -160,6 +161,7 @@
     ['vietnam-1975', categoryNames['vietnam-1975']],
     ['quoc-te', categoryNames['quoc-te']],
     ['classical', categoryNames['classical']],
+    ['nhac-khong-loi', categoryNames['nhac-khong-loi']],
   ];
   if (chips) {
     categories.forEach(function (pair, idx) {

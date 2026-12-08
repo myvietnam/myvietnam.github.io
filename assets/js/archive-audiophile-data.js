@@ -19740,7 +19740,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Guitar_CD1_Forever",
       "year": "2006",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72",
       "tracks": [
@@ -19796,7 +19796,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Guitar_CD3_Forever",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e",
       "tracks": [
@@ -19856,7 +19856,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "The Best",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c",
       "tracks": [
@@ -19936,7 +19936,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "100 Instrumental Hits (2008) 5 CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2",
       "tracks": [
@@ -20028,7 +20028,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "100 Instrumental Hits (2008) 5 CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1",
       "tracks": [
@@ -20120,7 +20120,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Michael Jackson",
       "year": "2009",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52",
       "tracks": [
@@ -20164,7 +20164,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-1999-the-beatles-on-guitar-699afd/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-1999-the-beatles-on-guitar-699afd",
       "tracks": [
@@ -20180,7 +20180,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "100 Instrumental Hits (2008) 5 CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e",
       "tracks": [
@@ -20272,7 +20272,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2002-jack-jezzro-romance-in-venice-c06363/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2002-jack-jezzro-romance-in-venice-c06363",
       "tracks": [
@@ -20288,7 +20288,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-bossa-nova-christmas-66afec/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2009-bossa-nova-christmas-66afec",
       "tracks": [
@@ -20304,7 +20304,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Guitar_CD2_Forever",
       "year": "2006",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2",
       "tracks": [
@@ -20368,7 +20368,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2013-jack-jezzro-christmas-italiano-5fb296/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2013-jack-jezzro-christmas-italiano-5fb296",
       "tracks": [
@@ -20384,7 +20384,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2010-jack-jezzro-rio-nights-a6af18/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2010-jack-jezzro-rio-nights-a6af18",
       "tracks": [
@@ -20400,7 +20400,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2011-light-jazz-guitar-8a139a/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2011-light-jazz-guitar-8a139a",
       "tracks": [
@@ -20416,7 +20416,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe",
       "tracks": [
@@ -20476,7 +20476,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb",
       "tracks": [
@@ -20516,7 +20516,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "classical",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-albeniz-rodrigo-granados-gerald-garcia-guitar-0225be/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-albeniz-rodrigo-granados-gerald-garcia-guitar-0225be",
       "tracks": [
@@ -20532,7 +20532,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "2015 Return To Forever",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2015-return-to-forever-2015-return-to-forever-0b3f66/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2015-return-to-forever-2015-return-to-forever-0b3f66",
       "tracks": [
@@ -20548,7 +20548,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1990-wonderland-674841/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1990-wonderland-674841",
       "tracks": [
@@ -20564,7 +20564,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1999-pianoparadise-57f809/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1999-pianoparadise-57f809",
       "tracks": [
@@ -20580,7 +20580,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-mist-31b53d/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-mist-31b53d",
       "tracks": [
@@ -20596,7 +20596,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-vienna-forest-89e35b/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-vienna-forest-89e35b",
       "tracks": [
@@ -20612,7 +20612,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2003-the-silence-forest-242461/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2003-the-silence-forest-242461",
       "tracks": [
@@ -20628,7 +20628,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f",
       "tracks": [
@@ -20696,7 +20696,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298",
       "tracks": [
@@ -20768,7 +20768,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f",
       "tracks": [
@@ -20828,7 +20828,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9",
       "tracks": [
@@ -20900,7 +20900,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2002-spa-9ba91a/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2002-spa-9ba91a",
       "tracks": [
@@ -20916,7 +20916,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "2010.20thAnniversaryCollection",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa",
       "tracks": [
@@ -20988,7 +20988,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Blowing Free - Sax Moods - Capture The Spirit (1995-1996) (2CD) [FLAC]",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103",
       "tracks": [
@@ -21072,7 +21072,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Bandari Relax CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2001-the-best-green-music-f-ddb73c/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2001-the-best-green-music-f-ddb73c",
       "tracks": [
@@ -21088,7 +21088,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213",
       "tracks": [
@@ -21148,7 +21148,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238",
       "tracks": [
@@ -21208,7 +21208,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e",
       "tracks": [
@@ -21224,7 +21224,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5",
       "tracks": [
@@ -21276,7 +21276,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Eva Cassidy",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41",
       "tracks": [
@@ -21344,7 +21344,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nguyen Tien",
       "year": "2010",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a",
       "tracks": [
@@ -21412,7 +21412,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Francis Goya - A Tribute To Alexandra Parkmutova (2002)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4",
       "tracks": [
@@ -21472,7 +21472,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Peter Weekers _ Francis Goya - Together (Wind Wood _ Strings)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-peter-weekers-francis-goya-toget-de7389/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-francis-goya-peter-weekers-francis-goya-toget-de7389",
       "tracks": [
@@ -21488,7 +21488,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Francis Goya - Greatest Hits (Flamenco) (1986)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-greatest-hits-flame-de440d/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-greatest-hits-flame-de440d",
       "tracks": [
@@ -21584,7 +21584,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Francis Goya",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-the-very-best-of-19-459b1c/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-the-very-best-of-19-459b1c",
       "tracks": [
@@ -21660,7 +21660,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Francis Goya",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-the-sound-of-latin--7ce1a8/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-the-sound-of-latin--7ce1a8",
       "tracks": [
@@ -21744,7 +21744,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-grand-collection-66f169/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-francis-goya-grand-collection-66f169",
       "tracks": [
@@ -21760,7 +21760,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Francis Goya - This is Francis Goya (1986)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-this-is-francis-goy-cbd5a0/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-this-is-francis-goy-cbd5a0",
       "tracks": [
@@ -21844,7 +21844,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-asia-golden-cha-cha-cha-1993-asiacd04-7d2465/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-asia-golden-cha-cha-cha-1993-asiacd04-7d2465",
       "tracks": [
@@ -21872,7 +21872,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2",
       "tracks": [
@@ -21924,7 +21924,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-fur-elise-romantic-piano-piece-2c51dc/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-fur-elise-romantic-piano-piece-2c51dc",
       "tracks": [
@@ -21996,7 +21996,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-bebop-1998-nhaca-cd023-34511b/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-bebop-1998-nhaca-cd023-34511b",
       "tracks": [
@@ -22024,7 +22024,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-golden-cha-cha-cha-2-2002-asiacd-169--2ab33a/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-golden-cha-cha-cha-2-2002-asiacd-169--2ab33a",
       "tracks": [
@@ -22052,7 +22052,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-lien-khuc-rumba-1995-nha-ca-22-c8e98d/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-lien-khuc-rumba-1995-nha-ca-22-c8e98d",
       "tracks": [
@@ -22080,7 +22080,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitare-trung-nghia-2-1998-lvcd046-b859f9/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-guitare-trung-nghia-2-1998-lvcd046-b859f9",
       "tracks": [
@@ -22140,7 +22140,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Hoa tau",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitare-latin-cd-2-35d01a/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-guitare-latin-cd-2-35d01a",
       "tracks": [
@@ -22224,7 +22224,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-lien-khuc-disco-chachacha-1996-sai-go-c3c8fa/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-lien-khuc-disco-chachacha-1996-sai-go-c3c8fa",
       "tracks": [
@@ -22252,7 +22252,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "classical",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-janine-jansen-beau-soir-itamar-golan--9e0c47/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-janine-jansen-beau-soir-itamar-golan--9e0c47",
       "tracks": [
@@ -22320,7 +22320,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-new-style-1998-nhaca-cd024-6f7e9f/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-new-style-1998-nhaca-cd024-6f7e9f",
       "tracks": [
@@ -22360,7 +22360,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-paul-mauriat-best-of-paul-mauriat-vol-8d7b96/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-paul-mauriat-best-of-paul-mauriat-vol-8d7b96",
       "tracks": [
@@ -22436,7 +22436,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-various-artists-flamingo-classic-vol--de3873/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-various-artists-flamingo-classic-vol--de3873",
       "tracks": [
@@ -22500,7 +22500,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "quoc-te",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-vo-thuong-guitar-vol-123-the-best-son-64dc96/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-vo-thuong-guitar-vol-123-the-best-son-64dc96",
       "tracks": [
@@ -22576,7 +22576,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-vienna-acoutics-various-artists-066563/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-vienna-acoutics-various-artists-066563",
       "tracks": [
@@ -22624,7 +22624,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-bolero-guitar-saxo-co-hang-xom-2010-f-4a1e43/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-bolero-guitar-saxo-co-hang-xom-2010-f-4a1e43",
       "tracks": [
@@ -22676,7 +22676,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-xuan-hieu-saxophonist-vol-7-hay-ve-da-e0a8c6/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-xuan-hieu-saxophonist-vol-7-hay-ve-da-e0a8c6",
       "tracks": [
@@ -22724,7 +22724,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-the-concert-noel-1997-vafaco-a59303/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-the-concert-noel-1997-vafaco-a59303",
       "tracks": [
@@ -22776,7 +22776,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-em-diu-tranh-sao-bau-1995-ndbd-ccc9d1/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-em-diu-tranh-sao-bau-1995-ndbd-ccc9d1",
       "tracks": [
@@ -22828,7 +22828,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-gui-tar-giang-ngoc-vol-4-vinh-tam-e8e7b9/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-gui-tar-giang-ngoc-vol-4-vinh-tam-e8e7b9",
       "tracks": [
@@ -22884,7 +22884,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-with-effects-sensesurround-54-cha-cha-f75e89/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-with-effects-sensesurround-54-cha-cha-f75e89",
       "tracks": [
@@ -23112,7 +23112,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-tranh-sao-bau-hai-phuong-vol-5-tinh-c-08f132/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-tranh-sao-bau-hai-phuong-vol-5-tinh-c-08f132",
       "tracks": [
@@ -23164,7 +23164,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-kim-tuan-tinh-khuc-trinh-cong--7adc44/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-kim-tuan-tinh-khuc-trinh-cong--7adc44",
       "tracks": [
@@ -23216,7 +23216,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "2014",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoatau-lienkhucdamme-aecd01/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoatau-lienkhucdamme-aecd01",
       "tracks": [
@@ -23232,7 +23232,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Irina Kircher - Classical Guitar Masterpieces (2003) [FLAC]",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-irina-kircher-classical-guitar-masterpieces-2-073801/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-irina-kircher-classical-guitar-masterpieces-2-073801",
       "tracks": [
@@ -23288,7 +23288,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1",
       "tracks": [
@@ -23340,7 +23340,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Jack Jezzro Collection",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-2013-jack-jezzro-chris-0fa396/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-2013-jack-jezzro-chris-0fa396",
       "tracks": [
@@ -23356,7 +23356,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Jack Jezzro Collection",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-2005-jack-jezzro-jazz--16f131/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-2005-jack-jezzro-jazz--16f131",
       "tracks": [
@@ -23372,7 +23372,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-with-the-mason-embry-trio-vintage-8e5640/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-jack-jezzro-with-the-mason-embry-trio-vintage-8e5640",
       "tracks": [
@@ -23388,7 +23388,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Jack Jezzro & David Lyndon Huff",
       "year": "2001",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-jack-jezzro-david-lynd-71f7a7/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-jack-jezzro-david-lynd-71f7a7",
       "tracks": [
@@ -23448,7 +23448,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Jack Jezzro Collection",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-jack-jezzro-christmas--dfa9be/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-jack-jezzro-christmas--dfa9be",
       "tracks": [
@@ -23520,7 +23520,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Jack Jezzro Collection",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-jack-jezzro-with-the-m-0091eb/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-jack-jezzro-with-the-m-0091eb",
       "tracks": [
@@ -23536,7 +23536,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Ricardo Blasco _ Maria Patica - Classical Guitar Concert Hall Recital (2003) [FLAC]",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ricardo-blasco-maria-patica-classical-guitar--378f73/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-ricardo-blasco-maria-patica-classical-guitar--378f73",
       "tracks": [
@@ -23612,7 +23612,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "classical",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-richard-clayderman-zodiacal-symphony-1988-bb75fa/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-richard-clayderman-zodiacal-symphony-1988-bb75fa",
       "tracks": [
@@ -23672,7 +23672,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Buddy Rich",
       "year": "1977",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--971904/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--971904",
       "tracks": [
@@ -23704,7 +23704,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Paul Mauriat",
       "year": "2013",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-paul-mauriat-tout-pour-la-musique-roma-dalla--453fc9/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-paul-mauriat-tout-pour-la-musique-roma-dalla--453fc9",
       "tracks": [
@@ -23824,7 +23824,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Paul Mauriat",
       "year": "1985",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-paul-mauriat-classic-in-the-air-paul-mauriat--c80ec9/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-paul-mauriat-classic-in-the-air-paul-mauriat--c80ec9",
       "tracks": [
@@ -23888,7 +23888,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "The Cal Tjader Quintet",
       "year": "1990",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--ae0afa/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--ae0afa",
       "tracks": [
@@ -23932,7 +23932,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "The Searchers",
       "year": "2003",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--d413e6/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--d413e6",
       "tracks": [
@@ -24012,7 +24012,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Montrose",
       "year": "1974",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--19aecf/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--19aecf",
       "tracks": [
@@ -24056,7 +24056,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Faces",
       "year": "1971",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--9c62a8/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--9c62a8",
       "tracks": [
@@ -24104,7 +24104,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Johnny Maestro & The Crests",
       "year": "2004",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--60a307/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--60a307",
       "tracks": [
@@ -24176,7 +24176,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Beach Boys",
       "year": "1966",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--d1f934/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--d1f934",
       "tracks": [
@@ -24244,7 +24244,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "The Band",
       "year": "1969",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--6d80e1/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--6d80e1",
       "tracks": [
@@ -24308,7 +24308,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "John Mayall & the Bluesbreakers featuring Eric Clapton",
       "year": "1966",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--8602fd/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--8602fd",
       "tracks": [
