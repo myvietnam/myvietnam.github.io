@@ -35441,7 +35441,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-viet-nam-cam-ly-collections-b50048",
       "title": "Cam Ly collections",
-      "creator": "Dang cap nhat",
+      "creator": "Cam Ly",
       "year": "2007",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "vietnam-1975",
