@@ -1,6 +1,108 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "nhac-quoc-te-bat-hu-vol2",
+      "title": "Nhạc Quốc Tế Bất Hủ, Vol. 2",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Eighteen international pop classics with artist credits from the source track list.",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-quoc-te-bat-hu-vol2",
+      "tracks": [
+        {
+          "title": "Rivers of Babylon — Boney M.",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-01.mp3"
+        },
+        {
+          "title": "How Deep Is Your Love — Bee Gees",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-02.mp3"
+        },
+        {
+          "title": "Sailing — Rod Stewart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-03.mp3"
+        },
+        {
+          "title": "Lemon Tree — Fools Garden",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-04.mp3"
+        },
+        {
+          "title": "Take My Breath Away — Berlin",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-05.mp3"
+        },
+        {
+          "title": "Can You Feel the Love Tonight — Elton John",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-06.mp3"
+        },
+        {
+          "title": "Don't Know Much — Linda Ronstadt & Aaron Neville",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-07.mp3"
+        },
+        {
+          "title": "The Power of Love — Celine Dion",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-08.mp3"
+        },
+        {
+          "title": "Right Here Waiting — Richard Marx",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-09.mp3"
+        },
+        {
+          "title": "Without You — Mariah Carey",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-10.mp3"
+        },
+        {
+          "title": "Tears in Heaven — Eric Clapton",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-11.mp3"
+        },
+        {
+          "title": "I Will Always Love You — Whitney Houston",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-12.mp3"
+        },
+        {
+          "title": "Careless Whisper — George Michael",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-13.mp3"
+        },
+        {
+          "title": "Another Day in Paradise — Phil Collins",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-14.mp3"
+        },
+        {
+          "title": "When a Man Loves a Woman — Michael Bolton",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-15.mp3"
+        },
+        {
+          "title": "How Do I Live — Trisha Yearwood",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-16.mp3"
+        },
+        {
+          "title": "Big Big World — Emilia",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-17.mp3"
+        },
+        {
+          "title": "That's Why (You Go Away) — Michael Learns to Rock",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-18.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-18.mp3"
+        }
+      ]
+    },
+    {
       "id": "1-tuyet-pham-song-ca",
       "title": "吉马大对唱1 Tuyệt Phẩm Song Ca",
       "creator": "Various Artists",
@@ -8286,108 +8388,6 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Nhạc Thiếu Nhi、Nhạc Ngủ Cho Trẻ Em Đáy đại dương",
           "src": "https://archive.org/download/vn-audiophile-nhac-ngu-sau-cho-tre/track-14.flac",
           "mp3": null
-        }
-      ]
-    },
-    {
-      "id": "nhac-quoc-te-bat-hu-vol2",
-      "title": "Nhạc Quốc Tế Bất Hủ, Vol. 2",
-      "creator": "Various Artists",
-      "year": "",
-      "note": "Eighteen international pop classics with artist credits from the source track list.",
-      "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/cover.jpg",
-      "item": "https://archive.org/details/vn-audiophile-nhac-quoc-te-bat-hu-vol2",
-      "tracks": [
-        {
-          "title": "Rivers of Babylon — Boney M.",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-01.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-01.mp3"
-        },
-        {
-          "title": "How Deep Is Your Love — Bee Gees",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-02.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-02.mp3"
-        },
-        {
-          "title": "Sailing — Rod Stewart",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-03.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-03.mp3"
-        },
-        {
-          "title": "Lemon Tree — Fools Garden",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-04.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-04.mp3"
-        },
-        {
-          "title": "Take My Breath Away — Berlin",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-05.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-05.mp3"
-        },
-        {
-          "title": "Can You Feel the Love Tonight — Elton John",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-06.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-06.mp3"
-        },
-        {
-          "title": "Don't Know Much — Linda Ronstadt & Aaron Neville",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-07.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-07.mp3"
-        },
-        {
-          "title": "The Power of Love — Celine Dion",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-08.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-08.mp3"
-        },
-        {
-          "title": "Right Here Waiting — Richard Marx",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-09.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-09.mp3"
-        },
-        {
-          "title": "Without You — Mariah Carey",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-10.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-10.mp3"
-        },
-        {
-          "title": "Tears in Heaven — Eric Clapton",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-11.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-11.mp3"
-        },
-        {
-          "title": "I Will Always Love You — Whitney Houston",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-12.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-12.mp3"
-        },
-        {
-          "title": "Careless Whisper — George Michael",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-13.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-13.mp3"
-        },
-        {
-          "title": "Another Day in Paradise — Phil Collins",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-14.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-14.mp3"
-        },
-        {
-          "title": "When a Man Loves a Woman — Michael Bolton",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-15.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-15.mp3"
-        },
-        {
-          "title": "How Do I Live — Trisha Yearwood",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-16.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-16.mp3"
-        },
-        {
-          "title": "Big Big World — Emilia",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-17.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-17.mp3"
-        },
-        {
-          "title": "That's Why (You Go Away) — Michael Learns to Rock",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-18.wav",
-          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-bat-hu-vol2/track-18.mp3"
         }
       ]
     },
