@@ -34672,7 +34672,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-francis-goya-francis-goya-collection-2cd-2005-1111d8",
-      "title": "Francis Goya - Collection CD1",
+      "title": "Francis Goya - Collection · CD 1",
       "creator": "Francis Goya - Collection 2CD (2005)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34688,7 +34688,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-francis-goya-francis-goya-collection-2cd-2005-495548",
-      "title": "Francis Goya - Collection CD2",
+      "title": "Francis Goya - Collection · CD 2",
       "creator": "Francis Goya - Collection 2CD (2005)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34704,7 +34704,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-francis-goya-francis-goya-flac-24bit-96-k-0c88a3",
-      "title": "FLAC  24bit 96 k",
+      "title": "Francis Goya - Франсис Гойя",
       "creator": "Francis Goya - Франсис Гойя",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34832,7 +34832,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-lovers-s-rendezvous-lover-s-rendezvous-cd1-al-bfe168",
-      "title": "Lover's Rendezvous",
+      "title": "Lover's Rendezvous · CD 1",
       "creator": "Giovanni Marradi",
       "year": "1999",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34884,7 +34884,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-lovers-s-rendezvous-lover-s-rendezvous-cd3-al-e84499",
-      "title": "Lover's Rendezvous",
+      "title": "Lover's Rendezvous · CD 3",
       "creator": "Giovanni Marradi",
       "year": "1999",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34936,7 +34936,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-lovers-s-rendezvous-lover-s-rendezvous-cd2-al-eb2f6f",
-      "title": "Lover's Rendezvous",
+      "title": "Lover's Rendezvous · CD 2",
       "creator": "Giovanni Marradi",
       "year": "1999",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35040,7 +35040,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-secret-garden-secret-garden-dreamcatcher-2001-dea43f",
-      "title": "Secret Garden - Dreamcatcher [2001]",
+      "title": "Dreamcatcher",
       "creator": "Secret Garden",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35124,7 +35124,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-5641b6",
-      "title": "Ve Que (Returning To The Countryside) Vol.1[APE]",
+      "title": "Ve Que (Returning To The Countryside) · Vol. 1",
       "creator": "Ve Que 4 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35168,7 +35168,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-629c03",
-      "title": "Ben Thanh Audio - Various Artists - 20th Ben Thanh Audio Video's Anniversary (2010) CD3",
+      "title": "Ben Thanh Audio · CD 3",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35252,7 +35252,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-7e0e05",
-      "title": "Ben Thanh Audio - Various Artists - 20th Ben Thanh Audio Video's Anniversary (2010) CD1",
+      "title": "Ben Thanh Audio · CD 1",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35328,7 +35328,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-bang-kieu-cds-bang-kieu-minh-tuyet-mot-lan-nua-701cd2",
-      "title": "Bang Kieu & Minh Tuyet - Mot lan nua xin co nhau (2010) [TNCD449]",
+      "title": "Bang Kieu & Minh Tuyet - Mot lan nua xin co nhau · CD 449",
       "creator": "Bằng Kiều CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35388,7 +35388,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-nua-trai-tim-2011-kim-l-46d7e1",
-      "title": "Cam Ly - Nua Trai Tim (2011) [Kim Loi Studio]",
+      "title": "Cam Ly - Nua Trai Tim",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35440,7 +35440,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-collections-b50048",
-      "title": "NhacCuaTui.Com",
+      "title": "Cam Ly collections",
       "creator": "Dang cap nhat",
       "year": "2007",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35500,7 +35500,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-toi-mo-co-tu-ben-pha-20-f8f675",
-      "title": "Cam Ly - Toi Mo & Co Tu Ben Pha (2011) [Kim Loi Productions]",
+      "title": "Cam Ly - Toi Mo & Co Tu Ben Pha",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35584,7 +35584,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cao-minh-9ce79f",
-      "title": "NhacCuaTui.Com",
+      "title": "Cao Minh",
       "creator": "Cao Minh",
       "year": "2012",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35716,7 +35716,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-chung-tu-luu-y-lan-anh-trang-tan-1993-hacd067-ab7dc8",
-      "title": "Chung Tu Luu & Y Lan - Anh Trang Tan (1993) [HACD067]",
+      "title": "Chung Tu Luu & Y Lan - Anh Trang Tan · CD 67",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35768,7 +35768,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-3h-remix-cd2-b3443b",
-      "title": "Dam Vinh Hung - 3H Remix [CD2]",
+      "title": "3H Remix · CD 2",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35836,7 +35836,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-da-khuc-cho-tinh-n-4d7303",
-      "title": "Dam Vinh Hung - Da Khuc Cho Tinh Nhan 2 - Qua Con Me (2008) - CD2",
+      "title": "Da Khuc Cho Tinh Nhan 2 - Qua Con Me · CD 2",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35884,7 +35884,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-nhung-tinh-khuc-ha-10a99b",
-      "title": "Dam Vinh Hung - Nhung tinh khuc hay nhat - Xin loi tinh yeu - 2005 - TT Bang nhac Lac hong",
+      "title": "Nhung tinh khuc hay nhat - Xin loi tinh yeu - 2005 - TT Bang nhac Lac hong",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35944,7 +35944,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-vol-2-binh-minh-se-557f94",
-      "title": "Dam Vinh Hung - Vol.2 - Binh Minh Se Mang Em Di (2001) [Lac Hong AV]",
+      "title": "Vol.2 - Binh Minh Se Mang Em Di",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -36008,7 +36008,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-vol-8-tinh-ca-hoai-244b1b",
-      "title": "Dam Vinh Hung - Vol.8 - Tinh Ca Hoai Niem (2006) [Lac Hong AV]",
+      "title": "Vol.8 - Tinh Ca Hoai Niem",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -36068,7 +36068,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-lam-sao-anh-biet-2014-flac-tad-d-68f1c8",
-      "title": "Dam Vinh Hung - Lam Sao Anh Biet (2014) [FLAC]",
+      "title": "Dam Vinh Hung - Lam Sao Anh Biet",
       "creator": "Dam_Vinh_Hung_-_Lam_Sao_Anh_Biet_(2014)_[FLAC]_TAD",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
