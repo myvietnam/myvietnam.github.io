@@ -19597,6 +19597,1874 @@ window.ARCHIVE_AUDIOPHILE = {
           "mp3": "https://archive.org/download/vn-audiophile-soobin-hoang-son-the-remix-2016/track-09.mp3"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10",
+      "title": "CoBaoDieu-TieuChauNhuQuynh_mp3",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10/track-05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-trinh-cong-son-tcs-80017a",
+      "title": "Đêm Thần Thoại CD2 - Various Artists ft. Trịnh Công Sơn",
+      "creator": "Đức Tuấn",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a",
+      "tracks": [
+        {
+          "title": "Chiếc Lá Thu Phai",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-01.mp3"
+        },
+        {
+          "title": "Con Mắt Còn Lại",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-02.mp3"
+        },
+        {
+          "title": "Diễm Xưa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-03.mp3"
+        },
+        {
+          "title": "Dấu Chân Địa Đàng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-04.mp3"
+        },
+        {
+          "title": "Em Đến Từ Nghìn Xưa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-05.mp3"
+        },
+        {
+          "title": "Hạ Trắng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-06.mp3"
+        },
+        {
+          "title": "Nhìn Những Mùa Thu Đi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-07.mp3"
+        },
+        {
+          "title": "Thương Một Người",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-08.mp3"
+        },
+        {
+          "title": "Đời Cho Ta Là Thế",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-09.mp3"
+        },
+        {
+          "title": "Ướt Mi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tcs-80017a/track-10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-tcs-collection-4cb68a",
+      "title": "Đêm Thần Thoại CD2 - Various Artists ft. Trịnh Công Sơn",
+      "creator": "Đức Tuấn",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a",
+      "tracks": [
+        {
+          "title": "Chiếc Lá Thu Phai",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-01.mp3"
+        },
+        {
+          "title": "Con Mắt Còn Lại",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-02.mp3"
+        },
+        {
+          "title": "Diễm Xưa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-03.mp3"
+        },
+        {
+          "title": "Dấu Chân Địa Đàng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-04.mp3"
+        },
+        {
+          "title": "Em Đến Từ Nghìn Xưa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-05.mp3"
+        },
+        {
+          "title": "Hạ Trắng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-06.mp3"
+        },
+        {
+          "title": "Nhìn Những Mùa Thu Đi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-07.mp3"
+        },
+        {
+          "title": "Thương Một Người",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-08.mp3"
+        },
+        {
+          "title": "Đời Cho Ta Là Thế",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-09.mp3"
+        },
+        {
+          "title": "Ướt Mi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tcs-collection-4cb68a/track-10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72",
+      "title": "An All Night Don't Sleep Vol.1",
+      "creator": "Guitar_CD1_Forever",
+      "year": "2006",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72",
+      "tracks": [
+        {
+          "title": "Scarborough Fair",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-01.mp3"
+        },
+        {
+          "title": "Alice Has Blue Eyes",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-02.mp3"
+        },
+        {
+          "title": "Love In Dreams",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-03.mp3"
+        },
+        {
+          "title": "By My Side",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-04.mp3"
+        },
+        {
+          "title": "Long for Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-05.mp3"
+        },
+        {
+          "title": "The Sound of Silence",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-06.mp3"
+        },
+        {
+          "title": "Romance De Amour",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-07.mp3"
+        },
+        {
+          "title": "Thoses Flowers",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-08.mp3"
+        },
+        {
+          "title": "Happy Face",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-09.mp3"
+        },
+        {
+          "title": "I Really Get Hurt",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-10.mp3"
+        },
+        {
+          "title": "Till The End",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd1-forever-guitar-c18b72/track-11.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e",
+      "title": "VOL.3",
+      "creator": "Guitar_CD3_Forever",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e",
+      "tracks": [
+        {
+          "title": "月满窗",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-01.mp3"
+        },
+        {
+          "title": "镜中的安娜",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-02.mp3"
+        },
+        {
+          "title": "柳濑老家",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-03.mp3"
+        },
+        {
+          "title": "吉萨诺瓦",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-04.mp3"
+        },
+        {
+          "title": "When You Say Nothing At All",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-05.mp3"
+        },
+        {
+          "title": "大海",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-06.mp3"
+        },
+        {
+          "title": "Massachusetts",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-07.mp3"
+        },
+        {
+          "title": "美丽岛 - La Isla Bonita",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-08.mp3"
+        },
+        {
+          "title": "陌上归人",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-09.mp3"
+        },
+        {
+          "title": "Love Me Tender",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-10.mp3"
+        },
+        {
+          "title": "冷战",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-11.mp3"
+        },
+        {
+          "title": "倩影",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd3-forever-guitar-e7f52e/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c",
+      "title": "The Best Of Romantic Guitar",
+      "creator": "The Best",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c",
+      "tracks": [
+        {
+          "title": "Good Father",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-01.wma"
+        },
+        {
+          "title": "Careless whisper",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-02.wma"
+        },
+        {
+          "title": "Right here waiting for you",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-03.wma"
+        },
+        {
+          "title": "More than i can say",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-04.wma"
+        },
+        {
+          "title": "Hello",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-05.wma"
+        },
+        {
+          "title": "Because I love you",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-06.wma"
+        },
+        {
+          "title": "Tow Guitar",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-07.wma"
+        },
+        {
+          "title": "Love is Blue",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-08.wma"
+        },
+        {
+          "title": "I just call to say I love You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-09.wma"
+        },
+        {
+          "title": "Romance",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-10.wma"
+        },
+        {
+          "title": "Imagine",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-11.wma"
+        },
+        {
+          "title": "Amour mon Amour",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-12.wma"
+        },
+        {
+          "title": "The Sound of silence",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-13.wma"
+        },
+        {
+          "title": "Forever In Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-14.wma"
+        },
+        {
+          "title": "love story",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-15.wma"
+        },
+        {
+          "title": "track-16",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-16.wma"
+        },
+        {
+          "title": "track-17",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd4-forever-nhacho-a09f3c/track-17.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2",
+      "title": "Disc 2",
+      "creator": "100 Instrumental Hits (2008) 5 CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2",
+      "tracks": [
+        {
+          "title": "Candle In The Wind",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-01.flac"
+        },
+        {
+          "title": "I Just Called To Say I Love You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-02.flac"
+        },
+        {
+          "title": "Against All Odds",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-03.flac"
+        },
+        {
+          "title": "All I Have To Do Is Dream",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-04.flac"
+        },
+        {
+          "title": "Feelings",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-05.flac"
+        },
+        {
+          "title": "Those Were The Days",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-06.flac"
+        },
+        {
+          "title": "Mein Name ist Hase",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-07.flac"
+        },
+        {
+          "title": "Bye, Bye Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-08.flac"
+        },
+        {
+          "title": "Cherish",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-09.flac"
+        },
+        {
+          "title": "Meilenweit",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-10.flac"
+        },
+        {
+          "title": "Anuschka",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-11.flac"
+        },
+        {
+          "title": "Just The Way You Are",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-12.flac"
+        },
+        {
+          "title": "For Your Eyes Only",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-13.flac"
+        },
+        {
+          "title": "Hard To Say I'm Sorry",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-14.flac"
+        },
+        {
+          "title": "Heal The World",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-15.flac"
+        },
+        {
+          "title": "Brown Sugar",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-16.flac"
+        },
+        {
+          "title": "Mandy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-17.flac"
+        },
+        {
+          "title": "Butterfly",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-18.flac"
+        },
+        {
+          "title": "Love Me Tender",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-19.flac"
+        },
+        {
+          "title": "Tell Laura I Love Her",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-2-a2dda2/track-20.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1",
+      "title": "Disc 4",
+      "creator": "100 Instrumental Hits (2008) 5 CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1",
+      "tracks": [
+        {
+          "title": "A String Of Pearls",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-01.flac"
+        },
+        {
+          "title": "When The Saints Go Marching In",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-02.flac"
+        },
+        {
+          "title": "My Bonnie Is Over The Ocean",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-03.flac"
+        },
+        {
+          "title": "Alexander's Ragtime Band",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-04.flac"
+        },
+        {
+          "title": "California Sunset",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-05.flac"
+        },
+        {
+          "title": "Good Night Ladies",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-06.flac"
+        },
+        {
+          "title": "Theater",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-07.flac"
+        },
+        {
+          "title": "Because You Loved Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-08.flac"
+        },
+        {
+          "title": "Oh Suzanna",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-09.flac"
+        },
+        {
+          "title": "Old McDonald",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-10.flac"
+        },
+        {
+          "title": "The Yellow Rose Of Texas",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-11.flac"
+        },
+        {
+          "title": "C'est Si Bon",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-12.flac"
+        },
+        {
+          "title": "Todesengel",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-13.flac"
+        },
+        {
+          "title": "I'll Be Over You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-14.flac"
+        },
+        {
+          "title": "Isle Of Capri",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-15.flac"
+        },
+        {
+          "title": "Auld Lang Syne",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-16.flac"
+        },
+        {
+          "title": "Kalinka",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-17.flac"
+        },
+        {
+          "title": "Sing, Sing, Sing",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-18.flac"
+        },
+        {
+          "title": "My Darling Caroline",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-19.flac"
+        },
+        {
+          "title": "Londonderry Air",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-4-fa78b1/track-20.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-2009-this-is-it-promo-cds-02bc52",
+      "title": "This Is It (Promo CDS)",
+      "creator": "Michael Jackson",
+      "year": "2009",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52",
+      "tracks": [
+        {
+          "title": "This Is It (Orchestra Version)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52/track-01.flac"
+        },
+        {
+          "title": "This Is It",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52/track-02.flac"
+        },
+        {
+          "title": "This Is It (Video Version With Orchestra)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-this-is-it-promo-cds-02bc52/track-03.flac"
+        }
+      ]
+    },
+    {
+      "id": "new-03c2e7",
+      "title": "New",
+      "creator": "",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-new-03c2e7/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-new-03c2e7",
+      "tracks": [
+        {
+          "title": "GUITAR NHẠC TRỊNH LOSSLESS - 11 Tình khúc Trịnh Công Sơn có lời hay cho quán Cafe.",
+          "src": "https://archive.org/download/vn-audiophile-new-03c2e7/track-01.mp3"
+        },
+        {
+          "title": "Top 100 Most Beautiful Classical Guitar Songs - Best Romantic Guitar Love Songs for Relaxation",
+          "src": "https://archive.org/download/vn-audiophile-new-03c2e7/track-02.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-1999-the-beatles-on-guitar-699afd",
+      "title": "The Beatles On Guitar",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-1999-the-beatles-on-guitar-699afd/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-1999-the-beatles-on-guitar-699afd",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-1999-the-beatles-on-guitar-699afd/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e",
+      "title": "Disc 3",
+      "creator": "100 Instrumental Hits (2008) 5 CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e",
+      "tracks": [
+        {
+          "title": "Route 66",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-01.flac"
+        },
+        {
+          "title": "Night And Day",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-02.flac"
+        },
+        {
+          "title": "El Condor Pasa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-03.flac"
+        },
+        {
+          "title": "Verde",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-04.flac"
+        },
+        {
+          "title": "Der Pate (Speak Softly Love)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-05.flac"
+        },
+        {
+          "title": "Basin Street Blues",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-06.flac"
+        },
+        {
+          "title": "You Are My Sunshine",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-07.flac"
+        },
+        {
+          "title": "On The Beach",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-08.flac"
+        },
+        {
+          "title": "Sommertraum",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-09.flac"
+        },
+        {
+          "title": "Hot Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-10.flac"
+        },
+        {
+          "title": "Once Again",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-11.flac"
+        },
+        {
+          "title": "Parlez moi d'amour",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-12.flac"
+        },
+        {
+          "title": "Ma Belle Amie",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-13.flac"
+        },
+        {
+          "title": "Mademoiselle Ninette",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-14.flac"
+        },
+        {
+          "title": "Petit fleur",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-15.flac"
+        },
+        {
+          "title": "Red River Rock",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-16.flac"
+        },
+        {
+          "title": "It Don't Come Easy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-17.flac"
+        },
+        {
+          "title": "Stardust",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-18.flac"
+        },
+        {
+          "title": "Sentimental Journey",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-19.flac"
+        },
+        {
+          "title": "What A Wonderful World",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-100-instrumental-hits-2008-5-cds-disc-3-78732e/track-20.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-2002-jack-jezzro-romance-in-venice-c06363",
+      "title": "Jack Jezzro - Romance In Venice",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2002-jack-jezzro-romance-in-venice-c06363/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2002-jack-jezzro-romance-in-venice-c06363",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2002-jack-jezzro-romance-in-venice-c06363/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-2009-bossa-nova-christmas-66afec",
+      "title": "Bossa Nova Christmas",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-bossa-nova-christmas-66afec/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2009-bossa-nova-christmas-66afec",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2009-bossa-nova-christmas-66afec/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2",
+      "title": "An All Night Don't Sleep Vol.2",
+      "creator": "Guitar_CD2_Forever",
+      "year": "2006",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2",
+      "tracks": [
+        {
+          "title": "The Hotel Of Califoria",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-01.mp3"
+        },
+        {
+          "title": "Strolling On The End Of Cloud",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-02.mp3"
+        },
+        {
+          "title": "The Pray Of Young Girl",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-03.mp3"
+        },
+        {
+          "title": "With Orchid Together",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-04.mp3"
+        },
+        {
+          "title": "Brahms's Serenade",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-05.mp3"
+        },
+        {
+          "title": "Spanish Matadors",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-06.mp3"
+        },
+        {
+          "title": "Behind You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-07.mp3"
+        },
+        {
+          "title": "The Town Of Liulai",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-08.mp3"
+        },
+        {
+          "title": "W.A.Morzart Serenade",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-09.mp3"
+        },
+        {
+          "title": "From The Beginning Until Now",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-10.mp3"
+        },
+        {
+          "title": "Olive",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-11.mp3"
+        },
+        {
+          "title": "Missing",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-12.mp3"
+        },
+        {
+          "title": "You Are My Deskmate",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-4cd-guitar-hay-nhat-guitar-cd2-forever-guitar-a8fbc2/track-13.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-2013-jack-jezzro-christmas-italiano-5fb296",
+      "title": "Jack Jezzro - Christmas Italiano",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2013-jack-jezzro-christmas-italiano-5fb296/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2013-jack-jezzro-christmas-italiano-5fb296",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2013-jack-jezzro-christmas-italiano-5fb296/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-2010-jack-jezzro-rio-nights-a6af18",
+      "title": "Jack Jezzro - Rio Nights",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2010-jack-jezzro-rio-nights-a6af18/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2010-jack-jezzro-rio-nights-a6af18",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2010-jack-jezzro-rio-nights-a6af18/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-2011-light-jazz-guitar-8a139a",
+      "title": "Light Jazz Guitar",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2011-light-jazz-guitar-8a139a/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2011-light-jazz-guitar-8a139a",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2011-light-jazz-guitar-8a139a/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe",
+      "title": "Acoustic Cafe - For Your Tears (2009) [FLAC]",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe",
+      "tracks": [
+        {
+          "title": "Londonderry Air (런던델리 에어)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-01.flac"
+        },
+        {
+          "title": "Scarborough Fair (스카보로 페어)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-02.flac"
+        },
+        {
+          "title": "fille Aux Cheveux De Lin (갈색 머리 소녀)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-03.flac"
+        },
+        {
+          "title": "Fantasia On Greensleeves (그린슬리브스에 의한 환상곡)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-04.flac"
+        },
+        {
+          "title": "Tears (눈물)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-05.flac"
+        },
+        {
+          "title": "Sem Voce (당신 없이는)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-06.flac"
+        },
+        {
+          "title": "Horizon (지평선의 끝)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-07.flac"
+        },
+        {
+          "title": "Dance Of The Blessed Spirits (정령들의 춤)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-08.flac"
+        },
+        {
+          "title": "Schindler's List (쉰들러 리스트)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-09.flac"
+        },
+        {
+          "title": "Hope For Tomorrow (내일의 희망)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-10.flac"
+        },
+        {
+          "title": "Ovlivion ~Primavera Portena (망각 ~부에노스아이레스의 봄)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-11.flac"
+        },
+        {
+          "title": "Boribat (보리밭)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-aia-ghitaleminhson-e737bb",
+      "title": "AIA-GhitaLeMinhSon",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-07.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-albeniz-rodrigo-granados-gerald-garcia-guitar-0225be",
+      "title": "Albeniz - Rodrigo - Granados - Gerald Garcia, guitar",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-albeniz-rodrigo-granados-gerald-garcia-guitar-0225be/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-albeniz-rodrigo-granados-gerald-garcia-guitar-0225be",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-albeniz-rodrigo-granados-gerald-garcia-guitar-0225be/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-2015-return-to-forever-2015-return-to-forever-0b3f66",
+      "title": "Return To Forever [2015 USA 88875117422 Legacy]",
+      "creator": "2015 Return To Forever",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2015-return-to-forever-2015-return-to-forever-0b3f66/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-2015-return-to-forever-2015-return-to-forever-0b3f66",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-2015-return-to-forever-2015-return-to-forever-0b3f66/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-1990-wonderland-674841",
+      "title": "Wonderland",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1990-wonderland-674841/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1990-wonderland-674841",
+      "tracks": [
+        {
+          "title": "Annie's wonderland",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1990-wonderland-674841/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-1999-pianoparadise-57f809",
+      "title": "PianoParadise",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1999-pianoparadise-57f809/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1999-pianoparadise-57f809",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-1999-pianoparadise-57f809/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2000-mist-31b53d",
+      "title": "Mist",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-mist-31b53d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-mist-31b53d",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-mist-31b53d/track-01.ape"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2000-vienna-forest-89e35b",
+      "title": "Vienna Forest",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-vienna-forest-89e35b/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-vienna-forest-89e35b",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2000-vienna-forest-89e35b/track-01.ape"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2003-the-silence-forest-242461",
+      "title": "The Silence Forest",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2003-the-silence-forest-242461/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2003-the-silence-forest-242461",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2003-the-silence-forest-242461/track-01.ape"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f",
+      "title": "TravellingHome",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f",
+      "tracks": [
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.01.日出(Sunrise).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-01.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.02.呼唤我(Calling.Me.Away).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-02.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.03.回家之旅(Travelling.Home).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-03.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.04.记忆(Memories).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-04.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.05.平常事(Simple.Things).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-05.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.06.浮云(Drifting.Clouds).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-06.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.07.河边(Riverside).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-07.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.08.猛烈的阳光(Sumbursts).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-08.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.09.风之路(The.Winding.Road).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-09.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.10.山之雾(Mountain.Mist).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-10.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.11.常在我心间(Always.On.My.Mind).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-11.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.12.风之进行曲(March.Of.The.Wind).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-12.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.13.柔和的雨(Gentle.Rain).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-13.flac"
+        },
+        {
+          "title": ".[家园之旅(Travelling.Home)].专辑.14.家园的光(Lights.Of.Home).(flac)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2005-travellinghome-76673f/track-14.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298",
+      "title": "SunriseHil",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298",
+      "tracks": [
+        {
+          "title": "April",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-01.flac"
+        },
+        {
+          "title": "Holy Spirit",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-02.flac"
+        },
+        {
+          "title": "Eternal Ring",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-03.flac"
+        },
+        {
+          "title": "Holy Water",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-04.flac"
+        },
+        {
+          "title": "First Rose in Spring",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-05.flac"
+        },
+        {
+          "title": "Limerick",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-06.flac"
+        },
+        {
+          "title": "The Foggy Dew",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-07.flac"
+        },
+        {
+          "title": "Temple of Pearl",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-08.flac"
+        },
+        {
+          "title": "Children of Atlantis",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-09.flac"
+        },
+        {
+          "title": "Shadow on the Sky",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-10.flac"
+        },
+        {
+          "title": "The Long Way Home",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-11.flac"
+        },
+        {
+          "title": "Misty River",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-12.flac"
+        },
+        {
+          "title": "Princess of the Moon",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-13.flac"
+        },
+        {
+          "title": "The Ancient Book",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-14.flac"
+        },
+        {
+          "title": "Rara Avis",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2009-sunrisehil-ef8298/track-15.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bien-nho-guitar-violon-4b5a9f",
+      "title": "Bien Nho - Guitar & Violon",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f",
+      "tracks": [
+        {
+          "title": "Cat Bui",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-01.flac"
+        },
+        {
+          "title": "Bien Nho",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-02.flac"
+        },
+        {
+          "title": "Du Am",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-03.flac"
+        },
+        {
+          "title": "Ai Ve Song Tuong",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-04.flac"
+        },
+        {
+          "title": "Nhat Ky Doi Toi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-05.flac"
+        },
+        {
+          "title": "Sau Le Bong",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-06.flac"
+        },
+        {
+          "title": "Thu Ca",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-07.flac"
+        },
+        {
+          "title": "Nang Chieu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-08.flac"
+        },
+        {
+          "title": "Tro Ve Cat Bui",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-09.flac"
+        },
+        {
+          "title": "Con Thuyen Khong Ben",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-10.flac"
+        },
+        {
+          "title": "Em Toi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-11.flac"
+        },
+        {
+          "title": "Tien Dua",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bien-nho-guitar-violon-4b5a9f/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9",
+      "title": "Dreamland",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-01.ape"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-02.ape"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-03.ape"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-04.ape"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-05.ape"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-06.ape"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-07.ape"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-08.ape"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-09.ape"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-10.ape"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-11.ape"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-12.ape"
+        },
+        {
+          "title": "track-13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-13.ape"
+        },
+        {
+          "title": "track-14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-14.ape"
+        },
+        {
+          "title": "track-15",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2008-dreamland-1beca9/track-15.ape"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2002-spa-9ba91a",
+      "title": "Spa",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2002-spa-9ba91a/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2002-spa-9ba91a",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2002-spa-9ba91a/track-01.ape"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa",
+      "title": "Bandari - Bandari 20th Anniversary Collection(2010) [ape]",
+      "creator": "2010.20thAnniversaryCollection",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-01.ape"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-02.ape"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-03.ape"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-04.ape"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-05.ape"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-06.ape"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-07.ape"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-08.ape"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-09.ape"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-10.ape"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-11.ape"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-12.ape"
+        },
+        {
+          "title": "track-13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-13.ape"
+        },
+        {
+          "title": "track-14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-14.ape"
+        },
+        {
+          "title": "track-15",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-15.ape"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103",
+      "title": "Sax Moods - Capture The Spirit",
+      "creator": "Blowing Free - Sax Moods - Capture The Spirit (1995-1996) (2CD) [FLAC]",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103",
+      "tracks": [
+        {
+          "title": "Unchained Melody",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-01.flac"
+        },
+        {
+          "title": "I Will Always Love You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-02.flac"
+        },
+        {
+          "title": "Songbird",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-03.flac"
+        },
+        {
+          "title": "Careless Whisper",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-04.flac"
+        },
+        {
+          "title": "Me and Mrs Jones",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-05.flac"
+        },
+        {
+          "title": "Your Love Is King",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-06.flac"
+        },
+        {
+          "title": "Baker Street",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-07.flac"
+        },
+        {
+          "title": "Bridge over Troubled Water",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-08.flac"
+        },
+        {
+          "title": "Sexual Healing",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-09.flac"
+        },
+        {
+          "title": "Without You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-10.flac"
+        },
+        {
+          "title": "Nessun Dorma",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-11.flac"
+        },
+        {
+          "title": "Take Five",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-12.flac"
+        },
+        {
+          "title": "Move Closer",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-13.flac"
+        },
+        {
+          "title": "The Girl from Ipanema",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-14.flac"
+        },
+        {
+          "title": "How Am I Supposed to Live Without You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-15.flac"
+        },
+        {
+          "title": "Lily Was Here",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-16.flac"
+        },
+        {
+          "title": "Crazy for You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-17.flac"
+        },
+        {
+          "title": "Bolero",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103/track-18.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-bandari-relax-cds-2001-the-best-green-music-f-ddb73c",
+      "title": "The Best Green Music For Health",
+      "creator": "Bandari Relax CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2001-the-best-green-music-f-ddb73c/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2001-the-best-green-music-f-ddb73c",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2001-the-best-green-music-f-ddb73c/track-01.ape"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-cdgn005-sax-piano-178213",
+      "title": "CDGN005 Sax & Piano",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn005-sax-piano-178213/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238",
+      "title": "CDGN006 Clarinet & Trumpet Melodies",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-cdgn006-clarinet-trumpet-melodies-7e7238/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e",
+      "title": "Elsa_L_essentiel_1986-1993",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5",
+      "title": "ChuyenTinhBuon-GuitarVinhTam",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-10.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-eva-cassidy-songbird-1b2f41",
+      "title": "Eva Cassidy-Songbird",
+      "creator": "Eva Cassidy",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41",
+      "tracks": [
+        {
+          "title": "Songbird - 01 - Fields of Gold(live)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-01.mp3"
+        },
+        {
+          "title": "Fields Of Gold",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-02.mp3"
+        },
+        {
+          "title": "Fields Of Gold",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-03.mp3"
+        },
+        {
+          "title": "Wade In The Water",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-04.mp3"
+        },
+        {
+          "title": "Autumn Leaves",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-06.mp3"
+        },
+        {
+          "title": "Wayfaring Stranger",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-07.mp3"
+        },
+        {
+          "title": "Songbird",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-09.mp3"
+        },
+        {
+          "title": "I Know You By Heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-10.mp3"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-11.mp3"
+        },
+        {
+          "title": "Oh, Had I A Golden Thread",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-12.mp3"
+        },
+        {
+          "title": "Over The Rainbow",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-13.mp3"
+        },
+        {
+          "title": "track-14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-eva-cassidy-songbird-1b2f41/track-14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a",
+      "title": "Doc tau dan bau - Hon Viet",
+      "creator": "Nguyen Tien",
+      "year": "2010",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-06.mp3"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-07.mp3"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-09.mp3"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-10.mp3"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-11.mp3"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-12.mp3"
+        },
+        {
+          "title": "track-13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-13.mp3"
+        },
+        {
+          "title": "track-14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-doc-tau-dan-bau-nguyen-tien-hon-viet-59228a/track-14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4",
+      "title": "Francis Goya - A Tribute To Alexandra Parkmutova (2002)",
+      "creator": "Francis Goya - A Tribute To Alexandra Parkmutova (2002)",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-01.ape"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-02.ape"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-03.ape"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-04.ape"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-05.ape"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-06.ape"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-07.ape"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-08.ape"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-09.ape"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-10.ape"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-11.ape"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-a-tribute-to-alexan-1c96e4/track-12.ape"
+        }
+      ]
     }
   ]
 };
