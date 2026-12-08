@@ -61351,6 +61351,998 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-1998-the-classical-album-3-the-it-14e766/track-01.flac"
         }
       ]
+    },
+    {
+      "id": "nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca",
+      "title": "Acoustic Planet Vol. 1",
+      "creator": "Acoustic Planet",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca",
+      "tracks": [
+        {
+          "title": "Lara & Reyes - Viene Clareando",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-01.mp3"
+        },
+        {
+          "title": "Nicholas De Angelis - Jeux Interdits",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-02.mp3"
+        },
+        {
+          "title": "Jesse Cook - Gypsy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-03.mp3"
+        },
+        {
+          "title": "Francis Goya - Concerto Pour Une Voix",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-04.mp3"
+        },
+        {
+          "title": "Armik - Andalucia La Luna",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-05.mp3"
+        },
+        {
+          "title": "Acoustic Alchemy - The Notting Hill Two-Step",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-06.mp3"
+        },
+        {
+          "title": "Craig Chaquico - Acoustic Highway",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-07.mp3"
+        },
+        {
+          "title": "Govi - Festiva'l",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-08.mp3"
+        },
+        {
+          "title": "Robert Michaels - Cupid's Dance",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-09.mp3"
+        },
+        {
+          "title": "Gipsy Kings - Recuerdo Apasionado",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-10.mp3"
+        },
+        {
+          "title": "Al Di Meola - Parranda",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-11.mp3"
+        },
+        {
+          "title": "Ottmar Liebert - Thru The Trees/Cloudless Sky",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-12.mp3"
+        },
+        {
+          "title": "Jose Feliciano - Pegao",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-13.mp3"
+        },
+        {
+          "title": "Paco De Lucia - Chick",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-14.mp3"
+        },
+        {
+          "title": "Lee Ritenour - A Little Bumpin'",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-15.mp3"
+        },
+        {
+          "title": "Nicholas De Angelis - La Esperanza",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-16.mp3"
+        },
+        {
+          "title": "Francisco Garcia - I Just Called To Say I Love You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-17.mp3"
+        },
+        {
+          "title": "Jesse Cook - Tempest",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-18.mp3"
+        },
+        {
+          "title": "Francis Goya - Third Man",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-19.mp3"
+        },
+        {
+          "title": "John McLaughlin - Lotus Feet",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-acoustic-planet-the-best-of-acoustic-guita-fe56ca/track-20.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-280bd3",
+      "title": "Russian album",
+      "creator": "2000 - The classical collection - Part 1",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-280bd3/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-280bd3",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-280bd3/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-3ba6d8",
+      "title": "Viennese album",
+      "creator": "2000 - The classical collection - Part 1",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-3ba6d8/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-3ba6d8",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-3ba6d8/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-2f9b97",
+      "title": "Virtuoso album",
+      "creator": "2000 - The classical collection - Part 1",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-2f9b97/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-2f9b97",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2000-the-classical-collection-par-2f9b97/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vanessa-mae-2001-subject-to-change-604c24",
+      "title": "Subject to change",
+      "creator": "Vanessa-Mae",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2001-subject-to-change-604c24/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vanessa-mae-2001-subject-to-change-604c24",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2001-subject-to-change-604c24/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vanessa-mae-2003-the-ultimate-a682c9",
+      "title": "The Ultimate",
+      "creator": "Vanessa-Mae",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2003-the-ultimate-a682c9/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vanessa-mae-2003-the-ultimate-a682c9",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2003-the-ultimate-a682c9/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vanessa-mae-2004-choreography-915483",
+      "title": "Choreography",
+      "creator": "Vanessa-Mae",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2004-choreography-915483/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vanessa-mae-2004-choreography-915483",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vanessa-mae-2004-choreography-915483/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4",
+      "title": "Acoustic Guitar Duet [Disc2]",
+      "creator": "Various Artists - Acoustic Guitar Duet (2012) {2CDs - TUNE} [FLAC]",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4",
+      "tracks": [
+        {
+          "title": "Cavatina",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-01.flac"
+        },
+        {
+          "title": "Make It With You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-02.flac"
+        },
+        {
+          "title": "Pale Blue Eyes",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-03.flac"
+        },
+        {
+          "title": "Shape Of My Heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-04.flac"
+        },
+        {
+          "title": "Thank You For The Music",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-05.flac"
+        },
+        {
+          "title": "Aubrey",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-06.flac"
+        },
+        {
+          "title": "(They Long To Be) Close To You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-07.flac"
+        },
+        {
+          "title": "Shoot The Moon",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-08.flac"
+        },
+        {
+          "title": "Falling Slowly",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-09.flac"
+        },
+        {
+          "title": "Misty",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-10.flac"
+        },
+        {
+          "title": "Raindrops Keep Falling On My Head",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-11.flac"
+        },
+        {
+          "title": "Will You Still Love Me Tomorrow?",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-12.flac"
+        },
+        {
+          "title": "Tears In Heaven",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-13.flac"
+        },
+        {
+          "title": "Eternal Flame",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4/track-14.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4",
+      "title": "Ghibli Piano Collection [Disc 1]",
+      "creator": "Various Artists - Ghibli Piano Collection (2012) {3CDs - YEM Media}  [FLAC]",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4",
+      "tracks": [
+        {
+          "title": "?????-?-???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-01.flac"
+        },
+        {
+          "title": "Always With Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-02.flac"
+        },
+        {
+          "title": "Arietty's Song",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-03.flac"
+        },
+        {
+          "title": "?? ???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-04.flac"
+        },
+        {
+          "title": "???? ???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-05.flac"
+        },
+        {
+          "title": "???? ?",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-06.flac"
+        },
+        {
+          "title": "????????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-07.flac"
+        },
+        {
+          "title": "Country Road",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-08.flac"
+        },
+        {
+          "title": "???????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-09.flac"
+        },
+        {
+          "title": "????????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-10.flac"
+        },
+        {
+          "title": "????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-11.flac"
+        },
+        {
+          "title": "Home Sweet Home",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-12.flac"
+        },
+        {
+          "title": "??????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-13.flac"
+        },
+        {
+          "title": "??????????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-14.flac"
+        },
+        {
+          "title": "??????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-15.flac"
+        },
+        {
+          "title": "Forest Of The Piano",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4/track-16.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35",
+      "title": "Ghibli Piano Collection [Disc 3]",
+      "creator": "Various Artists - Ghibli Piano Collection (2012) {3CDs - YEM Media}  [FLAC]",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35",
+      "tracks": [
+        {
+          "title": "Aphrodite",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-01.flac"
+        },
+        {
+          "title": "?????????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-02.flac"
+        },
+        {
+          "title": "?????-???-?",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-03.flac"
+        },
+        {
+          "title": "??-??",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-04.flac"
+        },
+        {
+          "title": "Goodbye My Friend",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-05.flac"
+        },
+        {
+          "title": "???????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-06.flac"
+        },
+        {
+          "title": "??????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-07.flac"
+        },
+        {
+          "title": "?????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-08.flac"
+        },
+        {
+          "title": "??????????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-09.flac"
+        },
+        {
+          "title": "??????????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-10.flac"
+        },
+        {
+          "title": "??????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-11.flac"
+        },
+        {
+          "title": "Katzen Blut",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-12.flac"
+        },
+        {
+          "title": "Garnet",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-13.flac"
+        },
+        {
+          "title": "One More Time, One More Chance",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-14.flac"
+        },
+        {
+          "title": "???????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35/track-15.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-various-artists-romantic-guitar-2002-badf30",
+      "title": "Romantic Guitar 2002",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-06.mp3"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-07.mp3"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-09.mp3"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-10.mp3"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-11.mp3"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-romantic-guitar-2002-badf30/track-12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928",
+      "title": "Ve Que (Returning To The Countryside) Vol.2[FLAC]",
+      "creator": "Ve Que 4 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928",
+      "tracks": [
+        {
+          "title": "An Thuyen",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-01.flac"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-02.flac"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-03.flac"
+        },
+        {
+          "title": "Dan ca Nam Bo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-04.flac"
+        },
+        {
+          "title": "Trong Dai",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-05.flac"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-06.flac"
+        },
+        {
+          "title": "Dan ca dong bang Bac Bo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-07.flac"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-08.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611",
+      "title": "Ve Que (Returning To The Countryside) Vol.4[FLAC]",
+      "creator": "Ve Que 4 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611",
+      "tracks": [
+        {
+          "title": "Tran Tien",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-01.flac"
+        },
+        {
+          "title": "Duc Trinh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-02.flac"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-03.flac"
+        },
+        {
+          "title": "Dan ca Nam Bo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-04.flac"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-05.flac"
+        },
+        {
+          "title": "Dan ca Quan ho Bac Ninh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-06.flac"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-07.flac"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-08.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e",
+      "title": "Ve que - Vol 2: Hoa tau Tranh; Bau; Sao; Nhi",
+      "creator": "Ca dao em va toi",
+      "year": "2007",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e",
+      "tracks": [
+        {
+          "title": "An Thuyen",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-01.mp3"
+        },
+        {
+          "title": "Tran Tien",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-02.mp3"
+        },
+        {
+          "title": "Anh Viet Thu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-03.mp3"
+        },
+        {
+          "title": "Returning the countryside",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-04.mp3"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-05.mp3"
+        },
+        {
+          "title": "Duc Trinh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-06.mp3"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-07.mp3"
+        },
+        {
+          "title": "The rain in Hue city",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-08.mp3"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-09.mp3"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-10.mp3"
+        },
+        {
+          "title": "Mother's heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-11.mp3"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-12.mp3"
+        },
+        {
+          "title": "Dan ca Nam Bo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-13.mp3"
+        },
+        {
+          "title": "Missing the fatherland",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-14.mp3"
+        },
+        {
+          "title": "Dan ca Nam Bo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-15.mp3"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-16.mp3"
+        },
+        {
+          "title": "Trong Dai",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-17.mp3"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-18.mp3"
+        },
+        {
+          "title": "Lulling the moon",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-19.mp3"
+        },
+        {
+          "title": "Da ca Nam Bo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-20.mp3"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-21.mp3"
+        },
+        {
+          "title": "Dan ca Quan ho Bac Ninh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-22.mp3"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-23.mp3"
+        },
+        {
+          "title": "The singing in PacBo forest",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-24.mp3"
+        },
+        {
+          "title": "Dan ca quan ho Bac Ninh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-25.mp3"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-26.mp3"
+        },
+        {
+          "title": "Dan ca dong bang Bac Bo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-27.mp3"
+        },
+        {
+          "title": "White summer",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-28.mp3"
+        },
+        {
+          "title": "Nguyen Vinh Tien",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-29.mp3"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-30.mp3"
+        },
+        {
+          "title": "The image of Ben Tre's girls",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-31.mp3"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/track-32.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d",
+      "title": "Vintage Reggae Café  2o13",
+      "creator": "Vintage Reggae Cafe 9 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383",
+      "title": "Vintage Reggae Café voL.2  2o14",
+      "creator": "Vintage Reggae Cafe 9 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84",
+      "title": "Vintage Reggae Café voL.4  2o15",
+      "creator": "Vintage Reggae Cafe 9 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b",
+      "title": "Vintage Reggae Café voL.5  2o16",
+      "creator": "Vintage Reggae Cafe 9 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d",
+      "title": "Vintage Reggae Café voL.6  2o17",
+      "creator": "Vintage Reggae Cafe 9 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-12.flac"
+        }
+      ]
     }
   ]
 };
