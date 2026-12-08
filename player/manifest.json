@@ -1,0 +1,32 @@
+{
+  "name": "MyVietnam Audio Player",
+  "short_name": "Audio Player",
+  "description": "Nghe sách nói và nhạc lossless từ myvietnam.github.io",
+  "lang": "vi",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/player/",
+  "scope": "/player/",
+  "theme_color": "#14100c",
+  "background_color": "#14100c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
