@@ -74,6 +74,16 @@
   .queue-item { display:flex; gap:0.5rem; align-items:center; padding:0.55rem 0.4rem; border-bottom:1px solid var(--line); }
   .queue-item.current { background:#3a2a16; border-radius:8px; }
   .queue-item.priority { border:1px solid var(--accent2); background:#3a2a16; border-radius:8px; }
+  .track button.fav-on { color:var(--accent); border-color:var(--accent2); }
+  .keytempo { display:flex; flex-wrap:wrap; gap:0.5rem 1rem; align-items:center; margin:0.4rem 0 0.2rem; }
+  .keytempo button { min-height:48px; min-width:52px; padding:0.3rem 0.8rem; border-radius:10px; border:2px solid var(--line); background:var(--panel2); font-size:1.05rem; }
+  .keytempo button.active { border-color:var(--accent2); color:var(--accent); background:#3a2a16; }
+  .keytempo button:disabled { opacity:0.45; cursor:not-allowed; }
+  #tempo { width:180px; accent-color:var(--accent2); }
+  #lyrics.duet .line:not(.active):nth-child(odd) { color:#8ecbff; }
+  #lyrics.duet .line:not(.active):nth-child(even) { color:#ffb3c8; }
+  #lyrics.duet .line.past { opacity:0.6; }
+  .mylist-songs { margin-top:0.4rem; }
   .queue-item .t { flex:1; min-width:0; }
   .queue-item .t b { display:block; font-size:1.05rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .queue-item .t span { color:var(--muted); font-size:0.9rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
@@ -124,6 +134,18 @@
       <span id="time-now">0:00</span> / <span id="time-total">0:00</span>
       <label>🔊 <input id="vol" type="range" min="0" max="1" step="0.05" value="0.9" aria-label="Âm lượng"></label>
     </div>
+    <div class="keytempo" role="group" aria-label="Tone và tốc độ">
+      <span>🎚 Tone · Key:</span>
+      <span id="key-btns">
+        <button type="button" data-keyshift="-2" title="Hạ 2 nửa cung / Down 2 semitones">−2</button>
+        <button type="button" data-keyshift="-1" title="Hạ 1 nửa cung / Down 1 semitone">−1</button>
+        <button type="button" data-keyshift="0" class="active" title="Tone gốc / Original key">0</button>
+        <button type="button" data-keyshift="1" title="Tăng 1 nửa cung / Up 1 semitone">+1</button>
+        <button type="button" data-keyshift="2" title="Tăng 2 nửa cung / Up 2 semitones">+2</button>
+      </span>
+      <label>Tốc độ · Tempo <input id="tempo" type="range" min="0.75" max="1.25" step="0.05" value="1" aria-label="Tốc độ phát"> <span id="tempo-val">1.00×</span></label>
+    </div>
+    <p class="hint">Đổi tone cũng đổi tốc độ một chút (như máy karaoke cũ); chỉnh riêng tốc độ thì giữ nguyên tone. Ở chế độ YouTube chỉ chỉnh được tốc độ, không đổi được tone. Tone và tốc độ lưu riêng cho từng bài, lần sau mở lại vẫn giữ. / Changing key also shifts tempo slightly (like older karaoke machines); the tempo slider alone keeps the key. In YouTube mode only tempo can change, not key. Key and tempo are saved per song and restored next time.</p>
     <audio id="audio" preload="metadata"></audio>
     <div id="yt-wrap">
       <div id="yt-player"></div>
@@ -133,6 +155,7 @@
       <h2 style="margin:0">Lời bài hát <span class="en">· Lyrics</span></h2>
       <span id="lyrics-status"></span>
       <label class="hint"><input type="checkbox" id="autoscroll" checked> Tự cuộn · Auto-scroll</label>
+      <label class="hint"><input type="checkbox" id="duetview"> Song ca · Duet view</label>
     </div>
     <div id="lyrics" aria-live="off"><p class="empty">Lời sẽ hiện ở đây khi phát bài hát. / Lyrics will appear here when a song plays.</p></div>
   </section>
@@ -142,6 +165,10 @@
       <h2>Hàng chờ <span class="en">· Queue</span> <span id="queue-count"></span></h2>
       <div class="rowbtns" style="margin-bottom:0.5rem">
         <button id="queue-clear" type="button" style="min-height:48px;padding:0.4rem 1rem;border-radius:10px;border:1px solid var(--line);background:var(--panel2)">Xóa hết · Clear</button>
+      </div>
+      <div class="rowbtns" style="margin-bottom:0.5rem">
+        <input id="mylist-name" type="text" placeholder="Tên danh sách… / List name…" aria-label="Tên danh sách mới" style="flex:1;min-width:0;min-height:48px;padding:0.4rem 0.8rem;border-radius:10px;border:1px solid var(--line);background:#0d0a09">
+        <button id="mylist-save" type="button" style="min-height:48px;padding:0.4rem 1rem;border-radius:10px;border:1px solid var(--line);background:var(--panel2)">💾 Lưu hàng chờ · Save queue</button>
       </div>
       <div id="queue-list"><p class="hint">Hàng chờ trống. Bấm “+” ở kết quả tìm kiếm để thêm bài. / Queue is empty. Press “+” on a search result to add a song.</p></div>
     </section>
@@ -156,9 +183,18 @@
       <div id="yt-popular"><p class="hint">Đang tải danh sách bài hay… / Loading popular tracks…</p></div>
       <h3>Thêm playlist karaoke <span class="en">· More karaoke playlists</span></h3>
       <div id="yt-more"></div>
+      <h3>Nguồn karaoke miễn phí khác <span class="en">· More free karaoke sources</span></h3>
+      <p class="hint">Hai nguồn dưới đây mở ở trang riêng (không nhúng trong ứng dụng). Lưu ý: cả hai đều là nhạc tiếng Anh / truyền thống, không phải karaoke Việt — nhạc Việt vẫn là thư viện của anh và các kênh YouTube trên đây. Nhạc miễn phí thường nghiêng về bài cũ / truyền thống. / The two sources below open on their own sites (not embedded here). Note: both are English / traditional catalogues, not Vietnamese karaoke — Vietnamese karaoke still comes from your library and the YouTube channels above. Free catalogues skew toward older / traditional songs.</p>
+      <div class="pl-card"><b>Mr Entertainer</b><p class="meta">mrentertainer.online · ~10.500 bài karaoke tiếng Anh, lời trên màn hình, không cần tài khoản · ~10,500 English karaoke tracks with on-screen lyrics, no sign-up</p><div class="rowbtns"><a href="https://mrentertainer.online/" target="_blank" rel="noopener">Mở Mr Entertainer ↗</a></div></div>
+      <div class="pl-card"><b>Karaoke Version — Free selection</b><p class="meta">karaoke-version.com · ~140+ bài miễn phí: nhạc truyền thống, carols, thiếu nhi, cổ điển công cộng — tải file KFN/MP4 về · ~140+ free tracks: traditional songs, carols, kids' tunes, public-domain classics — downloadable KFN/MP4 files</p><div class="rowbtns"><a href="https://www.karaoke-version.com/karaoke_free/karaoke.html" target="_blank" rel="noopener">Mở Karaoke Version Free ↗</a></div></div>
       <p class="hint" id="yt-status"></p>
     </section>
   </div>
+
+  <section class="panel" aria-label="My playlists">
+    <h2>Danh sách của tôi <span class="en">· My karaoke lists</span></h2>
+    <div id="mylists"><p class="hint">Chưa có danh sách nào — thêm bài vào hàng chờ rồi bấm “Lưu hàng chờ”. / No lists yet — add songs to the queue, then press “Save queue”.</p></div>
+  </section>
 
   <section class="panel" aria-label="Search">
     <h2>Tìm bài hát <span class="en">· Search songs</span></h2>
@@ -171,6 +207,7 @@
     <h2>Duyệt theo album <span class="en">· Browse by album</span></h2>
     <div class="chips" id="cat-chips"></div>
     <select id="album-select" aria-label="Chọn album"></select>
+    <select id="singer-select" aria-label="Chọn ca sĩ" style="width:100%;min-height:56px;font-size:1.05rem;padding:0.5rem;border-radius:10px;border:2px solid var(--line);background:#0d0a09;margin-top:0.5rem"></select>
     <div id="album-tracks" style="margin-top:0.6rem"></div>
   </section>
 
@@ -184,6 +221,13 @@
       <li><b>Bỏ qua (⏭):</b> nút “Bỏ qua · Skip” ở đầu trang phát (hoặc phím <span class="kbd">S</span> / <span class="kbd">N</span>) bỏ bài đang hát và chuyển sang bài tiếp theo trong hàng chờ. / <b>Skip (⏭):</b> the “Bỏ qua · Skip” button at the top of the player (or the <span class="kbd">S</span> / <span class="kbd">N</span> keys) skips the current song and moves to the next in the queue.</li>
       <li><b>YouTube karaoke:</b> mở video karaoke trên YouTube (nhúng chính thức, không tải về). Chỉ những bài đã có video trong danh sách mới dùng được — hiện có <b>20 video cho 16 bài</b> (xem <code>karaoke/videos.json</code>). Nếu bài có nhiều video, chọn tone trong hộp xổ xuống trên khung video. Mục “YouTube Karaoke” có 8 playlist chính thức từ Hiếu Organ (~4,8 triệu subs), Karaoke Tuấn Cò (~2 triệu) và Karaoke Huỳnh Lê (~1,4 triệu) — bấm “▶ Phát playlist” để hát cả playlist, hoặc “Mở trên YouTube” để xem trên YouTube. 4 playlist theo tone (Nam / Nữ / Song Ca / Liên Khúc) và 15 bài hay theo tone, hầu hết đã có video Hiếu Organ đã kiểm chứng. / <b>YouTube karaoke:</b> plays an official YouTube embed (no downloading). Only mapped songs work — <b>20 videos for 16 songs</b> today (see <code>karaoke/videos.json</code>). The “YouTube Karaoke” section has 8 official playlists from Hiếu Organ (~4.8M subs), Karaoke Tuấn Cò (~2M) and Karaoke Huỳnh Lê (~1.4M) — “▶ Phát playlist” plays the whole playlist, “Mở trên YouTube” opens it on YouTube. Four vocal-key playlists (Male / Female / Duet / Medley) and 15 popular tracks by key, most with a verified Hiếu Organ video.</li>
       <li><b>Đăng nhập YouTube:</b> bấm “🔑 Đăng nhập YouTube” để mở YouTube trong Chrome trên TV box và đăng nhập một lần bằng tài khoản Google của bạn. Ứng dụng không tự đăng nhập giúp bạn và không biết tài khoản có Premium hay không — nhưng các video nhúng sẽ dùng chung phiên đăng nhập đó, nên nếu tài khoản có YouTube Premium thì video phát không quảng cáo. / <b>YouTube log in:</b> press “🔑 Đăng nhập YouTube” to open YouTube in Chrome on the TV box and sign in once with your Google account. The app cannot sign you in and cannot tell whether the account has Premium — but embedded videos share that browser session, so if the account has YouTube Premium they play without ads.</li>
+      <li><b>Yêu thích (★):</b> bấm ★ trên một bài để đánh dấu yêu thích — bấm lại để bỏ. Nhóm “★ Yêu thích” ở mục Duyệt theo album liệt kê tất cả bài đã đánh dấu. / <b>Favourites (★):</b> press ★ on a song to mark it a favourite — press again to unmark. The “★ Favourites” filter in Browse lists them all.</li>
+      <li><b>Danh sách của tôi:</b> thêm bài vào hàng chờ, đặt tên rồi bấm “💾 Lưu hàng chờ” để lưu thành một danh sách hát (ví dụ “Tối thứ 7”, “Bolero hay”). Mỗi danh sách có “▶ Phát tất cả” và “＋ Thêm tất cả vào hàng chờ”, xóa từng bài bằng ✕, xóa cả danh sách bằng “✕ Xóa danh sách”. Lưu trên TV box. / <b>My lists:</b> build a queue, name it, press “💾 Save queue” to keep it as a singing list (e.g. “Saturday night”, “Best bolero”). Each list has “▶ Play all” and “＋ Queue all”, ✕ removes one song, “✕ Delete list” removes the list. Saved on the TV box.</li>
+      <li><b>Tone &amp; tốc độ (🎚):</b> nút Tone −2…+2 đổi tone bài đang hát (hạ/tăng nửa cung); thanh Tốc độ 0.75×–1.25× chỉnh nhanh/chậm mà không đổi tone. Đổi tone cũng đổi tốc độ một chút (như máy karaoke cũ). Tone và tốc độ lưu riêng cho từng bài. Ở chế độ YouTube chỉ chỉnh được tốc độ. / <b>Key &amp; tempo (🎚):</b> the Key −2…+2 buttons transpose the playing song (semitones); the Tempo 0.75×–1.25× slider changes speed without changing key. Changing key also shifts tempo slightly (like older karaoke machines). Key and tempo are saved per song. In YouTube mode only tempo can change.</li>
+      <li><b>Song ca:</b> bấm “Song ca · Duet view” ở đầu mục Lời để lời xen kẽ hai màu (xanh / hồng), hai người hát luân phiên nhau. Ứng dụng không biết đoạn nào của ai — chỉ xen kẽ dòng cho dễ chia lượt. / <b>Duet view:</b> tick “Song ca · Duet view” above the lyrics to alternate lines in two colours (blue / pink) so two singers can take turns. The app doesn't know the song's real split — it just alternates lines to make turn-taking easy.</li>
+      <li><b>Hát nhiều nhất:</b> mục đầu trang hiện thêm 5 bài hát nhiều lần nhất (tính từ lịch sử đã hát, chỉ bài hát từ 2 lần trở lên). / <b>Most sung:</b> the top section also shows your 5 most-sung songs (counted from the played history, only songs sung 2+ times).</li>
+      <li><b>Duyệt theo ca sĩ:</b> hộp “Chọn ca sĩ” ở mục Duyệt theo album liệt kê các ca sĩ có từ 3 bài trở lên, kèm số bài — chọn một ca sĩ để xem tất cả bài của ca sĩ đó. / <b>Browse by singer:</b> the “Choose a singer” box in Browse lists singers with 3+ songs and their counts — pick one to see all their songs.</li>
+      <li><b>Nguồn karaoke miễn phí khác:</b> mục “YouTube Karaoke” có thêm Mr Entertainer (~10.500 bài tiếng Anh, mở web riêng) và Karaoke Version Free (~140+ bài truyền thống/carols/thiếu nhi, tải file về). Cả hai đều không phải nhạc Việt và không nhúng trong ứng dụng — chỉ mở link. / <b>More free sources:</b> the “YouTube Karaoke” section also links Mr Entertainer (~10,500 English tracks, opens on its own site) and Karaoke Version Free (~140+ traditional/carol/kids' tracks, downloadable files). Neither is Vietnamese and neither is embedded — links only.</li>
       <li><b>Lời bài hát</b> được tải trực tiếp từ LRCLIB khi phát, không lưu trong trang web. Nếu LRCLIB không có lời đồng bộ, trang sẽ hiện lời thường hoặc báo “không tìm thấy lời”. / <b>Lyrics</b> are fetched live from LRCLIB while playing, never stored on this site. If no synced lyrics exist, plain lyrics or a “no lyrics found” note is shown.</li>
       <li><b>Phím tắt:</b> <span class="kbd">Space</span> phát/dừng · <span class="kbd">←</span><span class="kbd">→</span> tua 10 giây · <span class="kbd">N</span> / <span class="kbd">S</span> bài tiếp / bỏ qua · <span class="kbd">B</span> bài trước · <span class="kbd">/</span> tìm kiếm. / <b>Shortcuts:</b> <span class="kbd">Space</span> play/pause · <span class="kbd">←</span><span class="kbd">→</span> seek 10s · <span class="kbd">N</span> / <span class="kbd">S</span> next / skip · <span class="kbd">B</span> previous · <span class="kbd">/</span> search.</li>
       <li><b>Quan trọng:</b> mở trang này bằng <b>Chrome trên Android TV box</b> để nút tai nghe / điều khiển media hoạt động. Mở trong WebView (ví dụ khung trình duyệt trong ứng dụng khác) sẽ không có Media Session, nút bấm không tới được ứng dụng. / <b>Important:</b> open this page in <b>Chrome on the Android TV box</b> so headphone / media buttons work. Inside a WebView (e.g. an in-app browser frame) there is no Media Session and the buttons cannot reach the app.</li>
@@ -357,6 +401,7 @@ function loadPlaylists() {
 var CATS = [
   { id: 'all', vi: 'Tất cả', en: 'All' },
   { id: 'karaoke', vi: '🎵 Bản karaoke', en: 'Karaoke versions' },
+  { id: 'favs', vi: '★ Yêu thích', en: 'Favourites' },
   { id: 'vietnam-1975', vi: 'Nhạc Việt', en: 'Vietnamese' },
   { id: 'nhac-vang', vi: 'Nhạc vàng', en: 'Nhạc vàng' },
   { id: 'quoc-te', vi: 'Quốc tế', en: 'International' },
@@ -370,10 +415,12 @@ function trackRowHTML(t) {
   var badges = '';
   if (t.karaoke) badges += '<span class="badge">Karaoke</span>';
   if (ytFor(t)) badges += '<span class="badge">YouTube</span>';
+  if (isFav(t.key)) badges += '<span class="badge">★ Yêu thích</span>';
   return '<div class="track"><div class="t"><b>' + esc(t.song) + badges + '</b>' +
     '<span>' + esc(t.artist || '—') + ' · ' + esc(t.album) + '</span></div>' +
     '<button type="button" class="play" data-play="' + esc(t.key) + '" title="Phát ngay / Play now">▶</button>' +
-    '<button type="button" data-add="' + esc(t.key) + '" title="Thêm vào hàng chờ / Add to queue">＋</button></div>';
+    '<button type="button" data-add="' + esc(t.key) + '" title="Thêm vào hàng chờ / Add to queue">＋</button>' +
+    '<button type="button" data-fav="' + esc(t.key) + '" class="' + (isFav(t.key) ? 'fav-on' : '') + '" title="Yêu thích / Favourite">★</button></div>';
 }
 
 function renderResults(list, label) {
@@ -417,6 +464,13 @@ function renderBrowse() {
       list.map(trackRowHTML).join('');
     return;
   }
+  if (currentCat === 'favs') {
+    sel.style.display = 'none';
+    var favList = TRACKS.filter(function (t) { return isFav(t.key); });
+    box.innerHTML = '<p class="hint">' + favList.length + ' bài yêu thích. / Favourite songs.</p>' +
+      (favList.map(trackRowHTML).join('') || '<p class="hint">Chưa có bài yêu thích nào — bấm ★ trên một bài để đánh dấu. / No favourites yet — press ★ on a song to mark it.</p>');
+    return;
+  }
   sel.style.display = '';
   var albums = albumsFor(currentCat);
   sel.innerHTML = '<option value="">— Chọn album · Choose an album (' + albums.length + ') —</option>' +
@@ -431,11 +485,28 @@ function renderAlbumTracks(albumId) {
   box.innerHTML = list.map(trackRowHTML).join('') || '<p class="hint">Album này không có bài nào. / This album has no tracks.</p>';
 }
 
+/* ---------- singer browsing ---------- */
+var JUNK_ARTISTS = { 'nhac viet nam': 1, 'various artists': 1, 'nhac khong loi': 1, 'unknown': 1, 'unknown artist': 1, 'various': 1, 'va': 1 };
+function renderSingers() {
+  var counts = {};
+  TRACKS.forEach(function (t) { var a = clean(t.artist); if (!a || JUNK_ARTISTS[fold(a)]) return; counts[a] = (counts[a] || 0) + 1; });
+  var list = Object.keys(counts).filter(function (a) { return counts[a] >= 3; })
+    .sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); }).slice(0, 200);
+  $('singer-select').innerHTML = '<option value="">— Chọn ca sĩ · Choose a singer (' + list.length + ') —</option>' +
+    list.map(function (a) { return '<option value="' + esc(a) + '">' + esc(a) + ' (' + counts[a] + ')</option>'; }).join('');
+}
+function renderSingerTracks(name) {
+  var box = $('album-tracks');
+  if (!name) { box.innerHTML = '<p class="hint">Chọn một ca sĩ để xem các bài của ca sĩ đó. / Pick a singer to see their songs.</p>'; return; }
+  var list = TRACKS.filter(function (t) { return clean(t.artist) === name; });
+  box.innerHTML = list.map(trackRowHTML).join('') || '<p class="hint">Ca sĩ này không có bài nào. / This singer has no tracks.</p>';
+}
+
 /* ---------- queue + played history (both persisted) ---------- */
 var QUEUE_KEY = 'myvn-karaoke-queue-v1';
 var PLAYED_KEY = 'myvn-karaoke-played-v1';
 var queue = [];       // array of {key, priority}
-var played = [];      // track keys, most recent first, capped at 100
+var played = [];      // array of {key, count, last}, most recent first, capped at 100
 var currentKey = null;
 
 function queueKeys() { return queue.map(function (e) { return e.key; }); }
@@ -459,13 +530,23 @@ function savePlayed() { try { localStorage.setItem(PLAYED_KEY, JSON.stringify(pl
 function loadPlayed() {
   try {
     var raw = JSON.parse(localStorage.getItem(PLAYED_KEY) || '[]');
-    played = Array.isArray(raw) ? raw.filter(function (k) { return typeof k === 'string' && BY_KEY[k]; }).slice(0, 100) : [];
+    if (!Array.isArray(raw)) { played = []; return; }
+    played = raw.map(function (e) {
+      if (typeof e === 'string') return { key: e, count: 1, last: 0 };   // v1 format (plain keys)
+      if (e && typeof e.key === 'string') return { key: e.key, count: e.count || 1, last: e.last || 0 };
+      return null;
+    }).filter(function (e) { return e && BY_KEY[e.key]; }).slice(0, 100);
   } catch (e) { played = []; }
 }
+function playedEntry(key) {
+  for (var i = 0; i < played.length; i++) { if (played[i].key === key) return played[i]; }
+  return null;
+}
+function playedCount(key) { var e = playedEntry(key); return e ? e.count : 0; }
 function recordPlayed(key) {
-  var i = played.indexOf(key);
-  if (i !== -1) played.splice(i, 1);
-  played.unshift(key);
+  var e = playedEntry(key);
+  if (e) { e.count++; e.last = Date.now(); played.splice(played.indexOf(e), 1); played.unshift(e); }
+  else played.unshift({ key: key, count: 1, last: Date.now() });
   if (played.length > 100) played.length = 100;
   savePlayed();
 }
@@ -525,12 +606,14 @@ function homeRowHTML(t, opts) {
   var badges = '';
   if (opts.priority) badges += '<span class="badge">★ Ưu tiên · Priority</span>';
   if (opts.inQueue) badges += '<span class="badge">Hàng chờ · In queue</span>';
-  if (opts.played) badges += '<span class="badge">Đã hát · Played</span>';
+  if (opts.playedCount) badges += '<span class="badge">Đã hát' + (opts.playedCount > 1 ? ' ×' + opts.playedCount : '') + ' · Played' + (opts.playedCount > 1 ? ' ×' + opts.playedCount : '') + '</span>';
   if (ytFor(t)) badges += '<span class="badge">YouTube</span>';
+  if (isFav(t.key)) badges += '<span class="badge">★ Yêu thích</span>';
   var addBtn = opts.inQueue ? '' : '<button type="button" data-add="' + esc(t.key) + '" title="Thêm vào hàng chờ / Add to queue">＋</button>';
   return '<div class="track"><div class="t"><b>' + esc(t.song) + badges + '</b>' +
     '<span>' + esc(t.artist || '—') + ' · ' + esc(t.album) + '</span></div>' +
-    '<button type="button" class="play" data-play="' + esc(t.key) + '" title="Phát ngay / Play now">▶</button>' + addBtn + '</div>';
+    '<button type="button" class="play" data-play="' + esc(t.key) + '" title="Phát ngay / Play now">▶</button>' + addBtn +
+    '<button type="button" data-fav="' + esc(t.key) + '" class="' + (isFav(t.key) ? 'fav-on' : '') + '" title="Yêu thích / Favourite">★</button></div>';
 }
 function renderHomeList() {
   var box = $('results');
@@ -541,17 +624,141 @@ function renderHomeList() {
     var t = BY_KEY[entry.key];
     if (!t) return;
     seen[entry.key] = true;
-    rows.push(homeRowHTML(t, { priority: entry.priority, inQueue: true, played: played.indexOf(entry.key) !== -1 }));
+    rows.push(homeRowHTML(t, { priority: entry.priority, inQueue: true, playedCount: playedCount(entry.key) }));
   });
-  played.forEach(function (key) {
-    if (seen[key]) return;
-    var t = BY_KEY[key];
+  played.forEach(function (entry) {
+    if (seen[entry.key]) return;
+    var t = BY_KEY[entry.key];
     if (!t) return;
-    seen[key] = true;
-    rows.push(homeRowHTML(t, { inQueue: false, played: true }));
+    seen[entry.key] = true;
+    rows.push(homeRowHTML(t, { inQueue: false, playedCount: entry.count }));
   });
+  // Most sung: top 5 by play count (only songs sung 2+ times).
+  var top = played.filter(function (e) { return e.count >= 2; }).slice()
+    .sort(function (a, b) { return b.count - a.count || b.last - a.last; }).slice(0, 5);
+  var extra = '';
+  if (top.length) {
+    extra = '<p class="pop-cat">Hát nhiều nhất · Most sung</p>' + top.map(function (e) {
+      var t = BY_KEY[e.key];
+      if (!t) return '';
+      return '<div class="track"><div class="t"><b>' + esc(t.song) + '</b><span>' + esc(t.artist || '—') + ' · ' + esc(t.album) + ' · ×' + e.count + ' lần / times</span></div>' +
+        '<button type="button" class="play" data-play="' + esc(t.key) + '" title="Phát ngay / Play now">▶</button>' +
+        (queueIndexOf(t.key) === -1 ? '<button type="button" data-add="' + esc(t.key) + '" title="Thêm vào hàng chờ / Add to queue">＋</button>' : '') +
+        '<button type="button" data-fav="' + esc(t.key) + '" class="' + (isFav(t.key) ? 'fav-on' : '') + '" title="Yêu thích / Favourite">★</button></div>';
+    }).join('');
+  }
   $('results-count').textContent = HOME_LABEL + ' — ' + rows.length + ' bài / songs';
-  box.innerHTML = rows.join('') || '<p class="hint">Chưa hát bài nào — tìm bài để bắt đầu, hoặc bấm nhóm “Bản karaoke” để xem 16 bản karaoke có sẵn trong thư viện. / No songs played yet — search to start, or use the “Karaoke versions” filter to see the 16 karaoke versions in the library.</p>';
+  box.innerHTML = (rows.join('') || '<p class="hint">Chưa hát bài nào — tìm bài để bắt đầu, hoặc bấm nhóm “Bản karaoke” để xem 16 bản karaoke có sẵn trong thư viện. / No songs played yet — search to start, or use the “Karaoke versions” filter to see the 16 karaoke versions in the library.</p>') + extra;
+}
+/* ---------- favourites (persisted) ---------- */
+var FAVS_KEY = 'myvn-karaoke-favs-v1';
+var favs = {};   // track key -> true
+function saveFavs() { try { localStorage.setItem(FAVS_KEY, JSON.stringify(Object.keys(favs))); } catch (e) {} }
+function loadFavs() {
+  try {
+    var raw = JSON.parse(localStorage.getItem(FAVS_KEY) || '[]');
+    favs = {};
+    (Array.isArray(raw) ? raw : []).forEach(function (k) { if (typeof k === 'string' && BY_KEY[k]) favs[k] = true; });
+  } catch (e) { favs = {}; }
+}
+function isFav(key) { return !!favs[key]; }
+function toggleFav(key) {
+  if (!BY_KEY[key]) return;
+  if (favs[key]) delete favs[key]; else favs[key] = true;
+  saveFavs();
+  doSearch();
+  if (currentCat === 'favs' || currentCat === 'karaoke') renderBrowse();
+}
+
+/* ---------- my karaoke lists (persisted) ---------- */
+var MYLISTS_KEY = 'myvn-karaoke-mylists-v1';
+var myLists = [];   // [{name, keys:[...]}]
+function saveMyLists() { try { localStorage.setItem(MYLISTS_KEY, JSON.stringify(myLists)); } catch (e) {} }
+function loadMyLists() {
+  try {
+    var raw = JSON.parse(localStorage.getItem(MYLISTS_KEY) || '[]');
+    myLists = (Array.isArray(raw) ? raw : []).map(function (l) {
+      if (!l || typeof l.name !== 'string' || !Array.isArray(l.keys)) return null;
+      return { name: l.name, keys: l.keys.filter(function (k) { return BY_KEY[k]; }) };
+    }).filter(Boolean);
+  } catch (e) { myLists = []; }
+}
+function renderMyLists() {
+  var box = $('mylists');
+  if (!box) return;
+  if (!myLists.length) {
+    box.innerHTML = '<p class="hint">Chưa có danh sách nào — thêm bài vào hàng chờ rồi bấm “Lưu hàng chờ”. / No lists yet — add songs to the queue, then press “Save queue”.</p>';
+    return;
+  }
+  box.innerHTML = myLists.map(function (l, i) {
+    var songs = l.keys.map(function (k) { return BY_KEY[k]; }).filter(Boolean);
+    var rows = songs.map(function (t) {
+      return '<div class="track"><div class="t"><b>' + esc(t.song) + '</b><span>' + esc(t.artist || '—') + ' · ' + esc(t.album) + '</span></div>' +
+        '<button type="button" class="play" data-play="' + esc(t.key) + '" title="Phát ngay / Play now">▶</button>' +
+        '<button type="button" data-add="' + esc(t.key) + '" title="Thêm vào hàng chờ / Add to queue">＋</button>' +
+        '<button type="button" data-ml-del="' + i + ':' + esc(t.key) + '" title="Xóa khỏi danh sách / Remove from list">✕</button></div>';
+    }).join('');
+    return '<div class="pl-card"><b>' + esc(l.name) + '</b><p class="meta">' + songs.length + ' bài / songs</p>' +
+      '<div class="rowbtns"><button type="button" class="play" data-ml-play="' + i + '">▶ Phát tất cả · Play all</button> ' +
+      '<button type="button" data-ml-queue="' + i + '">＋ Thêm tất cả vào hàng chờ · Queue all</button> ' +
+      '<button type="button" data-ml-rm="' + i + '">✕ Xóa danh sách · Delete list</button></div>' +
+      '<div class="mylist-songs">' + rows + '</div></div>';
+  }).join('');
+}
+function saveQueueAsList() {
+  if (!queue.length) { setStatus('Hàng chờ trống — thêm bài trước rồi mới lưu. / Queue is empty — add songs first.', true); return; }
+  var name = clean($('mylist-name').value);
+  if (!name) name = 'Danh sách ' + (myLists.length + 1) + ' · List ' + (myLists.length + 1);
+  myLists.push({ name: name, keys: queueKeys() });
+  saveMyLists();
+  $('mylist-name').value = '';
+  renderMyLists();
+  setStatus('Đã lưu danh sách · Saved list: ' + name, false);
+}
+function queueMyList(i, andPlay) {
+  var l = myLists[i];
+  if (!l) return;
+  l.keys.forEach(function (k) { if (queueIndexOf(k) === -1) queue.push({ key: k, priority: false }); });
+  saveQueue(); renderQueue(); renderHomeList();
+  if (andPlay && l.keys.length) playTrack(l.keys[0]);
+  else setStatus('Đã thêm ' + l.keys.length + ' bài vào hàng chờ · Queued ' + l.keys.length + ' songs: ' + l.name, false);
+}
+
+/* ---------- key & tempo (per-track presets, persisted) ---------- */
+var SETTINGS_KEY = 'myvn-karaoke-track-settings-v1';
+var trackSettings = {};   // track key -> {tempo, key}
+var tempo = 1, keyShift = 0;
+function loadTrackSettings() { try { trackSettings = JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}') || {}; } catch (e) { trackSettings = {}; } }
+function saveTrackSettings() { try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(trackSettings)); } catch (e) {} }
+function applyAudioSettings() {
+  if (mode === 'youtube') {
+    if (ytPlayer && ytPlayer.setPlaybackRate) { try { ytPlayer.setPlaybackRate(tempo); } catch (e) {} }
+  } else {
+    try { audio.preservesPitch = (keyShift === 0); audio.playbackRate = tempo * Math.pow(2, keyShift / 12); } catch (e) {}
+  }
+  var kb = $('key-btns');
+  if (kb) {
+    var btns = kb.querySelectorAll('[data-keyshift]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('active', (parseInt(btns[i].getAttribute('data-keyshift'), 10) || 0) === keyShift);
+      btns[i].disabled = (mode === 'youtube');
+    }
+  }
+  var tv = $('tempo-val');
+  if (tv) tv.textContent = tempo.toFixed(2) + '×';
+  var slider = $('tempo');
+  if (slider && parseFloat(slider.value) !== tempo) slider.value = String(tempo);
+}
+function loadSettingsForTrack(key) {
+  var s = trackSettings[key];
+  tempo = (s && s.tempo) ? s.tempo : 1;
+  keyShift = (s && s.key) ? s.key : 0;
+  applyAudioSettings();
+}
+function saveSettingsForTrack() {
+  if (!currentTrack || !BY_KEY[currentKey]) return;
+  trackSettings[currentKey] = { tempo: tempo, key: keyShift };
+  saveTrackSettings();
 }
 function setStatus(msg, isWarn) {
   var el = $('ms-status');
@@ -632,6 +839,7 @@ function playTrack(key, wantMode) {
     if (audio.getAttribute('data-key') !== key) { audio.src = url; audio.setAttribute('data-key', key); }
     audio.play().catch(function () { setStatus('Bấm Phát để bắt đầu — trình duyệt chặn tự phát. / Press Play — the browser blocked autoplay.', true); });
   }
+  loadSettingsForTrack(key);
   $('now-title').textContent = t.song + (t.karaoke ? ' 🎵' : '');
   $('now-artist').textContent = (t.artist || '—') + ' · ' + t.album;
   $('btn-play').textContent = '⏸ Dừng · Pause';
@@ -863,6 +1071,7 @@ function playYouTubeVideo(v) {
   $('yt-attr').innerHTML = 'Video: YouTube — <a href="https://www.youtube.com/watch?v=' + esc(v.videoId) + '" target="_blank" rel="noopener">' + esc(v.title || v.song) + '</a>' + (v.channel ? ' · ' + esc(v.channel) : '');
   if (!ytPlayer) return;
   ytPlayer.loadVideoById(v.videoId);
+  applyAudioSettings();
 }
 function ensureYTPlayer(onReady) {
   loadYTAPI().then(function () {
@@ -925,6 +1134,7 @@ function playPopular(entry) {
   currentKey = t.key;
   currentTrack = t;
   mode = 'youtube';
+  tempo = 1; keyShift = 0;
   playYouTube([{ videoId: entry.videoId, tone: '', channel: entry.channel, title: entry.title }]);
   $('now-title').textContent = t.song;
   $('now-artist').textContent = (t.artist || '—') + ' · YouTube karaoke';
@@ -942,6 +1152,7 @@ function playPlaylist(pl) {
   currentTrack = t;
   mode = 'youtube';
   ytPlayingPlaylist = true;
+  tempo = 1; keyShift = 0;
   audio.pause();
   $('yt-wrap').classList.add('show');
   if (ytToneSelect) ytToneSelect.style.display = 'none';
@@ -955,22 +1166,33 @@ function playPlaylist(pl) {
   renderQueue();
   ensureYTPlayer(function () {
     try { ytPlayer.loadPlaylist({ listType: 'playlist', list: pl.playlistId }); } catch (e) {}
+    applyAudioSettings();
   });
 }
 function seekYT(sec) { if (ytPlayer && ytPlayer.seekTo) { try { ytPlayer.seekTo(sec, true); } catch (e) {} } }
 
 /* ---------- events ---------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-play],[data-add],[data-cat],[data-qplay],[data-qup],[data-qdown],[data-qdel],[data-qpri],[data-pl],[data-pop]');
+  var el = e.target.closest('[data-play],[data-add],[data-cat],[data-qplay],[data-qup],[data-qdown],[data-qdel],[data-qpri],[data-pl],[data-pop],[data-fav],[data-keyshift],[data-ml-play],[data-ml-queue],[data-ml-rm],[data-ml-del]');
   if (!el) return;
   if (el.hasAttribute('data-play')) playTrack(el.getAttribute('data-play'));
   else if (el.hasAttribute('data-add')) queueAdd(el.getAttribute('data-add'), true);
-  else if (el.hasAttribute('data-cat')) { currentCat = el.getAttribute('data-cat'); renderBrowse(); }
+  else if (el.hasAttribute('data-cat')) { currentCat = el.getAttribute('data-cat'); $('singer-select').value = ''; renderBrowse(); }
   else if (el.hasAttribute('data-qplay')) { var qk = queue[parseInt(el.getAttribute('data-qplay'), 10)]; if (qk) playTrack(qk.key); }
   else if (el.hasAttribute('data-qup')) queueMove(parseInt(el.getAttribute('data-qup'), 10), -1);
   else if (el.hasAttribute('data-qdown')) queueMove(parseInt(el.getAttribute('data-qdown'), 10), 1);
   else if (el.hasAttribute('data-qdel')) queueRemove(parseInt(el.getAttribute('data-qdel'), 10));
   else if (el.hasAttribute('data-qpri')) queuePriority(parseInt(el.getAttribute('data-qpri'), 10));
+  else if (el.hasAttribute('data-fav')) toggleFav(el.getAttribute('data-fav'));
+  else if (el.hasAttribute('data-keyshift')) { keyShift = parseInt(el.getAttribute('data-keyshift'), 10) || 0; applyAudioSettings(); saveSettingsForTrack(); }
+  else if (el.hasAttribute('data-ml-play')) queueMyList(parseInt(el.getAttribute('data-ml-play'), 10), true);
+  else if (el.hasAttribute('data-ml-queue')) queueMyList(parseInt(el.getAttribute('data-ml-queue'), 10), false);
+  else if (el.hasAttribute('data-ml-rm')) { myLists.splice(parseInt(el.getAttribute('data-ml-rm'), 10), 1); saveMyLists(); renderMyLists(); }
+  else if (el.hasAttribute('data-ml-del')) {
+    var dv = el.getAttribute('data-ml-del'), ci = dv.indexOf(':');
+    var li = parseInt(dv.slice(0, ci), 10), dk = dv.slice(ci + 1);
+    if (myLists[li]) { myLists[li].keys = myLists[li].keys.filter(function (k) { return k !== dk; }); saveMyLists(); renderMyLists(); }
+  }
   else if (el.hasAttribute('data-pl')) {
     var pid = el.getAttribute('data-pl');
     var pl = PLAYLISTS.filter(function (p) { return p.playlistId === pid; })[0];
@@ -982,12 +1204,16 @@ document.addEventListener('click', function (e) {
   }
 });
 $('search-input').addEventListener('input', doSearch);
-$('album-select').addEventListener('change', function () { renderAlbumTracks($('album-select').value); });
+$('album-select').addEventListener('change', function () { $('singer-select').value = ''; renderAlbumTracks($('album-select').value); });
+$('singer-select').addEventListener('change', function () { $('album-select').value = ''; renderSingerTracks($('singer-select').value); });
+$('tempo').addEventListener('input', function () { tempo = parseFloat($('tempo').value) || 1; applyAudioSettings(); saveSettingsForTrack(); });
+$('duetview').addEventListener('change', function () { $('lyrics').classList.toggle('duet', $('duetview').checked); });
+$('mylist-save').addEventListener('click', saveQueueAsList);
 $('btn-play').addEventListener('click', togglePlay);
 $('btn-next').addEventListener('click', playNext);
 $('btn-skip').addEventListener('click', playNext);
 $('btn-prev').addEventListener('click', playPrev);
-$('queue-clear').addEventListener('click', function () { queue = []; saveQueue(); renderQueue(); });
+$('queue-clear').addEventListener('click', function () { queue = []; saveQueue(); renderQueue(); renderHomeList(); });
 $('mode-original').addEventListener('click', function () { if (currentTrack) playTrack(currentKey, 'original'); });
 $('mode-karaoke').addEventListener('click', function () { if (currentTrack && currentTrack.karaoke) playTrack(currentKey, 'karaoke'); });
 $('mode-youtube').addEventListener('click', function () { if (currentTrack && ytFor(currentTrack)) playTrack(currentKey, 'youtube'); });
@@ -1017,9 +1243,14 @@ document.addEventListener('keydown', function (e) {
   var karaokeCount = buildCatalog();
   loadQueue();
   loadPlayed();
+  loadFavs();
+  loadTrackSettings();
+  loadMyLists();
   renderQueue();
   renderHomeList();
   renderBrowse();
+  renderSingers();
+  renderMyLists();
   installMediaHandlers();
   loadVideos().then(function () {
     updateModeButtons();
