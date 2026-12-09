@@ -63255,6 +63255,62 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-69b4eb/track-12.flac"
         }
       ]
+    },
+    {
+      "id": "nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49",
+      "title": "Hoa Tau Guitar - Noi Buon Gac Tro [Trung Duong AV]",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49",
+      "tracks": [
+        {
+          "title": "Lạnh Trọn Đêm Mưa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-01.flac"
+        },
+        {
+          "title": "Thương Hoài Ngàn Năm",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-02.flac"
+        },
+        {
+          "title": "Ai Cho Tôi Tình Yêu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-03.flac"
+        },
+        {
+          "title": "Mùa Đông Của Anh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-04.flac"
+        },
+        {
+          "title": "Nỗi Buồn Gác Trọ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-05.flac"
+        },
+        {
+          "title": "Câu Chuyện Đầu Năm",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-06.flac"
+        },
+        {
+          "title": "Sang Ngang",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-07.flac"
+        },
+        {
+          "title": "Nửa Đêm Ngoài Phố",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-08.flac"
+        },
+        {
+          "title": "Mưa Rừng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-09.flac"
+        },
+        {
+          "title": "Dấu Chân Kỷ Niệm",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-10.flac"
+        },
+        {
+          "title": "Đêm Hồng Ân",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-11.flac"
+        }
+      ]
     }
   ]
 };
