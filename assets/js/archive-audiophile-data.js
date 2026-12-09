@@ -67135,6 +67135,102 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-thy-special-album-2011-dihavina-b43fa1/track-10.flac"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-bao-yen-ca-dao-me-c0abf8",
+      "title": "Ca Dao Me",
+      "creator": "Bao Yen",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8",
+      "tracks": [
+        {
+          "title": "Thuong Ba Me Hue",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-01.wav"
+        },
+        {
+          "title": "Nuoc Mat Muon Mang",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-02.wav"
+        },
+        {
+          "title": "Ca Dao Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-03.wav"
+        },
+        {
+          "title": "Bai Ca Dao Dau Doi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-04.wav"
+        },
+        {
+          "title": "Ve Voi Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-05.wav"
+        },
+        {
+          "title": "On Nghia Sinh Thanh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-06.wav"
+        },
+        {
+          "title": "Vong Vu Lan",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-07.wav"
+        },
+        {
+          "title": "Me La Bong Trang Gay",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-08.wav"
+        },
+        {
+          "title": "Xa Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-09.wav"
+        },
+        {
+          "title": "Hue Dong Chieu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-10.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71",
+      "title": "Bao Gio Cho Toi Quen",
+      "creator": "Ngoc Quy",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71",
+      "tracks": [
+        {
+          "title": "Giot Mua Thu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-01.wav"
+        },
+        {
+          "title": "Niem Khuc Cuoi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-02.wav"
+        },
+        {
+          "title": "Du Am",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-03.wav"
+        },
+        {
+          "title": "Mua Thu Khong Tro Lai",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-04.wav"
+        },
+        {
+          "title": "Bai Tho Hoa Dao",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-05.wav"
+        },
+        {
+          "title": "Ru Ta Ngam Ngui",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-06.wav"
+        },
+        {
+          "title": "Chiec La Cuoi Cung",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-07.wav"
+        },
+        {
+          "title": "Tinh Nghe Si",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-08.wav"
+        }
+      ]
     }
   ]
 };
