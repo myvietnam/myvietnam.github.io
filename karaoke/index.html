@@ -488,9 +488,9 @@ function renderDvds() {
 function playDvd(idx) {
   var d = DVDS[idx];
   if (!d) return;
+  dvdActive = true;
   audio.pause();
   stopYT();
-  dvdActive = true;
   var v = stageVideo;
   showStage('dvd');
   v.src = d.mp4;
@@ -500,6 +500,12 @@ function playDvd(idx) {
   $('now-artist').textContent = (d.creator || '') + ' · DVD / MV karaoke';
   $('btn-play').textContent = '⏸ Dừng · Pause';
   setPlaybackState('playing');
+  // The mode buttons/hint describe song modes, not a DVD — clear them so no
+  // stale "playing YouTube" hint survives from the previous track.
+  $('mode-original').classList.remove('active');
+  $('mode-karaoke').classList.remove('active');
+  $('mode-youtube').classList.remove('active');
+  $('mode-hint').textContent = 'Đang phát video DVD / MV trên archive.org. / Playing a DVD / MV video from archive.org.';
   // Karaoke DVDs already have lyrics burned into the video; the disc title
   // is not a song title, so no LRCLIB lookup — show the honest note.
   lyricLines = []; lyricPlain = null;
@@ -1117,8 +1123,8 @@ audio.addEventListener('loadedmetadata', function () {
   $('time-total').textContent = fmtTime(audio.duration || 0);
 });
 audio.addEventListener('ended', function () { playNext(); });
-audio.addEventListener('play', function () { $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); });
-audio.addEventListener('pause', function () { $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); });
+audio.addEventListener('play', function () { if (dvdActive || mode === 'youtube') return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); });
+audio.addEventListener('pause', function () { if (dvdActive || mode === 'youtube') return; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); });
 stageVideo.addEventListener('timeupdate', function () {
   if (!dvdActive) return;
   var dur = stageVideo.duration || 0;
@@ -1130,8 +1136,8 @@ stageVideo.addEventListener('loadedmetadata', function () {
   if (dvdActive) $('time-total').textContent = fmtTime(stageVideo.duration || 0);
 });
 stageVideo.addEventListener('ended', function () { if (dvdActive) { dvdActive = false; playNext(); } });
-stageVideo.addEventListener('play', function () { $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); });
-stageVideo.addEventListener('pause', function () { $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); });
+stageVideo.addEventListener('play', function () { if (!dvdActive) return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); });
+stageVideo.addEventListener('pause', function () { if (!dvdActive) return; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); });
 $('progress').addEventListener('input', function () {
   if (dvdActive) { var sd = stageVideo.duration || 0; if (sd) stageVideo.currentTime = (parseFloat($('progress').value) / 100) * sd; return; }
   if (mode === 'youtube') { seekYT(($('progress').value / 100) * (ytDuration || 0)); return; }
@@ -1308,8 +1314,8 @@ function ensureYTPlayer(onReady) {
         events: {
           onStateChange: function (e) {
             if (e.data === YT.PlayerState.ENDED) { if (!ytPlayingPlaylist) playNext(); }
-            else if (e.data === YT.PlayerState.PLAYING) { $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); }
-            else if (e.data === YT.PlayerState.PAUSED) { $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); }
+            else if (e.data === YT.PlayerState.PLAYING) { if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); }
+            else if (e.data === YT.PlayerState.PAUSED) { if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); }
           },
           onError: function () {
             var cur = currentTrack;
