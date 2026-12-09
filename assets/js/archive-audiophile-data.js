@@ -62343,6 +62343,318 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-12.flac"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-thangbom-nguyenhoangnam-30d833",
+      "title": "ThangBom-NguyenHoangNam",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-12.wav"
+        },
+        {
+          "title": "track-13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-13.wav"
+        },
+        {
+          "title": "track-14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-14.wav"
+        },
+        {
+          "title": "track-15",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-15.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7",
+      "title": "VA - You Are the Apple of My Eye O.S.T",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7",
+      "tracks": [
+        {
+          "title": "制服上的蓝点",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-01.flac"
+        },
+        {
+          "title": "永远不回头",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-02.flac"
+        },
+        {
+          "title": "极速感",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-03.flac"
+        },
+        {
+          "title": "女孩的马尾",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-04.flac"
+        },
+        {
+          "title": "最后的浪花",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-05.flac"
+        },
+        {
+          "title": "各自的翅膀",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-06.flac"
+        },
+        {
+          "title": "孩子气",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-07.flac"
+        },
+        {
+          "title": "献给你的格斗赛",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-08.flac"
+        },
+        {
+          "title": "笨蛋",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-09.flac"
+        },
+        {
+          "title": "寂寞的咖啡因",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-10.flac"
+        },
+        {
+          "title": "没有你的青春",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-11.flac"
+        },
+        {
+          "title": "人海中遇见你",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-12.flac"
+        },
+        {
+          "title": "那些年",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-13.flac"
+        },
+        {
+          "title": "回忆",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-14.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b",
+      "title": "Acoustic Guitar Duet [Disc1]",
+      "creator": "Various Artists - Acoustic Guitar Duet (2012) {2CDs - TUNE} [FLAC]",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b",
+      "tracks": [
+        {
+          "title": "I Will",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-01.flac"
+        },
+        {
+          "title": "Better Together",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-02.flac"
+        },
+        {
+          "title": "Blackbird",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-03.flac"
+        },
+        {
+          "title": "The Show",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-04.flac"
+        },
+        {
+          "title": "Same Damn Thing",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-05.flac"
+        },
+        {
+          "title": "Lucky",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-06.flac"
+        },
+        {
+          "title": "Be Good Or Be Gone",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-07.flac"
+        },
+        {
+          "title": "Like A Star",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-08.flac"
+        },
+        {
+          "title": "I Promise You (With Everything I Am)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-09.flac"
+        },
+        {
+          "title": "That's What Friends Are You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-10.flac"
+        },
+        {
+          "title": "Wishes",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-11.flac"
+        },
+        {
+          "title": "Not Going Anywhere",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-12.flac"
+        },
+        {
+          "title": "Say You Love Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-13.flac"
+        },
+        {
+          "title": "Teardrops On My Guitar",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b/track-14.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0",
+      "title": "Ve Que (Returning To The Countryside) Vol.3[FLAC]",
+      "creator": "Ve Que 4 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0",
+      "tracks": [
+        {
+          "title": "Anh Viet Thu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-01.flac"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-02.flac"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-03.flac"
+        },
+        {
+          "title": "Trinh Cong Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-04.flac"
+        },
+        {
+          "title": "Da ca Nam Bo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-05.flac"
+        },
+        {
+          "title": "Ba Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-06.flac"
+        },
+        {
+          "title": "Dan ca quan ho Bac Ninh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-07.flac"
+        },
+        {
+          "title": "Nguyen Vinh Tien",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-08.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150",
+      "title": "Vintage Reggae Café  2o13",
+      "creator": "Vintage Reggae Cafe CD1-9",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-12.flac"
+        }
+      ]
     }
   ]
 };
