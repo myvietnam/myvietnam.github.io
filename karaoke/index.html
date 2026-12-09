@@ -59,6 +59,20 @@
   #stage-strip-line { font-size:1.9rem; font-weight:700; line-height:1.3; text-shadow:0 2px 8px #000; }
   #stage-strip-next { font-size:1.15rem; color:#e8ddcf; margin-top:0.2rem; text-shadow:0 2px 8px #000; }
   #stage-empty { align-items:center; justify-content:center; color:var(--muted); font-size:1.3rem; text-align:center; padding:1rem; }
+  /* Karaoke MV auto slider (idle stage, like the Music Video page):
+     20 random MVs from different channels, rotating every 6s. */
+  #stage-screen > #kk-slider.on { display:block; }
+  #kk-slider img { width:100%; height:100%; object-fit:cover; }
+  #kk-slide-info { position:absolute; left:0; right:0; bottom:0; padding:1.6rem 1rem 2.2rem; background:linear-gradient(transparent, rgba(0,0,0,0.9)); }
+  #kk-slide-info b { display:block; font-size:1.35rem; line-height:1.25; text-shadow:0 2px 8px #000; }
+  #kk-slide-info span { font-size:1rem; color:#e8ddcf; text-shadow:0 2px 8px #000; }
+  #kk-slide-play { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:84px; height:84px; border-radius:50%; border:0; background:rgba(204,0,0,0.92); color:#fff; font-size:2rem; cursor:pointer; }
+  #kk-slide-prev, #kk-slide-next { position:absolute; top:50%; transform:translateY(-50%); width:48px; height:64px; border:0; background:rgba(0,0,0,0.55); color:#fff; font-size:1.8rem; cursor:pointer; border-radius:8px; }
+  #kk-slide-prev { left:0.5rem; }
+  #kk-slide-next { right:0.5rem; }
+  #kk-slide-dots { position:absolute; left:0; right:0; bottom:0.55rem; display:flex; gap:0.35rem; justify-content:center; }
+  #kk-slide-dots button { width:9px; height:9px; padding:0; border-radius:50%; border:0; background:rgba(255,255,255,0.45); cursor:pointer; }
+  #kk-slide-dots button.active { background:#fff; }
   #stage-bar { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin-top:0.5rem; }
   #stage-bar button { min-height:48px; padding:0.4rem 1rem; border-radius:10px; border:1px solid var(--line); background:var(--panel2); font-size:1rem; }
   #stage:fullscreen { background:#000; }
@@ -155,6 +169,14 @@
         </div>
         <div id="stage-strip"><div id="stage-strip-line"></div><div id="stage-strip-next"></div></div>
         <div id="stage-empty" class="on">Chọn một bài để bắt đầu hát · Pick a song to start singing</div>
+        <div id="kk-slider">
+          <img id="kk-slide-img" alt="">
+          <div id="kk-slide-info"><b id="kk-slide-title"></b><span id="kk-slide-creator"></span></div>
+          <button id="kk-slide-play" type="button" title="Phát MV này · Play this MV">▶</button>
+          <button id="kk-slide-prev" type="button" aria-label="MV trước · Previous">‹</button>
+          <button id="kk-slide-next" type="button" aria-label="MV sau · Next">›</button>
+          <div id="kk-slide-dots"></div>
+        </div>
       </div>
       <div id="stage-bar">
         <span id="stage-state" class="hint">Chưa có video · No video yet</span>
@@ -282,6 +304,7 @@
     <h2>Cách dùng <span class="en">· How to use</span></h2>
     <ul>
       <li><b>Cửa sổ video:</b> khung video 16:9 ở đầu trang là sân khấu chính — hiện video và lời cùng lúc. Video YouTube: lời LRCLIB chạy ở dải dưới khung (tắt bằng nút “Lời · Lyrics” vì video đã có lời sẵn). Đĩa DVD/MV: video MP4 trong khung, lời đã có trên video. Bài chỉ có audio (Bản gốc): khung trở thành màn hình karaoke — lời lớn trên nền tối cùng ảnh bìa album. Nút “⛶ Toàn màn hình” mở khung đầy màn hình TV. / <b>Video window:</b> the 16:9 window at the top is the main stage — video and lyrics together. YouTube videos: LRCLIB lyrics run in a strip at the bottom (hide with “Lời · Lyrics” since the video already has lyrics). DVD/MV: the MP4 plays in the window with its on-screen lyrics. Audio-only songs (Original): the window becomes a karaoke screen — big synced lyrics over the album cover. “⛶ Fullscreen” fills the TV screen.</li>
+      <li><b>Trình chiếu MV:</b> khi chưa phát bài nào, khung video tự xoay 20 MV karaoke ngẫu nhiên từ các hãng khác nhau, mỗi 6 giây đổi một MV — bấm ▶ để xem MV đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn MV. Mỗi lần mở trang là một bộ 20 MV khác nhau. / <b>MV slideshow:</b> when nothing is playing, the video window auto-rotates 20 random karaoke MVs from different channels, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Every visit shows a different set of 20.</li>
       <li><b>Chế độ Bản gốc:</b> hát theo bản thu có lời trong thư viện — dùng được với mọi bài. / <b>Original:</b> sing along to the vocal recording — works for every song.</li>
       <li><b>Bản karaoke:</b> chỉ hiện khi bài đó có sẵn bản karaoke trong thư viện (hiện có 16 bài). / <b>Karaoke version:</b> only when the library already holds a karaoke version of that song (16 tracks today).</li>
       <li><b>Hàng chờ &amp; đã hát:</b> hàng chờ và lịch sử bài đã hát đều lưu trên chính TV box — tắt trang mở lại vẫn còn nguyên, mở lại là hát tiếp từ chỗ cũ. Lịch sử giữ 100 bài gần nhất. Mục đầu trang (“Bản karaoke có sẵn trong thư viện”) hiện danh sách bài trong hàng chờ và bài đã hát; bấm ▶ để hát lại, ＋ để thêm lại vào hàng chờ. 16 bản karaoke có sẵn vẫn xem được bằng nhóm “Bản karaoke” ở mục Duyệt theo album. / <b>Queue &amp; played:</b> the queue and the played history are saved on the TV box — close the page and reopen it, everything is still there. History keeps the last 100 songs. The top section shows queued and played songs; ▶ replays, ＋ re-adds to the queue. The 16 karaoke versions are still under the “Karaoke versions” filter in Browse.</li>
@@ -624,8 +647,64 @@ function loadDvds() {
     DVDS = data.items || [];
     DVD_LOADED = true;
     renderDvds();
+    buildKkSlides();
+    if (KK_SLIDES.length && stageSource === 'none') {
+      $('stage-empty').classList.remove('on');
+      $('kk-slider').classList.add('on');
+      showKkSlide(0);
+      startKkSlider();
+    }
   }).catch(function () { DVD_LOADED = true; renderDvds(); });
 }
+
+/* ---------- Karaoke MV auto slider (idle stage) ----------
+   20 random MVs from different channels, like the Music Video page's
+   featured slider: auto-advances every 6s, ▶ plays the MV in the stage,
+   ‹ › and dots pick one, hovering pauses. Slides are picked fresh on
+   every page load: one shuffled MV per channel, round-robin, so the 20
+   always span different channels. */
+var KK_SLIDES = [], kkSlideIdx = 0, kkSlideTimer = null, KK_SLIDE_MS = 6000;
+function shuffleArr(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function buildKkSlides() {
+  var groups = {};
+  DVDS.forEach(function (d) { var g = dvdGroupName(d.creator); (groups[g] = groups[g] || []).push(d); });
+  var names = Object.keys(groups);
+  names.forEach(function (g) { shuffleArr(groups[g]); });
+  shuffleArr(names); // random channel order, so each visit spans a different 20 channels
+  var counts = {};
+  var picked = [];
+  var round = 0;
+  while (picked.length < 20 && round < 20) {
+    var added = false;
+    names.forEach(function (g) {
+      if (picked.length >= 20) return;
+      var c = counts[g] || 0;
+      if (c < groups[g].length) { picked.push(groups[g][c]); counts[g] = c + 1; added = true; }
+    });
+    if (!added) break;
+    round++;
+  }
+  KK_SLIDES = shuffleArr(picked).map(function (d) { return { dvd: d, dvdIdx: DVDS.indexOf(d) }; });
+}
+function showKkSlide(i) {
+  if (!KK_SLIDES.length) return;
+  kkSlideIdx = (i + KK_SLIDES.length) % KK_SLIDES.length;
+  var s = KK_SLIDES[kkSlideIdx];
+  var img = $('kk-slide-img');
+  img.src = 'https://archive.org/services/img/' + encodeURIComponent(s.dvd.id);
+  img.alt = s.dvd.title || '';
+  $('kk-slide-title').textContent = s.dvd.title || '';
+  $('kk-slide-creator').textContent = (s.dvd.creator || 'Karaoke khác · Other karaoke') + (s.dvd.tracks > 1 ? ' · ' + s.dvd.tracks + ' video' : '');
+  $('kk-slide-dots').innerHTML = KK_SLIDES.map(function (x, k) {
+    return '<button type="button" data-kkdot="' + k + '" aria-label="MV ' + (k + 1) + '"' + (k === kkSlideIdx ? ' class="active"' : '') + '></button>';
+  }).join('');
+}
+function startKkSlider() {
+  stopKkSlider();
+  if (!KK_SLIDES.length) return;
+  kkSlideTimer = setInterval(function () { showKkSlide(kkSlideIdx + 1); }, KK_SLIDE_MS);
+}
+function stopKkSlider() { if (kkSlideTimer) { clearInterval(kkSlideTimer); kkSlideTimer = null; } }
 
 /* ---------- search + browse ---------- */
 var CATS = [
@@ -1111,7 +1190,10 @@ function showStage(source) {
   $('stage-yt').classList.toggle('on', source === 'youtube');
   $('stage-video').classList.toggle('on', source === 'dvd');
   $('stage-audio').classList.toggle('on', source === 'audio');
-  $('stage-empty').classList.toggle('on', source === 'none');
+  $('stage-empty').classList.toggle('on', source === 'none' && !KK_SLIDES.length);
+  var showSlider = source === 'none' && KK_SLIDES.length > 0;
+  $('kk-slider').classList.toggle('on', showSlider);
+  if (showSlider) startKkSlider(); else stopKkSlider();
   if (source === 'audio' && currentTrack) {
     var cv = $('stage-cover');
     if (currentTrack.cover) { cv.src = currentTrack.cover; cv.hidden = false; }
@@ -1564,6 +1646,12 @@ $('yt-videos-more').addEventListener('click', function () {
   saveYtVideoOffset();
   renderYtVideos();
 });
+$('kk-slide-play').addEventListener('click', function () { var s = KK_SLIDES[kkSlideIdx]; if (s) playDvd(s.dvdIdx); });
+$('kk-slide-prev').addEventListener('click', function () { showKkSlide(kkSlideIdx - 1); startKkSlider(); });
+$('kk-slide-next').addEventListener('click', function () { showKkSlide(kkSlideIdx + 1); startKkSlider(); });
+$('kk-slide-dots').addEventListener('click', function (e) { var b = e.target.closest('[data-kkdot]'); if (b) { showKkSlide(parseInt(b.getAttribute('data-kkdot'), 10)); startKkSlider(); } });
+$('kk-slider').addEventListener('mouseenter', stopKkSlider);
+$('kk-slider').addEventListener('mouseleave', function () { if ($('kk-slider').classList.contains('on')) startKkSlider(); });
 $('album-select').addEventListener('change', function () { $('singer-select').value = ''; renderAlbumTracks($('album-select').value); });
 $('singer-select').addEventListener('change', function () { $('album-select').value = ''; renderSingerTracks($('singer-select').value); });
 $('tempo').addEventListener('input', function () { tempo = parseFloat($('tempo').value) || 1; applyAudioSettings(); saveSettingsForTrack(); });
