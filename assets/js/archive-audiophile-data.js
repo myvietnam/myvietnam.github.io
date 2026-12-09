@@ -67231,6 +67231,122 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-08.wav"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-baogionguoitrolai-damvinhhung-054493",
+      "title": "BaoGioNguoiTroLai-DamVinhHung",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-12.wav"
+        },
+        {
+          "title": "track-13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-13.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a",
+      "title": "BaoYenVaNhungTuyetPhamBolero",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-10.wav"
+        }
+      ]
     }
   ]
 };
