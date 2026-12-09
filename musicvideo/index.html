@@ -6,6 +6,13 @@
 <title>Music Video — MV Việt trên archive.org và YouTube | MyVietnam</title>
 <meta name="description" content="Xem video ca nhạc Việt theo kênh: archive.org (Paris By Night, Maseco) và YouTube (Táo Quân, Gala Sao Mai, Sao Mai, Bài Hát Tôi Yêu, bolero & trữ tình, Anh Trai Vượt Ngàn Chông Gai, Anh Trai Say Hi, Giọng Ải Giọng Ai, Chị Đẹp Đạp Gió Rẽ Sóng). Tìm kiếm, xem theo kênh, hàng chờ, xem sau, danh sách phát. Không cần đăng nhập.">
 <link rel="stylesheet" href="../assets/css/style.css">
+<meta name="theme-color" content="#0a0e1a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MV Video Player">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
 <script src="../assets/js/main.js" defer></script>
 <style>
   :root { --bg:#0a0e1a; --panel:#121a2e; --panel2:#1a2440; --text:#f5f7fa; --muted:#9aa5b8; --accent:#ff2d2d; --accent2:#ff7a1a; --ok:#7fd08a; --warn:#ff9d9d; --line:#26304a; }
@@ -248,7 +255,7 @@
 
 <footer class="site-foot">
   <b>🎬 Music Video · MyVietnam</b> — Xem MV Việt trên archive.org và YouTube. Tự chuyển điện thoại / máy tính. / Watch Vietnamese MVs on archive.org and YouTube. Switches automatically between phone and PC.<br>
-  <a href="../index.html">Trang chủ · Home</a> · <a href="../index.html#topics">Chủ đề · Themes</a> · <a href="../history.html">Lịch sử · History</a> · <a href="../library.html">Thư viện · Library</a> · <a href="../music.html">Âm nhạc · Music</a> · <a href="../audiobooks.html">Sách nói · Audiobooks</a> · <a href="../audiophile.html">Audiophile</a> · <a href="index.html">Music Video</a> · <a href="../books.html">Sách · Books</a> · <a href="../about.html">Giới thiệu · About</a> · <a href="../karaoke/">Karaoke TV</a> · <a href="../audioplayer/">Audio Player</a>
+  <a href="../index.html">Trang chủ · Home</a> · <a href="../index.html#topics">Chủ đề · Themes</a> · <a href="../history.html">Lịch sử · History</a> · <a href="../library.html">Thư viện · Library</a> · <a href="../music.html">Âm nhạc · Music</a> · <a href="../audiobooks.html">Sách nói · Audiobooks</a> · <a href="../audiophile.html">Audiophile</a> · <a href="index.html">Music Video</a> · <a href="../books.html">Sách · Books</a> · <a href="../about.html">Giới thiệu · About</a> · <a href="../karaoke/">Karaoke TV</a> · <a href="../audioplayer/">Audio Player</a> · <a href="../mvplayer/">📲 Cài đặt ứng dụng · Install the app</a>
   <span class="credit">Trang web này được xây dựng với ❤️ cho người Việt Nam by Henry Phạm</span>
 </footer>
 
@@ -867,6 +874,13 @@ $('mv-video').addEventListener('ended', function () {
   $('mv-channels').innerHTML = chips;
   loadYoutube().then(function () { renderFeatured(); return loadAllChannels(1); }).then(function () { startFeaturedSlider(); });
 })();
+
+/* ---------- PWA: installable MV Video Player ---------- */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
 </script>
 </body>
 </html>
