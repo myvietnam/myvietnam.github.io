@@ -9,7 +9,7 @@
   "6. Do NOT add videos you have not verified, and do NOT paste download links — embeds only."
  ],
  "updated": "2026-12-09",
- "verified_note": "Every entry below returned HTTP 200 from the YouTube oEmbed endpoint on 2026-12-09, which means the video exists AND allows embedding (oEmbed returns 401 when embedding is disabled, 404 when the video is gone). Re-check an entry with: curl -s -o /dev/null -w '%{http_code}' 'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VIDEO_ID&format=json' — keep only 200s. 2026-12-09 additions: 7 more videos (3 standalone hits + 4 first videos of newly added playlists), all oEmbed HTTP 200.",
+ "verified_note": "Every entry below returned HTTP 200 from the YouTube oEmbed endpoint on 2026-12-09, which means the video exists AND allows embedding (oEmbed returns 401 when embedding is disabled, 404 when the video is gone). Re-check an entry with: curl -s -o /dev/null -w '%{http_code}' 'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VIDEO_ID&format=json' — keep only 200s. 2026-12-09 additions: 7 more videos (3 standalone hits + 4 first videos of newly added playlists), all oEmbed HTTP 200. 2026-12-09 (Windows search): 2 more hit videos, both 19M views, oEmbed 200 — Bài Ca Kỷ Niệm (nữ) and Lời Tình Viết Vội (nam), both Huỳnh Lê.",
  "version": 1,
  "videos": [
   {
@@ -254,6 +254,24 @@
    "verified": true,
    "verified_on": "2026-12-09",
    "videoId": "4wpm3nATrM0"
+  },
+  {
+   "channel": "Karaoke Huỳnh Lê",
+   "song": "Bài Ca Kỷ Niệm",
+   "title": "Karaoke Bài Ca Kỷ Niệm - Tone Nữ Bbm | Nhạc Sống Huỳnh Lê",
+   "tone": "nữ",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "yQgskNESGd4"
+  },
+  {
+   "channel": "Karaoke Huỳnh Lê",
+   "song": "Lời Tình Viết Vội",
+   "title": "Lời Tình Viết Vội Karaoke | Nhạc Sống Tone Nam Dễ Hát | Karaoke Huỳnh Lê",
+   "tone": "nam",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "lMw_4Wdqkyw"
   }
  ],
  "popular": [

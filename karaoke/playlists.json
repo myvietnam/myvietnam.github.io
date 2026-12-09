@@ -329,9 +329,34 @@
       "verified": true,
       "verified_on": "2026-12-09",
       "videoCount": 77
+    },
+    {
+      "channel": "Hiếu Organ (Trọng Hiếu)",
+      "description": "",
+      "group": "more",
+      "key": "songca",
+      "playlistId": "PLERNons1db6Kf4573K5JPm7JWhPKgM7Un",
+      "subscribers": 4840000,
+      "title": "Karaoke Liên Khúc Song Ca - Trọng Hiếu",
+      "verified": true,
+      "verified_on": "2026-12-09",
+      "videoCount": 170,
+      "channelId": "UCWEYgC77_ZlbDxStQyzOwfA"
+    },
+    {
+      "channel": "Asia Entertainment Official",
+      "description": "",
+      "group": "more",
+      "key": "",
+      "playlistId": "PLZE70Lod-Tkh9MunkVJwYgjN9Nlluisqn",
+      "subscribers": 2710000,
+      "title": "Karaoke cùng Asia",
+      "verified": true,
+      "verified_on": "2026-12-09",
+      "videoCount": 93
     }
   ],
   "updated": "2026-12-09",
-  "verified_note": "Every playlistId above was verified on 2026-12-09 by fetching its youtube.com/playlist?list= page and confirming the page title matches the playlist title. Subscriber counts: Hiếu Organ ~4.83M (vidIQ, 2026-11-19), Karaoke Tuấn Cò ~1.99M (vidIQ, 2026-11-24), Karaoke Huỳnh Lê ~1.39M (us.youtubers.me). Counts are approximate and change over time. Note: the Hiếu Organ 'KARAOKE Liên Khúc' playlist's fetched video list includes a few non-karaoke market videos (items 3–5) — a quirk of that playlist's contents, not a wrong ID. 2026-12-09: 16 more playlists added (7 Hiếu Organ, 4 Tuấn Cò, 3 Huỳnh Lê, ASIA KARAOKE, Thích Nghe Nhạc Sống), each verified by opening its playlist page. Two reported playlists were skipped as duplicates already held: Huỳnh Lê 'Karaoke tone nam mới nhất' and Tuấn Cò 'Liên Khúc Trữ Tình'.",
+  "verified_note": "Every playlistId above was verified on 2026-12-09 by fetching its youtube.com/playlist?list= page and confirming the page title matches the playlist title. Subscriber counts: Hiếu Organ ~4.83M (vidIQ, 2026-11-19), Karaoke Tuấn Cò ~1.99M (vidIQ, 2026-11-24), Karaoke Huỳnh Lê ~1.39M (us.youtubers.me). Counts are approximate and change over time. Note: the Hiếu Organ 'KARAOKE Liên Khúc' playlist's fetched video list includes a few non-karaoke market videos (items 3–5) — a quirk of that playlist's contents, not a wrong ID. 2026-12-09: 16 more playlists added (7 Hiếu Organ, 4 Tuấn Cò, 3 Huỳnh Lê, ASIA KARAOKE, Thích Nghe Nhạc Sống), each verified by opening its playlist page. Two reported playlists were skipped as duplicates already held: Huỳnh Lê 'Karaoke tone nam mới nhất' and Tuấn Cò 'Liên Khúc Trữ Tình'. 2026-12-09 (Windows search): 2 more added — Hiếu Organ 'Karaoke Liên Khúc Song Ca' (170) and Asia 'Karaoke cùng Asia' (93, 19 unavailable hidden). Maseco 'Album Karaoke Maseco' (27 videos, 202-sub channel inactive 7-8 years) verified but NOT added — low value, per researcher recommendation; add only if Henry asks.",
   "version": 1
 }
