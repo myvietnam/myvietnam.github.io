@@ -35,7 +35,7 @@
     .site-header .site-nav a { color:var(--text); }
     .site-header .site-nav a:hover, .site-header .site-nav a[aria-current="page"] { background:#1a2440; color:#fff; box-shadow:inset 0 -3px 0 var(--accent); }
   }
-  /* VTVgo-style sections and cards. */
+  /* Sections and cards. */
   section.panel h2 { text-transform:uppercase; letter-spacing:.05em; font-size:1.25rem; }
   section.panel h2 .en { text-transform:none; letter-spacing:0; }
   .chips { flex-wrap:nowrap; overflow-x:auto; padding-bottom:0.35rem; scrollbar-width:thin; }
@@ -48,14 +48,14 @@
   .vgrid .card .t b, .frow .card .t b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .vgrid .card .t span, .frow .card .t span { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .card.current { border-color:var(--accent); }
-  /* Featured row: horizontal scroll, VTVgo card size. */
+  /* Featured row: horizontal scroll. */
   .frow { display:flex; gap:1rem; overflow-x:auto; padding-bottom:0.5rem; scrollbar-width:thin; scroll-snap-type:x proximity; }
   .frow .card { flex:0 0 272px; scroll-snap-align:start; }
   .frow .card .rowbtns button { min-height:44px; padding:0.3rem 0.7rem; font-size:0.9rem; }
   footer.site-foot { max-width:1500px; margin:0 auto; padding:1.5rem 1.2rem 3rem; color:var(--muted); font-size:0.95rem; border-top:1px solid var(--line); }
   footer.site-foot a { color:var(--text); }
   footer.site-foot .credit { display:block; margin-top:1rem; padding-top:1rem; border-top:1px solid var(--line); text-align:center; }
-  /* Phone interface (VTVgo app style): 2-across cards, compact header, big touch targets. */
+  /* Phone interface: 2-across cards, compact header, big touch targets. */
   body.is-phone main { padding:0.75rem 0.75rem 2.5rem; }
   body.is-phone header.page-head { padding:0.6rem 0.75rem; }
   body.is-phone header.page-head h1 { font-size:1.2rem; }
@@ -254,7 +254,7 @@ var queue = [], watchLater = [], playlists = [];
 var mp4cache = {};
 var ALL_YT = [];   // every curated YouTube item in youtube.json order
 
-/* ---------- device detection: phone vs PC interface (VTVgo app vs website) ---------- */
+/* ---------- device detection: phone vs PC interface ---------- */
 function detectDevice() {
   var phone = false;
   try { phone = window.matchMedia('(max-width: 768px)').matches; } catch (e) {}
