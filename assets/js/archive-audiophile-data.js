@@ -67571,6 +67571,78 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-10.wav"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725",
+      "title": "Ben Thanh Audio - Various Artists - 20th Ben Thanh Audio Video's Anniversary (2010) CD4",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725",
+      "tracks": [
+        {
+          "title": "Track 1",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-01.flac"
+        },
+        {
+          "title": "Track 2",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-02.flac"
+        },
+        {
+          "title": "Track 3",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-03.flac"
+        },
+        {
+          "title": "Track 4",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-04.flac"
+        },
+        {
+          "title": "Track 5",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-05.flac"
+        },
+        {
+          "title": "Track 6",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-06.flac"
+        },
+        {
+          "title": "Track 7",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-07.flac"
+        },
+        {
+          "title": "Track 8",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-08.flac"
+        },
+        {
+          "title": "Track 9",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-14.flac"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-15.flac"
+        }
+      ]
     }
   ]
 };
