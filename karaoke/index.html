@@ -71,7 +71,7 @@
   #kk-slide-prev { left:0.5rem; }
   #kk-slide-next { right:0.5rem; }
   #kk-slide-dots { position:absolute; left:0; right:0; bottom:0.55rem; display:flex; gap:0.3rem; justify-content:center; flex-wrap:wrap; max-width:92%; margin:0 auto; }
-  #kk-slide-dots button { width:7px; height:7px; padding:0; border-radius:50%; border:0; background:rgba(255,255,255,0.45); cursor:pointer; }
+  #kk-slide-dots button { width:6px; height:6px; padding:0; border-radius:50%; border:0; background:rgba(255,255,255,0.45); cursor:pointer; }
   #kk-slide-dots button.active { background:#fff; }
   #stage-bar { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin-top:0.5rem; }
   #stage-bar button { min-height:48px; padding:0.4rem 1rem; border-radius:10px; border:1px solid var(--line); background:var(--panel2); font-size:1rem; }
@@ -327,7 +327,7 @@
       <summary><span class="howto-title">Cách dùng <span class="en">· How to use</span></span><span class="howto-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
     <ul>
       <li><b>Cửa sổ video:</b> khung video 16:9 ở đầu trang là sân khấu chính — hiện video và lời cùng lúc. Video YouTube: lời LRCLIB chạy ở dải dưới khung (tắt bằng nút “Lời · Lyrics” vì video đã có lời sẵn). Đĩa DVD/MV: video MP4 trong khung, lời đã có trên video. Bài chỉ có audio (Bản gốc): khung trở thành màn hình karaoke — lời lớn trên nền tối cùng ảnh bìa album. Nút “⛶ Toàn màn hình” mở khung đầy màn hình TV. / <b>Video window:</b> the 16:9 window at the top is the main stage — video and lyrics together. YouTube videos: LRCLIB lyrics run in a strip at the bottom (hide with “Lời · Lyrics” since the video already has lyrics). DVD/MV: the MP4 plays in the window with its on-screen lyrics. Audio-only songs (Original): the window becomes a karaoke screen — big synced lyrics over the album cover. “⛶ Fullscreen” fills the TV screen.</li>
-      <li><b>Trình chiếu MV:</b> khi chưa phát bài nào, khung video tự xoay 50 MV karaoke ngẫu nhiên từ các hãng khác nhau, mỗi 6 giây đổi một MV — bấm ▶ để xem MV đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn MV. Mỗi lần mở trang là một bộ 50 MV khác nhau. / <b>MV slideshow:</b> when nothing is playing, the video window auto-rotates 50 random karaoke MVs from different channels, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Every visit shows a different set of 50.</li>
+      <li><b>Trình chiếu MV:</b> khi chưa phát bài nào, khung video tự xoay 100 MV karaoke ngẫu nhiên từ các hãng khác nhau, mỗi 6 giây đổi một MV — bấm ▶ để xem MV đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn MV. Mỗi lần mở trang là một bộ 100 MV khác nhau. / <b>MV slideshow:</b> when nothing is playing, the video window auto-rotates 100 random karaoke MVs from different channels, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Every visit shows a different set of 100.</li>
       <li><b>Kênh &amp; danh sách gọn:</b> playlist YouTube và DVD/MV được gom theo kênh — mỗi kênh chỉ hiện vài mục, bấm “Xem tất cả” để mở hết, “Thu gọn” để xếp lại. / <b>Channel shelves:</b> YouTube playlists and DVD/MVs are grouped by channel — each shelf shows a few items, press “Xem tất cả” to expand it, “Thu gọn” to collapse it again.</li>
       <li><b>Chế độ Bản gốc:</b> hát theo bản thu có lời trong thư viện — dùng được với mọi bài. / <b>Original:</b> sing along to the vocal recording — works for every song.</li>
       <li><b>Bản karaoke:</b> chỉ hiện khi bài đó có sẵn bản karaoke trong thư viện (hiện có 16 bài). / <b>Karaoke version:</b> only when the library already holds a karaoke version of that song (16 tracks today).</li>
@@ -714,12 +714,13 @@ function loadDvds() {
 }
 
 /* ---------- Karaoke MV auto slider (idle stage) ----------
-   50 random MVs from different channels, like the Music Video page's
+   100 random MVs from different channels, like the Music Video page's
    featured slider: auto-advances every 6s, ▶ plays the MV in the stage,
    ‹ › and dots pick one, hovering pauses. Slides are picked fresh on
-   every page load: one shuffled MV per channel, round-robin, so the 50
-   always span different channels. All 50 thumbnails are preloaded on
-   load so rotation never waits on the network. */
+   every page load: one shuffled MV per channel, round-robin, so the 100
+   always span different channels (61 channels, so 39 channels appear
+   twice). All 100 thumbnails are preloaded on load so rotation never
+   waits on the network. */
 var KK_SLIDES = [], kkSlideIdx = 0, kkSlideTimer = null, KK_SLIDE_MS = 6000;
 function shuffleArr(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 function buildKkSlides() {
@@ -731,10 +732,10 @@ function buildKkSlides() {
   var counts = {};
   var picked = [];
   var round = 0;
-  while (picked.length < 50 && round < 50) {
+  while (picked.length < 100 && round < 100) {
     var added = false;
     names.forEach(function (g) {
-      if (picked.length >= 50) return;
+      if (picked.length >= 100) return;
       var c = counts[g] || 0;
       if (c < groups[g].length) { picked.push(groups[g][c]); counts[g] = c + 1; added = true; }
     });
@@ -742,7 +743,7 @@ function buildKkSlides() {
     round++;
   }
   KK_SLIDES = shuffleArr(picked).map(function (d) { return { dvd: d, dvdIdx: DVDS.indexOf(d) }; });
-  // Preload all 50 thumbnails so the rotation never waits on the network.
+  // Preload all 100 thumbnails so the rotation never waits on the network.
   KK_SLIDES.forEach(function (s) { var im = new Image(); im.src = 'https://archive.org/services/img/' + encodeURIComponent(s.dvd.id); });
 }
 function showKkSlide(i) {
