@@ -67695,6 +67695,54 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-10.wav"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-benboaonhaminh-ngockhue-655256",
+      "title": "BenBoAoNhaMinh-NgocKhue",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-09.wav"
+        }
+      ]
     }
   ]
 };
