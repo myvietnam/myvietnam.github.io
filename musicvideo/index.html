@@ -94,6 +94,20 @@
   #mv-player-wrap { position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:12px; overflow:hidden; }
   #mv-player-wrap video { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
   #mv-player-wrap iframe { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
+  /* Auto slider in the video window: 10 featured videos, auto-rotating. */
+  #mv-slider { position:absolute; inset:0; display:none; cursor:pointer; background:#000; }
+  #mv-slider img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  #mv-slider .shade { position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,.8), rgba(0,0,0,0) 55%); }
+  #mv-slider .cap { position:absolute; left:0; right:0; bottom:0; padding:0.5rem 4.5rem 0.6rem 0.9rem; color:#fff; }
+  #mv-slider .cap .kicker { font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#ffb3b3; }
+  #mv-slider .cap b { display:block; font-size:1.05rem; line-height:1.25; }
+  #mv-slider .cap span { font-size:.85rem; opacity:.85; }
+  #mv-slider .play { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:64px; height:64px; border-radius:50%; border:0; background:rgba(255,45,45,.92); color:#fff; font-size:1.6rem; line-height:1; cursor:pointer; }
+  #mv-slider .arrow { position:absolute; top:50%; transform:translateY(-50%); width:40px; height:40px; border-radius:50%; border:0; background:rgba(0,0,0,.55); color:#fff; font-size:1.4rem; line-height:1; cursor:pointer; }
+  #mv-slider .arrow.prev { left:.6rem; } #mv-slider .arrow.next { right:.6rem; }
+  #mv-slider .dots { position:absolute; right:.7rem; bottom:.6rem; display:flex; gap:.35rem; }
+  #mv-slider .dots button { width:10px; height:10px; padding:0; border-radius:50%; border:0; background:rgba(255,255,255,.45); cursor:pointer; }
+  #mv-slider .dots button.active { background:#fff; }
   .novideo { color:var(--warn); font-size:0.9rem; }
   #mv-title { font-size:1.6rem; font-weight:700; margin:0.6rem 0 0; }
   #mv-meta { font-size:1.1rem; color:var(--muted); margin:0; }
@@ -164,6 +178,15 @@
       <video id="mv-video" controls preload="metadata" style="display:none"></video>
       <iframe id="mv-yt" style="display:none" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
       <div id="mv-empty" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);padding:1rem;text-align:center">Chọn một video bên dưới để xem. / Pick a video below to watch.</div>
+      <div id="mv-slider" aria-label="Video nổi bật — tự xoay / Featured videos — auto-rotating">
+        <img id="mv-slide-img" alt="">
+        <div class="shade"></div>
+        <div class="cap"><span class="kicker">Nổi bật · Featured</span><b id="mv-slide-title"></b><span id="mv-slide-creator"></span></div>
+        <button type="button" class="play" id="mv-slide-play" aria-label="Phát video này / Play this video">▶</button>
+        <button type="button" class="arrow prev" id="mv-slide-prev" aria-label="Video trước / Previous video">‹</button>
+        <button type="button" class="arrow next" id="mv-slide-next" aria-label="Video sau / Next video">›</button>
+        <div class="dots" id="mv-slide-dots"></div>
+      </div>
     </div>
     <p id="mv-title">Chưa chọn video nào</p>
     <p id="mv-meta">—</p>
@@ -218,7 +241,7 @@
       <li><b>Phát video:</b> archive.org ưu tiên file MP4 trực tiếp trong trình phát của trang. Mục nào không có file MP4 xem được (thường là đĩa VCD/ISO hoặc CD MP3, ví dụ “MYMP: Under The Covers”) và các video tổng hợp quảng cáo (“TỔNG HỢP QUẢNG CÁO”) đã được loại khỏi danh sách. Video YouTube không tự chuyển sang video tiếp theo trong hàng chờ — bấm ▶ video tiếp theo. / <b>Playback:</b> archive.org items prefer direct MP4 files in this page's own player. Items with no playable MP4 (usually VCD/ISO discs or MP3 CDs, e.g. “MYMP: Under The Covers”) and ads compilations (“TỔNG HỢP QUẢNG CÁO”) are removed from the list. YouTube videos do not auto-advance the queue — press ▶ on the next video.</li>
       <li><b>Không có:</b> trang này là trang tĩnh — <b>không đăng nhập, không tải lên, không bình luận, không gợi ý theo lịch sử xem, không đếm lượt xem</b>. Chỉ có tìm kiếm, xem theo kênh, hàng chờ, xem sau và danh sách phát. / <b>Not included:</b> this is a static page — <b>no sign-in, no uploads, no comments, no watch-history recommendations, no view counts</b>. Only search, browse by channel, queue, watch later and playlists.</li>
       <li><b>Karaoke:</b> muốn hát karaoke thì qua trang <a href="../karaoke/">Karaoke TV</a> — trang này chỉ để xem MV. / <b>Karaoke:</b> to sing karaoke, use the <a href="../karaoke/">Karaoke TV</a> page — this page is for watching MVs.</li>
-      <li><b>Mở trang là có video:</b> mỗi lần mở trang, trình phát tự tải một video YouTube mới nhất ngẫu nhiên (bấm ▶ để xem; trình duyệt chặn tự phát có tiếng nên video chờ bấm phát). Bấm “🔀 Ngẫu nhiên” để đổi video khác. / <b>Video on load:</b> every time the page opens, the player loads a random latest YouTube video (press ▶ to watch; browsers block autoplay with sound, so it waits for play). Press “🔀 Random” for another one.</li>
+      <li><b>Mở trang là có trình chiếu:</b> cửa sổ video tự xoay 10 video nổi bật, mỗi 6 giây đổi một video — bấm ▶ để xem video đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn video. Bấm “🔀 Ngẫu nhiên” để mở một video YouTube ngẫu nhiên. / <b>Video on load:</b> the video window auto-rotates the 10 featured videos, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Press “🔀 Random” for a random YouTube video.</li>
     </ul>
   </section>
 </main>
@@ -275,15 +298,49 @@ function randomYoutubeItem() {
   if (!items.length) return null;
   return items[Math.floor(Math.random() * items.length)];
 }
-function autoLoadRandom() {
-  if (currentItem) return;
-  var pick = randomYoutubeItem();
-  if (pick) playItem(pick, { noScroll: true });
+/* ---------- featured auto slider in the video window ---------- */
+var SLIDES = [], slideIdx = 0, slideTimer = null, SLIDE_MS = 6000;
+function featuredSlides() {
+  return (ALL_YT || []).filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 10);
+}
+function slideThumb(it) {
+  var u = it.thumb || '';
+  return u.replace('/hqdefault.jpg', '/maxresdefault.jpg');
+}
+function showSlide(i) {
+  if (!SLIDES.length) return;
+  slideIdx = (i + SLIDES.length) % SLIDES.length;
+  var it = SLIDES[slideIdx];
+  var img = $('mv-slide-img');
+  img.onerror = function () { img.onerror = null; img.src = it.thumb || ''; };
+  img.src = slideThumb(it);
+  img.alt = it.title || '';
+  $('mv-slide-title').textContent = it.title || '';
+  $('mv-slide-creator').textContent = (it.creator || '') + (it.count ? ' · ' + it.count + ' video' : '');
+  $('mv-slide-dots').innerHTML = SLIDES.map(function (s, k) {
+    return '<button type="button" data-slide="' + k + '" aria-label="Video ' + (k + 1) + '"' + (k === slideIdx ? ' class="active"' : '') + '></button>';
+  }).join('');
+  $('mv-slider').style.display = 'block';
+  $('mv-empty').style.display = 'none';
+  hideYt();
+}
+function startSlider() {
+  stopSlider();
+  if (!SLIDES.length) return;
+  slideTimer = setInterval(function () { showSlide(slideIdx + 1); }, SLIDE_MS);
+}
+function stopSlider() { if (slideTimer) { clearInterval(slideTimer); slideTimer = null; } }
+function hideSlider() { var s = $('mv-slider'); if (s) s.style.display = 'none'; stopSlider(); }
+function startFeaturedSlider() {
+  SLIDES = featuredSlides();
+  if (!SLIDES.length) return;
+  showSlide(0);
+  startSlider();
 }
 function renderFeatured() {
   var box = $('mv-featured');
   if (!box) return;
-  var pls = (ALL_YT || []).filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 8);
+  var pls = (ALL_YT || []).filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 10);
   box.innerHTML = pls.map(cardHTML).join('') || '<p class="hint">Chưa có video nổi bật. / No featured videos yet.</p>';
 }
 
@@ -619,6 +676,7 @@ function showVideo(item, res) {
 }
 function playItem(item, opts) {
   if (!item) return;
+  hideSlider();
   var noScroll = !!(opts && opts.noScroll);
   currentItem = item;
   $('mv-title').textContent = item.title;
@@ -762,6 +820,18 @@ $('btn-random').addEventListener('click', function () {
   var pick = randomYoutubeItem();
   if (pick) playItem(pick);
 });
+$('mv-slide-prev').addEventListener('click', function (e) { e.stopPropagation(); showSlide(slideIdx - 1); startSlider(); });
+$('mv-slide-next').addEventListener('click', function (e) { e.stopPropagation(); showSlide(slideIdx + 1); startSlider(); });
+$('mv-slide-dots').addEventListener('click', function (e) {
+  var b = e.target && e.target.closest ? e.target.closest('button[data-slide]') : null;
+  if (!b) return;
+  e.stopPropagation();
+  showSlide(parseInt(b.getAttribute('data-slide'), 10)); startSlider();
+});
+$('mv-slide-play').addEventListener('click', function (e) { e.stopPropagation(); if (SLIDES[slideIdx]) playItem(SLIDES[slideIdx]); });
+$('mv-slider').addEventListener('click', function () { if (SLIDES[slideIdx]) playItem(SLIDES[slideIdx]); });
+$('mv-player-wrap').addEventListener('mouseenter', function () { stopSlider(); });
+$('mv-player-wrap').addEventListener('mouseleave', function () { if ($('mv-slider').style.display === 'block') startSlider(); });
 $('pl-add').addEventListener('change', function () {
   var i = parseInt($('pl-add').value, 10);
   if (!currentItem || isNaN(i) || !playlists[i]) { $('pl-add').value = ''; return; }
@@ -795,7 +865,7 @@ $('mv-video').addEventListener('ended', function () {
   var chips = '<button type="button" data-ch="all" class="active">Tất cả · All</button>' +
     CHANNELS.map(function (c) { return '<button type="button" data-ch="' + c.id + '">' + esc(c.short) + '</button>'; }).join('');
   $('mv-channels').innerHTML = chips;
-  loadYoutube().then(function () { renderFeatured(); return loadAllChannels(1); }).then(function () { autoLoadRandom(); });
+  loadYoutube().then(function () { renderFeatured(); return loadAllChannels(1); }).then(function () { startFeaturedSlider(); });
 })();
 </script>
 </body>
