@@ -1148,7 +1148,7 @@ $('vol').addEventListener('input', function () { audio.volume = parseFloat($('vo
 audio.volume = 0.9;
 
 /* ---------- lyrics (LRCLIB, runtime fetch only) ---------- */
-var LYRICS_KEY = 'myvn-karaoke-lyrics-v1';
+var LYRICS_KEY = 'myvn-karaoke-lyrics-v2';   // v2: v1 cached failed lookups as "no lyrics" (see fetchLyrics)
 var lyricsCache = {};
 try { lyricsCache = JSON.parse(localStorage.getItem(LYRICS_KEY) || '{}') || {}; } catch (e) { lyricsCache = {}; }
 function saveLyricsCache() {
@@ -1234,14 +1234,15 @@ function fetchLyrics(track) {
   var cached = lyricsCache[track.key];
   if (cached) { applyLyricsResult(cached, track); return; }
   var q = function (o) { return Object.keys(o).map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(o[k]); }).join('&'); };
-  var done = function (result) {
+  var done = function (result, cacheable) {
     var entry = { synced: result && result.syncedLyrics ? result.syncedLyrics : null, plain: result && result.plainLyrics ? result.plainLyrics : null, at: Date.now() };
-    lyricsCache[track.key] = entry;
-    saveLyricsCache();
+    // Only cache a definitive answer. A network error must never be cached
+    // as "no lyrics", or the song stays lyric-less until the cache rotates.
+    if (cacheable !== false) { lyricsCache[track.key] = entry; saveLyricsCache(); }
     applyLyricsResult(entry, track);
   };
   fetch('https://lrclib.net/api/get?' + q({ artist_name: track.artist || '', track_name: track.song }))
-    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (r) { if (!r.ok) return null; return r.json(); })
     .then(function (res) {
       if (res && (res.syncedLyrics || res.plainLyrics)) { done(res); return; }
       return fetch('https://lrclib.net/api/search?' + q({ track_name: track.song }))
@@ -1258,7 +1259,7 @@ function fetchLyrics(track) {
           done(best || null);
         });
     })
-    .catch(function () { done(null); });
+    .catch(function () { done(null, false); });
 }
 
 /* ---------- YouTube mode (official IFrame embed only) ---------- */
