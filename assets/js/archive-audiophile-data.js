@@ -62655,6 +62655,66 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-12.flac"
         }
       ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0",
+      "title": "Vintage Reggae Café voL.3 2o15",
+      "creator": "Vintage Reggae Cafe CD1-9",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-12.flac"
+        }
+      ]
     }
   ]
 };
