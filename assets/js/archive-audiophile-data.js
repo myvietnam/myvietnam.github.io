@@ -63375,6 +63375,698 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd23-2d72c6/track-01.ape"
         }
       ]
+    },
+    {
+      "id": "nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573",
+      "title": "CD1-엄마와 아기의 Daylight",
+      "creator": "Yiruma - Prenatal Education Music (2012) {2CD-Warner Music} [FLAC] (L2Bits)",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573",
+      "tracks": [
+        {
+          "title": "It's Your Day",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-01.flac"
+        },
+        {
+          "title": "27. May",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-02.flac"
+        },
+        {
+          "title": "Kiss The Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-03.flac"
+        },
+        {
+          "title": "May Be",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-04.flac"
+        },
+        {
+          "title": "One Day I Will",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-05.flac"
+        },
+        {
+          "title": "Journey",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-06.flac"
+        },
+        {
+          "title": "What Beautiful Stars",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-07.flac"
+        },
+        {
+          "title": "Spring Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-08.flac"
+        },
+        {
+          "title": "Hope",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-09.flac"
+        },
+        {
+          "title": "Sky",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-10.flac"
+        },
+        {
+          "title": "Wonder Boy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-11.flac"
+        },
+        {
+          "title": "Dream (Piano Solo)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6",
+      "title": "CD2-엄마와 아기의 Sweet Dream",
+      "creator": "Yiruma - Prenatal Education Music (2012) {2CD-Warner Music} [FLAC] (L2Bits)",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6",
+      "tracks": [
+        {
+          "title": "I",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-01.flac"
+        },
+        {
+          "title": "Love Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-02.flac"
+        },
+        {
+          "title": "Wait There",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-03.flac"
+        },
+        {
+          "title": "Chaconne",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-04.flac"
+        },
+        {
+          "title": "River Flows In You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-05.flac"
+        },
+        {
+          "title": "Do You?",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-06.flac"
+        },
+        {
+          "title": "All Myself To You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-07.flac"
+        },
+        {
+          "title": "Sometimes... Someone",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-08.flac"
+        },
+        {
+          "title": "Dream A Little Dream Of Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-09.flac"
+        },
+        {
+          "title": "Passing By",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-10.flac"
+        },
+        {
+          "title": "The Scenery Begins",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-11.flac"
+        },
+        {
+          "title": "Sweet Dream My Dear",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98",
+      "title": "Yiruma - Stay In Memory (2012) [FLAC]",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98",
+      "tracks": [
+        {
+          "title": "Nocturne No.1 In C ; Summer Nocturne",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-01.flac"
+        },
+        {
+          "title": "Stay In Memory",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-02.flac"
+        },
+        {
+          "title": "I Could See You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-03.flac"
+        },
+        {
+          "title": "Nocturne No.2 In Eb",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-04.flac"
+        },
+        {
+          "title": "Impromptu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-05.flac"
+        },
+        {
+          "title": "Happy Couple, Sad Couple ‘N Happy Again (Piano Ver.)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-06.flac"
+        },
+        {
+          "title": "Falling In Love (Piano Ver.)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-07.flac"
+        },
+        {
+          "title": "Nocturne No.3 In A Minor",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-08.flac"
+        },
+        {
+          "title": "Silver Line",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-09.flac"
+        },
+        {
+          "title": "Nocturne No.4 In Db",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-10.flac"
+        },
+        {
+          "title": "The Days That’ll Never Come.",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-11.flac"
+        },
+        {
+          "title": "Painted",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c",
+      "title": "Yiruma - Yiruma & Piano CD1 (2011) [FLAC]",
+      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011) {3CD-Warner Music} [FLAC] (L2Bits)",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c",
+      "tracks": [
+        {
+          "title": "Wait There",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-01.flac"
+        },
+        {
+          "title": "Tears On Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-02.flac"
+        },
+        {
+          "title": "I",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-03.flac"
+        },
+        {
+          "title": "May Be",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-04.flac"
+        },
+        {
+          "title": "Love Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-05.flac"
+        },
+        {
+          "title": "MeRiver Flows In You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-06.flac"
+        },
+        {
+          "title": "It's Your Day",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-07.flac"
+        },
+        {
+          "title": "When The Love Falls",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-08.flac"
+        },
+        {
+          "title": "Passing By",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-09.flac"
+        },
+        {
+          "title": "Do You?",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-10.flac"
+        },
+        {
+          "title": "As You Wish",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-11.flac"
+        },
+        {
+          "title": "All Myself To You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-12.flac"
+        },
+        {
+          "title": "Spring Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-13.flac"
+        },
+        {
+          "title": "What Beautiful Stars",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-14.flac"
+        },
+        {
+          "title": "Chaconne",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-15.flac"
+        },
+        {
+          "title": "Indigo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-16.flac"
+        },
+        {
+          "title": "Kiss The Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-17.flac"
+        },
+        {
+          "title": "Sometimes... Someone",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-18.flac"
+        },
+        {
+          "title": "The Sunbeams... They Scatter",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-19.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784",
+      "title": "Yiruma - Yiruma & Piano CD2 (2011) [FLAC]",
+      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011) {3CD-Warner Music} [FLAC] (L2Bits)",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784",
+      "tracks": [
+        {
+          "title": "Destiny Of Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-01.flac"
+        },
+        {
+          "title": "??? ?? ??? ?? ???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-02.flac"
+        },
+        {
+          "title": "? ???? ??? ??",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-03.flac"
+        },
+        {
+          "title": "Nocturnal Rainbow",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-04.flac"
+        },
+        {
+          "title": "Because I Love You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-05.flac"
+        },
+        {
+          "title": "Poem",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-06.flac"
+        },
+        {
+          "title": "Wonder Boy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-07.flac"
+        },
+        {
+          "title": "Fotografia",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-08.flac"
+        },
+        {
+          "title": "Elegy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-09.flac"
+        },
+        {
+          "title": "One Day Diary",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-10.flac"
+        },
+        {
+          "title": "Lord... Hold My Hand",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-11.flac"
+        },
+        {
+          "title": "Joy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-12.flac"
+        },
+        {
+          "title": "Loanna",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-13.flac"
+        },
+        {
+          "title": "Ribbonized",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-14.flac"
+        },
+        {
+          "title": "Sky",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-15.flac"
+        },
+        {
+          "title": "Journey",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-16.flac"
+        },
+        {
+          "title": "Hope",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-17.flac"
+        },
+        {
+          "title": "Kiss The Rain (String Ver.)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-18.flac"
+        },
+        {
+          "title": "When The Love Falls (String Ver.)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-19.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b",
+      "title": "Yiruma - Yiruma & Piano CD3 (2011) [FLAC]",
+      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011) {3CD-Warner Music} [FLAC] (L2Bits)",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b",
+      "tracks": [
+        {
+          "title": "?? ???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-01.flac"
+        },
+        {
+          "title": "??? ?? ? ??",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-02.flac"
+        },
+        {
+          "title": "??, ? ?? ???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-03.flac"
+        },
+        {
+          "title": "?? ???? ?? ??? (River Flows In You Feat. Ruvin)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-04.flac"
+        },
+        {
+          "title": "? ??? ?? ????",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-05.flac"
+        },
+        {
+          "title": "????… ??? ???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-06.flac"
+        },
+        {
+          "title": "????(To My Heart)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-07.flac"
+        },
+        {
+          "title": "?? ???(How Could I)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-08.flac"
+        },
+        {
+          "title": "??(Just For A While)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-09.flac"
+        },
+        {
+          "title": "Dream",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-10.flac"
+        },
+        {
+          "title": "? ??? (The Things I Really)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-11.flac"
+        },
+        {
+          "title": "????? (Beloved) By ???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-12.flac"
+        },
+        {
+          "title": "??? ? ??? ???",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-13.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268",
+      "title": "Rythm Of The Rain",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268",
+      "tracks": [
+        {
+          "title": "Rythm Of The Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-01.wav"
+        },
+        {
+          "title": "Dahil Sayo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-02.wav"
+        },
+        {
+          "title": "Summer Kisses Winter Tears",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-03.wav"
+        },
+        {
+          "title": "Blowing In The Wind",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-04.wav"
+        },
+        {
+          "title": "Winter Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-05.wav"
+        },
+        {
+          "title": "Ginnie Come Lately",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-06.wav"
+        },
+        {
+          "title": "River Of No Return",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-07.wav"
+        },
+        {
+          "title": "Love Letter In The Night",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-08.wav"
+        },
+        {
+          "title": "Maria My Own",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-09.wav"
+        },
+        {
+          "title": "Crying Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-10.wav"
+        },
+        {
+          "title": "End Of The World",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-11.wav"
+        },
+        {
+          "title": "I Just Called To Say I Love You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-12.wav"
+        },
+        {
+          "title": "Under The Boardwalk",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-13.wav"
+        },
+        {
+          "title": "Take Me Home Country Road",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-14.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d",
+      "title": "Roses Are Red",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d",
+      "tracks": [
+        {
+          "title": "Amor Amor Amor",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-01.wav"
+        },
+        {
+          "title": "More Than I Can Say",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-02.wav"
+        },
+        {
+          "title": "Sunshine Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-03.wav"
+        },
+        {
+          "title": "Tell Laura I Love Her",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-04.wav"
+        },
+        {
+          "title": "I Love You Because",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-05.wav"
+        },
+        {
+          "title": "Moon River",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-06.wav"
+        },
+        {
+          "title": "Love Is Blue",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-07.wav"
+        },
+        {
+          "title": "I Can't Stop Loving You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-08.wav"
+        },
+        {
+          "title": "I Will Follow Him",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-09.wav"
+        },
+        {
+          "title": "Blue Spanish Eyes",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-10.wav"
+        },
+        {
+          "title": "Roses Are Red",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-11.wav"
+        },
+        {
+          "title": "Girl You Are My Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-12.wav"
+        },
+        {
+          "title": "Sealed With A Kiss",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-13.wav"
+        },
+        {
+          "title": "Guantanamera",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-14.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f",
+      "title": "Over The Rainbow",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f",
+      "tracks": [
+        {
+          "title": "El Condo Pasa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-01.wav"
+        },
+        {
+          "title": "Its Now Or Never",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-02.wav"
+        },
+        {
+          "title": "Born Free",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-03.wav"
+        },
+        {
+          "title": "I Really Don't Want To Know",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-04.wav"
+        },
+        {
+          "title": "You Mean Everything To Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-05.wav"
+        },
+        {
+          "title": "Besame Mucho",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-06.wav"
+        },
+        {
+          "title": "Sound Of Silence",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-07.wav"
+        },
+        {
+          "title": "Over The Rainbow",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-08.wav"
+        },
+        {
+          "title": "How Can I Tell Her",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-09.wav"
+        },
+        {
+          "title": "Devotion",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-10.wav"
+        },
+        {
+          "title": "Crying In The Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-11.wav"
+        },
+        {
+          "title": "Always In My Heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-12.wav"
+        },
+        {
+          "title": "Unchained Melody",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-13.wav"
+        },
+        {
+          "title": "Sayonara",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-14.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d",
+      "title": "Magic Is The Moonlight",
+      "creator": "Nhac Khong Loi",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d",
+      "tracks": [
+        {
+          "title": "Maria Elena",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-01.wav"
+        },
+        {
+          "title": "The Night Is Over",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-02.wav"
+        },
+        {
+          "title": "And I Love You So",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-03.wav"
+        },
+        {
+          "title": "La Paloma",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-04.wav"
+        },
+        {
+          "title": "Catch The Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-05.wav"
+        },
+        {
+          "title": "Stranger On The Shore",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-06.wav"
+        },
+        {
+          "title": "Dreamlover",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-07.wav"
+        },
+        {
+          "title": "You Belong To My Heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-08.wav"
+        },
+        {
+          "title": "Magic Is The Moonlight",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-09.wav"
+        },
+        {
+          "title": "Forever Dream",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-10.wav"
+        },
+        {
+          "title": "500 Miles",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-11.wav"
+        },
+        {
+          "title": "Your Cheating Heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-12.wav"
+        },
+        {
+          "title": "Love Portion No.9",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-13.wav"
+        },
+        {
+          "title": "Blue Moon",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-14.wav"
+        }
+      ]
     }
   ]
 };
