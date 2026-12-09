@@ -88,8 +88,8 @@
   .key-badge { display:inline-block; font-size:0.85rem; border:1px solid var(--accent2); color:var(--accent); border-radius:6px; padding:0.05rem 0.45rem; margin-left:0.4rem; vertical-align:middle; }
   /* Channel shelves (like the Audio Player): one shelf per source/channel,
      a few items shown, "Xem tất cả" expands to all. */
-  .shelf-head { display:flex; align-items:baseline; justify-content:space-between; gap:0.8rem; margin:0.9rem 0 0.3rem; }
-  .shelf-head h4 { margin:0; font-size:1.15rem; overflow-wrap:anywhere; }
+  .shelf-head { display:flex; align-items:baseline; justify-content:space-between; gap:0.4rem 1rem; margin:0.9rem 0 0.3rem; flex-wrap:wrap; }
+  .shelf-head h4 { margin:0; font-size:1.15rem; overflow-wrap:break-word; flex:1 1 auto; min-width:0; }
   .shelf-head h4 span { color:var(--muted); font-size:0.95rem; font-weight:400; }
   .shelf-more { background:none; border:0; color:var(--accent); font-size:1rem; font-weight:700; cursor:pointer; padding:0.2rem 0; white-space:nowrap; }
   .shelf-more:hover { text-decoration:underline; }
