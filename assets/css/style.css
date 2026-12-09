@@ -479,7 +479,9 @@ img { max-width: 100%; height: auto; }
 .footer-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 .footer-grid p { margin: 0 0 6px; color: var(--muted); font-size: 13px; }
 .footer-brand { font-family: var(--serif); font-size: 20px; color: var(--ink); }
-.footer-links { display: flex; gap: 18px; font-size: 13px; }
+.footer-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; }
+.footer-credit { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: 13px; }
+.footer-credit p { margin: 0; }
 
 /* Video shelf on the homepage */
 .video-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
