@@ -70263,6 +70263,158 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-10.wav"
         }
       ]
+    },
+    {
+      "id": "nhac-vang-0caaa0",
+      "title": "Nhac Vang",
+      "creator": "",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-vang-0caaa0",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-01.iso"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-02.iso"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-03.iso"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-04.iso"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-anh-tuyet-8e297e",
+      "title": "NhacCuaTui.Com",
+      "creator": "Ánh Tuyết",
+      "year": "2012",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e",
+      "tracks": [
+        {
+          "title": "Bóng Chiều Xưa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-01.mp3"
+        },
+        {
+          "title": "Bức Hoạ Đồng Quê",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-02.mp3"
+        },
+        {
+          "title": "Đàn Chim Việt",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-03.mp3"
+        },
+        {
+          "title": "Dòng Sông Quê Em Dòng Sông Quê Anh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-05.mp3"
+        },
+        {
+          "title": "Gởi Người Em Gái",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-06.mp3"
+        },
+        {
+          "title": "Gửi Gió Cho Mây Ngàn Bay",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-07.mp3"
+        },
+        {
+          "title": "Hướng Về Hà Nội",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-08.mp3"
+        },
+        {
+          "title": "Mưa Chiều Kỉ Niệm",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-09.mp3"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-10.mp3"
+        },
+        {
+          "title": "Tà Áo Xanh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-11.mp3"
+        },
+        {
+          "title": "Tra Lai Ten Cho Em",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-12.mp3"
+        },
+        {
+          "title": "Trước Ngày Hội Bắn - Beat",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-13.mp3"
+        },
+        {
+          "title": "Xóm Đêm",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-8e297e/track-14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32",
+      "title": "Phuong Thanh & Bang Kieu - Chi Toi",
+      "creator": "Bằng Kiều CDs",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32",
+      "tracks": [
+        {
+          "title": "Chi Toi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-01.flac"
+        },
+        {
+          "title": "Con Mai Noi Day",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-02.flac"
+        },
+        {
+          "title": "Nguoi Tinh Thuo Nao",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-03.flac"
+        },
+        {
+          "title": "Rong Reu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-04.flac"
+        },
+        {
+          "title": "Trai Tim Hoa Da",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-05.flac"
+        },
+        {
+          "title": "Con Gio Thoang",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-06.flac"
+        },
+        {
+          "title": "Hoang Vang",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-07.flac"
+        },
+        {
+          "title": "Mot Ngay Than Tien",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-08.flac"
+        },
+        {
+          "title": "Ben Troi Hiu Quanh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-09.flac"
+        },
+        {
+          "title": "Them Mot Lan Yen Thuong",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-10.flac"
+        },
+        {
+          "title": "Hoa Tau Chi Toi (Karaoke)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-11.flac"
+        }
+      ]
     }
   ]
 };
