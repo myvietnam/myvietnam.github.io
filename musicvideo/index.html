@@ -320,8 +320,15 @@ function featuredSlides() {
   return (ALL_YT || []).filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 10);
 }
 function slideThumb(it) {
-  var u = it.thumb || '';
-  return u.replace('/hqdefault.jpg', '/maxresdefault.jpg');
+  // Use the verified hqdefault thumbnail directly. Upgrading to
+  // maxresdefault breaks for videos with no HD thumbnail: i.ytimg.com
+  // answers 404 with the grey "no thumbnail" placeholder as the body,
+  // which the browser renders instead of firing onerror, so the slide
+  // shows the grey placeholder and the hqdefault fallback never runs.
+  // Seen Dec 9 on the DIVAS slide; sweep of all 105 items found 16
+  // with no maxres (5 of the 10 featured slides), while every
+  // hqdefault returns 200.
+  return it.thumb || '';
 }
 function showSlide(i) {
   if (!SLIDES.length) return;
