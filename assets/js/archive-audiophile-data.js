@@ -63351,7 +63351,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd22-37ef73/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd22-37ef73/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd22-37ef73",
       "tracks": [
         {
