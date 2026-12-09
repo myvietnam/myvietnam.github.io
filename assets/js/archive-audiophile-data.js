@@ -62715,6 +62715,286 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0-fix1/track-12.flac"
         }
       ]
+    },
+    {
+      "id": "nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11",
+      "title": "Jack Jezzro & Sam Levine - Dixieland Christmas {GHD5026}",
+      "creator": "Jack Jezzro Collection",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11",
+      "tracks": [
+        {
+          "title": "It's Beginning to Look a Lot Like Christmas",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-01.flac"
+        },
+        {
+          "title": "Home for the Holidays",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-02.flac"
+        },
+        {
+          "title": "Rudolf the Red Nosed Reindeer",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-03.flac"
+        },
+        {
+          "title": "Go Tell It on the Mountain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-04.flac"
+        },
+        {
+          "title": "Jingle Bells",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-05.flac"
+        },
+        {
+          "title": "Winter Wonderland",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-06.flac"
+        },
+        {
+          "title": "Deck the Halls",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-07.flac"
+        },
+        {
+          "title": "Up on the Housetop",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-08.flac"
+        },
+        {
+          "title": "God Rest Ye Merry Gentlemen",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-09.flac"
+        },
+        {
+          "title": "The Most Wonderful Time of the Year",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-10.flac"
+        },
+        {
+          "title": "O Christmas Tree",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-11.flac"
+        },
+        {
+          "title": "Frosty the Snowman",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jack-jezzro-collection-1996-jack-jezzro-sam-l-0a8a11/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5",
+      "title": "Machine Head",
+      "creator": "Deep Purple",
+      "year": "1972",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5",
+      "tracks": [
+        {
+          "title": "Highway Star",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5/track-01.m4a"
+        },
+        {
+          "title": "Maybe I'm A Leo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5/track-02.m4a"
+        },
+        {
+          "title": "Pictures Of Home",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5/track-03.m4a"
+        },
+        {
+          "title": "Never Before",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5/track-04.m4a"
+        },
+        {
+          "title": "Smoke On The Water",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5/track-05.m4a"
+        },
+        {
+          "title": "Lazy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5/track-06.m4a"
+        },
+        {
+          "title": "Space Truckin'",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--4ff8e5/track-07.m4a"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f",
+      "title": "Vintage Reggae Café voL.2  2o14",
+      "creator": "Vintage Reggae Cafe CD1-9",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38",
+      "title": "Peter, Paul And Mary",
+      "creator": "Peter, Paul And Mary",
+      "year": "1962",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38",
+      "tracks": [
+        {
+          "title": "Early In The Morning",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-01.m4a"
+        },
+        {
+          "title": "500 Miles",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-02.m4a"
+        },
+        {
+          "title": "Sorrow",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-03.m4a"
+        },
+        {
+          "title": "This Train",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-04.m4a"
+        },
+        {
+          "title": "Bamboo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-05.m4a"
+        },
+        {
+          "title": "It's Raining",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-06.m4a"
+        },
+        {
+          "title": "If I Had My Way",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-07.m4a"
+        },
+        {
+          "title": "Cruel War",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-08.m4a"
+        },
+        {
+          "title": "Lemon Tree",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-09.m4a"
+        },
+        {
+          "title": "If I Had A Hammer",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-10.m4a"
+        },
+        {
+          "title": "Autumn To May",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-11.m4a"
+        },
+        {
+          "title": "Where Have All The Flowers Gone",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38/track-12.m4a"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce",
+      "title": "Vintage Reggae Café voL.3 2o15",
+      "creator": "Vintage Reggae Cafe 9 Cds",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-d9a7ce/track-12.flac"
+        }
+      ]
     }
   ]
 };
