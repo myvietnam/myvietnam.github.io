@@ -63359,6 +63359,22 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd22-37ef73/track-01.ape"
         }
       ]
+    },
+    {
+      "id": "nhac-khong-loi-violin-masterworks-collection-cd23-2d72c6",
+      "title": "CD23",
+      "creator": "Violin MasterWorks Collection",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd23-2d72c6/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd23-2d72c6",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd23-2d72c6/track-01.ape"
+        }
+      ]
     }
   ]
 };
