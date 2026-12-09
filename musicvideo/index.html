@@ -354,7 +354,12 @@ function switchChannel(id) {
 }
 function liveSearch(term) {
   term = (term || '').trim();
-  if (!term) { switchChannel(currentChannel === 'all' ? 'all' : currentChannel); return; }
+  if (!term) {
+    switchChannel(currentChannel === 'all' ? 'all' : currentChannel);
+    // Clear the stale "found N results" banner from the last live search.
+    setStatus('Đã tải ' + currentItems.length + ' video · Loaded ' + currentItems.length + ' videos.', false);
+    return;
+  }
   setStatus('Đang tìm “' + term + '” trên archive.org… / Searching archive.org…', false);
   var creatorOr = CHANNELS.map(function (c) {
     return c.id === 'maseco' ? 'creator:Maseco' : 'creator:"' + c.name + '"';
