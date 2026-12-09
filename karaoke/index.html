@@ -86,6 +86,18 @@
   .pop-track .t span { color:var(--muted); font-size:0.9rem; display:block; }
   .pop-track button { min-width:56px; min-height:48px; border-radius:10px; border:1px solid var(--line); background:var(--panel2); font-size:1.05rem; }
   .key-badge { display:inline-block; font-size:0.85rem; border:1px solid var(--accent2); color:var(--accent); border-radius:6px; padding:0.05rem 0.45rem; margin-left:0.4rem; vertical-align:middle; }
+  /* Channel shelves (like the Audio Player): one shelf per source/channel,
+     a few items shown, "Xem tất cả" expands to all. */
+  .shelf-head { display:flex; align-items:baseline; justify-content:space-between; gap:0.8rem; margin:0.9rem 0 0.3rem; }
+  .shelf-head h4 { margin:0; font-size:1.15rem; overflow-wrap:anywhere; }
+  .shelf-head h4 span { color:var(--muted); font-size:0.95rem; font-weight:400; }
+  .shelf-more { background:none; border:0; color:var(--accent); font-size:1rem; font-weight:700; cursor:pointer; padding:0.2rem 0; white-space:nowrap; }
+  .shelf-more:hover { text-decoration:underline; }
+  /* Cleaner cards and rows: long titles clamp instead of wrapping forever. */
+  .pl-card.yt-pl b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .pl-card.yt-pl .meta { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .pop-track .t span { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .track .t span { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .needs-video { color:var(--warn); font-size:0.9rem; }
   section.panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; margin-bottom:1rem; }
   h2 { font-size:1.3rem; margin:0 0 0.6rem; }
@@ -305,6 +317,7 @@
     <ul>
       <li><b>Cửa sổ video:</b> khung video 16:9 ở đầu trang là sân khấu chính — hiện video và lời cùng lúc. Video YouTube: lời LRCLIB chạy ở dải dưới khung (tắt bằng nút “Lời · Lyrics” vì video đã có lời sẵn). Đĩa DVD/MV: video MP4 trong khung, lời đã có trên video. Bài chỉ có audio (Bản gốc): khung trở thành màn hình karaoke — lời lớn trên nền tối cùng ảnh bìa album. Nút “⛶ Toàn màn hình” mở khung đầy màn hình TV. / <b>Video window:</b> the 16:9 window at the top is the main stage — video and lyrics together. YouTube videos: LRCLIB lyrics run in a strip at the bottom (hide with “Lời · Lyrics” since the video already has lyrics). DVD/MV: the MP4 plays in the window with its on-screen lyrics. Audio-only songs (Original): the window becomes a karaoke screen — big synced lyrics over the album cover. “⛶ Fullscreen” fills the TV screen.</li>
       <li><b>Trình chiếu MV:</b> khi chưa phát bài nào, khung video tự xoay 50 MV karaoke ngẫu nhiên từ các hãng khác nhau, mỗi 6 giây đổi một MV — bấm ▶ để xem MV đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn MV. Mỗi lần mở trang là một bộ 50 MV khác nhau. / <b>MV slideshow:</b> when nothing is playing, the video window auto-rotates 50 random karaoke MVs from different channels, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Every visit shows a different set of 50.</li>
+      <li><b>Kênh &amp; danh sách gọn:</b> playlist YouTube và DVD/MV được gom theo kênh — mỗi kênh chỉ hiện vài mục, bấm “Xem tất cả” để mở hết, “Thu gọn” để xếp lại. / <b>Channel shelves:</b> YouTube playlists and DVD/MVs are grouped by channel — each shelf shows a few items, press “Xem tất cả” to expand it, “Thu gọn” to collapse it again.</li>
       <li><b>Chế độ Bản gốc:</b> hát theo bản thu có lời trong thư viện — dùng được với mọi bài. / <b>Original:</b> sing along to the vocal recording — works for every song.</li>
       <li><b>Bản karaoke:</b> chỉ hiện khi bài đó có sẵn bản karaoke trong thư viện (hiện có 16 bài). / <b>Karaoke version:</b> only when the library already holds a karaoke version of that song (16 tracks today).</li>
       <li><b>Hàng chờ &amp; đã hát:</b> hàng chờ và lịch sử bài đã hát đều lưu trên chính TV box — tắt trang mở lại vẫn còn nguyên, mở lại là hát tiếp từ chỗ cũ. Lịch sử giữ 100 bài gần nhất. Mục đầu trang (“Bản karaoke có sẵn trong thư viện”) hiện danh sách bài trong hàng chờ và bài đã hát; bấm ▶ để hát lại, ＋ để thêm lại vào hàng chờ. 16 bản karaoke có sẵn vẫn xem được bằng nhóm “Bản karaoke” ở mục Duyệt theo album. / <b>Queue &amp; played:</b> the queue and the played history are saved on the TV box — close the page and reopen it, everything is still there. History keeps the last 100 songs. The top section shows queued and played songs; ▶ replays, ＋ re-adds to the queue. The 16 karaoke versions are still under the “Karaoke versions” filter in Browse.</li>
@@ -440,7 +453,7 @@ function playlistCardHTML(pl) {
   var subs = fmtSubs(pl.subscribers);
   var meta = esc(pl.channel || '') + (subs ? ' · ' + subs : '') + (pl.videoCount ? ' · ' + pl.videoCount + ' video' : '') + (pl.verified ? ' · ✓ đã kiểm chứng / verified' : ' · chưa kiểm chứng / unverified');
   var desc = pl.description ? '<p class="desc">' + esc(pl.description) + '</p>' : '';
-  return '<div class="pl-card"><b>' + esc(pl.title) + '</b>' +
+  return '<div class="pl-card yt-pl"><b>' + esc(pl.title) + '</b>' +
     '<p class="meta">' + meta + '</p>' + desc +
     '<div class="rowbtns"><button type="button" class="play" data-pl="' + esc(pl.playlistId) + '">▶ Phát playlist · Play playlist</button> ' +
     '<a href="https://www.youtube.com/playlist?list=' + esc(pl.playlistId) + '" target="_blank" rel="noopener">Mở trên YouTube · Open on YouTube ↗</a></div></div>';
@@ -450,6 +463,30 @@ var POP_CATS = [
   { id: 'nu', vi: 'Tone Nữ · Female', en: 'Female' },
   { id: 'songca', vi: 'Song Ca · Duet', en: 'Duet' }
 ];
+/* Channel shelves for the "More karaoke playlists" list (like the Audio
+   Player): one shelf per channel, 3 playlists shown, "Xem tất cả"
+   expands that channel to all its playlists, "Thu gọn" collapses it. */
+var SHELF_SHOW = 3;
+var expandedShelves = {};
+function renderMorePlaylists(rest) {
+  var byChannel = {};
+  var order = [];
+  rest.forEach(function (p) {
+    var c = p.channel || 'Kênh khác · Other channel';
+    if (!byChannel[c]) { byChannel[c] = []; order.push(c); }
+    byChannel[c].push(p);
+  });
+  order.sort(function (a, b) { return byChannel[b].length - byChannel[a].length; });
+  return order.map(function (c) {
+    var items = byChannel[c];
+    var open = !!expandedShelves[c];
+    var shown = open ? items : items.slice(0, SHELF_SHOW);
+    var subs = fmtSubs(items[0].subscribers);
+    var head = '<div class="shelf-head"><h4>' + esc(c) + ' <span>· ' + items.length + ' playlist' + (subs ? ' · ' + subs : '') + '</span></h4>' +
+      (items.length > SHELF_SHOW ? '<button type="button" class="shelf-more" data-shelf-more="' + esc(c) + '">' + (open ? 'Thu gọn · Show less' : 'Xem tất cả · See all') + '</button>' : '') + '</div>';
+    return head + shown.map(playlistCardHTML).join('');
+  }).join('');
+}
 function renderYouTubeSection() {
   var vk = $('yt-vocalkey'), more = $('yt-more'), pop = $('yt-popular');
   if (!vk) return;
@@ -457,7 +494,7 @@ function renderYouTubeSection() {
     var vocal = PLAYLISTS.filter(function (p) { return p.group === 'vocal-key'; });
     var rest = PLAYLISTS.filter(function (p) { return p.group !== 'vocal-key'; });
     vk.innerHTML = vocal.map(playlistCardHTML).join('') || '<p class="hint">Chưa có playlist theo tone. / No vocal-key playlists yet.</p>';
-    more.innerHTML = rest.map(playlistCardHTML).join('') || '<p class="hint">Chưa có thêm playlist. / No more playlists yet.</p>';
+    more.innerHTML = renderMorePlaylists(rest) || '<p class="hint">Chưa có thêm playlist. / No more playlists yet.</p>';
     $('yt-status').textContent = PLAYLISTS.length + ' playlist YouTube · ' + POPULAR.filter(function (t) { return !t.needsVideo; }).length + '/' + POPULAR.length + ' bài hay đã có video / popular tracks with a video.';
   } else if (PLAYLIST_LOADED) {
     vk.innerHTML = '<p class="hint">Không tải được danh sách playlist — thử tải lại trang. / Could not load the playlist list — reload the page.</p>';
@@ -581,6 +618,8 @@ function ytSearch() {
 /* ---------- Karaoke DVDs / MVs on archive.org ---------- */
 var DVDS = [];              // from dvds.json (verified playable MP4s)
 var DVD_LOADED = false;
+var DVD_SHELF_SHOW = 4;     // items shown per creator before "Xem tất cả"
+var expandedDvdGroups = {};
 function dvdGroupName(c) { return c || 'Karaoke khác · Other karaoke'; }
 function renderDvds() {
   var box = $('dvd-list');
@@ -598,14 +637,19 @@ function renderDvds() {
   list.forEach(function (d) { var g = dvdGroupName(d.creator); (groups[g] = groups[g] || []).push(d); });
   var names = Object.keys(groups).sort(function (a, b) { var fa = fold(a), fb = fold(b); return fa < fb ? -1 : fa > fb ? 1 : 0; });
   box.innerHTML = names.map(function (g) {
-    var rows = groups[g].map(function (d) {
+    var items = groups[g];
+    var open = !!expandedDvdGroups[g] || !!q; // a filter search shows all matches
+    var shown = open ? items : items.slice(0, DVD_SHELF_SHOW);
+    var rows = shown.map(function (d) {
       var idx = DVDS.indexOf(d);
       var meta = esc(d.creator || '') + (d.year ? ' · ' + esc(d.year) : '') + (d.tracks > 1 ? ' · ' + d.tracks + ' video' : '');
       return '<div class="track"><div class="t"><b>' + esc(d.title) + '</b><span>' + meta + '</span></div>' +
         '<button type="button" class="play" data-dvd="' + idx + '" title="Xem video / Watch video">▶</button>' +
         '<a href="https://archive.org/details/' + esc(d.id) + '" target="_blank" rel="noopener" title="Mở trên archive.org / Open on archive.org">↗</a></div>';
     }).join('');
-    return '<p class="pop-cat">' + esc(g) + ' · ' + groups[g].length + '</p>' + rows;
+    var moreBtn = (!open && items.length > DVD_SHELF_SHOW)
+      ? '<button type="button" class="shelf-more" data-dvd-more="' + esc(g) + '" style="display:block;margin:0.1rem 0 0.6rem">Xem tất cả (' + items.length + ') · See all</button>' : '';
+    return '<p class="pop-cat">' + esc(g) + ' · ' + items.length + '</p>' + rows + moreBtn;
   }).join('') || '<p class="hint">Không tìm thấy DVD / MV nào. / No DVDs / MVs found.</p>';
 }
 function playDvd(idx) {
@@ -1603,7 +1647,7 @@ function seekYT(sec) { if (ytPlayer && ytPlayer.seekTo) { try { ytPlayer.seekTo(
 
 /* ---------- events ---------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-play],[data-add],[data-cat],[data-qplay],[data-qup],[data-qdown],[data-qdel],[data-qpri],[data-pl],[data-pop],[data-ytv],[data-dvd],[data-fav],[data-keyshift],[data-ml-play],[data-ml-queue],[data-ml-rm],[data-ml-del]');
+  var el = e.target.closest('[data-play],[data-add],[data-cat],[data-qplay],[data-qup],[data-qdown],[data-qdel],[data-qpri],[data-pl],[data-pop],[data-ytv],[data-dvd],[data-fav],[data-keyshift],[data-ml-play],[data-ml-queue],[data-ml-rm],[data-ml-del],[data-shelf-more],[data-dvd-more]');
   if (!el) return;
   if (el.hasAttribute('data-play')) playTrack(el.getAttribute('data-play'));
   else if (el.hasAttribute('data-add')) queueAdd(el.getAttribute('data-add'), true);
@@ -1623,6 +1667,8 @@ document.addEventListener('click', function (e) {
     var li = parseInt(dv.slice(0, ci), 10), dk = dv.slice(ci + 1);
     if (myLists[li]) { myLists[li].keys = myLists[li].keys.filter(function (k) { return k !== dk; }); saveMyLists(); renderMyLists(); }
   }
+  else if (el.hasAttribute('data-shelf-more')) { var sc = el.getAttribute('data-shelf-more'); expandedShelves[sc] = !expandedShelves[sc]; renderYouTubeSection(); }
+  else if (el.hasAttribute('data-dvd-more')) { var dg = el.getAttribute('data-dvd-more'); expandedDvdGroups[dg] = !expandedDvdGroups[dg]; renderDvds(); }
   else if (el.hasAttribute('data-pl')) {
     var pid = el.getAttribute('data-pl');
     var pl = PLAYLISTS.filter(function (p) { return p.playlistId === pid; })[0];
