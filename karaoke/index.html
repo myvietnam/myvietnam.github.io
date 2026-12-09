@@ -93,22 +93,19 @@
   .shelf-head h4 span { color:var(--muted); font-size:0.95rem; font-weight:400; }
   .shelf-more { background:none; border:0; color:var(--accent); font-size:1rem; font-weight:700; cursor:pointer; padding:0.2rem 0; white-space:nowrap; }
   .shelf-more:hover { text-decoration:underline; }
-  /* DVD / MV shelves — Audio Player style: one shelf per creator (category),
-     cover-art cards in a responsive grid (2 cols phone, 3 / 4 / 5 wider). */
-  .dvd-grid { display:grid; gap:18px 14px; grid-template-columns:repeat(2, minmax(0, 1fr)); margin-bottom:0.9rem; }
-  @media (min-width:560px) { .dvd-grid { grid-template-columns:repeat(3, minmax(0, 1fr)); } }
-  @media (min-width:860px) { .dvd-grid { grid-template-columns:repeat(4, minmax(0, 1fr)); } }
-  @media (min-width:1080px) { .dvd-grid { grid-template-columns:repeat(5, minmax(0, 1fr)); } }
-  .dvd-card { min-width:0; }
-  .dvd-cover { display:block; width:100%; padding:0; border:0; background:var(--panel2); border-radius:14px; overflow:hidden; position:relative; aspect-ratio:1; cursor:pointer; }
-  .dvd-cover img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-  .dvd-cover img.broken { display:none; }
-  .dvd-fallback { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:2.6rem; font-weight:800; color:var(--accent); background:var(--panel2); }
-  .dvd-fab { position:absolute; right:10px; bottom:10px; width:46px; height:46px; border-radius:50%; background:rgba(204,0,0,0.92); color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.2rem; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
-  .dvd-card h3 { margin:10px 0 2px; font-size:0.95rem; font-weight:600; line-height:1.3; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; overflow-wrap:anywhere; }
-  .dvd-card .dvd-sub { margin:0; color:var(--muted); font-size:0.82rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .dvd-card .dvd-link { color:var(--muted); font-size:0.8rem; text-decoration:none; }
-  .dvd-card .dvd-link:hover { text-decoration:underline; }
+  /* DVD / MV shelves — Audio Player "continue listening" rows: one shelf
+     per creator (category), compact rows with a small square cover, title
+     and a red ▶. Rows save space vs the old square-card grid. */
+  .dvd-list { display:grid; gap:10px; margin-bottom:0.9rem; }
+  .dvd-row { display:flex; gap:12px; align-items:center; width:100%; text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:10px; cursor:pointer; color:var(--text); font:inherit; }
+  .dvd-row .dvd-thumb { position:relative; width:56px; height:56px; border-radius:9px; overflow:hidden; flex:none; background:var(--panel2); }
+  .dvd-row .dvd-thumb img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .dvd-row .dvd-thumb img.broken { display:none; }
+  .dvd-row .dvd-thumb .dvd-fallback { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:1.4rem; font-weight:800; color:var(--accent); background:var(--panel2); }
+  .dvd-row .dvd-t { flex:1; min-width:0; }
+  .dvd-row .dvd-t b { display:block; font-size:1.05rem; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .dvd-row .dvd-t span { color:var(--muted); font-size:0.9rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
+  .dvd-row .dvd-fab { width:48px; height:48px; border-radius:50%; background:rgba(204,0,0,0.92); color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.1rem; flex:none; box-shadow:0 6px 18px rgba(0,0,0,0.35); }
   /* Cleaner cards and rows: long titles clamp instead of wrapping forever. */
   .pl-card.yt-pl b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .pl-card.yt-pl .meta { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
@@ -310,7 +307,7 @@
 
     <section class="panel" aria-label="Karaoke DVDs and MVs on archive.org">
       <h2>DVD / MV Karaoke trên archive.org <span class="en">· Karaoke DVDs / MVs on archive.org</span></h2>
-      <p class="hint">Đĩa karaoke và DVD ca nhạc / MV trên archive.org — bấm ảnh bìa (hoặc ▶) trên một đĩa để xem video ngay trong trang (file MP4, không tải về). Gồm đĩa karaoke (Synergy, Thúy Nga Karaoke, VCD karaoke tiếng Việt) và DVD ca nhạc (Paris By Night, Asia) — hát theo phần trình diễn. Một số DVD chỉ có file ISO nên không xem được trong trình duyệt (ví dụ Paris By Night Karaoke 09 và 71) và không có trong danh sách này. / Karaoke discs and music-video DVDs on archive.org — press a disc's cover (or ▶) to watch it right here (MP4, no downloading). Karaoke discs (Synergy, Thúy Nga Karaoke, Vietnamese VCD karaoke) plus concert DVDs (Paris By Night, Asia) — sing along to the performances. Some DVDs are ISO-only and cannot play in a browser (e.g. Paris By Night Karaoke 09 and 71) and are not listed.</p>
+      <p class="hint">Đĩa karaoke và DVD ca nhạc / MV trên archive.org — bấm một hàng để xem video ngay trong trang (file MP4, không tải về). Gồm đĩa karaoke (Synergy, Thúy Nga Karaoke, VCD karaoke tiếng Việt) và DVD ca nhạc (Paris By Night, Asia) — hát theo phần trình diễn. Một số DVD chỉ có file ISO nên không xem được trong trình duyệt (ví dụ Paris By Night Karaoke 09 và 71) và không có trong danh sách này. / Karaoke discs and music-video DVDs on archive.org — press a row to watch it right here (MP4, no downloading). Karaoke discs (Synergy, Thúy Nga Karaoke, Vietnamese VCD karaoke) plus concert DVDs (Paris By Night, Asia) — sing along to the performances. Some DVDs are ISO-only and cannot play in a browser (e.g. Paris By Night Karaoke 09 and 71) and are not listed.</p>
       <p class="meta" id="dvd-now"></p>
       <input id="dvd-filter" type="search" placeholder="Lọc DVD / MV theo tên hoặc hãng… / Filter DVDs / MVs by title or creator…" autocomplete="off">
       <div id="dvd-list"><p class="hint">Đang tải danh sách DVD / MV… / Loading DVDs / MVs…</p></div>
@@ -351,7 +348,7 @@
       <li><b>Ưu tiên (★):</b> bấm ★ trên một bài trong hàng chờ để đưa bài đó lên hát ngay sau bài đang phát, không làm ngắt bài đang hát (kiểu Smart Karaoke Player / MKPlayer). Bài ưu tiên được tô sáng và gắn nhãn “★ Ưu tiên · Priority”; hát xong là hết ưu tiên. Trạng thái ưu tiên lưu cùng hàng chờ. / <b>Priority (★):</b> press ★ on a queued song to make it play right after the current song, without interrupting the singer (Smart Karaoke Player / MKPlayer style). Priority songs are highlighted and labelled; the flag clears once the song plays. Priority is saved with the queue.</li>
       <li><b>Bỏ qua (⏭):</b> nút “Bỏ qua · Skip” ở đầu trang phát (hoặc phím <span class="kbd">S</span> / <span class="kbd">N</span>) bỏ bài đang hát và chuyển sang bài tiếp theo trong hàng chờ. / <b>Skip (⏭):</b> the “Bỏ qua · Skip” button at the top of the player (or the <span class="kbd">S</span> / <span class="kbd">N</span> keys) skips the current song and moves to the next in the queue.</li>
       <li><b>YouTube karaoke:</b> mở video karaoke trên YouTube (nhúng chính thức, không tải về). Chỉ những bài đã có video trong danh sách mới dùng được — mục “Video karaoke YouTube” có <b>29 video đã kiểm chứng</b> (xem <code>karaoke/videos.json</code>), xoay vòng bằng nút “Tải thêm” — bấm “▶” để phát trong khung video. Mục “Tìm karaoke trên YouTube” tìm trong thư viện đã kiểm chứng, hoặc dán link YouTube để phát ngay. Nếu bài có nhiều video, chọn tone trong hộp xổ xuống trên khung video. Mục “YouTube Karaoke” có 27 playlist chính thức từ Hiếu Organ (~4,8 triệu subs), Karaoke Tuấn Cò (~2 triệu), Karaoke Huỳnh Lê (~1,4 triệu), Thúy Nga Paris By Night Karaoke, ASIA Karaoke và Thích Nghe Nhạc Sống — bấm “▶ Phát playlist” để hát cả playlist, hoặc “Mở trên YouTube” để xem trên YouTube. 4 playlist theo tone (Nam / Nữ / Song Ca / Liên Khúc) và 15 bài hay theo tone, hầu hết đã có video Hiếu Organ đã kiểm chứng. / <b>YouTube karaoke:</b> plays an official YouTube embed (no downloading). Only mapped songs work — the “YouTube karaoke videos” list has <b>29 verified videos</b> (see <code>karaoke/videos.json</code>), rotating with the “Load more” button — press “▶” to play in the video window. “Search YouTube karaoke” searches the verified library, or paste a YouTube link to play it right away. The “YouTube Karaoke” section has 27 official playlists from Hiếu Organ (~4.8M subs), Karaoke Tuấn Cò (~2M), Karaoke Huỳnh Lê (~1.4M), Thúy Nga Paris By Night Karaoke, ASIA Karaoke and Thích Nghe Nhạc Sống — “▶ Phát playlist” plays the whole playlist, “Mở trên YouTube” opens it on YouTube. Four vocal-key playlists (Male / Female / Duet / Medley) and 15 popular tracks by key, most with a verified Hiếu Organ video.</li>
-      <li><b>DVD / MV trên archive.org:</b> mục “DVD / MV Karaoke trên archive.org” liệt kê 279 đĩa karaoke và DVD ca nhạc đã kiểm chứng có file MP4 xem được, xếp theo hãng, mỗi đĩa có ảnh bìa (Synergy, Thúy Nga, Asia, Maseco, Vân Sơn, VCD karaoke tiếng Việt…) — bấm ảnh bìa hoặc ▶ để xem video trong khung video ở đầu trang; đĩa có nhiều video thì bấm ↗ để xem các video còn lại trên archive.org. Lọc nhanh bằng ô tìm kiếm của mục. Trang <a href="../musicvideo/">Music Video</a> xem MV theo kênh. / <b>DVDs / MVs on archive.org:</b> the “Karaoke DVDs / MVs on archive.org” section lists 279 verified karaoke discs and concert DVDs with playable MP4s, grouped by creator with a cover image on each disc (Synergy, Thúy Nga, Asia, Maseco, Vân Sơn, Vietnamese VCD karaoke…) — press the cover or ▶ to watch the video in the video window at the top of the page; for multi-video discs press ↗ to see the rest on archive.org. Filter with the section's search box. The <a href="../musicvideo/">Music Video</a> page browses MVs by channel.</li>
+      <li><b>DVD / MV trên archive.org:</b> mục “DVD / MV Karaoke trên archive.org” liệt kê 279 đĩa karaoke và DVD ca nhạc đã kiểm chứng có file MP4 xem được, xếp theo hãng thành từng hàng gọn có ảnh bìa nhỏ (Synergy, Thúy Nga, Asia, Maseco, Vân Sơn, VCD karaoke tiếng Việt…) — bấm một hàng để xem video trong khung video ở đầu trang; đĩa có nhiều video thì bấm link archive.org hiện trong khung video để xem các video còn lại. Lọc nhanh bằng ô tìm kiếm của mục. Trang <a href="../musicvideo/">Music Video</a> xem MV theo kênh. / <b>DVDs / MVs on archive.org:</b> the “Karaoke DVDs / MVs on archive.org” section lists 279 verified karaoke discs and concert DVDs with playable MP4s, grouped by creator in compact rows with a small cover (Synergy, Thúy Nga, Asia, Maseco, Vân Sơn, Vietnamese VCD karaoke…) — press a row to watch the video in the video window at the top of the page; for multi-video discs use the archive.org link shown in the video window to see the rest. Filter with the section's search box. The <a href="../musicvideo/">Music Video</a> page browses MVs by channel.</li>
       <li><b>Đăng nhập YouTube:</b> bấm “🔑 Đăng nhập YouTube” để mở YouTube trong Chrome trên TV box và đăng nhập một lần bằng tài khoản Google của bạn. Ứng dụng không tự đăng nhập giúp bạn và không biết tài khoản có Premium hay không — nhưng các video nhúng sẽ dùng chung phiên đăng nhập đó, nên nếu tài khoản có YouTube Premium thì video phát không quảng cáo. / <b>YouTube log in:</b> press “🔑 Đăng nhập YouTube” to open YouTube in Chrome on the TV box and sign in once with your Google account. The app cannot sign you in and cannot tell whether the account has Premium — but embedded videos share that browser session, so if the account has YouTube Premium they play without ads.</li>
       <li><b>Yêu thích (★):</b> bấm ★ trên một bài để đánh dấu yêu thích — bấm lại để bỏ. Nhóm “★ Yêu thích” ở mục Duyệt theo album liệt kê tất cả bài đã đánh dấu. / <b>Favourites (★):</b> press ★ on a song to mark it a favourite — press again to unmark. The “★ Favourites” filter in Browse lists them all.</li>
       <li><b>Danh sách của tôi:</b> thêm bài vào hàng chờ, đặt tên rồi bấm “💾 Lưu hàng chờ” để lưu thành một danh sách hát (ví dụ “Tối thứ 7”, “Bolero hay”). Mỗi danh sách có “▶ Phát tất cả” và “＋ Thêm tất cả vào hàng chờ”, xóa từng bài bằng ✕, xóa cả danh sách bằng “✕ Xóa danh sách”. Lưu trên TV box. / <b>My lists:</b> build a queue, name it, press “💾 Save queue” to keep it as a singing list (e.g. “Saturday night”, “Best bolero”). Each list has “▶ Play all” and “＋ Queue all”, ✕ removes one song, “✕ Delete list” removes the list. Saved on the TV box.</li>
@@ -672,19 +669,16 @@ function renderDvds() {
       var idx = DVDS.indexOf(d);
       var sub = (d.year ? esc(d.year) : '') + (d.tracks > 1 ? (d.year ? ' · ' : '') + d.tracks + ' video' : '');
       var initial = esc((d.title || '?').replace(/^\s+/, '').charAt(0).toUpperCase());
-      return '<div class="dvd-card">' +
-        '<button type="button" class="dvd-cover" data-dvd="' + idx + '" title="Xem video / Watch video">' +
-        '<span class="dvd-fallback" aria-hidden="true">' + initial + '</span>' +
-        '<img src="https://archive.org/services/img/' + encodeURIComponent(d.id) + '" alt="" loading="lazy" onerror="this.classList.add(\'broken\')">' +
-        '<span class="dvd-fab" aria-hidden="true">▶</span></button>' +
-        '<h3>' + esc(d.title) + '</h3>' +
-        '<p class="dvd-sub">' + (sub || '&nbsp;') + '</p>' +
-        '<a class="dvd-link" href="https://archive.org/details/' + esc(d.id) + '" target="_blank" rel="noopener">archive.org ↗</a></div>';
+      return '<button type="button" class="dvd-row" data-dvd="' + idx + '" title="Xem video / Watch video">' +
+        '<span class="dvd-thumb"><span class="dvd-fallback" aria-hidden="true">' + initial + '</span>' +
+        '<img src="https://archive.org/services/img/' + encodeURIComponent(d.id) + '" alt="" loading="lazy" onerror="this.classList.add(\'broken\')"></span>' +
+        '<span class="dvd-t"><b>' + esc(d.title) + '</b><span>' + (sub || '&nbsp;') + '</span></span>' +
+        '<span class="dvd-fab" aria-hidden="true">▶</span></button>';
     }).join('');
     var moreBtn = (!q && items.length > DVD_SHELF_SHOW)
       ? '<button type="button" class="shelf-more" data-dvd-more="' + esc(g) + '">' + (open ? 'Thu gọn · Show less' : 'Xem tất cả (' + items.length + ') · See all') + '</button>' : '';
     return '<div class="shelf-head"><h4>' + esc(g) + ' <span>· ' + items.length + '</span></h4>' + moreBtn + '</div>' +
-      '<div class="dvd-grid">' + cards + '</div>';
+      '<div class="dvd-list">' + cards + '</div>';
   }).join('') || '<p class="hint">Không tìm thấy DVD / MV nào. / No DVDs / MVs found.</p>';
 }
 function playDvd(idx) {
