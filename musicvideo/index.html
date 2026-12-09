@@ -27,7 +27,8 @@
   .status { padding:0.6rem 0.9rem; border:1px solid var(--line); border-radius:10px; background:var(--panel); color:var(--muted); font-size:1rem; margin-bottom:1rem; }
   .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
   #mv-player-wrap { position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:12px; overflow:hidden; }
-  #mv-player-wrap video, #mv-player-wrap iframe { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
+  #mv-player-wrap video { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
+  .novideo { color:var(--warn); font-size:0.9rem; }
   #mv-title { font-size:1.6rem; font-weight:700; margin:0.6rem 0 0; }
   #mv-meta { font-size:1.1rem; color:var(--muted); margin:0; }
   .rowbtns { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0.7rem 0 0.2rem; }
@@ -71,7 +72,6 @@
     <h2>Đang xem <span class="en">· Now watching</span></h2>
     <div id="mv-player-wrap">
       <video id="mv-video" controls preload="metadata" style="display:none"></video>
-      <iframe id="mv-embed" title="archive.org embed" style="display:none" allowfullscreen></iframe>
       <div id="mv-empty" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);padding:1rem;text-align:center">Chọn một video bên dưới để xem. / Pick a video below to watch.</div>
     </div>
     <p id="mv-title">Chưa chọn video nào</p>
@@ -118,7 +118,7 @@
     <h2>Giới thiệu <span class="en">· About</span></h2>
     <ul class="about">
       <li><b>Nguồn video:</b> toàn bộ video lấy từ <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Synergy Music Corporation, Vân Sơn Entertainment, Maseco) — <b>không phải YouTube</b>, không cần đăng nhập, không quảng cáo. / <b>Video sources:</b> everything comes from <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Synergy Music Corporation, Vân Sơn Entertainment, Maseco) — <b>not YouTube</b>, no sign-in, no ads.</li>
-      <li><b>Phát video:</b> ưu tiên file MP4 trực tiếp trong trình phát của trang; nếu một mục không có file MP4 xem được thì dùng khung nhúng archive.org. Một số DVD chỉ có file ISO nên không xem được trong trình duyệt và không có trong danh sách. / <b>Playback:</b> direct MP4 files in this page's own player first; items with no playable MP4 fall back to the archive.org embed. Some DVDs are ISO-only and cannot play in a browser, so they are not listed.</li>
+      <li><b>Phát video:</b> ưu tiên file MP4 trực tiếp trong trình phát của trang. Mục nào không có file MP4 xem được sẽ hiện “Không có video phát được” kèm liên kết mở trên archive.org (thường là đĩa VCD/ISO, ví dụ “MYMP: Under The Covers”) — không hiện khung nhúng đen. / <b>Playback:</b> direct MP4 files in this page's own player first. Items with no playable MP4 show “No playable video” with a link to open them on archive.org (usually VCD/ISO discs, e.g. “MYMP: Under The Covers”) — no dead black embed.</li>
       <li><b>Không có:</b> trang này là trang tĩnh — <b>không đăng nhập, không tải lên, không bình luận, không gợi ý theo lịch sử xem, không đếm lượt xem</b>. Chỉ có tìm kiếm, xem theo kênh, hàng chờ, xem sau và danh sách phát. / <b>Not included:</b> this is a static page — <b>no sign-in, no uploads, no comments, no watch-history recommendations, no view counts</b>. Only search, browse by channel, queue, watch later and playlists.</li>
       <li><b>Karaoke:</b> muốn hát karaoke thì qua trang <a href="../karaoke/">Karaoke TV</a> — trang này chỉ để xem MV. / <b>Karaoke:</b> to sing karaoke, use the <a href="../karaoke/">Karaoke TV</a> page — this page is for watching MVs.</li>
     </ul>
@@ -203,24 +203,34 @@ function pickMp4(files) {
   var plain = mp4s.filter(function (f) { return f.format === 'MPEG4' && f.name.indexOf('.ia.') === -1; });
   return (plain[0] || mp4s[0]).name;
 }
+/* Resolve a playable MP4 for an item via the archive.org metadata API.
+   Returns {mp4} when one exists, {none:true} when the metadata loaded and
+   no playable MP4 exists (VCD/ISO-only items — never show the dead embed
+   for these), {unknown:true} when the check itself failed (network).
+   Results are cached (localStorage, 100 entries) so a checked item is
+   marked in the grid on later visits. Legacy cached {embed:true} entries
+   from the old embed fallback are treated as unknown and re-checked. */
 function resolveMp4(item) {
   var cached = mp4cache[item.id];
-  if (cached) return Promise.resolve(cached);
+  if (cached && cached.mp4) return Promise.resolve(cached);
+  if (cached && cached.none) return Promise.resolve(cached);
   return fetch('https://archive.org/metadata/' + encodeURIComponent(item.id)).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
   }).then(function (m) {
     var name = pickMp4(m.files || []);
-    var res = name ? { mp4: 'https://archive.org/download/' + item.id + '/' + encodeURIComponent(name) } : { embed: true };
+    var res = name ? { mp4: 'https://archive.org/download/' + item.id + '/' + encodeURIComponent(name) } : { none: true };
     mp4cache[item.id] = res;
     saveMp4Cache();
     return res;
-  }).catch(function () { return { embed: true }; });
+  }).catch(function () { return { unknown: true }; });
 }
 
 /* ---------- grid ---------- */
 function cardHTML(it) {
   var meta = esc(it.creator || '') + (it.year ? ' · ' + esc(it.year) : '');
+  var noVideo = mp4cache[it.id] && mp4cache[it.id].none;
+  if (noVideo) meta += ' · <span class="novideo">Không có video phát được · No playable video</span>';
   return '<div class="card' + (currentItem && currentItem.id === it.id ? ' current' : '') + '">' +
     '<button type="button" class="thumb" data-watch="' + esc(it.id) + '" title="Xem / Watch"><img src="https://archive.org/services/img/' + esc(it.id) + '" alt="" loading="lazy"></button>' +
     '<div class="t"><b>' + esc(it.title) + '</b><span>' + meta + '</span></div>' +
@@ -329,20 +339,25 @@ function liveSearch(term) {
 
 /* ---------- player ---------- */
 function showVideo(item, res) {
-  var v = $('mv-video'), f = $('mv-embed');
-  $('mv-empty').style.display = 'none';
+  var v = $('mv-video'), empty = $('mv-empty');
+  var iaLink = '<a href="https://archive.org/details/' + encodeURIComponent(item.id) + '" target="_blank" rel="noopener">archive.org ↗</a>';
   if (res.mp4) {
-    f.style.display = 'none';
-    f.src = '';
+    empty.style.display = 'none';
     v.style.display = 'block';
     v.src = res.mp4;
     v.play().catch(function () {});
+  } else if (res.none) {
+    v.style.display = 'none';
+    v.removeAttribute('src');
+    v.load();
+    empty.innerHTML = 'Không có video phát được · No playable video — mục này chỉ có file VCD/ISO nên không xem được trong trình duyệt. Mở trên archive.org để xem hoặc tải về: ' + iaLink;
+    empty.style.display = 'flex';
   } else {
     v.style.display = 'none';
     v.removeAttribute('src');
     v.load();
-    f.style.display = 'block';
-    f.src = 'https://archive.org/embed/' + encodeURIComponent(item.id);
+    empty.innerHTML = 'Không kiểm tra được video (lỗi mạng) — thử lại sau, hoặc mở trên archive.org: ' + iaLink + ' / Could not check the video (network error) — try again later, or open it on archive.org: ' + iaLink;
+    empty.style.display = 'flex';
   }
 }
 function playItem(item) {
@@ -361,6 +376,7 @@ function playItem(item) {
   resolveMp4(item).then(function (res) {
     if (!currentItem || currentItem.id !== item.id) return;
     showVideo(item, res);
+    if (res.none) renderGrid(); // show the "no playable video" badge on this card
   });
 }
 function findItem(id) {
