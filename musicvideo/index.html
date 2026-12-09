@@ -188,6 +188,7 @@ function loadUnplayable() {
     return r.json();
   }).then(function (data) {
     (data.unplayable || []).forEach(function (id) { UNPLAYABLE[id] = true; });
+    (data.excluded || []).forEach(function (id) { UNPLAYABLE[id] = true; }); // hand-added removals, e.g. single ads
     purgeExcluded();
   }).catch(function () { /* fail-soft: mp4cache + title rule still filter */ });
 }
