@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Music Video — Xem MV theo kênh trên archive.org | MyVietnam</title>
-<meta name="description" content="Xem video ca nhạc Việt theo kênh trên archive.org (Paris By Night, Asia, Synergy, Vân Sơn, Maseco): tìm kiếm, xem theo kênh, hàng chờ, xem sau, danh sách phát. Không phải YouTube, không cần đăng nhập.">
+<meta name="description" content="Xem video ca nhạc Việt theo kênh trên archive.org (Paris By Night, Asia, Vân Sơn, Maseco): tìm kiếm, xem theo kênh, hàng chờ, xem sau, danh sách phát. Không phải YouTube, không cần đăng nhập.">
 <style>
   :root { --bg:#14100f; --panel:#1f1a17; --panel2:#2a231f; --text:#f5efe9; --muted:#c9b8a8; --accent:#ffb347; --accent2:#ff8c1a; --ok:#7fd08a; --warn:#ff9d9d; --line:#3d332c; }
   * { box-sizing:border-box; }
@@ -117,7 +117,7 @@
   <section class="panel" aria-label="About">
     <h2>Giới thiệu <span class="en">· About</span></h2>
     <ul class="about">
-      <li><b>Nguồn video:</b> toàn bộ video lấy từ <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Synergy Music Corporation, Vân Sơn Entertainment, Maseco) — <b>không phải YouTube</b>, không cần đăng nhập, không quảng cáo. / <b>Video sources:</b> everything comes from <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Synergy Music Corporation, Vân Sơn Entertainment, Maseco) — <b>not YouTube</b>, no sign-in, no ads.</li>
+      <li><b>Nguồn video:</b> toàn bộ video lấy từ <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Vân Sơn Entertainment, Maseco) — <b>không phải YouTube</b>, không cần đăng nhập, không quảng cáo. / <b>Video sources:</b> everything comes from <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Vân Sơn Entertainment, Maseco) — <b>not YouTube</b>, no sign-in, no ads.</li>
       <li><b>Phát video:</b> ưu tiên file MP4 trực tiếp trong trình phát của trang. Mục nào không có file MP4 xem được (thường là đĩa VCD/ISO hoặc CD MP3, ví dụ “MYMP: Under The Covers”) và các video tổng hợp quảng cáo (“TỔNG HỢP QUẢNG CÁO”) đã được loại khỏi danh sách. / <b>Playback:</b> direct MP4 files in this page's own player first. Items with no playable MP4 (usually VCD/ISO discs or MP3 CDs, e.g. “MYMP: Under The Covers”) and ads compilations (“TỔNG HỢP QUẢNG CÁO”) are removed from the list.</li>
       <li><b>Không có:</b> trang này là trang tĩnh — <b>không đăng nhập, không tải lên, không bình luận, không gợi ý theo lịch sử xem, không đếm lượt xem</b>. Chỉ có tìm kiếm, xem theo kênh, hàng chờ, xem sau và danh sách phát. / <b>Not included:</b> this is a static page — <b>no sign-in, no uploads, no comments, no watch-history recommendations, no view counts</b>. Only search, browse by channel, queue, watch later and playlists.</li>
       <li><b>Karaoke:</b> muốn hát karaoke thì qua trang <a href="../karaoke/">Karaoke TV</a> — trang này chỉ để xem MV. / <b>Karaoke:</b> to sing karaoke, use the <a href="../karaoke/">Karaoke TV</a> page — this page is for watching MVs.</li>
@@ -138,7 +138,6 @@ function fold(s) {
 var CHANNELS = [
   { id: 'thuynga', name: 'Thúy Nga Productions', short: 'Thúy Nga · Paris By Night', q: 'creator:"Thúy Nga Productions" AND mediatype:movies' },
   { id: 'asia', name: 'Asia Entertainment', short: 'Asia', q: 'creator:"Asia Entertainment" AND mediatype:movies' },
-  { id: 'synergy', name: 'Synergy Music Corporation', short: 'Synergy', q: 'creator:"Synergy Music Corporation" AND mediatype:movies' },
   { id: 'vanson', name: 'Vân Sơn Entertainment', short: 'Vân Sơn', q: 'creator:"Vân Sơn Entertainment" AND mediatype:movies' },
   { id: 'maseco', name: 'Maseco', short: 'Maseco', q: 'creator:Maseco AND mediatype:movies' }
 ];
@@ -342,12 +341,14 @@ function switchChannel(id) {
     currentItems = [];
     CHANNELS.forEach(function (c) { mergeItems((LOADED[c.id] || { items: [] }).items); });
     renderGrid();
+    setStatus('Đã tải ' + currentItems.length + ' video · Loaded ' + currentItems.length + ' videos.', false);
     return;
   }
   var st = LOADED[id];
   currentItems = st ? st.items.slice() : [];
   currentItems.sort(function (a, b) { var fa = fold(a.title), fb = fold(b.title); return fa < fb ? -1 : fa > fb ? 1 : 0; });
   renderGrid();
+  setStatus('Đã tải ' + currentItems.length + ' video · Loaded ' + currentItems.length + ' videos.', false);
   if (!st) {
     setStatus('Đang tải kênh ' + id + '… / Loading channel…', false);
     loadChannel(id, 1).then(function () { setStatus('Đã tải kênh · Channel loaded.', false); });
@@ -357,8 +358,6 @@ function liveSearch(term) {
   term = (term || '').trim();
   if (!term) {
     switchChannel(currentChannel === 'all' ? 'all' : currentChannel);
-    // Clear the stale "found N results" banner from the last live search.
-    setStatus('Đã tải ' + currentItems.length + ' video · Loaded ' + currentItems.length + ' videos.', false);
     return;
   }
   setStatus('Đang tìm “' + term + '” trên archive.org… / Searching archive.org…', false);
