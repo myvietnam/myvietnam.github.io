@@ -647,8 +647,8 @@ function renderDvds() {
         '<button type="button" class="play" data-dvd="' + idx + '" title="Xem video / Watch video">▶</button>' +
         '<a href="https://archive.org/details/' + esc(d.id) + '" target="_blank" rel="noopener" title="Mở trên archive.org / Open on archive.org">↗</a></div>';
     }).join('');
-    var moreBtn = (!open && items.length > DVD_SHELF_SHOW)
-      ? '<button type="button" class="shelf-more" data-dvd-more="' + esc(g) + '" style="display:block;margin:0.1rem 0 0.6rem">Xem tất cả (' + items.length + ') · See all</button>' : '';
+    var moreBtn = (!q && items.length > DVD_SHELF_SHOW)
+      ? '<button type="button" class="shelf-more" data-dvd-more="' + esc(g) + '" style="display:block;margin:0.1rem 0 0.6rem">' + (open ? 'Thu gọn · Show less' : 'Xem tất cả (' + items.length + ') · See all') + '</button>' : '';
     return '<p class="pop-cat">' + esc(g) + ' · ' + items.length + '</p>' + rows + moreBtn;
   }).join('') || '<p class="hint">Không tìm thấy DVD / MV nào. / No DVDs / MVs found.</p>';
 }
