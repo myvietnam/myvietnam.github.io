@@ -508,6 +508,7 @@ function playDvd(idx) {
   $('mode-hint').textContent = 'Đang phát video DVD / MV trên archive.org. / Playing a DVD / MV video from archive.org.';
   // Karaoke DVDs already have lyrics burned into the video; the disc title
   // is not a song title, so no LRCLIB lookup — show the honest note.
+  lyricsLoading = false;
   lyricLines = []; lyricPlain = null;
   renderLyrics();
   setLyricsStatus('Video karaoke đã có lời trên màn hình. / This karaoke video has lyrics on screen.');
@@ -993,7 +994,7 @@ function updateStageLyrics(t) {
   $('stage-strip').classList.toggle('on', !!(stageLyricsOn && has && (stageSource === 'youtube' || stageSource === 'dvd')));
   var full = $('stage-full');
   if (!has) {
-    $('stage-full-line').textContent = 'Không tìm thấy lời trên LRCLIB. / No lyrics found on LRCLIB.';
+    $('stage-full-line').textContent = lyricsLoading ? 'Đang tải lời từ LRCLIB… / Loading lyrics from LRCLIB…' : 'Không tìm thấy lời trên LRCLIB. / No lyrics found on LRCLIB.';
     $('stage-full-next').textContent = '';
     full.style.display = '';
   } else if (stageLyricsOn) {
@@ -1164,6 +1165,7 @@ function saveLyricsCache() {
 var lyricLines = [];   // [[sec, text]]
 var lyricPlain = null;
 var lyricActive = -1;
+var lyricsLoading = false;   // a lookup is in flight — show "loading", never a premature "not found"
 
 function parseLRC(text) {
   var out = [];
@@ -1183,6 +1185,11 @@ function setLyricsStatus(msg) { $('lyrics-status').textContent = msg; }
 function renderLyrics() {
   var box = $('lyrics');
   lyricActive = -1;
+  if (lyricsLoading) {
+    box.classList.remove('plain');
+    box.innerHTML = '<p class="empty">Đang tải lời từ LRCLIB… / Loading lyrics from LRCLIB…</p>';
+    return;
+  }
   if (lyricLines.length) {
     box.classList.remove('plain');
     box.innerHTML = lyricLines.map(function (l, i) {
@@ -1218,6 +1225,7 @@ function highlightLyric(t) {
   }
 }
 function applyLyricsResult(cached, track) {
+  lyricsLoading = false;
   lyricLines = cached.synced ? parseLRC(cached.synced) : [];
   lyricPlain = cached.plain || null;
   renderLyrics();
@@ -1227,6 +1235,7 @@ function applyLyricsResult(cached, track) {
   else setLyricsStatus('Không tìm thấy lời trên LRCLIB. / No lyrics found on LRCLIB.');
 }
 function fetchLyrics(track) {
+  lyricsLoading = true;
   lyricLines = []; lyricPlain = null;
   renderLyrics();
   updateStageLyrics(0);
