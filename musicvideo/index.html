@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music Video — Xem MV theo kênh trên archive.org | MyVietnam</title>
+<meta name="description" content="Xem video ca nhạc Việt theo kênh trên archive.org (Paris By Night, Asia, Synergy, Vân Sơn, Maseco): tìm kiếm, xem theo kênh, hàng chờ, xem sau, danh sách phát. Không phải YouTube, không cần đăng nhập.">
+<style>
+  :root { --bg:#14100f; --panel:#1f1a17; --panel2:#2a231f; --text:#f5efe9; --muted:#c9b8a8; --accent:#ffb347; --accent2:#ff8c1a; --ok:#7fd08a; --warn:#ff9d9d; --line:#3d332c; }
+  * { box-sizing:border-box; }
+  html { font-size:20px; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif; line-height:1.5; }
+  a { color:var(--accent); }
+  button, select, input { font:inherit; color:inherit; }
+  button { cursor:pointer; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  header { padding:0.8rem 1.2rem; background:#0d0a09; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:0.4rem 1.2rem; align-items:baseline; }
+  header h1 { font-size:1.5rem; margin:0; }
+  header h1 .sub { font-size:1rem; color:var(--muted); font-weight:400; }
+  main { max-width:1500px; margin:0 auto; padding:1rem 1.2rem 3rem; }
+  section.panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; margin-bottom:1rem; }
+  h2 { font-size:1.3rem; margin:0 0 0.6rem; }
+  h2 .en { font-size:0.95rem; color:var(--muted); font-weight:400; }
+  h3 { font-size:1.15rem; margin:1.1rem 0 0.5rem; }
+  h3 .en { font-size:0.9rem; color:var(--muted); font-weight:400; }
+  .hint { color:var(--muted); font-size:0.95rem; }
+  .status { padding:0.6rem 0.9rem; border:1px solid var(--line); border-radius:10px; background:var(--panel); color:var(--muted); font-size:1rem; margin-bottom:1rem; }
+  .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
+  #mv-player-wrap { position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:12px; overflow:hidden; }
+  #mv-player-wrap video, #mv-player-wrap iframe { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
+  #mv-title { font-size:1.6rem; font-weight:700; margin:0.6rem 0 0; }
+  #mv-meta { font-size:1.1rem; color:var(--muted); margin:0; }
+  .rowbtns { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0.7rem 0 0.2rem; }
+  .rowbtns button, .rowbtns a, .rowbtns select { min-height:48px; padding:0.4rem 1rem; border-radius:10px; border:1px solid var(--line); background:#0d0a09; color:var(--text); font-size:1rem; text-decoration:none; display:inline-block; line-height:1.4; }
+  .rowbtns button.primary { border-color:var(--accent2); color:var(--accent); }
+  .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0.5rem 0; }
+  .chips button { min-height:52px; padding:0.4rem 1rem; border-radius:12px; border:2px solid var(--line); background:var(--panel2); font-size:1.05rem; }
+  .chips button.active { border-color:var(--accent2); background:#3a2a16; color:var(--accent); }
+  input[type="search"], input[type="text"], select { width:100%; min-height:56px; font-size:1.05rem; padding:0.5rem 0.8rem; border-radius:10px; border:2px solid var(--line); background:#0d0a09; margin-top:0.5rem; }
+  .vgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1rem; margin-top:0.8rem; }
+  .card { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel2); }
+  .card.current { border-color:var(--accent2); }
+  .card .thumb { display:block; width:100%; aspect-ratio:16/9; border:0; padding:0; background:#000; }
+  .card .thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+  .card .t { padding:0.55rem 0.7rem 0.1rem; }
+  .card .t b { font-size:1.05rem; display:block; }
+  .card .t span { color:var(--muted); font-size:0.9rem; display:block; }
+  .card .rowbtns { padding:0 0.7rem 0.7rem; margin-top:0.4rem; }
+  .card .rowbtns button { min-height:44px; padding:0.3rem 0.8rem; font-size:0.95rem; }
+  .qitem { display:flex; gap:0.5rem; align-items:center; padding:0.55rem 0.4rem; border-bottom:1px solid var(--line); }
+  .qitem.current { background:#3a2a16; border-radius:8px; }
+  .qitem .t { flex:1; min-width:0; }
+  .qitem .t b { font-size:1.05rem; display:block; }
+  .qitem .t span { color:var(--muted); font-size:0.9rem; }
+  .qitem button { min-width:52px; min-height:44px; border-radius:10px; border:1px solid var(--line); background:var(--panel2); font-size:1rem; }
+  .loadmore { display:block; width:100%; min-height:56px; margin-top:0.8rem; border-radius:12px; border:2px solid var(--line); background:var(--panel2); font-size:1.05rem; }
+  ul.about { margin:0.4rem 0; padding-left:1.3rem; }
+  ul.about li { margin-bottom:0.35rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎬 Music Video <span class="sub">· Xem MV theo kênh trên archive.org — giống YouTube, nguồn là archive.org</span></h1>
+  <a class="back" href="../karaoke/">← Karaoke TV</a>
+  <a class="back" href="../audioplayer/">← Audio Player</a>
+</header>
+<main>
+  <p class="status" id="status">Đang tải video ca nhạc từ archive.org… / Loading music videos from archive.org…</p>
+
+  <section class="panel" aria-label="Watch">
+    <h2>Đang xem <span class="en">· Now watching</span></h2>
+    <div id="mv-player-wrap">
+      <video id="mv-video" controls preload="metadata" style="display:none"></video>
+      <iframe id="mv-embed" title="archive.org embed" style="display:none" allowfullscreen></iframe>
+      <div id="mv-empty" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);padding:1rem;text-align:center">Chọn một video bên dưới để xem. / Pick a video below to watch.</div>
+    </div>
+    <p id="mv-title">Chưa chọn video nào</p>
+    <p id="mv-meta">—</p>
+    <div class="rowbtns">
+      <button type="button" id="btn-wl" class="primary">🕑 Xem sau · Watch later</button>
+      <button type="button" id="btn-q">＋ Hàng chờ · Queue</button>
+      <select id="pl-add" aria-label="Thêm vào danh sách phát"><option value="">＋ Thêm vào danh sách… / Add to playlist…</option></select>
+      <a id="btn-ia" href="https://archive.org/" target="_blank" rel="noopener" style="display:none">Mở trên archive.org ↗</a>
+    </div>
+    <h3>Video liên quan <span class="en">· Related videos</span></h3>
+    <div class="vgrid" id="related"><p class="hint">Chưa có video liên quan — chọn một video để xem. / No related videos yet — pick a video to watch.</p></div>
+  </section>
+
+  <section class="panel" aria-label="Browse">
+    <h2>Duyệt video <span class="en">· Browse videos</span></h2>
+    <input id="mv-search" type="search" placeholder="Tìm tên video hoặc hãng… / Search titles or creators…" autocomplete="off">
+    <div class="rowbtns">
+      <button type="button" id="btn-live-search" class="primary">🔍 Tìm trên archive.org · Search archive.org</button>
+      <button type="button" id="btn-clear-search">✕ Xóa tìm kiếm · Clear search</button>
+    </div>
+    <div class="chips" id="mv-channels"></div>
+    <p class="hint" id="mv-count"></p>
+    <div class="vgrid" id="mv-grid"><p class="hint">Đang tải… / Loading…</p></div>
+    <button type="button" class="loadmore" id="btn-more" hidden>Tải thêm · Load more</button>
+  </section>
+
+  <section class="panel" aria-label="Queue and watch later">
+    <h2>Hàng chờ &amp; Xem sau <span class="en">· Queue &amp; Watch later</span></h2>
+    <h3>Hàng chờ <span class="en">· Queue</span></h3>
+    <div id="mv-queue"><p class="hint">Hàng chờ trống — bấm “＋ Hàng chờ” trên một video. Hết video sẽ tự chuyển sang video tiếp theo trong hàng chờ. / Queue is empty — press “＋ Queue” on a video. When a video ends, the next queued video plays.</p></div>
+    <h3>Xem sau <span class="en">· Watch later</span></h3>
+    <div id="mv-watchlater"><p class="hint">Chưa có video nào — bấm “🕑 Xem sau” trên một video để lưu lại xem sau. / Nothing saved yet — press “🕑 Watch later” on a video to save it.</p></div>
+    <h3>Danh sách phát của tôi <span class="en">· My playlists</span></h3>
+    <div class="rowbtns">
+      <input id="mv-pl-name" type="text" placeholder="Tên danh sách mới… / New playlist name…" aria-label="Tên danh sách mới" style="flex:1;min-width:0">
+      <button type="button" id="mv-pl-save">💾 Lưu hàng chờ thành danh sách · Save queue as playlist</button>
+    </div>
+    <div id="mv-playlists"><p class="hint">Chưa có danh sách nào. / No playlists yet.</p></div>
+    <p class="hint">Hàng chờ, Xem sau và danh sách phát đều lưu trên chính thiết bị này (TV box) — tắt trang mở lại vẫn còn. / Queue, Watch later and playlists are saved on this device (the TV box) — close the page and reopen it, everything is still there.</p>
+  </section>
+
+  <section class="panel" aria-label="About">
+    <h2>Giới thiệu <span class="en">· About</span></h2>
+    <ul class="about">
+      <li><b>Nguồn video:</b> toàn bộ video lấy từ <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Synergy Music Corporation, Vân Sơn Entertainment, Maseco) — <b>không phải YouTube</b>, không cần đăng nhập, không quảng cáo. / <b>Video sources:</b> everything comes from <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Synergy Music Corporation, Vân Sơn Entertainment, Maseco) — <b>not YouTube</b>, no sign-in, no ads.</li>
+      <li><b>Phát video:</b> ưu tiên file MP4 trực tiếp trong trình phát của trang; nếu một mục không có file MP4 xem được thì dùng khung nhúng archive.org. Một số DVD chỉ có file ISO nên không xem được trong trình duyệt và không có trong danh sách. / <b>Playback:</b> direct MP4 files in this page's own player first; items with no playable MP4 fall back to the archive.org embed. Some DVDs are ISO-only and cannot play in a browser, so they are not listed.</li>
+      <li><b>Không có:</b> trang này là trang tĩnh — <b>không đăng nhập, không tải lên, không bình luận, không gợi ý theo lịch sử xem, không đếm lượt xem</b>. Chỉ có tìm kiếm, xem theo kênh, hàng chờ, xem sau và danh sách phát. / <b>Not included:</b> this is a static page — <b>no sign-in, no uploads, no comments, no watch-history recommendations, no view counts</b>. Only search, browse by channel, queue, watch later and playlists.</li>
+      <li><b>Karaoke:</b> muốn hát karaoke thì qua trang <a href="../karaoke/">Karaoke TV</a> — trang này chỉ để xem MV. / <b>Karaoke:</b> to sing karaoke, use the <a href="../karaoke/">Karaoke TV</a> page — this page is for watching MVs.</li>
+    </ul>
+  </section>
+</main>
+
+<script>
+'use strict';
+function $(id) { return document.getElementById(id); }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function fold(s) {
+  s = String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D');
+  return s.toLowerCase();
+}
+
+/* ---------- channels (archive.org creators) ---------- */
+var CHANNELS = [
+  { id: 'thuynga', name: 'Thúy Nga Productions', short: 'Thúy Nga · Paris By Night', q: 'creator:"Thúy Nga Productions" AND mediatype:movies' },
+  { id: 'asia', name: 'Asia Entertainment', short: 'Asia', q: 'creator:"Asia Entertainment" AND mediatype:movies' },
+  { id: 'synergy', name: 'Synergy Music Corporation', short: 'Synergy', q: 'creator:"Synergy Music Corporation" AND mediatype:movies' },
+  { id: 'vanson', name: 'Vân Sơn Entertainment', short: 'Vân Sơn', q: 'creator:"Vân Sơn Entertainment" AND mediatype:movies' },
+  { id: 'maseco', name: 'Maseco', short: 'Maseco', q: 'creator:Maseco AND mediatype:movies' }
+];
+var PAGE_SIZE = 100;
+var LOADED = {};            // channelId -> { page, total, items: [] }
+var currentChannel = 'all';
+var currentItems = [];      // items currently shown in the grid
+var currentItem = null;
+var searchMode = false;     // true when showing live-search results
+var queue = [], watchLater = [], playlists = [];
+var mp4cache = {};
+
+function setStatus(msg, warn) {
+  var el = $('status');
+  el.textContent = msg;
+  el.className = 'status' + (warn ? ' warn' : ' ok');
+}
+
+/* ---------- storage ---------- */
+function loadStore(key, fallback) {
+  try { var v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? fallback : v; } catch (e) { return fallback; }
+}
+function saveStore(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() {
+  queue = loadStore('mv-queue-v1', []);
+  watchLater = loadStore('mv-watchlater-v1', []);
+  playlists = loadStore('mv-playlists-v1', []);
+  mp4cache = loadStore('mv-mp4cache-v1', {});
+}
+function saveMp4Cache() {
+  var keys = Object.keys(mp4cache);
+  if (keys.length > 100) { keys.slice(0, keys.length - 100).forEach(function (k) { delete mp4cache[k]; }); }
+  saveStore('mv-mp4cache-v1', mp4cache);
+}
+
+/* ---------- archive.org API ---------- */
+function iaSearch(q, rows, page) {
+  var params = 'q=' + encodeURIComponent(q) +
+    '&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year' +
+    '&rows=' + rows + '&page=' + page + '&output=json';
+  return fetch('https://archive.org/advancedsearch.php?' + params).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(function (data) {
+    var resp = data.response || {};
+    return { docs: resp.docs || [], total: resp.numFound || 0 };
+  });
+}
+function normItem(d, channelId) {
+  var creator = d.creator || '';
+  if (Array.isArray(creator)) creator = creator.join('; ');
+  var title = d.title || d.identifier;
+  if (Array.isArray(title)) title = title[0];
+  return { id: d.identifier, title: title, creator: creator, year: d.year || '', ch: channelId || '' };
+}
+function pickMp4(files) {
+  var mp4s = (files || []).filter(function (f) {
+    return f && typeof f.name === 'string' && /\.mp4$/i.test(f.name) &&
+      (f.format === 'MPEG4' || f.format === 'h.264' || f.format === 'h.264 IA' || f.format === 'MPEG4 HD');
+  });
+  if (!mp4s.length) return null;
+  var plain = mp4s.filter(function (f) { return f.format === 'MPEG4' && f.name.indexOf('.ia.') === -1; });
+  return (plain[0] || mp4s[0]).name;
+}
+function resolveMp4(item) {
+  var cached = mp4cache[item.id];
+  if (cached) return Promise.resolve(cached);
+  return fetch('https://archive.org/metadata/' + encodeURIComponent(item.id)).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(function (m) {
+    var name = pickMp4(m.files || []);
+    var res = name ? { mp4: 'https://archive.org/download/' + item.id + '/' + encodeURIComponent(name) } : { embed: true };
+    mp4cache[item.id] = res;
+    saveMp4Cache();
+    return res;
+  }).catch(function () { return { embed: true }; });
+}
+
+/* ---------- grid ---------- */
+function cardHTML(it) {
+  var meta = esc(it.creator || '') + (it.year ? ' · ' + esc(it.year) : '');
+  return '<div class="card' + (currentItem && currentItem.id === it.id ? ' current' : '') + '">' +
+    '<button type="button" class="thumb" data-watch="' + esc(it.id) + '" title="Xem / Watch"><img src="https://archive.org/services/img/' + esc(it.id) + '" alt="" loading="lazy"></button>' +
+    '<div class="t"><b>' + esc(it.title) + '</b><span>' + meta + '</span></div>' +
+    '<div class="rowbtns"><button type="button" data-watch="' + esc(it.id) + '">▶ Xem · Watch</button>' +
+    '<button type="button" data-q="' + esc(it.id) + '">＋ Hàng chờ</button>' +
+    '<button type="button" data-wl="' + esc(it.id) + '">🕑 Xem sau</button></div></div>';
+}
+function renderGrid() {
+  var box = $('mv-grid');
+  var q = fold($('mv-search').value);
+  var list = currentItems;
+  if (q) {
+    var words = q.split(/\s+/).filter(Boolean);
+    list = list.filter(function (it) {
+      var hay = fold(it.title + ' ' + (it.creator || ''));
+      return words.every(function (w) { return hay.indexOf(w) !== -1; });
+    });
+  }
+  $('mv-count').textContent = list.length + ' / ' + currentItems.length + ' video' +
+    (searchMode ? ' — kết quả tìm kiếm trên archive.org / live search results' : '');
+  box.innerHTML = list.map(cardHTML).join('') || '<p class="hint">Không tìm thấy video nào. / No videos found.</p>';
+  $('btn-more').hidden = searchMode || currentChannel === 'all' ? !canLoadMoreAll() : !canLoadMore(currentChannel);
+}
+function canLoadMore(chId) {
+  var st = LOADED[chId];
+  return !!st && st.items.length < st.total;
+}
+function canLoadMoreAll() {
+  return CHANNELS.some(function (c) { return canLoadMore(c.id); });
+}
+function mergeItems(list) {
+  var seen = {};
+  currentItems.forEach(function (it) { seen[it.id] = true; });
+  list.forEach(function (it) { if (!seen[it.id]) { seen[it.id] = true; currentItems.push(it); } });
+  currentItems.sort(function (a, b) {
+    var fa = fold(a.title), fb = fold(b.title);
+    return fa < fb ? -1 : fa > fb ? 1 : 0;
+  });
+}
+function loadChannel(id, page) {
+  var ch = CHANNELS.filter(function (c) { return c.id === id; })[0];
+  if (!ch) return Promise.resolve();
+  var st = LOADED[id] || (LOADED[id] = { page: 0, total: 0, items: [] });
+  return iaSearch(ch.q, PAGE_SIZE, page).then(function (res) {
+    st.page = page;
+    st.total = res.total;
+    var items = res.docs.map(function (d) { return normItem(d, id); });
+    items.forEach(function (it) { if (!st.items.some(function (x) { return x.id === it.id; })) st.items.push(it); });
+    if (currentChannel === id || currentChannel === 'all') { mergeItems(items); renderGrid(); }
+    return items;
+  });
+}
+function loadAllChannels(page) {
+  setStatus('Đang tải video theo kênh… / Loading videos by channel…', false);
+  var chain = Promise.resolve();
+  CHANNELS.forEach(function (c) { chain = chain.then(function () { return loadChannel(c.id, page); }); });
+  return chain.then(function () {
+    var total = CHANNELS.reduce(function (n, c) { return n + (LOADED[c.id] ? LOADED[c.id].total : 0); }, 0);
+    setStatus('Đã tải ' + currentItems.length + ' video từ ' + CHANNELS.length + ' kênh (tổng ' + total.toLocaleString('en-US') + ' mục trên archive.org) · Loaded ' + currentItems.length + ' videos from ' + CHANNELS.length + ' channels (' + total.toLocaleString('en-US') + ' items on archive.org). Bấm “Tải thêm” để xem tiếp.', false);
+    renderGrid();
+  }).catch(function () {
+    setStatus('⚠ Không tải được danh sách video từ archive.org — kiểm tra mạng rồi tải lại trang. / Could not load the video list from archive.org — check the connection and reload.', true);
+    $('mv-grid').innerHTML = '<p class="hint">Không tải được — thử tải lại trang. / Could not load — reload the page.</p>';
+  });
+}
+function switchChannel(id) {
+  currentChannel = id;
+  searchMode = false;
+  $('mv-search').value = '';
+  document.querySelectorAll('#mv-channels button').forEach(function (b) {
+    b.classList.toggle('active', b.getAttribute('data-ch') === id);
+  });
+  if (id === 'all') {
+    currentItems = [];
+    CHANNELS.forEach(function (c) { mergeItems((LOADED[c.id] || { items: [] }).items); });
+    renderGrid();
+    return;
+  }
+  var st = LOADED[id];
+  currentItems = st ? st.items.slice() : [];
+  currentItems.sort(function (a, b) { var fa = fold(a.title), fb = fold(b.title); return fa < fb ? -1 : fa > fb ? 1 : 0; });
+  renderGrid();
+  if (!st) {
+    setStatus('Đang tải kênh ' + id + '… / Loading channel…', false);
+    loadChannel(id, 1).then(function () { setStatus('Đã tải kênh · Channel loaded.', false); });
+  }
+}
+function liveSearch(term) {
+  term = (term || '').trim();
+  if (!term) { switchChannel(currentChannel === 'all' ? 'all' : currentChannel); return; }
+  setStatus('Đang tìm “' + term + '” trên archive.org… / Searching archive.org…', false);
+  var creatorOr = CHANNELS.map(function (c) {
+    return c.id === 'maseco' ? 'creator:Maseco' : 'creator:"' + c.name + '"';
+  }).join(' OR ');
+  var q = '(title:(' + term + ') OR creator:(' + term + ')) AND mediatype:movies AND (' + creatorOr + ')';
+  iaSearch(q, PAGE_SIZE, 1).then(function (res) {
+    searchMode = true;
+    currentItems = res.docs.map(function (d) { return normItem(d, ''); });
+    renderGrid();
+    setStatus('Tìm thấy ' + res.total.toLocaleString('en-US') + ' kết quả cho “' + term + '” · Found ' + res.total.toLocaleString('en-US') + ' results.', false);
+  }).catch(function () {
+    setStatus('⚠ Tìm trên archive.org thất bại — chỉ lọc trong danh sách đã tải. / Live search failed — filtering the loaded list only.', true);
+    renderGrid();
+  });
+}
+
+/* ---------- player ---------- */
+function showVideo(item, res) {
+  var v = $('mv-video'), f = $('mv-embed');
+  $('mv-empty').style.display = 'none';
+  if (res.mp4) {
+    f.style.display = 'none';
+    f.src = '';
+    v.style.display = 'block';
+    v.src = res.mp4;
+    v.play().catch(function () {});
+  } else {
+    v.style.display = 'none';
+    v.removeAttribute('src');
+    v.load();
+    f.style.display = 'block';
+    f.src = 'https://archive.org/embed/' + encodeURIComponent(item.id);
+  }
+}
+function playItem(item) {
+  if (!item) return;
+  currentItem = item;
+  $('mv-title').textContent = item.title;
+  $('mv-meta').textContent = (item.creator || '') + (item.year ? ' · ' + item.year : '') + ' · archive.org';
+  var ia = $('btn-ia');
+  ia.href = 'https://archive.org/details/' + item.id;
+  ia.style.display = '';
+  $('mv-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  renderGrid();
+  renderRelated();
+  $('mv-empty').style.display = 'none';
+  $('mv-empty').textContent = 'Đang tải video… / Loading video…';
+  resolveMp4(item).then(function (res) {
+    if (!currentItem || currentItem.id !== item.id) return;
+    showVideo(item, res);
+  });
+}
+function findItem(id) {
+  var all = currentItems.concat(queue, watchLater);
+  playlists.forEach(function (p) { all = all.concat(p.items || []); });
+  for (var i = 0; i < all.length; i++) if (all[i].id === id) return all[i];
+  return { id: id, title: id, creator: '', year: '', ch: '' };
+}
+function renderRelated() {
+  var box = $('related');
+  if (!currentItem) { box.innerHTML = '<p class="hint">Chưa có video liên quan — chọn một video để xem. / No related videos yet — pick a video to watch.</p>'; return; }
+  var pool = currentItems.filter(function (it) { return it.id !== currentItem.id && (!currentItem.ch || it.ch === currentItem.ch); });
+  if (!pool.length) pool = currentItems.filter(function (it) { return it.id !== currentItem.id; });
+  box.innerHTML = pool.slice(0, 12).map(cardHTML).join('') || '<p class="hint">Không có video liên quan. / No related videos.</p>';
+}
+
+/* ---------- queue / watch later / playlists ---------- */
+function inList(list, id) { return list.some(function (x) { return x.id === id; }); }
+function renderQueue() {
+  var box = $('mv-queue');
+  box.innerHTML = queue.map(function (it, i) {
+    return '<div class="qitem' + (currentItem && currentItem.id === it.id ? ' current' : '') + '"><div class="t"><b>' + esc(it.title) + '</b><span>' + esc(it.creator || '') + '</span></div>' +
+      '<button type="button" data-qplay="' + i + '" title="Phát / Play">▶</button>' +
+      '<button type="button" data-qdel="' + i + '" title="Xóa / Remove">✕</button></div>';
+  }).join('') || '<p class="hint">Hàng chờ trống — bấm “＋ Hàng chờ” trên một video. Hết video sẽ tự chuyển sang video tiếp theo trong hàng chờ. / Queue is empty — press “＋ Queue” on a video. When a video ends, the next queued video plays.</p>';
+  renderPlSelect();
+}
+function renderWatchLater() {
+  var box = $('mv-watchlater');
+  box.innerHTML = watchLater.map(function (it, i) {
+    return '<div class="qitem"><div class="t"><b>' + esc(it.title) + '</b><span>' + esc(it.creator || '') + '</span></div>' +
+      '<button type="button" data-wlplay="' + i + '" title="Phát / Play">▶</button>' +
+      '<button type="button" data-wlq="' + i + '" title="Thêm vào hàng chờ / Add to queue">＋</button>' +
+      '<button type="button" data-wldel="' + i + '" title="Xóa / Remove">✕</button></div>';
+  }).join('') || '<p class="hint">Chưa có video nào — bấm “🕑 Xem sau” trên một video để lưu lại xem sau. / Nothing saved yet — press “🕑 Watch later” on a video to save it.</p>';
+}
+function renderPlaylists() {
+  var box = $('mv-playlists');
+  box.innerHTML = playlists.map(function (p, i) {
+    var items = (p.items || []).map(function (it, j) {
+      return '<div class="qitem"><div class="t"><b>' + esc(it.title) + '</b><span>' + esc(it.creator || '') + '</span></div>' +
+        '<button type="button" data-plplay="' + i + ':' + j + '" title="Phát / Play">▶</button>' +
+        '<button type="button" data-plrm="' + i + ':' + j + '" title="Xóa khỏi danh sách / Remove">✕</button></div>';
+    }).join('');
+    return '<p style="font-weight:700;margin:0.8rem 0 0.3rem">' + esc(p.name) + ' · ' + (p.items || []).length + ' video</p>' + items +
+      '<div class="rowbtns"><button type="button" data-plall="' + i + '">▶ Phát tất cả · Play all</button>' +
+      '<button type="button" data-plqueue="' + i + '">＋ Thêm tất cả vào hàng chờ · Queue all</button>' +
+      '<button type="button" data-pldel="' + i + '">✕ Xóa danh sách · Delete list</button></div>';
+  }).join('') || '<p class="hint">Chưa có danh sách nào. / No playlists yet.</p>';
+  renderPlSelect();
+}
+function renderPlSelect() {
+  var sel = $('pl-add');
+  var cur = sel.value;
+  sel.innerHTML = '<option value="">＋ Thêm vào danh sách… / Add to playlist…</option>' +
+    playlists.map(function (p, i) { return '<option value="' + i + '">' + esc(p.name) + '</option>'; }).join('');
+  sel.value = cur;
+}
+function renderAllLists() { renderQueue(); renderWatchLater(); renderPlaylists(); }
+
+/* ---------- events ---------- */
+document.addEventListener('click', function (e) {
+  var el = e.target.closest('[data-watch],[data-q],[data-wl],[data-qplay],[data-qdel],[data-wlplay],[data-wlq],[data-wldel],[data-pl-play],[data-plall],[data-plqueue],[data-pldel],[data-plrm],[data-ch]');
+  if (!el) return;
+  if (el.hasAttribute('data-watch')) playItem(findItem(el.getAttribute('data-watch')));
+  else if (el.hasAttribute('data-q')) { var qi = findItem(el.getAttribute('data-q')); if (!inList(queue, qi.id)) { queue.push(qi); saveStore('mv-queue-v1', queue); renderQueue(); } }
+  else if (el.hasAttribute('data-wl')) { var wi = findItem(el.getAttribute('data-wl')); if (!inList(watchLater, wi.id)) { watchLater.push(wi); saveStore('mv-watchlater-v1', watchLater); renderWatchLater(); } }
+  else if (el.hasAttribute('data-qplay')) { var qk = queue[parseInt(el.getAttribute('data-qplay'), 10)]; if (qk) playItem(qk); }
+  else if (el.hasAttribute('data-qdel')) { queue.splice(parseInt(el.getAttribute('data-qdel'), 10), 1); saveStore('mv-queue-v1', queue); renderQueue(); }
+  else if (el.hasAttribute('data-wlplay')) { var wk = watchLater[parseInt(el.getAttribute('data-wlplay'), 10)]; if (wk) playItem(wk); }
+  else if (el.hasAttribute('data-wlq')) { var wq = watchLater[parseInt(el.getAttribute('data-wlq'), 10)]; if (wq && !inList(queue, wq.id)) { queue.push(wq); saveStore('mv-queue-v1', queue); renderQueue(); } }
+  else if (el.hasAttribute('data-wldel')) { watchLater.splice(parseInt(el.getAttribute('data-wldel'), 10), 1); saveStore('mv-watchlater-v1', watchLater); renderWatchLater(); }
+  else if (el.hasAttribute('data-pl-play')) { var pp = el.getAttribute('data-pl-play').split(':'); var pi = playlists[parseInt(pp[0], 10)]; if (pi && pi.items[parseInt(pp[1], 10)]) playItem(pi.items[parseInt(pp[1], 10)]); }
+  else if (el.hasAttribute('data-plall')) { var pa = playlists[parseInt(el.getAttribute('data-plall'), 10)]; if (pa && pa.items.length) { queue = pa.items.slice(); saveStore('mv-queue-v1', queue); renderQueue(); playItem(queue[0]); } }
+  else if (el.hasAttribute('data-plqueue')) { var pq = playlists[parseInt(el.getAttribute('data-plqueue'), 10)]; if (pq) { pq.items.forEach(function (it) { if (!inList(queue, it.id)) queue.push(it); }); saveStore('mv-queue-v1', queue); renderQueue(); } }
+  else if (el.hasAttribute('data-pldel')) { playlists.splice(parseInt(el.getAttribute('data-pldel'), 10), 1); saveStore('mv-playlists-v1', playlists); renderPlaylists(); }
+  else if (el.hasAttribute('data-plrm')) { var pr = el.getAttribute('data-plrm').split(':'); var prl = playlists[parseInt(pr[0], 10)]; if (prl) { prl.items.splice(parseInt(pr[1], 10), 1); saveStore('mv-playlists-v1', playlists); renderPlaylists(); } }
+  else if (el.hasAttribute('data-ch')) switchChannel(el.getAttribute('data-ch'));
+});
+$('mv-search').addEventListener('input', renderGrid);
+$('btn-live-search').addEventListener('click', function () { liveSearch($('mv-search').value); });
+$('btn-clear-search').addEventListener('click', function () { $('mv-search').value = ''; switchChannel(currentChannel); });
+$('btn-more').addEventListener('click', function () {
+  if (searchMode) return;
+  if (currentChannel === 'all') {
+    var next = {};
+    CHANNELS.forEach(function (c) { next[c.id] = (LOADED[c.id] ? LOADED[c.id].page : 0) + 1; });
+    var chain = Promise.resolve();
+    CHANNELS.forEach(function (c) { chain = chain.then(function () { return loadChannel(c.id, next[c.id]); }); });
+    chain.then(function () { renderGrid(); });
+  } else {
+    var st = LOADED[currentChannel];
+    loadChannel(currentChannel, (st ? st.page : 0) + 1).then(function () {
+      currentItems = LOADED[currentChannel].items.slice();
+      renderGrid();
+    });
+  }
+});
+$('btn-wl').addEventListener('click', function () {
+  if (!currentItem) return;
+  if (!inList(watchLater, currentItem.id)) { watchLater.push(currentItem); saveStore('mv-watchlater-v1', watchLater); renderWatchLater(); }
+});
+$('btn-q').addEventListener('click', function () {
+  if (!currentItem) return;
+  if (!inList(queue, currentItem.id)) { queue.push(currentItem); saveStore('mv-queue-v1', queue); renderQueue(); }
+});
+$('pl-add').addEventListener('change', function () {
+  var i = parseInt($('pl-add').value, 10);
+  if (!currentItem || isNaN(i) || !playlists[i]) { $('pl-add').value = ''; return; }
+  if (!inList(playlists[i].items || (playlists[i].items = []), currentItem.id)) playlists[i].items.push(currentItem);
+  saveStore('mv-playlists-v1', playlists);
+  renderPlaylists();
+  $('pl-add').value = '';
+});
+$('mv-pl-save').addEventListener('click', function () {
+  var name = ($('mv-pl-name').value || '').trim();
+  if (!name || !queue.length) return;
+  playlists.push({ name: name, items: queue.slice() });
+  saveStore('mv-playlists-v1', playlists);
+  $('mv-pl-name').value = '';
+  renderPlaylists();
+});
+$('mv-video').addEventListener('ended', function () {
+  if (!queue.length) return;
+  var next = queue.shift();
+  saveStore('mv-queue-v1', queue);
+  renderQueue();
+  playItem(next);
+});
+
+/* ---------- init ---------- */
+(function init() {
+  loadSaved();
+  renderAllLists();
+  var chips = '<button type="button" data-ch="all" class="active">Tất cả · All</button>' +
+    CHANNELS.map(function (c) { return '<button type="button" data-ch="' + c.id + '">' + esc(c.short) + '</button>'; }).join('');
+  $('mv-channels').innerHTML = chips;
+  loadAllChannels(1);
+})();
+</script>
+</body>
+</html>

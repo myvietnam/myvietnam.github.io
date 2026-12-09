@@ -184,10 +184,25 @@
       <h3>Thêm playlist karaoke <span class="en">· More karaoke playlists</span></h3>
       <div id="yt-more"></div>
       <h3>Nguồn karaoke miễn phí khác <span class="en">· More free karaoke sources</span></h3>
-      <p class="hint">Hai nguồn dưới đây mở ở trang riêng (không nhúng trong ứng dụng). Lưu ý: cả hai đều là nhạc tiếng Anh / truyền thống, không phải karaoke Việt — nhạc Việt vẫn là thư viện của anh và các kênh YouTube trên đây. Nhạc miễn phí thường nghiêng về bài cũ / truyền thống. / The two sources below open on their own sites (not embedded here). Note: both are English / traditional catalogues, not Vietnamese karaoke — Vietnamese karaoke still comes from your library and the YouTube channels above. Free catalogues skew toward older / traditional songs.</p>
+      <p class="hint">Bốn nguồn dưới đây mở ở trang riêng (không nhúng trong ứng dụng). Lưu ý: tất cả đều là nhạc tiếng Anh / quốc tế, không phải karaoke Việt — nhạc Việt vẫn là thư viện của anh và các kênh YouTube trên đây. Nhạc miễn phí thường nghiêng về bài cũ / truyền thống. / The four sources below open on their own sites (not embedded here). Note: all are English / international catalogues, not Vietnamese karaoke — Vietnamese karaoke still comes from your library and the YouTube channels above. Free catalogues skew toward older / traditional songs.</p>
       <div class="pl-card"><b>Mr Entertainer</b><p class="meta">mrentertainer.online · ~10.500 bài karaoke tiếng Anh, lời trên màn hình, không cần tài khoản · ~10,500 English karaoke tracks with on-screen lyrics, no sign-up</p><div class="rowbtns"><a href="https://mrentertainer.online/" target="_blank" rel="noopener">Mở Mr Entertainer ↗</a></div></div>
       <div class="pl-card"><b>Karaoke Version — Free selection</b><p class="meta">karaoke-version.com · ~140+ bài miễn phí: nhạc truyền thống, carols, thiếu nhi, cổ điển công cộng — tải file KFN/MP4 về · ~140+ free tracks: traditional songs, carols, kids' tunes, public-domain classics — downloadable KFN/MP4 files</p><div class="rowbtns"><a href="https://www.karaoke-version.com/karaoke_free/karaoke.html" target="_blank" rel="noopener">Mở Karaoke Version Free ↗</a></div></div>
+      <div class="pl-card"><b>AllKaraoke.party</b><p class="meta">allkaraoke.party · hát kiểu game, bài mới nhất, chỉnh tone, tối đa 4 người chơi — phát qua video YouTube, một số bài vẫn còn giọng gốc; kho nhạc nhỏ hơn Karafun · game-style streaming, newest hits, pitch control, up to 4 players — plays over YouTube videos, some tracks still have the original vocals; catalogue smaller than Karafun</p><div class="rowbtns"><a href="https://allkaraoke.party" target="_blank" rel="noopener">Mở AllKaraoke.party ↗</a></div></div>
+      <div class="pl-card"><b>MyKaraoke.world</b><p class="meta">mykaraoke.world · phát karaoke qua YouTube, đặt bài từ nhiều thiết bị / mở phòng hát chung — dịch vụ riêng, không phải ứng dụng này; từng sập tháng 1/2026 do chưa trả phí dịch vụ, đã hoạt động lại · streams karaoke via YouTube with multi-device song reservation / host a session — a separate service, not part of this app; briefly down in Jan 2026 for unpaid services, back now</p><div class="rowbtns"><a href="https://mykaraoke.world" target="_blank" rel="noopener">Mở MyKaraoke.world ↗</a></div></div>
+      <div class="pl-card"><b>Music Video — xem MV theo kênh</b><p class="meta">Trang xem video ca nhạc của thư viện (nguồn archive.org, không phải YouTube): Paris By Night, Asia, Synergy và các kênh nhạc Việt khác — tìm kiếm, xem theo kênh, hàng chờ, danh sách phát · The library's music-video page (archive.org sources, not YouTube): Paris By Night, Asia, Synergy and other Vietnamese music channels — search, browse by channel, queue, playlists</p><div class="rowbtns"><a href="../musicvideo/">Mở Music Video ↗</a></div></div>
       <p class="hint" id="yt-status"></p>
+    </section>
+
+    <section class="panel" aria-label="Karaoke DVDs and MVs on archive.org">
+      <h2>DVD / MV Karaoke trên archive.org <span class="en">· Karaoke DVDs / MVs on archive.org</span></h2>
+      <p class="hint">Đĩa karaoke và DVD ca nhạc / MV trên archive.org — bấm ▶ trên một mục để xem video ngay trong trang (file MP4, không tải về). Gồm đĩa karaoke (Synergy, Thúy Nga Karaoke, VCD karaoke tiếng Việt) và DVD ca nhạc (Paris By Night, Asia) — hát theo phần trình diễn. Một số DVD chỉ có file ISO nên không xem được trong trình duyệt (ví dụ Paris By Night Karaoke 09 và 71) và không có trong danh sách này. / Karaoke discs and music-video DVDs on archive.org — press ▶ on an item to watch it right here (MP4, no downloading). Karaoke discs (Synergy, Thúy Nga Karaoke, Vietnamese VCD karaoke) plus concert DVDs (Paris By Night, Asia) — sing along to the performances. Some DVDs are ISO-only and cannot play in a browser (e.g. Paris By Night Karaoke 09 and 71) and are not listed.</p>
+      <div id="dvd-player-wrap" hidden>
+        <video id="dvd-player" controls preload="metadata" style="width:100%;max-height:60vh;background:#000;border-radius:10px"></video>
+        <p class="meta" id="dvd-now"></p>
+      </div>
+      <input id="dvd-filter" type="search" placeholder="Lọc DVD / MV theo tên hoặc hãng… / Filter DVDs / MVs by title or creator…" autocomplete="off">
+      <div id="dvd-list"><p class="hint">Đang tải danh sách DVD / MV… / Loading DVDs / MVs…</p></div>
+      <p class="hint">Xem tất cả video ca nhạc theo kênh tại <a href="../musicvideo/">Music Video — xem MV theo kênh trên archive.org · Watch music videos by channel on archive.org</a>. / Browse all music videos by channel at <a href="../musicvideo/">Music Video</a>.</p>
     </section>
   </div>
 
@@ -220,6 +235,7 @@
       <li><b>Ưu tiên (★):</b> bấm ★ trên một bài trong hàng chờ để đưa bài đó lên hát ngay sau bài đang phát, không làm ngắt bài đang hát (kiểu Smart Karaoke Player / MKPlayer). Bài ưu tiên được tô sáng và gắn nhãn “★ Ưu tiên · Priority”; hát xong là hết ưu tiên. Trạng thái ưu tiên lưu cùng hàng chờ. / <b>Priority (★):</b> press ★ on a queued song to make it play right after the current song, without interrupting the singer (Smart Karaoke Player / MKPlayer style). Priority songs are highlighted and labelled; the flag clears once the song plays. Priority is saved with the queue.</li>
       <li><b>Bỏ qua (⏭):</b> nút “Bỏ qua · Skip” ở đầu trang phát (hoặc phím <span class="kbd">S</span> / <span class="kbd">N</span>) bỏ bài đang hát và chuyển sang bài tiếp theo trong hàng chờ. / <b>Skip (⏭):</b> the “Bỏ qua · Skip” button at the top of the player (or the <span class="kbd">S</span> / <span class="kbd">N</span> keys) skips the current song and moves to the next in the queue.</li>
       <li><b>YouTube karaoke:</b> mở video karaoke trên YouTube (nhúng chính thức, không tải về). Chỉ những bài đã có video trong danh sách mới dùng được — hiện có <b>20 video cho 16 bài</b> (xem <code>karaoke/videos.json</code>). Nếu bài có nhiều video, chọn tone trong hộp xổ xuống trên khung video. Mục “YouTube Karaoke” có 8 playlist chính thức từ Hiếu Organ (~4,8 triệu subs), Karaoke Tuấn Cò (~2 triệu) và Karaoke Huỳnh Lê (~1,4 triệu) — bấm “▶ Phát playlist” để hát cả playlist, hoặc “Mở trên YouTube” để xem trên YouTube. 4 playlist theo tone (Nam / Nữ / Song Ca / Liên Khúc) và 15 bài hay theo tone, hầu hết đã có video Hiếu Organ đã kiểm chứng. / <b>YouTube karaoke:</b> plays an official YouTube embed (no downloading). Only mapped songs work — <b>20 videos for 16 songs</b> today (see <code>karaoke/videos.json</code>). The “YouTube Karaoke” section has 8 official playlists from Hiếu Organ (~4.8M subs), Karaoke Tuấn Cò (~2M) and Karaoke Huỳnh Lê (~1.4M) — “▶ Phát playlist” plays the whole playlist, “Mở trên YouTube” opens it on YouTube. Four vocal-key playlists (Male / Female / Duet / Medley) and 15 popular tracks by key, most with a verified Hiếu Organ video.</li>
+      <li><b>DVD / MV trên archive.org:</b> mục “DVD / MV Karaoke trên archive.org” liệt kê 337 đĩa karaoke và DVD ca nhạc đã kiểm chứng có file MP4 xem được (Synergy, Thúy Nga, Asia, Maseco, Vân Sơn, VCD karaoke tiếng Việt…) — bấm ▶ để xem ngay trong trang; đĩa có nhiều video thì bấm ↗ để xem các video còn lại trên archive.org. Lọc nhanh bằng ô tìm kiếm của mục. Trang <a href="../musicvideo/">Music Video</a> xem MV theo kênh. / <b>DVDs / MVs on archive.org:</b> the “Karaoke DVDs / MVs on archive.org” section lists 337 verified karaoke discs and concert DVDs with playable MP4s (Synergy, Thúy Nga, Asia, Maseco, Vân Sơn, Vietnamese VCD karaoke…) — press ▶ to watch in the page; for multi-video discs press ↗ to see the rest on archive.org. Filter with the section's search box. The <a href="../musicvideo/">Music Video</a> page browses MVs by channel.</li>
       <li><b>Đăng nhập YouTube:</b> bấm “🔑 Đăng nhập YouTube” để mở YouTube trong Chrome trên TV box và đăng nhập một lần bằng tài khoản Google của bạn. Ứng dụng không tự đăng nhập giúp bạn và không biết tài khoản có Premium hay không — nhưng các video nhúng sẽ dùng chung phiên đăng nhập đó, nên nếu tài khoản có YouTube Premium thì video phát không quảng cáo. / <b>YouTube log in:</b> press “🔑 Đăng nhập YouTube” to open YouTube in Chrome on the TV box and sign in once with your Google account. The app cannot sign you in and cannot tell whether the account has Premium — but embedded videos share that browser session, so if the account has YouTube Premium they play without ads.</li>
       <li><b>Yêu thích (★):</b> bấm ★ trên một bài để đánh dấu yêu thích — bấm lại để bỏ. Nhóm “★ Yêu thích” ở mục Duyệt theo album liệt kê tất cả bài đã đánh dấu. / <b>Favourites (★):</b> press ★ on a song to mark it a favourite — press again to unmark. The “★ Favourites” filter in Browse lists them all.</li>
       <li><b>Danh sách của tôi:</b> thêm bài vào hàng chờ, đặt tên rồi bấm “💾 Lưu hàng chờ” để lưu thành một danh sách hát (ví dụ “Tối thứ 7”, “Bolero hay”). Mỗi danh sách có “▶ Phát tất cả” và “＋ Thêm tất cả vào hàng chờ”, xóa từng bài bằng ✕, xóa cả danh sách bằng “✕ Xóa danh sách”. Lưu trên TV box. / <b>My lists:</b> build a queue, name it, press “💾 Save queue” to keep it as a singing list (e.g. “Saturday night”, “Best bolero”). Each list has “▶ Play all” and “＋ Queue all”, ✕ removes one song, “✕ Delete list” removes the list. Saved on the TV box.</li>
@@ -227,7 +243,7 @@
       <li><b>Song ca:</b> bấm “Song ca · Duet view” ở đầu mục Lời để lời xen kẽ hai màu (xanh / hồng), hai người hát luân phiên nhau. Ứng dụng không biết đoạn nào của ai — chỉ xen kẽ dòng cho dễ chia lượt. / <b>Duet view:</b> tick “Song ca · Duet view” above the lyrics to alternate lines in two colours (blue / pink) so two singers can take turns. The app doesn't know the song's real split — it just alternates lines to make turn-taking easy.</li>
       <li><b>Hát nhiều nhất:</b> mục đầu trang hiện thêm 5 bài hát nhiều lần nhất (tính từ lịch sử đã hát, chỉ bài hát từ 2 lần trở lên). / <b>Most sung:</b> the top section also shows your 5 most-sung songs (counted from the played history, only songs sung 2+ times).</li>
       <li><b>Duyệt theo ca sĩ:</b> hộp “Chọn ca sĩ” ở mục Duyệt theo album liệt kê các ca sĩ có từ 3 bài trở lên, kèm số bài — chọn một ca sĩ để xem tất cả bài của ca sĩ đó. / <b>Browse by singer:</b> the “Choose a singer” box in Browse lists singers with 3+ songs and their counts — pick one to see all their songs.</li>
-      <li><b>Nguồn karaoke miễn phí khác:</b> mục “YouTube Karaoke” có thêm Mr Entertainer (~10.500 bài tiếng Anh, mở web riêng) và Karaoke Version Free (~140+ bài truyền thống/carols/thiếu nhi, tải file về). Cả hai đều không phải nhạc Việt và không nhúng trong ứng dụng — chỉ mở link. / <b>More free sources:</b> the “YouTube Karaoke” section also links Mr Entertainer (~10,500 English tracks, opens on its own site) and Karaoke Version Free (~140+ traditional/carol/kids' tracks, downloadable files). Neither is Vietnamese and neither is embedded — links only.</li>
+      <li><b>Nguồn karaoke miễn phí khác:</b> mục “YouTube Karaoke” có thêm Mr Entertainer (~10.500 bài tiếng Anh, mở web riêng), Karaoke Version Free (~140+ bài truyền thống/carols/thiếu nhi, tải file về), AllKaraoke.party (bài mới nhất, chỉnh tone, tối đa 4 người chơi) và MyKaraoke.world (đặt bài từ nhiều thiết bị). Cả bốn đều không phải nhạc Việt và không nhúng trong ứng dụng — chỉ mở link. / <b>More free sources:</b> the “YouTube Karaoke” section also links Mr Entertainer (~10,500 English tracks, opens on its own site), Karaoke Version Free (~140+ traditional/carol/kids' tracks, downloadable files), AllKaraoke.party (newest hits, pitch control, up to 4 players) and MyKaraoke.world (multi-device song reservation). All four are non-Vietnamese and none is embedded — links only.</li>
       <li><b>Lời bài hát</b> được tải trực tiếp từ LRCLIB khi phát, không lưu trong trang web. Nếu LRCLIB không có lời đồng bộ, trang sẽ hiện lời thường hoặc báo “không tìm thấy lời”. / <b>Lyrics</b> are fetched live from LRCLIB while playing, never stored on this site. If no synced lyrics exist, plain lyrics or a “no lyrics found” note is shown.</li>
       <li><b>Phím tắt:</b> <span class="kbd">Space</span> phát/dừng · <span class="kbd">←</span><span class="kbd">→</span> tua 10 giây · <span class="kbd">N</span> / <span class="kbd">S</span> bài tiếp / bỏ qua · <span class="kbd">B</span> bài trước · <span class="kbd">/</span> tìm kiếm. / <b>Shortcuts:</b> <span class="kbd">Space</span> play/pause · <span class="kbd">←</span><span class="kbd">→</span> seek 10s · <span class="kbd">N</span> / <span class="kbd">S</span> next / skip · <span class="kbd">B</span> previous · <span class="kbd">/</span> search.</li>
       <li><b>Quan trọng:</b> mở trang này bằng <b>Chrome trên Android TV box</b> để nút tai nghe / điều khiển media hoạt động. Mở trong WebView (ví dụ khung trình duyệt trong ứng dụng khác) sẽ không có Media Session, nút bấm không tới được ứng dụng. / <b>Important:</b> open this page in <b>Chrome on the Android TV box</b> so headphone / media buttons work. Inside a WebView (e.g. an in-app browser frame) there is no Media Session and the buttons cannot reach the app.</li>
@@ -395,6 +411,59 @@ function loadPlaylists() {
     PLAYLIST_LOADED = true;
     renderYouTubeSection();
   }).catch(function () { PLAYLIST_LOADED = true; renderYouTubeSection(); });
+}
+
+/* ---------- Karaoke DVDs / MVs on archive.org ---------- */
+var DVDS = [];              // from dvds.json (verified playable MP4s)
+var DVD_LOADED = false;
+function dvdGroupName(c) { return c || 'Karaoke khác · Other karaoke'; }
+function renderDvds() {
+  var box = $('dvd-list');
+  if (!box) return;
+  var q = fold(($('dvd-filter') && $('dvd-filter').value) || '');
+  var list = DVDS.filter(function (d) {
+    if (!q) return true;
+    return fold(d.title + ' ' + (d.creator || '')).indexOf(q) !== -1;
+  });
+  if (!DVDS.length) {
+    box.innerHTML = DVD_LOADED ? '<p class="hint">Không tải được danh sách DVD / MV — thử tải lại trang. / Could not load the DVD / MV list — reload the page.</p>' : '';
+    return;
+  }
+  var groups = {};
+  list.forEach(function (d) { var g = dvdGroupName(d.creator); (groups[g] = groups[g] || []).push(d); });
+  var names = Object.keys(groups).sort(function (a, b) { var fa = fold(a), fb = fold(b); return fa < fb ? -1 : fa > fb ? 1 : 0; });
+  box.innerHTML = names.map(function (g) {
+    var rows = groups[g].map(function (d) {
+      var idx = DVDS.indexOf(d);
+      var meta = esc(d.creator || '') + (d.year ? ' · ' + esc(d.year) : '') + (d.tracks > 1 ? ' · ' + d.tracks + ' video' : '');
+      return '<div class="track"><div class="t"><b>' + esc(d.title) + '</b><span>' + meta + '</span></div>' +
+        '<button type="button" class="play" data-dvd="' + idx + '" title="Xem video / Watch video">▶</button>' +
+        '<a href="https://archive.org/details/' + esc(d.id) + '" target="_blank" rel="noopener" title="Mở trên archive.org / Open on archive.org">↗</a></div>';
+    }).join('');
+    return '<p class="pop-cat">' + esc(g) + ' · ' + groups[g].length + '</p>' + rows;
+  }).join('') || '<p class="hint">Không tìm thấy DVD / MV nào. / No DVDs / MVs found.</p>';
+}
+function playDvd(idx) {
+  var d = DVDS[idx];
+  if (!d) return;
+  pausePlayback();
+  var v = $('dvd-player');
+  $('dvd-player-wrap').hidden = false;
+  v.src = d.mp4;
+  var itemLink = '<a href="https://archive.org/details/' + esc(d.id) + '" target="_blank" rel="noopener">archive.org ↗</a>';
+  $('dvd-now').innerHTML = '<b>' + esc(d.title) + '</b> — ' + esc(d.creator || '') + (d.tracks > 1 ? ' · ' + d.tracks + ' video trong đĩa này — xem các video còn lại tại ' + itemLink : ' · ' + itemLink);
+  v.play().catch(function () {});
+  $('dvd-player-wrap').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+function loadDvds() {
+  return fetch('dvds.json', { cache: 'no-cache' }).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(function (data) {
+    DVDS = data.items || [];
+    DVD_LOADED = true;
+    renderDvds();
+  }).catch(function () { DVD_LOADED = true; renderDvds(); });
 }
 
 /* ---------- search + browse ---------- */
@@ -827,6 +896,8 @@ function playTrack(key, wantMode) {
   if (!t) return;
   currentKey = key;
   currentTrack = t;
+  var dvp = $('dvd-player');
+  if (dvp && !dvp.paused) dvp.pause();
   var yts = ytFor(t);
   if (wantMode === 'youtube' && yts) mode = 'youtube';
   else if (wantMode === 'karaoke' && t.karaoke) mode = 'karaoke';
@@ -1173,7 +1244,7 @@ function seekYT(sec) { if (ytPlayer && ytPlayer.seekTo) { try { ytPlayer.seekTo(
 
 /* ---------- events ---------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-play],[data-add],[data-cat],[data-qplay],[data-qup],[data-qdown],[data-qdel],[data-qpri],[data-pl],[data-pop],[data-fav],[data-keyshift],[data-ml-play],[data-ml-queue],[data-ml-rm],[data-ml-del]');
+  var el = e.target.closest('[data-play],[data-add],[data-cat],[data-qplay],[data-qup],[data-qdown],[data-qdel],[data-qpri],[data-pl],[data-pop],[data-dvd],[data-fav],[data-keyshift],[data-ml-play],[data-ml-queue],[data-ml-rm],[data-ml-del]');
   if (!el) return;
   if (el.hasAttribute('data-play')) playTrack(el.getAttribute('data-play'));
   else if (el.hasAttribute('data-add')) queueAdd(el.getAttribute('data-add'), true);
@@ -1202,8 +1273,10 @@ document.addEventListener('click', function (e) {
     var pe = POPULAR[parseInt(el.getAttribute('data-pop'), 10)];
     if (pe) playPopular(pe);
   }
+  else if (el.hasAttribute('data-dvd')) playDvd(parseInt(el.getAttribute('data-dvd'), 10));
 });
 $('search-input').addEventListener('input', doSearch);
+$('dvd-filter').addEventListener('input', renderDvds);
 $('album-select').addEventListener('change', function () { $('singer-select').value = ''; renderAlbumTracks($('album-select').value); });
 $('singer-select').addEventListener('change', function () { $('album-select').value = ''; renderSingerTracks($('singer-select').value); });
 $('tempo').addEventListener('input', function () { tempo = parseFloat($('tempo').value) || 1; applyAudioSettings(); saveSettingsForTrack(); });
@@ -1257,6 +1330,7 @@ document.addEventListener('keydown', function (e) {
     renderHomeList();
   });
   loadPlaylists();
+  loadDvds();
   var total = TRACKS.length;
   if (hasMediaSession) {
     setStatus('Sẵn sàng · Ready — ' + total.toLocaleString('vi-VN') + ' bài / songs · ' + karaokeCount + ' bản karaoke · dùng Chrome trên TV box để nút tai nghe hoạt động. / Use Chrome on the TV box so headphone buttons work.', false);
