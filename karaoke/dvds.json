@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-09",
- "count": 337,
+ "count": 279,
  "items": [
   {
    "id": "aml-0021_202602",
@@ -339,46 +339,6 @@
    "tracks": 2
   },
   {
-   "id": "vts-05-1-1",
-   "title": "DVD Commercials - KIM PHÚ Chuyển Tiền (2005)",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-05-1-1/VTS_05_1%281%29.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "dvd-commercials-flourishing-garden-seafood-restaurant",
-   "title": "DVD Commercials: FLOURISHING GARDEN Seafood Restaurant (2006)",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/dvd-commercials-flourishing-garden-seafood-restaurant/VTS_04_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "mc-hoang-nam-and-orchid-lam-quynh-talk-to-full-sentences",
-   "title": "DVD Cutscene Host: Hoàng Nam And Orchid Lâm Quỳnh Talk To Full Sentences",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/mc-hoang-nam-and-orchid-lam-quynh-talk-to-full-sentences/MC-%20Ho%C3%A0ng%20Nam%20and%20Orchid%20L%C3%A2m%20Qu%E1%BB%B3nh%20talk%20to%20full%20sentences.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "dvd-preview-asia-entertainment-montage-1995",
-   "title": "DVD Preview: ASIA ENTERTAINMENT Montage (1995)",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/dvd-preview-asia-entertainment-montage-1995/DVD%20Preview%20-%20ASIA%20ENTERTAINMENT%20Montage%20%281995%29.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "vts-04-1_20250125",
-   "title": "DVD Preview: Asia Video 12 - \"Việt Nam Niềm Nhớ\"",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-04-1_20250125/VTS_04_1.mp4",
-   "tracks": 1
-  },
-  {
    "id": "karaoke-chuyen-gian-thien-ly",
    "title": "Karaoke: Chuyen Gian Thien Ly",
    "creator": "Asia Entertainment",
@@ -419,163 +379,11 @@
    "tracks": 1
   },
   {
-   "id": "vts-04-1_20250813",
-   "title": "Tác phẩm nghệ thuật Asia 48",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-04-1_20250813/VTS_04_1.mp4",
-   "tracks": 1
-  },
-  {
    "id": "tac-pham-nghe-thuat_asia-62",
    "title": "Tác phẩm nghệ thuật Asia 62",
    "creator": "Asia Entertainment",
    "year": "",
    "mp4": "https://archive.org/download/tac-pham-nghe-thuat_asia-62/VTS_03_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "to-ng-ho-p-qua-ng-ca-o-trong-asia-42-50",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 42 - 50",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/to-ng-ho-p-qua-ng-ca-o-trong-asia-42-50/Asia%2048%20ads.mp4",
-   "tracks": 17
-  },
-  {
-   "id": "vts-02-1-1_202605",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 43",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-02-1-1_202605/VTS_02_1%20%281%29.mp4",
-   "tracks": 3
-  },
-  {
-   "id": "vts-02-1_202602",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 46",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-02-1_202602/VTS_02_1.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "vts-05-1_20260527",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 47",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-05-1_20260527/VTS_05_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "vts-03-1_202510",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 48",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-03-1_202510/VTS_03_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "to-ng-ho-p-qua-ng-ca-o-trong-asia-51-60",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 51 - 60",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/to-ng-ho-p-qua-ng-ca-o-trong-asia-51-60/T%E1%BB%94NG%20H%E1%BB%A2P%20QU%E1%BA%A2NG%20C%C3%81O%20trong%20ASIA%2051.mp4",
-   "tracks": 11
-  },
-  {
-   "id": "vts-01-1_20260527_0600",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 54",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-01-1_20260527_0600/VTS_01_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "vts-01-1_20260527_1336",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 55",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-01-1_20260527_1336/VTS_01_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "vts-03-1-1_202605",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 56",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-03-1-1_202605/VTS_03_1_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "vts-02-1-1_20260527",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 57",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-02-1-1_20260527/VTS_02_1%281%29.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "vts-01-1_20260526",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 59",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vts-01-1_20260526/VTS_01_1%20%281%29.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "tong-hop-quang-cao-asia-62",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 62",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/tong-hop-quang-cao-asia-62/VTS_01_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "to-ng-ho-p-qua-ng-ca-o-trong-asia-63",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 63",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/to-ng-ho-p-qua-ng-ca-o-trong-asia-63/T%E1%BB%94NG%20H%E1%BB%A2P%20QU%E1%BA%A2NG%20C%C3%81O%20trong%20ASIA%2063.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "tong-hop-quang-cao-asia-64",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 64",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/tong-hop-quang-cao-asia-64/VTS_01_1.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "tong-hop-quang-cao-asia-68",
-   "title": "TỔNG HỢP QUẢNG CÁO trong ASIA 68",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/tong-hop-quang-cao-asia-68/VTS_03.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "tong-hop-quang-caovie-n-tha-m-my-bi-ch-ngo-c-2004-2008",
-   "title": "TỔNG HỢP QUẢNG CÁO VIỆN THẨM MỸ BÍCH NGỌC (2004 - 2008)",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/tong-hop-quang-caovie-n-tha-m-my-bi-ch-ngo-c-2004-2008/VI%E1%BB%86N%20TH%E1%BA%A8M%20M%E1%BB%B8%20B%C3%8DCH%20NG%E1%BB%8CC%20%282004%20-%202005%29.mp4",
-   "tracks": 10
-  },
-  {
-   "id": "vhs-preview-the-best-of-cha-cha-cha-1997",
-   "title": "VHS Preview: CD The Best Of Cha Cha Cha (1997)",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vhs-preview-the-best-of-cha-cha-cha-1997/CD%20Preview%20-%20The%20Best%20of%20Cha%20Cha%20Cha%20%281997%29.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "vhs-previews-asia-entertainment-piracy-ads-with-loan-cha-u-la-m-nha-t-tie-n",
-   "title": "VHS Previews: ASIA ENTERTAINMENT Piracy Ads With LOAN CHÂU & LÂM NHẬT TIẾN",
-   "creator": "Asia Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/vhs-previews-asia-entertainment-piracy-ads-with-loan-cha-u-la-m-nha-t-tie-n/VHS%20Previews-%20ASIA%20ENTERTAINMENT%20Piracy%20Ads%20with%20LOAN%20CH%C3%82U%20%26%20L%C3%82M%20NH%E1%BA%ACT%20TI%E1%BA%BEN.mp4",
    "tracks": 1
   },
   {
@@ -723,14 +531,6 @@
    "tracks": 1
   },
   {
-   "id": "eagle-karaoke-menu-intro",
-   "title": "Eagle Karaoke Menu - Intro",
-   "creator": "Eagle Productions",
-   "year": "",
-   "mp4": "https://archive.org/download/eagle-karaoke-menu-intro/Eagle%2011%20-%20Menu.mp4",
-   "tracks": 12
-  },
-  {
    "id": "tac-pham-nghe-thuat-eagle",
    "title": "Tác phẩm nghệ thuật Eagle",
    "creator": "Eagle Productions",
@@ -771,22 +571,6 @@
    "tracks": 1
   },
   {
-   "id": "youtube-collection-62",
-   "title": "YOUTUBE COLLECTION 62 - TV Commercials 6",
-   "creator": "Henry Le",
-   "year": "",
-   "mp4": "https://archive.org/download/youtube-collection-62/Youtube%20Collection%2062.mp4",
-   "tracks": 1
-  },
-  {
-   "id": "ytc-62-vietnamese-local-commercial-compilation",
-   "title": "YOUTUBE COLLECTION 62 - Vietnamese Local Commercial Compilation",
-   "creator": "Henry Le",
-   "year": "",
-   "mp4": "https://archive.org/download/ytc-62-vietnamese-local-commercial-compilation/YTC%2062%20-%20Vietnamese%20Commercial%20Compilation.mp4",
-   "tracks": 2
-  },
-  {
    "id": "vcd-karaoke-da-co-hoai-lang",
    "title": "VCD KARAOKE DẠ CỔ HOÀI LANG",
    "creator": "Hoàng Đỉnh Audio & Video, FM Productions",
@@ -801,14 +585,6 @@
    "year": "",
    "mp4": "https://archive.org/download/chuong-trinh-karaoke-cong-cha-nghia-me/01%20Tinh%20Cha%20-%20Ngoc%20Son.mp4",
    "tracks": 12
-  },
-  {
-   "id": "chuong-trinh-karaoke_ngoc-son-loi-to-tinh-de-thuong-2",
-   "title": "CHƯƠNG TRÌNH KARAOKE TIẾNG HÁT NGỌC SƠN - LỜI TỎ TÌNH DỄ THƯƠNG 2 (FULL)",
-   "creator": "Hoàng Đỉnh Productions",
-   "year": "",
-   "mp4": "https://archive.org/download/chuong-trinh-karaoke_ngoc-son-loi-to-tinh-de-thuong-2/01%20Gioi%20Thieu.mp4",
-   "tracks": 16
   },
   {
    "id": "doa-hong-cho-em-ung-hoang-phuc",
@@ -1048,14 +824,6 @@
    "creator": "NDBD Karaoke",
    "year": "",
    "mp4": "https://archive.org/download/vietnamese-karaoke-laserdisc-1995/Vietnamese%20Karaoke%20Laserdisc%20%281995%29.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "new-york-night-dvd-menu-walkthrough",
-   "title": "NEW YORK NIGHT - DVD Menu Walkthrough",
-   "creator": "New York Night Entertainment, Ca Dao Productions, Hải Âu Productions",
-   "year": "2001",
-   "mp4": "https://archive.org/download/new-york-night-dvd-menu-walkthrough/NEW%20YORK%20NIGHT%20-%20DVD%20Menu%20Walkthrough.mp4",
    "tracks": 2
   },
   {
@@ -1539,14 +1307,6 @@
    "tracks": 16
   },
   {
-   "id": "paris-by-night-dvd-karaoke-score-testing",
-   "title": "Paris By Night DVD Karaoke - Score Testing",
-   "creator": "Thúy Nga Productions",
-   "year": "",
-   "mp4": "https://archive.org/download/paris-by-night-dvd-karaoke-score-testing/Paris%20By%20Night%20DVD%20Karaoke%20Score%20-%20Testing.mp4",
-   "tracks": 2
-  },
-  {
    "id": "paris-by-night-karaoke-71",
    "title": "Paris By Night DVD Karaoke 71 - Tình Ca Lam Phương - Nhạc Yêu Cầu (DVD9.ISO)",
    "creator": "Thúy Nga Productions",
@@ -1568,14 +1328,6 @@
    "creator": "Thúy Nga Productions",
    "year": "",
    "mp4": "https://archive.org/download/tac-pham-nghe-thuat-trong-pbn-laserdisc-karaoke-10-say/T%C3%A1c%20ph%E1%BA%A9m%20ngh%E1%BB%87%20thu%E1%BA%ADt%20trong%20PBN%20Laserdisc%20Karaoke%2010%20-%20Say.mp4",
-   "tracks": 2
-  },
-  {
-   "id": "vhs-preview-paris-by-night-karaoke-29-30",
-   "title": "VHS Preview: PARIS BY NIGHT Karaoke 29 & 30",
-   "creator": "Thúy Nga Productions",
-   "year": "",
-   "mp4": "https://archive.org/download/vhs-preview-paris-by-night-karaoke-29-30/VHS%20Preview%20-%20PARIS%20BY%20NIGHT%20Karaoke%2029%20%26%2030.mp4",
    "tracks": 2
   },
   {
@@ -1641,22 +1393,6 @@
    "year": "",
    "mp4": "https://archive.org/download/nguoi-ve-tu-long-dat-karaoke-minh-tuyet/Nguoi%20Ve%20Tu%20Long%20Dat%20%28Karaoke%29%20-%20Minh%20Tuyet.mp4",
    "tracks": 1
-  },
-  {
-   "id": "tinh-platinum-karaoke-menu-intro",
-   "title": "Tinh Platinum Karaoke Menu - Intro",
-   "creator": "Tình Music Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/tinh-platinum-karaoke-menu-intro/Tinh%20Platinum%2010%20-%20Intro.mp4",
-   "tracks": 10
-  },
-  {
-   "id": "tinh-productions",
-   "title": "Tình Productions (1999 - 2011)",
-   "creator": "Tình Music Entertainment",
-   "year": "",
-   "mp4": "https://archive.org/download/tinh-productions/T%C3%ACnh%20Productions%20%281999%20-%202011%29.mp4",
-   "tracks": 2
   },
   {
    "id": "vcd-karaoke-dap-vo-cay-dan",
@@ -1731,14 +1467,6 @@
    "tracks": 2
   },
   {
-   "id": "dvd-preview-va-n-so-n-karaoke-2_tam-anh-khong-hon",
-   "title": "DVD Preview: VÂN SƠN Karaoke 2 - \"Tấm Ảnh Không Hồn\"",
-   "creator": "Vân Sơn Entertainment",
-   "year": "1999",
-   "mp4": "https://archive.org/download/dvd-preview-va-n-so-n-karaoke-2_tam-anh-khong-hon/DVD%20Preview%20-%20V%C3%82N%20S%C6%A0N%20Karaoke%202.mp4",
-   "tracks": 2
-  },
-  {
    "id": "hinh-anh-nguoi-em-khong-doi-ha-thanh-xuan-asia-73-kara-download-dual-tracks",
    "title": "Hinh Anh Nguoi Em Khong Doi (Karaoke Download Dual Track) - Ha Thanh Xuan (Asia 73)",
    "creator": "YeuMaiNganNam & NVSkara Production",
@@ -1795,14 +1523,6 @@
    "tracks": 10
   },
   {
-   "id": "hang-phim-tre-ha-noi-mua-vang-nhung-con-mua-vcd",
-   "title": "Hang Phim Tre - Ha Noi Mua Vang Nhung Con Mua VCD",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/hang-phim-tre-ha-noi-mua-vang-nhung-con-mua-vcd/MUSIC01.mp4",
-   "tracks": 12
-  },
-  {
    "id": "hang-phim-tre-vcd-karaoke-trai-tim-khong-ngu-yen",
    "title": "Hang Phim Tre - VCD Karaoke Trai Tim Khong Ngu Yen (1998)",
    "creator": "",
@@ -1811,52 +1531,12 @@
    "tracks": 10
   },
   {
-   "id": "hang-phim-tre-vcd-karaoke-ha-noi-mua-vang-nhung-con-mua",
-   "title": "Hang Phim Tre VCD Karaoke - Ha Noi Mua Vang Nhung Con Mua",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/hang-phim-tre-vcd-karaoke-ha-noi-mua-vang-nhung-con-mua/MUSIC01.mp4",
-   "tracks": 12
-  },
-  {
-   "id": "hoguom-various-artists-vcd-karaoke-ha-noi-dem-tro-gio",
-   "title": "HOGUOM - Various Artists - VCD Karaoke Ha Noi Dem Tro Gio (1996)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/hoguom-various-artists-vcd-karaoke-ha-noi-dem-tro-gio/AVSEQ01.mp4",
-   "tracks": 15
-  },
-  {
-   "id": "hoguom-various-artists-vcd-karaoke-nhung-bai-ca-khong-quen-2",
-   "title": "HOGUOM - Various Artists - VCD Karaoke Nhung Bai Ca Khong Quen 2 (1996)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/hoguom-various-artists-vcd-karaoke-nhung-bai-ca-khong-quen-2/AVSEQ01.mp4",
-   "tracks": 19
-  },
-  {
-   "id": "hang-phim-tre-kim-loi-various-artists-vcd-karaoke-ta-chang-con-ai",
-   "title": "Hãng Phim Trẻ - Kim Lợi - Various Artists - VCD Karaoke Ta Chẳng Còn Ai (2000)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/hang-phim-tre-kim-loi-various-artists-vcd-karaoke-ta-chang-con-ai/01.%20Gi%E1%BB%9Bi%20thi%E1%BB%87u.mp4",
-   "tracks": 15
-  },
-  {
    "id": "hang-phim-tre-various-artists-vcd-karaoke-bai-ca-truong-son",
    "title": "Hãng Phim Trẻ - Various Artists - VCD Karaoke Bài Ca Trường Sơn (1999)",
    "creator": "",
    "year": "",
    "mp4": "https://archive.org/download/hang-phim-tre-various-artists-vcd-karaoke-bai-ca-truong-son/01.%20C%C3%B4%20G%C3%A1i%20M%E1%BB%9F%20%C4%90%C6%B0%E1%BB%9Dng%20%28Xu%C3%A2n%20Giao%29%20-%20T%E1%BB%91p%20Ca%20Qu%C3%A2n%20Khu%207.mp4",
    "tracks": 11
-  },
-  {
-   "id": "karaoke_202411",
-   "title": "Karaoke",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/karaoke_202411/khi%20toc%20thay%20bac%20trang-1.mp4",
-   "tracks": 3
   },
   {
    "id": "AiChoToiTinhYeuMBoleroKaraoke",
@@ -2371,22 +2051,6 @@
    "tracks": 1
   },
   {
-   "id": "lac-hong-vcd-karaoke-pho-thi-ngay-buon",
-   "title": "Lac Hong - VCD Karaoke Pho Thi Ngay Buon (2000)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/lac-hong-vcd-karaoke-pho-thi-ngay-buon/MUSIC01.mp4",
-   "tracks": 14
-  },
-  {
-   "id": "loi-to-tinh-de-thuong-2",
-   "title": "LOI TO TINH DE THUONG 2",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/loi-to-tinh-de-thuong-2/01%20Gioi%20Thieu.mp4",
-   "tracks": 16
-  },
-  {
    "id": "20250302_20250302_1724",
    "title": "ok400",
    "creator": "",
@@ -2395,52 +2059,12 @@
    "tracks": 516
   },
   {
-   "id": "phuong-nam-film-vcd-karaoke-anh-cho-em-mua-xuan",
-   "title": "Phuong Nam Film - VCD Karaoke Anh Cho Em Mua Xuan",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/phuong-nam-film-vcd-karaoke-anh-cho-em-mua-xuan/AVSEQ01.mp4",
-   "tracks": 15
-  },
-  {
    "id": "phuong-nam-film-vcd-karaoke-khat-vong",
    "title": "Phuong Nam Film - VCD Karaoke Khat Vong",
    "creator": "",
    "year": "",
    "mp4": "https://archive.org/download/phuong-nam-film-vcd-karaoke-khat-vong/MUSIC01.mp4",
    "tracks": 15
-  },
-  {
-   "id": "phuong-nam-film-vcd-karaoke-que-huong-tinh-yeu",
-   "title": "Phuong Nam Film - VCD Karaoke Que Huong Tinh Yeu (1998)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/phuong-nam-film-vcd-karaoke-que-huong-tinh-yeu/AVSEQ01.mp4",
-   "tracks": 16
-  },
-  {
-   "id": "sai-gon-audio-vcd-karaoke-viet-nam-que-huong-toi",
-   "title": "Saigon Audio - VCD Karaoke - Viet Nam Que Huong Toi (2000)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/sai-gon-audio-vcd-karaoke-viet-nam-que-huong-toi/MUSIC01.mp4",
-   "tracks": 13
-  },
-  {
-   "id": "saigon-audio-vcd-karaoke-hat-mai-khuc-quan-hanh",
-   "title": "Saigon Audio - VCD Karaoke Hat Mai Khuc Quan Hanh (1998)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/saigon-audio-vcd-karaoke-hat-mai-khuc-quan-hanh/AVSEQ01.mp4",
-   "tracks": 12
-  },
-  {
-   "id": "ttdvth-vcd-karaoke-8-ngay-tho",
-   "title": "TTDVTH VCD Karaoke 8 - Ngay Tho",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/ttdvth-vcd-karaoke-8-ngay-tho/MUSIC01.mp4",
-   "tracks": 12
   },
   {
    "id": "vafaco-vcd-karaoke-ha-trang",
@@ -2457,14 +2081,6 @@
    "year": "",
    "mp4": "https://archive.org/download/vafaco-vcd-karaoke-top-viet-nam-chiec-la-mua-dong-vol-2/AVSEQ01.mp4",
    "tracks": 12
-  },
-  {
-   "id": "vcddet-chang-duong-xuan-disk-a-karaoke-ca-co",
-   "title": "VCD Dệt Chặng Đường Xuân (Disk A) - Karaoke Ca Cổ",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcddet-chang-duong-xuan-disk-a-karaoke-ca-co/MUSIC01.mp4",
-   "tracks": 8
   },
   {
    "id": "vcddet-chang-duong-xuan-disk-b-karaoke-ca-co",
@@ -2499,30 +2115,6 @@
    "tracks": 11
   },
   {
-   "id": "vcd-karaoke-anh-cho-em-mua-xuan",
-   "title": "VCD Karaoke Anh Cho Em Mua Xuan",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcd-karaoke-anh-cho-em-mua-xuan/AVSEQ01.mp4",
-   "tracks": 15
-  },
-  {
-   "id": "vcd-karaoke-dong-mau-lac-hong-2002",
-   "title": "VCD karaoke Dòng Máu Lạc Hồng (2002)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcd-karaoke-dong-mau-lac-hong-2002/AVSEQ01.mp4",
-   "tracks": 17
-  },
-  {
-   "id": "vcd-karaoke-ha-noi-dem-tro-gio",
-   "title": "VCD Karaoke Ha Noi Dem Tro Gio",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcd-karaoke-ha-noi-dem-tro-gio/AVSEQ01.mp4",
-   "tracks": 15
-  },
-  {
    "id": "vcd-karaoke-ha-trang",
    "title": "VCD Karaoke Ha Trang",
    "creator": "",
@@ -2539,36 +2131,12 @@
    "tracks": 15
   },
   {
-   "id": "vcd-karaoke-ngay-tho",
-   "title": "VCD Karaoke Ngay Tho",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcd-karaoke-ngay-tho/MUSIC01.mp4",
-   "tracks": 12
-  },
-  {
    "id": "vcd-karaoke-phieu-du-2001",
    "title": "VCD karaoke Phiêu Du (2001)",
    "creator": "",
    "year": "",
    "mp4": "https://archive.org/download/vcd-karaoke-phieu-du-2001/AVSEQ01.mp4",
    "tracks": 14
-  },
-  {
-   "id": "vcd-karaoke-pho-thi-ngay-buon",
-   "title": "VCD Karaoke Pho Thi Ngay Buon",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcd-karaoke-pho-thi-ngay-buon/MUSIC01.mp4",
-   "tracks": 14
-  },
-  {
-   "id": "vcd-karaoke-que-huong-tinh-yeu",
-   "title": "VCD Karaoke Que Huong Tinh Yeu",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcd-karaoke-que-huong-tinh-yeu/AVSEQ01.mp4",
-   "tracks": 16
   },
   {
    "id": "tn-vn-mai-tuoi-20-karaoke-1",
@@ -2593,22 +2161,6 @@
    "year": "",
    "mp4": "https://archive.org/download/vcd-karaoke-tieng-duong-cam/AVSEQ01.mp4",
    "tracks": 10
-  },
-  {
-   "id": "vcd-karaoke-tiann-chiaonn-8-thaeaeng-va-miaun-trung-1999-nrg",
-   "title": "VCD karaoke Tiá»n Chiáº¿n 8 - ThÆ°Æ¡ng Vá» Miá»n Trung (1999)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcd-karaoke-tiann-chiaonn-8-thaeaeng-va-miaun-trung-1999-nrg/MUSIC01.mp4",
-   "tracks": 14
-  },
-  {
-   "id": "vcd-karaoke-tien-chien-8-thuong-ve-mien-trung",
-   "title": "VCD karaoke Tiền Chiến 8 - Thương Về Miền Trung (1999)",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcd-karaoke-tien-chien-8-thuong-ve-mien-trung/MUSIC01.mp4",
-   "tracks": 14
   },
   {
    "id": "vcd-karaoke-top-viet-nam-chiec-la-mua-dong-vol-2",
@@ -2681,22 +2233,6 @@
    "year": "",
    "mp4": "https://archive.org/download/vcd-dang-cho-ta-mua-xuan-karaoke/VCD%C4%90%E1%BA%A3ng%20Cho%20Ta%20M%C3%B9a%20Xu%C3%A2n%20%28%C4%90%C4%A9a%20A%29%20-%20Karaoke/MUSIC01.mp4",
    "tracks": 24
-  },
-  {
-   "id": "vcdhat-mai-khuc-quan-hanh-karaoke",
-   "title": "vcdHát Mãi Khúc Quân Hành - Karaoke",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/vcdhat-mai-khuc-quan-hanh-karaoke/AVSEQ01.mp4",
-   "tracks": 12
-  },
-  {
-   "id": "VCDKaraoke_NhungBaiCaKhongQuen",
-   "title": "VCDKaraoke_NhungBaiCaKhongQuen",
-   "creator": "",
-   "year": "",
-   "mp4": "https://archive.org/download/VCDKaraoke_NhungBaiCaKhongQuen/AVSEQ01.mp4",
-   "tracks": 19
   }
  ]
 }
