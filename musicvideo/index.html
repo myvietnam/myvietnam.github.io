@@ -249,6 +249,7 @@
       <li><b>Không có:</b> trang này là trang tĩnh — <b>không đăng nhập, không tải lên, không bình luận, không gợi ý theo lịch sử xem, không đếm lượt xem</b>. Chỉ có tìm kiếm, xem theo kênh, hàng chờ, xem sau và danh sách phát. / <b>Not included:</b> this is a static page — <b>no sign-in, no uploads, no comments, no watch-history recommendations, no view counts</b>. Only search, browse by channel, queue, watch later and playlists.</li>
       <li><b>Karaoke:</b> muốn hát karaoke thì qua trang <a href="../karaoke/">Karaoke TV</a> — trang này chỉ để xem MV. / <b>Karaoke:</b> to sing karaoke, use the <a href="../karaoke/">Karaoke TV</a> page — this page is for watching MVs.</li>
       <li><b>Mở trang là có trình chiếu:</b> cửa sổ video tự xoay 10 video nổi bật, mỗi 6 giây đổi một video — bấm ▶ để xem video đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn video. Bấm “🔀 Ngẫu nhiên” để mở một video YouTube ngẫu nhiên. / <b>Video on load:</b> the video window auto-rotates the 10 featured videos, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Press “🔀 Random” for a random YouTube video.</li>
+      <li><b>Danh sách xoay vòng:</b> lưới video chỉ hiện một cửa sổ 30 video — bấm “Tải thêm” thì các video cũ nhất ra ngoài, video tiếp theo vào (vào trước ra trước · First in, First out); hết danh sách lại quay về đầu, nên danh sách không bao giờ hết, và mở lại trang vẫn tiếp tục từ chỗ đang xem. Tìm kiếm vẫn tìm trên toàn bộ thư viện. / <b>Rotating list:</b> the grid shows a window of 30 videos — press “Load more” and the oldest videos leave while the next ones enter (first in, first out); past the end it wraps to the start, so the list never ends, and reopening the page resumes where you left off. Search still covers the whole library.</li>
     </ul>
   </section>
 </main>
@@ -275,6 +276,14 @@ var CHANNELS = [
   { id: 'youtube', name: 'YouTube · VTV', short: 'YouTube · VTV', q: null }
 ];
 var PAGE_SIZE = 100;
+/* ---------- revolving-door grid: FIFO rotation, never exhausted ----------
+   The grid shows a window of the pool; "Tải thêm" slides it forward:
+   the oldest items leave (first out) and the next ones enter (first in).
+   The window wraps to the start, so the list never ends, and the offset
+   is kept per channel in localStorage so a reload resumes the rotation. */
+var GRID_WINDOW = 30;
+var GRID_STEP = 15;
+var gridOffsets = {};
 var LOADED = {};            // channelId -> { page, total, items: [] }
 var currentChannel = 'all';
 var currentItems = [];      // items currently shown in the grid
@@ -367,6 +376,7 @@ function loadSaved() {
   watchLater = loadStore('mv-watchlater-v1', []);
   playlists = loadStore('mv-playlists-v1', []);
   mp4cache = loadStore('mv-mp4cache-v1', {});
+  gridOffsets = loadStore('mv-window-v1', {});
 }
 function saveMp4Cache() {
   var keys = Object.keys(mp4cache);
@@ -527,23 +537,19 @@ function renderGrid() {
     });
   }
   list = list.filter(function (it) { return !isExcluded(it); }); // safety net: never show an excluded card
-  $('mv-count').textContent = list.length + ' / ' + currentItems.length + ' video' +
-    (searchMode ? ' — kết quả tìm kiếm trên archive.org / live search results' : '');
+  var total = list.length;
+  if (!searchMode && total) {
+    // Revolving door: show a window; "Tải thêm" slides it forward and
+    // wraps to the start, so the list never runs out.
+    var offset = (gridOffsets[currentChannel] || 0) % total;
+    var shown = [];
+    for (var k = 0; k < Math.min(GRID_WINDOW, total); k++) shown.push(list[(offset + k) % total]);
+    list = shown;
+  }
+  $('mv-count').textContent = list.length + ' / ' + (searchMode ? currentItems.length : total) + ' video' +
+    (searchMode ? ' — kết quả tìm kiếm trên archive.org / live search results' : ' · cửa sổ xoay — bấm “Tải thêm” để xem tiếp, danh sách không bao giờ hết / rotating window — press “Load more” for the next set, the list never ends');
   box.innerHTML = list.map(cardHTML).join('') || '<p class="hint">Không tìm thấy video nào. / No videos found.</p>';
-  $('btn-more').hidden = searchMode || currentChannel === 'all' ? !canLoadMoreAll() : !canLoadMore(currentChannel);
-}
-function canLoadMore(chId) {
-  var st = LOADED[chId];
-  if (!st) return false;
-  var ch = CHANNELS.filter(function (c) { return c.id === chId; })[0];
-  if (!ch || !ch.q) return false; // curated YouTube channel: no more pages
-  // Count archive.org items only: YouTube items routed into this channel
-  // (e.g. the Paris By Night playlist in Thúy Nga) must not hide Load more.
-  var archived = st.items.filter(function (it) { return !it.yt; }).length;
-  return archived < st.total;
-}
-function canLoadMoreAll() {
-  return CHANNELS.some(function (c) { return canLoadMore(c.id); });
+  $('btn-more').hidden = !!searchMode; // in browse mode the door always revolves: never exhausted
 }
 function mergeItems(list) {
   var seen = {};
@@ -588,7 +594,7 @@ function loadAllChannels(page) {
     var iaTotal = CHANNELS.filter(function (c) { return c.q; }).reduce(function (n, c) { return n + (LOADED[c.id] ? LOADED[c.id].total : 0); }, 0);
     var ytTotal = 0;
     Object.keys(LOADED).forEach(function (k) { (LOADED[k].items || []).forEach(function (it) { if (it.yt) ytTotal++; }); });
-    setStatus('Đã tải ' + currentItems.length + ' video từ ' + CHANNELS.length + ' kênh (tổng ' + iaTotal.toLocaleString('en-US') + ' mục trên archive.org + ' + ytTotal + ' video YouTube) · Loaded ' + currentItems.length + ' videos from ' + CHANNELS.length + ' channels (' + iaTotal.toLocaleString('en-US') + ' items on archive.org + ' + ytTotal + ' YouTube videos). Bấm “Tải thêm” để xem tiếp.', false);
+    setStatus('Đã tải ' + currentItems.length + ' video từ ' + CHANNELS.length + ' kênh (tổng ' + iaTotal.toLocaleString('en-US') + ' mục trên archive.org + ' + ytTotal + ' video YouTube) · Loaded ' + currentItems.length + ' videos from ' + CHANNELS.length + ' channels (' + iaTotal.toLocaleString('en-US') + ' items on archive.org + ' + ytTotal + ' YouTube videos). Bấm “Tải thêm” để xem tiếp — danh sách xoay vòng, không bao giờ hết. / Press “Load more” for more — the list rotates and never ends.', false);
     renderGrid();
   }).catch(function () {
     setStatus('⚠ Không tải được danh sách video từ archive.org — kiểm tra mạng rồi tải lại trang. / Could not load the video list from archive.org — check the connection and reload.', true);
@@ -801,19 +807,14 @@ $('btn-live-search').addEventListener('click', function () { liveSearch($('mv-se
 $('btn-clear-search').addEventListener('click', function () { $('mv-search').value = ''; switchChannel(currentChannel); });
 $('btn-more').addEventListener('click', function () {
   if (searchMode) return;
-  if (currentChannel === 'all') {
-    var next = {};
-    CHANNELS.forEach(function (c) { next[c.id] = (LOADED[c.id] ? LOADED[c.id].page : 0) + 1; });
-    var chain = Promise.resolve();
-    CHANNELS.forEach(function (c) { chain = chain.then(function () { return loadChannel(c.id, next[c.id]); }); });
-    chain.then(function () { renderGrid(); });
-  } else {
-    var st = LOADED[currentChannel];
-    loadChannel(currentChannel, (st ? st.page : 0) + 1).then(function () {
-      currentItems = LOADED[currentChannel].items.slice();
-      renderGrid();
-    });
-  }
+  // Revolving door (FIFO): the oldest GRID_STEP items leave the window and
+  // the next ones enter; the window wraps to the start, so it never ends.
+  var total = currentItems.filter(function (it) { return !isExcluded(it); }).length;
+  if (!total) return;
+  gridOffsets[currentChannel] = ((gridOffsets[currentChannel] || 0) + GRID_STEP) % total;
+  saveStore('mv-window-v1', gridOffsets);
+  renderGrid();
+  setStatus('Đã xoay cửa sổ — các video cũ nhất đã ra, video tiếp theo đã vào · Window rotated — oldest videos out, next ones in.', false);
 });
 $('btn-wl').addEventListener('click', function () {
   if (!currentItem) return;
