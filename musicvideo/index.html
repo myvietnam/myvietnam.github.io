@@ -213,7 +213,7 @@
   <section class="panel" aria-label="About">
     <h2>Giới thiệu <span class="en">· About</span></h2>
     <ul class="about">
-      <li><b>Nguồn video:</b> <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Maseco) và <b>YouTube</b> (Táo Quân - Gặp Nhau Cuối Năm, Gala Sao Mai, Sao Mai, Bài Hát Tôi Yêu, bolero &amp; trữ tình: Thần tượng Bolero, Cặp đôi hoàn hảo, Giọng ca vàng Bolero Việt Nam; Anh Trai Vượt Ngàn Chông Gai, Anh Trai Say Hi, Giọng Ải Giọng Ai, Chị Đẹp Đạp Gió Rẽ Sóng) — không cần đăng nhập. Video YouTube phát bằng nhúng chính thức của YouTube, có thể có quảng cáo nếu tài khoản chưa có Premium. Một số video YouTube là bản đăng lại, không phải kênh chính thức (xem tên kênh trên từng thẻ). / <b>Video sources:</b> <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Maseco) and <b>YouTube</b> (Táo Quân - Gặp Nhau Cuối Năm, Gala Sao Mai, Sao Mai, Bài Hát Tôi Yêu, bolero &amp; trữ tình: Thần tượng Bolero, Cặp đôi hoàn hảo, Giọng ca vàng Bolero Việt Nam; Anh Trai Vượt Ngàn Chông Gai, Anh Trai Say Hi, Giọng Ải Giọng Ai, Chị Đẹp Đạp Gió Rẽ Sóng) — no sign-in. YouTube videos play through YouTube's official embed and may show ads without Premium. Some YouTube videos are re-uploads, not official channels (see the channel name on each card).</li>
+      <li><b>Nguồn video:</b> <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Maseco) — kênh Thúy Nga còn có danh sách phát YouTube chính thức “Paris By Night Full Program” (129 chương trình) — và <b>YouTube</b> (Táo Quân - Gặp Nhau Cuối Năm, Gala Sao Mai, Sao Mai, Bài Hát Tôi Yêu, bolero &amp; trữ tình: Thần tượng Bolero, Cặp đôi hoàn hảo, Giọng ca vàng Bolero Việt Nam; Anh Trai Vượt Ngàn Chông Gai, Anh Trai Say Hi, Giọng Ải Giọng Ai, Chị Đẹp Đạp Gió Rẽ Sóng) — không cần đăng nhập. Video YouTube phát bằng nhúng chính thức của YouTube, có thể có quảng cáo nếu tài khoản chưa có Premium. Một số video YouTube là bản đăng lại, không phải kênh chính thức (xem tên kênh trên từng thẻ). / <b>Video sources:</b> <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Maseco) — the Thúy Nga channel also carries the official YouTube playlist “Paris By Night Full Program” (129 full shows) — and <b>YouTube</b> (Táo Quân - Gặp Nhau Cuối Năm, Gala Sao Mai, Sao Mai, Bài Hát Tôi Yêu, bolero &amp; trữ tình: Thần tượng Bolero, Cặp đôi hoàn hảo, Giọng ca vàng Bolero Việt Nam; Anh Trai Vượt Ngàn Chông Gai, Anh Trai Say Hi, Giọng Ải Giọng Ai, Chị Đẹp Đạp Gió Rẽ Sóng) — no sign-in. YouTube videos play through YouTube's official embed and may show ads without Premium. Some YouTube videos are re-uploads, not official channels (see the channel name on each card).</li>
       <li><b>Phát video:</b> archive.org ưu tiên file MP4 trực tiếp trong trình phát của trang. Mục nào không có file MP4 xem được (thường là đĩa VCD/ISO hoặc CD MP3, ví dụ “MYMP: Under The Covers”) và các video tổng hợp quảng cáo (“TỔNG HỢP QUẢNG CÁO”) đã được loại khỏi danh sách. Video YouTube không tự chuyển sang video tiếp theo trong hàng chờ — bấm ▶ video tiếp theo. / <b>Playback:</b> archive.org items prefer direct MP4 files in this page's own player. Items with no playable MP4 (usually VCD/ISO discs or MP3 CDs, e.g. “MYMP: Under The Covers”) and ads compilations (“TỔNG HỢP QUẢNG CÁO”) are removed from the list. YouTube videos do not auto-advance the queue — press ▶ on the next video.</li>
       <li><b>Không có:</b> trang này là trang tĩnh — <b>không đăng nhập, không tải lên, không bình luận, không gợi ý theo lịch sử xem, không đếm lượt xem</b>. Chỉ có tìm kiếm, xem theo kênh, hàng chờ, xem sau và danh sách phát. / <b>Not included:</b> this is a static page — <b>no sign-in, no uploads, no comments, no watch-history recommendations, no view counts</b>. Only search, browse by channel, queue, watch later and playlists.</li>
       <li><b>Karaoke:</b> muốn hát karaoke thì qua trang <a href="../karaoke/">Karaoke TV</a> — trang này chỉ để xem MV. / <b>Karaoke:</b> to sing karaoke, use the <a href="../karaoke/">Karaoke TV</a> page — this page is for watching MVs.</li>
@@ -250,6 +250,7 @@ var currentItem = null;
 var searchMode = false;     // true when showing live-search results
 var queue = [], watchLater = [], playlists = [];
 var mp4cache = {};
+var ALL_YT = [];   // every curated YouTube item in youtube.json order
 
 /* ---------- device detection: phone vs PC interface (VTVgo app vs website) ---------- */
 function detectDevice() {
@@ -268,7 +269,7 @@ window.addEventListener('resize', function () {
 
 /* ---------- random latest YouTube video ---------- */
 function randomYoutubeItem() {
-  var items = (LOADED['youtube'] || { items: [] }).items || [];
+  var items = ALL_YT || [];
   if (!items.length) return null;
   return items[Math.floor(Math.random() * items.length)];
 }
@@ -280,8 +281,7 @@ function autoLoadRandom() {
 function renderFeatured() {
   var box = $('mv-featured');
   if (!box) return;
-  var items = (LOADED['youtube'] || { items: [] }).items || [];
-  var pls = items.filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 8);
+  var pls = (ALL_YT || []).filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 8);
   box.innerHTML = pls.map(cardHTML).join('') || '<p class="hint">Chưa có video nổi bật. / No featured videos yet.</p>';
 }
 
@@ -358,7 +358,7 @@ function normYt(e) {
     title: e.title,
     creator: e.creator || '',
     year: '',
-    ch: 'youtube',
+    ch: e.ch || 'youtube',
     yt: e.yt,
     ytKind: e.kind || 'video',
     thumb: 'https://i.ytimg.com/vi/' + thumbId + '/hqdefault.jpg',
@@ -371,7 +371,15 @@ function loadYoutube() {
     return r.json();
   }).then(function (data) {
     var items = (data.items || []).map(normYt);
-    LOADED['youtube'] = { page: 1, total: items.length, items: items };
+    ALL_YT = items;
+    // Route each item to its channel: most go to 'youtube' (YouTube · VTV),
+    // but an entry may carry ch:'thuynga' etc. to join an archive.org channel.
+    items.forEach(function (it) {
+      var target = it.ch || 'youtube';
+      var st = LOADED[target] || (LOADED[target] = { page: 1, total: 0, items: [] });
+      st.items.push(it);
+      st.total = st.items.length;
+    });
   }).catch(function () { LOADED['youtube'] = { page: 1, total: 0, items: [] }; });
 }
 
@@ -460,7 +468,13 @@ function renderGrid() {
 }
 function canLoadMore(chId) {
   var st = LOADED[chId];
-  return !!st && st.items.length < st.total;
+  if (!st) return false;
+  var ch = CHANNELS.filter(function (c) { return c.id === chId; })[0];
+  if (!ch || !ch.q) return false; // curated YouTube channel: no more pages
+  // Count archive.org items only: YouTube items routed into this channel
+  // (e.g. the Paris By Night playlist in Thúy Nga) must not hide Load more.
+  var archived = st.items.filter(function (it) { return !it.yt; }).length;
+  return archived < st.total;
 }
 function canLoadMoreAll() {
   return CHANNELS.some(function (c) { return canLoadMore(c.id); });
@@ -498,7 +512,8 @@ function loadAllChannels(page) {
   CHANNELS.forEach(function (c) { chain = chain.then(function () { return loadChannel(c.id, page); }); });
   return chain.then(function () {
     var iaTotal = CHANNELS.filter(function (c) { return c.q; }).reduce(function (n, c) { return n + (LOADED[c.id] ? LOADED[c.id].total : 0); }, 0);
-    var ytTotal = LOADED['youtube'] ? LOADED['youtube'].total : 0;
+    var ytTotal = 0;
+    Object.keys(LOADED).forEach(function (k) { (LOADED[k].items || []).forEach(function (it) { if (it.yt) ytTotal++; }); });
     setStatus('Đã tải ' + currentItems.length + ' video từ ' + CHANNELS.length + ' kênh (tổng ' + iaTotal.toLocaleString('en-US') + ' mục trên archive.org + ' + ytTotal + ' video YouTube) · Loaded ' + currentItems.length + ' videos from ' + CHANNELS.length + ' channels (' + iaTotal.toLocaleString('en-US') + ' items on archive.org + ' + ytTotal + ' YouTube videos). Bấm “Tải thêm” để xem tiếp.', false);
     renderGrid();
   }).catch(function () {
