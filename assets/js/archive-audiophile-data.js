@@ -61911,7 +61911,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2007",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/cover.jpg",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e/cover.jpg?download=1",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e",
       "tracks": [
         {
