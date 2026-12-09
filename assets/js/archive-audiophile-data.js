@@ -64067,6 +64067,2010 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-14.wav"
         }
       ]
+    },
+    {
+      "id": "nhac-quoc-te-5b1535",
+      "title": "Nhac Quoc Te",
+      "creator": "",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-quoc-te-5b1535",
+      "tracks": [
+        {
+          "title": "4 Non Blondes - What's Up (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-01.mp3"
+        },
+        {
+          "title": "(You Never Can Tell) C'est La Vie - Emmylou Harris   Full HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-02.mp3"
+        },
+        {
+          "title": "[Everything I Do] I Do It For You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-03.mp3"
+        },
+        {
+          "title": "a-ha - Take On Me (Official Music Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-04.mp3"
+        },
+        {
+          "title": "ABBA   I Have A Dream, HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-05.mp3"
+        },
+        {
+          "title": "Abba - Dancing Queen (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-06.mp3"
+        },
+        {
+          "title": "Abba - Mamma Mia (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-07.mp3"
+        },
+        {
+          "title": "ABBA - The Winner Takes It All (1980) HD 0815007",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-08.mp3"
+        },
+        {
+          "title": "Ace Of Base - All That She Wants (Live) 1993",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-09.mp3"
+        },
+        {
+          "title": "Afric Simone - Hafanana 1975",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-10.mp3"
+        },
+        {
+          "title": "Afric Simone - Ramaya (1977)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-11.mp3"
+        },
+        {
+          "title": "Africa",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-12.mp3"
+        },
+        {
+          "title": "Air Supply - Making Love Out Of Nothing at all HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-13.mp3"
+        },
+        {
+          "title": "Al Bano & Romina Power - Felicita ( New Version )",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-14.mp3"
+        },
+        {
+          "title": "Alphaville - Forever Young ~Official Video",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-15.mp3"
+        },
+        {
+          "title": "Always",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-16.mp3"
+        },
+        {
+          "title": "Amii Stewart - Knock On Wood - Official Video (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-17.mp3"
+        },
+        {
+          "title": "Anita Ward -  Ring My Bell  1979 (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-18.mp3"
+        },
+        {
+          "title": "Another Day In Paradise (2016 Remastered)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-19.mp3"
+        },
+        {
+          "title": "Aqua - Barbie Girl",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-20.mp3"
+        },
+        {
+          "title": "Baccara - Yes Sir, I Can Boogie (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-21.mp3"
+        },
+        {
+          "title": "Backstreet Boys - I Want It That Way",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-22.mp3"
+        },
+        {
+          "title": "Bad Moon Rising - Creedence Clearwater Revival (HQ - 5.1 Studio )",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-23.mp3"
+        },
+        {
+          "title": "Baha Men - Who Let The Dogs Out (Original version)   Full HD   1080p",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-24.mp3"
+        },
+        {
+          "title": "Baltimora Tarzan Boy (1985)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-25.mp3"
+        },
+        {
+          "title": "Beastie Boys - (You Gotta) Fight For Your Right (To Party)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-26.mp3"
+        },
+        {
+          "title": "Beautiful Sunday - Daniel Boone   Full HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-27.mp3"
+        },
+        {
+          "title": "Because I Love You (Lyrics) - Shakin Stevens",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-28.mp3"
+        },
+        {
+          "title": "Because You Loved Me (Theme from  Up Close and Personal )",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-29.mp3"
+        },
+        {
+          "title": "Bee Gees - How Deep Is Your Love (1977) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-30.mp3"
+        },
+        {
+          "title": "Bee Gees - Stayin' Alive (1977) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-31.mp3"
+        },
+        {
+          "title": "Belle Epoque - Black Is Black 1977 HQ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-32.mp3"
+        },
+        {
+          "title": "Billy Ocean Caribbean Queen 1984",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-33.mp3"
+        },
+        {
+          "title": "Biz Markie - Just A Friend (Official Music Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-34.mp3"
+        },
+        {
+          "title": "Blackstreet - No Diggity ft. Dr. Dre, Queen Pen",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-35.mp3"
+        },
+        {
+          "title": "Bomfunk MC's - Freestyler (Video Original Version)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-36.mp3"
+        },
+        {
+          "title": "Bon Jovi - Livin' On A Prayer",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-37.mp3"
+        },
+        {
+          "title": "Boney M - Bahama Mama (Collaro Show) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-38.mp3"
+        },
+        {
+          "title": "Boney M - Best of - LIVE - Les Années Bonheur - Patrick Sébastien",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-39.mp3"
+        },
+        {
+          "title": "Boney M - Daddy Cool 1976 HQ (4)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-40.mp3"
+        },
+        {
+          "title": "Boney M feat Liz Mitchell Hit Medley ZDF Fernsehgarten 18 MAY 2014 (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-41.mp3"
+        },
+        {
+          "title": "Boney M. - Belfast Stereo (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-42.mp3"
+        },
+        {
+          "title": "Boney M. - Brown Girl in the Ring (Sopot Festival 1979) (VOD)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-43.mp3"
+        },
+        {
+          "title": "Boney M. - Gotta Go Home (Long Version, 1979) (3)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-44.mp3"
+        },
+        {
+          "title": "Boney M. - Hooray! Hooray! It's a Holi-Holiday (Sopot Festival 1979) (VOD) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-45.mp3"
+        },
+        {
+          "title": "Boney M. - Ma Baker (Sopot Festival 1979) (VOD) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-46.mp3"
+        },
+        {
+          "title": "Boney M. - Ma Baker (ZDF Disco 25.06.1981) (VOD) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-47.mp3"
+        },
+        {
+          "title": "Boney M. - No Woman No Cry (ZDF Von uns fuer Sie 12.01.1978) (VOD) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-48.mp3"
+        },
+        {
+          "title": "Boney M. - Rasputin (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-49.mp3"
+        },
+        {
+          "title": "Boney M. - Rivers of Babylon (Sopot Festival 1979) (VOD) (5)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-50.mp3"
+        },
+        {
+          "title": "Boney M. - Sunny (1976) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-51.mp3"
+        },
+        {
+          "title": "Bonnie Tyler - Total Eclipse of the Heart (Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-52.mp3"
+        },
+        {
+          "title": "Bryan Adams - Everything I Do (Live At Wembley 1996)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-53.mp3"
+        },
+        {
+          "title": "Bryan Adams - Please Forgive Me (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-54.mp3"
+        },
+        {
+          "title": "C+C Music Factory - Gonna Make You Sweat (Everybody Dance Now) ft. Freedom Williams",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-55.mp3"
+        },
+        {
+          "title": "Can't Fight This Feeling",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-56.mp3"
+        },
+        {
+          "title": "Can't Help Falling in Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-57.mp3"
+        },
+        {
+          "title": "Careless Whisper",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-58.mp3"
+        },
+        {
+          "title": "Carpenters - A Song For You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-59.mp3"
+        },
+        {
+          "title": "Carpenters - Hurting Each Other",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-60.mp3"
+        },
+        {
+          "title": "Carpenters - I Need To Be In Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-61.mp3"
+        },
+        {
+          "title": "Carpenters - Only Yesterday",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-62.mp3"
+        },
+        {
+          "title": "Carpenters - Rainy Days And Mondays",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-63.mp3"
+        },
+        {
+          "title": "Carpenters - Superstar",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-64.mp3"
+        },
+        {
+          "title": "Carpenters - We've Only Just Begun 1970",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-65.mp3"
+        },
+        {
+          "title": "Cat Stevens - Father and Son",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-66.mp3"
+        },
+        {
+          "title": "Celine Dion ~ Power Of Love with lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-67.mp3"
+        },
+        {
+          "title": "Chris Norman & Suzi Quatro - Stumblin' In 1978 (3)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-68.mp3"
+        },
+        {
+          "title": "Chris Norman & Suzie Quatro - I need your love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-69.mp3"
+        },
+        {
+          "title": "Chris Norman - Hit-Medley (Sommerhitfestival, 26.08.2017) OFFICIAL",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-70.mp3"
+        },
+        {
+          "title": "Chris Norman - Midnight Lady 1986 (HQ Audio)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-71.mp3"
+        },
+        {
+          "title": "Christie - Yellow River - 1970",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-72.mp3"
+        },
+        {
+          "title": "Chubby Checker - Let's Twist Again (lyrics) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-73.mp3"
+        },
+        {
+          "title": "Cliff Richard - The Young Ones",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-74.mp3"
+        },
+        {
+          "title": "complicated heart by MLTR w  lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-75.mp3"
+        },
+        {
+          "title": "Conjunto San Antonio - Jambalaya",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-76.mp3"
+        },
+        {
+          "title": "Coolio - Gangsta's Paradise (feat. L.V.) [Music Video]",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-77.mp3"
+        },
+        {
+          "title": "crazy music ottawa HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-78.mp3"
+        },
+        {
+          "title": "Creedence Clearwater Revival - Cotton Fields - ( Pelicula 164)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-79.mp3"
+        },
+        {
+          "title": "Cry On My Shoulder",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-80.mp3"
+        },
+        {
+          "title": "Culture Club - Karma Chameleon (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-81.mp3"
+        },
+        {
+          "title": "Cyndi Lauper - Girls Just Want To Have Fun (Official Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-82.mp3"
+        },
+        {
+          "title": "Cyndi Lauper - Time After Time",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-83.mp3"
+        },
+        {
+          "title": "Diana Ross - When you tell me that you love me (Lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-84.mp3"
+        },
+        {
+          "title": "Disco Dancer - Jimmi Jimmi Jimmi Aaja Aaja Aaja Aaja Re Mere - Parvati Khan",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-85.mp3"
+        },
+        {
+          "title": "Don't Cry Joni (cover) by Lalchhanchhuaha feat Zualbawihi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-86.mp3"
+        },
+        {
+          "title": "Donna Summer - Hot Stuff 1979 (High Quality)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-87.mp3"
+        },
+        {
+          "title": "Donna Summer - I Feel Love [Studio Version] (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-88.mp3"
+        },
+        {
+          "title": "Dschinghis Khan - Dschinghis Khan 1979 HQ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-89.mp3"
+        },
+        {
+          "title": "Dschinghis Khan - Moskau 1979",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-90.mp3"
+        },
+        {
+          "title": "Eagles (Live) - Hotel California ...",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-91.mp3"
+        },
+        {
+          "title": "Earth, Wind & Fire - Boogie Wonderland (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-92.mp3"
+        },
+        {
+          "title": "Earth, Wind & Fire - September",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-93.mp3"
+        },
+        {
+          "title": "EL PASSADOR - Amada mia amore mio (Festivalbar 1977)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-94.mp3"
+        },
+        {
+          "title": "Electric Light Orchestra - Last Train to London",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-95.mp3"
+        },
+        {
+          "title": "Elton John - Sacrifice",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-96.mp3"
+        },
+        {
+          "title": "Engelbert Humperdinck - Please release me - 1989",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-97.mp3"
+        },
+        {
+          "title": "Eric Clapton - Change The World (Live Video Version)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-98.mp3"
+        },
+        {
+          "title": "Eric Clapton - Layla (Live)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-99.mp3"
+        },
+        {
+          "title": "Eric Clapton - Tears In Heaven - Unplugged - alternate take",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-100.mp3"
+        },
+        {
+          "title": "Eric Clapton - Wonderful Tonight (Official Live Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-101.mp3"
+        },
+        {
+          "title": "ERUPTION - Go Johnnie, Go (1980)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-102.mp3"
+        },
+        {
+          "title": "ERUPTION - I Can't Stand The Rain (1978)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-103.mp3"
+        },
+        {
+          "title": "Eruption - One Way Ticket 1978 (High Quality) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-104.mp3"
+        },
+        {
+          "title": "Europe - The Final Countdown (Official Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-105.mp3"
+        },
+        {
+          "title": "Eurythmics - Sweet Dreams (Are Made Of This) (Official Video) (3)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-106.mp3"
+        },
+        {
+          "title": "Every Breath You Take (Remastered 2003)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-107.mp3"
+        },
+        {
+          "title": "Everyday I Love You (lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-108.mp3"
+        },
+        {
+          "title": "Extreme - More Than Words",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-109.mp3"
+        },
+        {
+          "title": "Firehouse - Love of a Lifetime",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-110.mp3"
+        },
+        {
+          "title": "Footloose - Kenny Loggins",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-111.mp3"
+        },
+        {
+          "title": "Freddie Aguilar — Anak [Official Lyric Video with Chords]",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-112.mp3"
+        },
+        {
+          "title": "Freddie Mercury - Living on my own [Lyrics]",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-113.mp3"
+        },
+        {
+          "title": "George Harrison - My Sweet Lord - Lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-114.mp3"
+        },
+        {
+          "title": "George McCrae - Rock Your Baby - ( Alta Calidad ) HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-115.mp3"
+        },
+        {
+          "title": "Girls Just Want to Have Fun",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-116.mp3"
+        },
+        {
+          "title": "Give Me The Night",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-117.mp3"
+        },
+        {
+          "title": "Glen Campbell Rhinestone Cowboy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-118.mp3"
+        },
+        {
+          "title": "Gloria Gaynor - I Will Survive [Official Video] 1978 [Audio iTunes Plus AAC M4A]",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-119.mp3"
+        },
+        {
+          "title": "Glory Of Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-120.mp3"
+        },
+        {
+          "title": "GOODBYE (LYRICS) - AIR SUPPLY",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-121.mp3"
+        },
+        {
+          "title": "Guns N' Roses - November Rain",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-122.mp3"
+        },
+        {
+          "title": "Guns N' Roses - Patience",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-123.mp3"
+        },
+        {
+          "title": "Guns N' Roses - Sweet Child O' Mine",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-124.mp3"
+        },
+        {
+          "title": "Haddaway - What Is Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-125.mp3"
+        },
+        {
+          "title": "Hard To Say I'm Sorry Get Away (2006 Remastered Version)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-126.mp3"
+        },
+        {
+          "title": "Hello",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-127.mp3"
+        },
+        {
+          "title": "Holiday scorpions with lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-128.mp3"
+        },
+        {
+          "title": "House of Pain - Jump Around (Music Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-129.mp3"
+        },
+        {
+          "title": "How Am I Supposed to Live Without You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-130.mp3"
+        },
+        {
+          "title": "How Can I Tell Her BY.LOBO With LYRICS.wmv",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-131.mp3"
+        },
+        {
+          "title": "How Deep Is Your Love (Serban Mix)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-132.mp3"
+        },
+        {
+          "title": "I Don't Want to Miss a Thing (From the Touchstone film,  Armageddon )",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-133.mp3"
+        },
+        {
+          "title": "I Don't Want To Talk About It (from One Night Only! Rod Stewart Live at Royal Albert Hall)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-134.mp3"
+        },
+        {
+          "title": "I Have Nothing",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-135.mp3"
+        },
+        {
+          "title": "I Want To Know What Love Is (Remastered)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-136.mp3"
+        },
+        {
+          "title": "I Will Always Love You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-137.mp3"
+        },
+        {
+          "title": "I will be right here waiting for you - Richard Marx with lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-138.mp3"
+        },
+        {
+          "title": "I'LL MEET YOU AT MIDNIGHT - SMOKIE 8 9 (+ LYRICS)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-139.mp3"
+        },
+        {
+          "title": "If Ever You're In My Arms Again",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-140.mp3"
+        },
+        {
+          "title": "If You Don't Know Me By Now (2008 Remastered Version)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-141.mp3"
+        },
+        {
+          "title": "Imagine (Remastered 2010)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-142.mp3"
+        },
+        {
+          "title": "Imagine - John Lennon and The Plastic Ono Band (with the Flux Fiddlers)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-143.mp3"
+        },
+        {
+          "title": "Iniibig Kita - Roel Cortez (lyrics video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-144.mp3"
+        },
+        {
+          "title": "It Might Be You with lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-145.mp3"
+        },
+        {
+          "title": "JAMBALAYA (The Travellers )",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-146.mp3"
+        },
+        {
+          "title": "Jeanette - Porque Te Vas 1974 (1977) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-147.mp3"
+        },
+        {
+          "title": "Jeff Buckley - Hallelujah (Official Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-148.mp3"
+        },
+        {
+          "title": "Jennifer Rush - The Power Of Love (Official Video) (VOD)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-149.mp3"
+        },
+        {
+          "title": "Jesse Green - Nice 'n Slow - ( Alta Calidad ) HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-150.mp3"
+        },
+        {
+          "title": "Jim carey does Vanilla Ice",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-151.mp3"
+        },
+        {
+          "title": "John Denver - Take Me Home, Country Roads (Audio)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-152.mp3"
+        },
+        {
+          "title": "John Lennon - Imagine",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-153.mp3"
+        },
+        {
+          "title": "Johnny Cash Hurt",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-154.mp3"
+        },
+        {
+          "title": "Joy - Touch by Touch (Дискотека 80-х 2015, Авторадио) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-155.mp3"
+        },
+        {
+          "title": "Julie Berthelsen - Ob-La-Di, Ob-La-Da",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-156.mp3"
+        },
+        {
+          "title": "Just Once (New Version)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-157.mp3"
+        },
+        {
+          "title": "Kansas - Dust In The Wind Live in Chile 2006 Legendado",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-158.mp3"
+        },
+        {
+          "title": "Kaoma - Lambada (1989) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-159.mp3"
+        },
+        {
+          "title": "Kenny Rogers - You And I w  Lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-160.mp3"
+        },
+        {
+          "title": "Kim Wilde - Cambodia 1981 (HQ)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-161.mp3"
+        },
+        {
+          "title": "Kiss - I Was Made For Lovin' You (Version Original 1979) (Producciones Especiales Jose @ DJ Mix) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-162.mp3"
+        },
+        {
+          "title": "Kool & The Gang - Celebration",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-163.mp3"
+        },
+        {
+          "title": "Kris Kross - Jump",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-164.mp3"
+        },
+        {
+          "title": "La Bamba @ Pitt Street Mall Sydney",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-165.mp3"
+        },
+        {
+          "title": "La Bouche - Be My Lover (Live @ Festivalbar Italia 1995)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-166.mp3"
+        },
+        {
+          "title": "LA CUCHARACHA-Petre Geambasu Show Band",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-167.mp3"
+        },
+        {
+          "title": "Laura Branigan - Self Control - All Night Fuji (1984) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-168.mp3"
+        },
+        {
+          "title": "Let's Stay Together",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-169.mp3"
+        },
+        {
+          "title": "Lian Ross - Say You'll Never Live Discoteka 80 Moscow 2014 FullHD (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-170.mp3"
+        },
+        {
+          "title": "Lionel Richie - Stuck On You (with lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-171.mp3"
+        },
+        {
+          "title": "Lipps Inc. - Funkytown (Original Boosted Extended Mix) [1980 HQ] (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-172.mp3"
+        },
+        {
+          "title": "Lobo - I'd Love You To Want Me - ( Alta Calidad ) HD (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-173.mp3"
+        },
+        {
+          "title": "Lobo - I'd Love You To Want Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-174.mp3"
+        },
+        {
+          "title": "Lou Bega - Mambo No. 5 (A Little Bit of...) (Official Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-175.mp3"
+        },
+        {
+          "title": "Louis Armstrong - What A Wonderful World (Original Spoken Intro Version) ABC Records 1970",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-176.mp3"
+        },
+        {
+          "title": "Lynn Anderson - I Beg Your Pardon, I Never Promised You A Rose Garden (BBC Top Of The Pops)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-177.mp3"
+        },
+        {
+          "title": "M2M - The Day You Went Away",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-178.mp3"
+        },
+        {
+          "title": "Madonna - La Isla Bonita (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-179.mp3"
+        },
+        {
+          "title": "Making Love Out of Nothing at All",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-180.mp3"
+        },
+        {
+          "title": "Mary Hopkin - Those Were The Days - 1968",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-181.mp3"
+        },
+        {
+          "title": "MC Hammer - U Can't Touch This (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-182.mp3"
+        },
+        {
+          "title": "Metallica - Nothing Else Matters [Official Music Video]",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-183.mp3"
+        },
+        {
+          "title": "Michael Bolton - When a Man Loves a Woman",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-184.mp3"
+        },
+        {
+          "title": "Michael Jackson - Beat It (Official Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-185.mp3"
+        },
+        {
+          "title": "Michael Jackson - Billie Jean (Official Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-186.mp3"
+        },
+        {
+          "title": "Michael Learns To Rock - Breaking My Heart (With Lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-187.mp3"
+        },
+        {
+          "title": "Michael Learns To Rock - Someday [Official Video] (with Lyrics Closed Caption)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-188.mp3"
+        },
+        {
+          "title": "Michael Learns To Rock - The Actor",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-189.mp3"
+        },
+        {
+          "title": "Micke Muster --- Jambalaya",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-190.mp3"
+        },
+        {
+          "title": "Milli Vanilli - Girl I'm Gonna Miss You (Videoclip)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-191.mp3"
+        },
+        {
+          "title": "Milli Vanilli - Girl You Known It's True (Ein Kessel Buntes 29.10.1988) (VOD)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-192.mp3"
+        },
+        {
+          "title": "Miss You Like Crazy",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-193.mp3"
+        },
+        {
+          "title": "MLTR - 25 Minutes",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-194.mp3"
+        },
+        {
+          "title": "MLTR - That's why you go away Lyric",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-195.mp3"
+        },
+        {
+          "title": "Modern Talking - Atlantis Is Calling (Die Hundertausend-PS-Show 06.09.1986) (VOD) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-196.mp3"
+        },
+        {
+          "title": "Modern Talking - Cheri Cheri Lady (Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-197.mp3"
+        },
+        {
+          "title": "Modern Talking - You're My Heart, You're My Soul (Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-198.mp3"
+        },
+        {
+          "title": "Modern Talking - №1 Hit Medley Live 2009",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-199.mp3"
+        },
+        {
+          "title": "Montell Jordan - This Is How We Do It",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-200.mp3"
+        },
+        {
+          "title": "More Than Words",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-201.mp3"
+        },
+        {
+          "title": "Mory Kante-Yeke Yeke (1987)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-202.mp3"
+        },
+        {
+          "title": "Mungo Jerry - In The Summertime ORIGINAL 1970 (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-203.mp3"
+        },
+        {
+          "title": "My Heart Will Go On (Love Theme from  Titanic )",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-204.mp3"
+        },
+        {
+          "title": "Nalva Aguiar - Jambalaya",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-205.mp3"
+        },
+        {
+          "title": "Nancy Sinatra - These Boots Are Made for Walkin'",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-206.mp3"
+        },
+        {
+          "title": "Naughty By Nature -  O.P.P.  Music Video",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-207.mp3"
+        },
+        {
+          "title": "Nazareth - Love Hurts 1975 (HQ) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-208.mp3"
+        },
+        {
+          "title": "Nazia Hassan Disco Deewane",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-209.mp3"
+        },
+        {
+          "title": "Neil Young - Heart Of Gold",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-210.mp3"
+        },
+        {
+          "title": "NEIL YOUNG - OLD MAN",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-211.mp3"
+        },
+        {
+          "title": "No Doubt - Don't Speak",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-212.mp3"
+        },
+        {
+          "title": "Nothing to lose Lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-213.mp3"
+        },
+        {
+          "title": "Nothing's Gonna Change My Love For You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-214.mp3"
+        },
+        {
+          "title": "OFFICIAL Somewhere over the Rainbow - Israel  IZ  Kamakawiwoʻole",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-215.mp3"
+        },
+        {
+          "title": "On this day by David Pomeranz with lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-216.mp3"
+        },
+        {
+          "title": "ONE FRIEND (Lyrics) - Dan Seals",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-217.mp3"
+        },
+        {
+          "title": "One Sweet Day",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-218.mp3"
+        },
+        {
+          "title": "Opus - Life Is Life (Live)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-219.mp3"
+        },
+        {
+          "title": "Ottawan - D.I.S.C.O. Live Discoteka 80 Moscow 2013 FullHD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-220.mp3"
+        },
+        {
+          "title": "Ottawan - Hands Up  Live  - 16 9 - ( Alta Calidad ) HD (3)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-221.mp3"
+        },
+        {
+          "title": "Ottawan - Medley - Live - Les années bonheur - Patrick Sébastien (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-222.mp3"
+        },
+        {
+          "title": "Out Of The Blue - MLTR",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-223.mp3"
+        },
+        {
+          "title": "OutKast - Hey Ya! (Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-224.mp3"
+        },
+        {
+          "title": "Paint My Love - Michael Learns to Rock w  Lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-225.mp3"
+        },
+        {
+          "title": "Patrick Hernandez Born to be alive (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-226.mp3"
+        },
+        {
+          "title": "Patti Page   Changing Partners",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-227.mp3"
+        },
+        {
+          "title": "Perfect - Ed Sheeran (Lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-228.mp3"
+        },
+        {
+          "title": "Perfect",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-229.mp3"
+        },
+        {
+          "title": "Peter, Paul and Mary - Blowing in the Wind",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-230.mp3"
+        },
+        {
+          "title": "Phil Collins - In the air tonight (live)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-231.mp3"
+        },
+        {
+          "title": "Pink Floyd - Another Brick In The Wall (HQ)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-232.mp3"
+        },
+        {
+          "title": "Pink Floyd - Wish You Were Here (with lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-233.mp3"
+        },
+        {
+          "title": "Pop Tops - Mamy Blue 1971 (High Quality) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-234.mp3"
+        },
+        {
+          "title": "Pretty Woman",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-235.mp3"
+        },
+        {
+          "title": "Prince - Purple Rain (Official Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-236.mp3"
+        },
+        {
+          "title": "Procol Harum - A Whiter Shade of Pale, live in Denmark 2006",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-237.mp3"
+        },
+        {
+          "title": "PSY & MC Hammer Gangnam Style",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-238.mp3"
+        },
+        {
+          "title": "Pussycat - Georgie (1976)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-239.mp3"
+        },
+        {
+          "title": "Pussycat - Mississippi (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-240.mp3"
+        },
+        {
+          "title": "Queen - I Want To Break Free (Subtitulado)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-241.mp3"
+        },
+        {
+          "title": "R.E.M. - Losing My Religion (Official Music Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-242.mp3"
+        },
+        {
+          "title": "Rhythm of the Rain  Lyrics - The Cascades",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-243.mp3"
+        },
+        {
+          "title": "Richard Marx - Right Here Waiting",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-244.mp3"
+        },
+        {
+          "title": "Rick Astley - Never Gonna Give You Up (Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-245.mp3"
+        },
+        {
+          "title": "Right Here Waiting",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-246.mp3"
+        },
+        {
+          "title": "Rod Stewart - Have You Ever Seen The Rain (Official Video) (3)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-247.mp3"
+        },
+        {
+          "title": "Rolling Stones - Angie (HQ)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-248.mp3"
+        },
+        {
+          "title": "Ronan Keating - When You Say Nothing At All - Official Video 720p",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-249.mp3"
+        },
+        {
+          "title": "Roxette - It Must Have Been Love (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-250.mp3"
+        },
+        {
+          "title": "Roy Orbison - California Blue",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-251.mp3"
+        },
+        {
+          "title": "RUN-DMC - It's Tricky (Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-252.mp3"
+        },
+        {
+          "title": "RUN-DMC - Walk This Way (Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-253.mp3"
+        },
+        {
+          "title": "Sade - Smooth Operator - ( Alta Calidad ) HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-254.mp3"
+        },
+        {
+          "title": "Said I Love You But I Lied - Michael Bolton - Lyrics on screen",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-255.mp3"
+        },
+        {
+          "title": "Salt-N-Pepa - Push It",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-256.mp3"
+        },
+        {
+          "title": "San Francisco - Scott McKenzie",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-257.mp3"
+        },
+        {
+          "title": "Sarah McLachlan - In the arms of an angel",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-258.mp3"
+        },
+        {
+          "title": "Save the Last Dance for Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-259.mp3"
+        },
+        {
+          "title": "Scatman (Ski Ba Bop Ba Dop Bop) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-260.mp3"
+        },
+        {
+          "title": "Scorpions - Always Somewhere - HQ - Scroll Lyrics  22",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-261.mp3"
+        },
+        {
+          "title": "Scorpions - Still Loving You - Peters Popshow (30.11.1985)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-262.mp3"
+        },
+        {
+          "title": "Scorpions - Wind Of Change (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-263.mp3"
+        },
+        {
+          "title": "SEX BOMBS Miss Tres surprise everyone with SIZZLING performance!   Auditions   BGT 2018 (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-264.mp3"
+        },
+        {
+          "title": "SHA LA LA VENGABOYS (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-265.mp3"
+        },
+        {
+          "title": "Shaggy - Boombastic",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-266.mp3"
+        },
+        {
+          "title": "Shakin' Stevens - Give me your heart tonight (HD 16 9)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-267.mp3"
+        },
+        {
+          "title": "Shania Twain - From This Moment On",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-268.mp3"
+        },
+        {
+          "title": "SHE'S GONE   by STEELHEART  LYRICS❤",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-269.mp3"
+        },
+        {
+          "title": "Shocking Blue - Venus - Subtitulado Español & Inglés",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-270.mp3"
+        },
+        {
+          "title": "Simon & Garfunkel - The Sound of Silence - Madison Square Garden, NYC - 2009 10 29&30",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-271.mp3"
+        },
+        {
+          "title": "Simple Man - Lynyrd Skynyrd - Lyrics HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-272.mp3"
+        },
+        {
+          "title": "Sinéad O'Connor - Nothing Compares 2U [Official Music Video]",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-273.mp3"
+        },
+        {
+          "title": "Sir Mix A Lot - Baby Got Back (Official Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-274.mp3"
+        },
+        {
+          "title": "Skyline Pigeon With Lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-275.mp3"
+        },
+        {
+          "title": "Sleeping Child - Michael Learns To Rock",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-276.mp3"
+        },
+        {
+          "title": "Smash Mouth - All Star",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-277.mp3"
+        },
+        {
+          "title": "Smokie - I'll Meet You At Midnight (BBC Basil Brush Show 09.10.1976) (VOD)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-278.mp3"
+        },
+        {
+          "title": "Smokie - If You Think You Know How to Love Me (Official Video) (VOD)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-279.mp3"
+        },
+        {
+          "title": "Smokie - Lay Back in the Arms of Someone (Official Video) (VOD)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-280.mp3"
+        },
+        {
+          "title": "Smokie - Living Next Door to Alice (Official Video) (VOD) (3)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-281.mp3"
+        },
+        {
+          "title": "Smokie - Needles and Pins (Official Video) (VOD)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-282.mp3"
+        },
+        {
+          "title": "Smokie - What Can I Do (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-283.mp3"
+        },
+        {
+          "title": "Snow - Informer 1992 HQ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-284.mp3"
+        },
+        {
+          "title": "Sometimes Love Just Ain't Enough    Lyrics    Patty Smyth & Don Henley",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-285.mp3"
+        },
+        {
+          "title": "Sonny & Cher - Little Man 1966 HQ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-286.mp3"
+        },
+        {
+          "title": "Spice Girls - Wannabe",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-287.mp3"
+        },
+        {
+          "title": "Stand By Me - John Lennon",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-288.mp3"
+        },
+        {
+          "title": "Stand By Me",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-289.mp3"
+        },
+        {
+          "title": "Status Quo ‎– In The Army Now, Un Hit Vechi (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-290.mp3"
+        },
+        {
+          "title": "Stuck On You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-291.mp3"
+        },
+        {
+          "title": "Survivor - Eye Of The Tiger (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-292.mp3"
+        },
+        {
+          "title": "Suzi Quatro - Can the Can (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-293.mp3"
+        },
+        {
+          "title": "Suzi Quatro - If You Can't Give Me Love 1978 (HQ, Ein Kessel Buntes) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-294.mp3"
+        },
+        {
+          "title": "Suzi Quatro - She's in love with you (HD 16 9)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-295.mp3"
+        },
+        {
+          "title": "SUZIE QUATRO & BONNIE TYLER",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-296.mp3"
+        },
+        {
+          "title": "Take me to your heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-297.mp3"
+        },
+        {
+          "title": "Take My Breath Away (Love Theme from  Top Gun )",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-298.mp3"
+        },
+        {
+          "title": "Tavares - Heaven Must Be Missing An Angel - ( Alta Calidad ) HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-299.mp3"
+        },
+        {
+          "title": "Technotronic - Pump Up The Jam",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-300.mp3"
+        },
+        {
+          "title": "Tennessee Waltz ( 1959 ) - CONNIE FRANCIS - Lyrics",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-301.mp3"
+        },
+        {
+          "title": "THE ARCHIES - SUGAR SUGAR",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-302.mp3"
+        },
+        {
+          "title": "The Beatles  Let It Be  Take 23",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-303.mp3"
+        },
+        {
+          "title": "The Carpenters - Please Mr Postman [1978]",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-304.mp3"
+        },
+        {
+          "title": "The Carpenters - There's a kind of hush",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-305.mp3"
+        },
+        {
+          "title": "The Carpenters - Top Of The World",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-306.mp3"
+        },
+        {
+          "title": "The Carpenters - Touch Me When We're Dancing • TopPop",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-307.mp3"
+        },
+        {
+          "title": "The Carpenters - Yesterday Once More (INCLUDES LYRICS)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-308.mp3"
+        },
+        {
+          "title": "The Cats - One Way Wind (1971-Top Sound).MP4",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-309.mp3"
+        },
+        {
+          "title": "the journey - lea salonga (with lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-310.mp3"
+        },
+        {
+          "title": "The Mamas & The Papas - Monday Monday",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-311.mp3"
+        },
+        {
+          "title": "The Next Time I Fall (with Amy Grant)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-312.mp3"
+        },
+        {
+          "title": "The Police - Every Breath You Take (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-313.mp3"
+        },
+        {
+          "title": "The Power of Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-314.mp3"
+        },
+        {
+          "title": "The Rubettes - Sugar Baby Love (HD 16 9)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-315.mp3"
+        },
+        {
+          "title": "The Search Is Over",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-316.mp3"
+        },
+        {
+          "title": "The Sound of Silence (Original Version from 1964)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-317.mp3"
+        },
+        {
+          "title": "The Trammps - Disco Inferno - ( Alta Calidad ) HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-318.mp3"
+        },
+        {
+          "title": "Through The Years",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-319.mp3"
+        },
+        {
+          "title": "Time After Time",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-320.mp3"
+        },
+        {
+          "title": "Tom Jones - Delilah 1968 (1973) (HQ Audio)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-321.mp3"
+        },
+        {
+          "title": "Tone loc - funky cold medina",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-322.mp3"
+        },
+        {
+          "title": "Tone Loc - Wild Thing",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-323.mp3"
+        },
+        {
+          "title": "Tonight I Celebrate My Love",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-324.mp3"
+        },
+        {
+          "title": "Tony Esposito - Kalimba De Luna 1984 (HQ)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-325.mp3"
+        },
+        {
+          "title": "Total Eclipse of the Heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-326.mp3"
+        },
+        {
+          "title": "Toto - Africa (Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-327.mp3"
+        },
+        {
+          "title": "Tracy Chapman - Fast car",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-328.mp3"
+        },
+        {
+          "title": "True",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-329.mp3"
+        },
+        {
+          "title": "Truly Madly Deeply",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-330.mp3"
+        },
+        {
+          "title": "Twisted Sister -- We're Not Gonna Take it [Extended Version] OFFICIAL MUSIC VIDEO",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-331.mp3"
+        },
+        {
+          "title": "Un-Break My Heart",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-332.mp3"
+        },
+        {
+          "title": "Una paloma blanca - Comment ça va par l'Orchestre de Christophe Demerson",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-333.mp3"
+        },
+        {
+          "title": "Uriah Heep - Lady In Black 1971 (1977) (HQ)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-334.mp3"
+        },
+        {
+          "title": "Vanilla Ice - Ice Ice Baby",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-335.mp3"
+        },
+        {
+          "title": "Vanilla Ice Ninja Rap - Go Ninja, Go Ninja GO!",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-336.mp3"
+        },
+        {
+          "title": "track-337",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-337.wav"
+        },
+        {
+          "title": "Waiting For A Girl Like You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-338.mp3"
+        },
+        {
+          "title": "Wake Me up Before You Go-Go",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-339.mp3"
+        },
+        {
+          "title": "Westlife - Beautiful in White",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-340.mp3"
+        },
+        {
+          "title": "Westlife - Flying Without Wings",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-341.mp3"
+        },
+        {
+          "title": "Westlife - I Have A Dream (With Lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-342.mp3"
+        },
+        {
+          "title": "Westlife - If I Let You Go (Official Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-343.mp3"
+        },
+        {
+          "title": "Westlife - My Love (Official Video)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-344.mp3"
+        },
+        {
+          "title": "Westlife Soledad (with lyrics)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-345.mp3"
+        },
+        {
+          "title": "Westlife--Nothing's Gonna Change My Love For You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-346.mp3"
+        },
+        {
+          "title": "Wham! - Wake Me Up Before You Go-Go (Official Video) (2)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-347.mp3"
+        },
+        {
+          "title": "White, White, Baby  - Vanilla Ice Parody from In Living Color",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-348.mp3"
+        },
+        {
+          "title": "Whitney Houston - I Will Always Love You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-349.mp3"
+        },
+        {
+          "title": "Will Smith - Gettin' Jiggy Wit It",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-350.mp3"
+        },
+        {
+          "title": "Will Smith - Men In Black (Video Version)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-351.mp3"
+        },
+        {
+          "title": "Wind Of Change",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-352.mp3"
+        },
+        {
+          "title": "Without You",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-353.mp3"
+        },
+        {
+          "title": "WORDS (Lyrics) - BOYZONE",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-354.mp3"
+        },
+        {
+          "title": "You Decorated My Life - Kenny Rogers (Lyrics) HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-355.mp3"
+        },
+        {
+          "title": "You' re O.K. - Ottawan   Full HD",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-356.mp3"
+        },
+        {
+          "title": "You're The Inspiration (Remastered Version)",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-357.mp3"
+        },
+        {
+          "title": "Young MC - Bust A Move",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-358.mp3"
+        },
+        {
+          "title": "Yvonne Elliman If I can't have you 1977 16 9",
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-359.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-12h-nguyenduyhung-5ba7eb",
+      "title": "h-NguyenDuyHung",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-12.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d",
+      "title": "TraiTimTinhSi-DamVinhHung",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-12.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-4giongcavanghanoi-4ea013",
+      "title": "GiongCaVangHaNoi",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-10.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-6959-ngocanh-aad03d",
+      "title": "NgocAnh",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-12.wav"
+        },
+        {
+          "title": "track-13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-13.wav"
+        },
+        {
+          "title": "track-14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-14.wav"
+        },
+        {
+          "title": "track-15",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-15.wav"
+        },
+        {
+          "title": "track-16",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-16.wav"
+        },
+        {
+          "title": "track-17",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-17.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7",
+      "title": "AC&M - Khat Vong (2008) [Viet Tan Studio]",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-09.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784",
+      "title": "AiChoToiTinhYeu-HuongGiang",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-09.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-aiconchoai-anhkhang-708d01",
+      "title": "AiConChoAi-AnhKhang",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-11.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306",
+      "title": "Uon cong giot nang",
+      "creator": "Anh Tho - Viet Hoan",
+      "year": "2010",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-06.mp3"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-07.mp3"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-viet-hoan-uon-cong-giot-nang-a5b306/track-09.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb",
+      "title": "Anh Tuyet - 10 Tinh Khuc Van Cao",
+      "creator": "Anh Tuyet",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb",
+      "tracks": [
+        {
+          "title": "Buon Tan Thu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-01.mp3"
+        },
+        {
+          "title": "Cung Dan Xua",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-02.mp3"
+        },
+        {
+          "title": "Dan Chim Viet",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-03.mp3"
+        },
+        {
+          "title": "Lang Toi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-04.mp3"
+        },
+        {
+          "title": "Ngay Xua",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-05.mp3"
+        },
+        {
+          "title": "Nhac Em Diu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-06.mp3"
+        },
+        {
+          "title": "Suoi Mo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-07.mp3"
+        },
+        {
+          "title": "Thien Thai",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-08.mp3"
+        },
+        {
+          "title": "Thu Co Lieu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-09.mp3"
+        },
+        {
+          "title": "Truong Chi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tuyet-10-tinh-khuc-van-cao-6c2ecb/track-10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34",
+      "title": "Anh Ở Đầu Sông Em Cuối Sông",
+      "creator": "Thu Hiền; Trung Đức",
+      "year": "2004",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34",
+      "tracks": [
+        {
+          "title": "Anh Ở Đầu Sông Em Cuối Sông",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-01.flac"
+        },
+        {
+          "title": "Dòng Sông Quê Anh, Dòng Sông Quê Em",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-02.flac"
+        },
+        {
+          "title": "Gửi Em Ở Cuối Sông Hồng",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-03.flac"
+        },
+        {
+          "title": "Người Đi Xây Hồ Kẻ Gỗ",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-04.flac"
+        },
+        {
+          "title": "Rặng Trâm Bầu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-05.flac"
+        },
+        {
+          "title": "Tình Ca Tây Bắc",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-06.flac"
+        },
+        {
+          "title": "Tình Ta Biển Bạc Đồng Xanh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-07.flac"
+        },
+        {
+          "title": "Tình Thắm Duyên Quê",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-08.flac"
+        },
+        {
+          "title": "Trước Ngày Hội Bắn",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-09.flac"
+        },
+        {
+          "title": "Vàm Cỏ Đông",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-o-au-song-em-cuoi-song-03fd34/track-10.flac"
+        }
+      ]
     }
   ]
 };
