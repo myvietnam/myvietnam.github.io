@@ -1,0 +1,32 @@
+{
+  "name": "MyVietnam Video Player",
+  "short_name": "MV Video Player",
+  "description": "Xem video ca nhạc Việt — Paris By Night, Táo Quân, Sao Mai, bolero và các show giải trí — từ myvietnam.github.io",
+  "lang": "vi",
+  "display": "standalone",
+  "orientation": "any",
+  "start_url": "/musicvideo/",
+  "scope": "/musicvideo/",
+  "theme_color": "#0a0e1a",
+  "background_color": "#0a0e1a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
