@@ -9,7 +9,7 @@
   "6. Do NOT add videos you have not verified, and do NOT paste download links — embeds only."
  ],
  "updated": "2026-12-09",
- "verified_note": "Every entry below returned HTTP 200 from the YouTube oEmbed endpoint on 2026-12-09, which means the video exists AND allows embedding (oEmbed returns 401 when embedding is disabled, 404 when the video is gone). Re-check an entry with: curl -s -o /dev/null -w '%{http_code}' 'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VIDEO_ID&format=json' — keep only 200s.",
+ "verified_note": "Every entry below returned HTTP 200 from the YouTube oEmbed endpoint on 2026-12-09, which means the video exists AND allows embedding (oEmbed returns 401 when embedding is disabled, 404 when the video is gone). Re-check an entry with: curl -s -o /dev/null -w '%{http_code}' 'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VIDEO_ID&format=json' — keep only 200s. 2026-12-09 additions: 7 more videos (3 standalone hits + 4 first videos of newly added playlists), all oEmbed HTTP 200.",
  "version": 1,
  "videos": [
   {
@@ -191,6 +191,69 @@
    "title": "Chín Bậc Tình Yêu Karaoke ( Song Ca) Nhạc Sống Hát Siêu Hay | Trọng Hiếu",
    "verified": true,
    "verified_on": "2026-12-09"
+  },
+  {
+   "channel": "Karaoke Mai Phạm",
+   "song": "Đêm Buồn Tỉnh Lẻ",
+   "title": "Đêm Buồn Tỉnh Lẻ Karaoke Tone Nam (C#m)",
+   "tone": "nam",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "SDwYoM9p2Os"
+  },
+  {
+   "channel": "Thích Nghe Nhạc Sống",
+   "song": "Liên Khúc Nhạc Vàng - Bolero - Sến",
+   "title": "[KARAOKE] Liên Khúc Nhạc Vàng - Bolero - Sến Karaoke Hay Nhất - Nhạc Sống Karaoke",
+   "tone": "",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "dk_-OGOTpfA"
+  },
+  {
+   "channel": "Hoài Phong Organ",
+   "song": "Con Đường Xưa Em Đi",
+   "title": "Karaoke Liên Khúc Trữ Tình Nhạc Sống Tone Nam Dễ Hát - Con Đường Xưa Em Đi | Hoài Phong Organ",
+   "tone": "nam",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "33oWa3k-uf0"
+  },
+  {
+   "channel": "Karaoke Tuấn Cò",
+   "song": "Hoa Nở Về Đêm",
+   "title": "Karaoke Hoa Nở Về Đêm Tone Nữ (Sol Thứ) Nhạc Sống Trữ Tình Dễ Hát",
+   "tone": "nữ",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "kjSOE5YnX-U"
+  },
+  {
+   "channel": "Karaoke Tuấn Cò",
+   "song": "Thuyền Hoa",
+   "title": "Karaoke Thuyền Hoa Tone Nam (D#m) Nhạc Sống Nhạc Sống Cha Cha 2027",
+   "tone": "nam",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "QR0uipNAkCE"
+  },
+  {
+   "channel": "Karaoke Huỳnh Lê",
+   "song": "Tình Xưa",
+   "title": "Karaoke Tình Xưa - Tone Nam Bm | Nhạc Sống Huỳnh Lê",
+   "tone": "nam",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "JgsqT4CTpmM"
+  },
+  {
+   "channel": "Karaoke Huỳnh Lê",
+   "song": "Biển Nỗi Nhớ Và Em",
+   "title": "Karaoke Biển Nỗi Nhớ Và Em Nhạc Sống Song Ca Beat Chuẩn 2026 | Karaoke Huỳnh Lê",
+   "tone": "song ca",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "4wpm3nATrM0"
   }
  ],
  "popular": [
