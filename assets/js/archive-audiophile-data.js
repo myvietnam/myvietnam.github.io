@@ -44112,7 +44112,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "creator": "Ngo Thuy Mien",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
+      "category": "nhac-khong-loi",
       "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngo-thuy-mien-hoa-tau-ngo-thuy-mien-380911/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-ngo-thuy-mien-hoa-tau-ngo-thuy-mien-380911",
       "tracks": [
