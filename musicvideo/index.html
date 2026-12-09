@@ -503,7 +503,15 @@ function loadChannel(id, page) {
     st.page = page;
     st.total = res.total;
     var items = res.docs.map(function (d) { return normItem(d, id); });
-    items.forEach(function (it) { if (!st.items.some(function (x) { return x.id === it.id; })) st.items.push(it); });
+    var added = 0;
+    items.forEach(function (it) { if (!st.items.some(function (x) { return x.id === it.id; })) { st.items.push(it); added++; } });
+    if (added === 0) {
+      // archive.org's numFound can disagree with the docs it actually
+      // returns while its search index shifts; an empty page means this
+      // channel is exhausted, so Load more must hide instead of
+      // fetching empty pages forever.
+      st.total = st.items.filter(function (it) { return !it.yt; }).length;
+    }
     if (currentChannel === id || currentChannel === 'all') { mergeItems(items); renderGrid(); }
     return items;
   });
