@@ -1,1 +1,365 @@
-{"about":"Curated YouTube karaoke videos for the Karaoke TV page (karaoke/index.html). The page embeds these with the official YouTube IFrame Player API only — no downloading or ripping. Each entry maps a song title (matched diacritic-insensitively) to one or more video IDs; when a song has several entries the page offers a tone/key picker.","how_to_add":["1. Find a karaoke video on YouTube and copy its video ID (the part after v= in the watch URL).","2. Verify it with the oEmbed check above — only add it if the check returns 200.","3. Add an entry below with the exact song title as it appears in the library, the videoId, tone (nữ/nam/song ca or empty), channel, and the video title as shown on YouTube.","4. Set verified to true and verified_on to today's date (YYYY-MM-DD).","5. Commit and push karaoke/videos.json (same push procedure as the rest of the site). The page fetches this file fresh on every load, so new videos appear without any other change.","6. Do NOT add videos you have not verified, and do NOT paste download links — embeds only."],"updated":"2026-12-09","verified_note":"Every entry below returned HTTP 200 from the YouTube oEmbed endpoint on 2026-12-09, which means the video exists AND allows embedding (oEmbed returns 401 when embedding is disabled, 404 when the video is gone). Re-check an entry with: curl -s -o /dev/null -w '%{http_code}' 'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VIDEO_ID&format=json' — keep only 200s.","version":1,"videos":[{"channel":"Trọng Hiếu / Hiếu Organ","song":"Nỗi Buồn Hoa Phượng","title":"Nỗi Buồn Hoa Phượng Karaoke Tone Nữ Nhạc Sống | Trọng Hiếu","tone":"nữ","verified":true,"verified_on":"2026-12-09","videoId":"8Q_VF3QUlJ0"},{"channel":"SANGC9","song":"Nỗi Buồn Hoa Phượng","title":"Karaoke NỖI BUỒN HOA PHƯỢNG Tone Nam","tone":"nam","verified":true,"verified_on":"2026-12-09","videoId":"nNoK8T_fdeA"},{"channel":"Nhật Nguyễn","song":"Nỗi Buồn Hoa Phượng","title":"Nỗi Buồn Hoa Phượng Karaoke Tone Nữ Nhạc Sống - Phối Mới Dễ Hát - Nhật Nguyễn","tone":"nữ","verified":true,"verified_on":"2026-12-09","videoId":"FZsWRJng6KA"},{"channel":"Dương Hồng Loan","song":"Duyên Phận","title":"DUYÊN PHẬN - KARAOKE FULL HD // BEAT CHUẨN","tone":"","verified":true,"verified_on":"2026-12-09","videoId":"4baJSLPUa40"},{"channel":"","song":"Duyên Phận","title":"Duyên phận - Karaoke","tone":"","verified":true,"verified_on":"2026-12-09","videoId":"lacu5Ox408Q"},{"channel":"Karaoke Hà Nhi","song":"Duyên Phận","title":"Duyên Phận Karaoke Tone Nữ Beat Chuẩn Dễ Hát | Karaoke Hà Nhi","tone":"nữ","verified":true,"verified_on":"2026-12-09","videoId":"3dnCq370Wao"}]}
+{
+ "about": "Curated YouTube karaoke videos for the Karaoke TV page (karaoke/index.html). The page embeds these with the official YouTube IFrame Player API only — no downloading or ripping. Each entry maps a song title (matched diacritic-insensitively) to one or more video IDs; when a song has several entries the page offers a tone/key picker.",
+ "how_to_add": [
+  "1. Find a karaoke video on YouTube and copy its video ID (the part after v= in the watch URL).",
+  "2. Verify it with the oEmbed check above — only add it if the check returns 200.",
+  "3. Add an entry below with the exact song title as it appears in the library, the videoId, tone (nữ/nam/song ca or empty), channel, and the video title as shown on YouTube.",
+  "4. Set verified to true and verified_on to today's date (YYYY-MM-DD).",
+  "5. Commit and push karaoke/videos.json (same push procedure as the rest of the site). The page fetches this file fresh on every load, so new videos appear without any other change.",
+  "6. Do NOT add videos you have not verified, and do NOT paste download links — embeds only."
+ ],
+ "updated": "2026-12-09",
+ "verified_note": "Every entry below returned HTTP 200 from the YouTube oEmbed endpoint on 2026-12-09, which means the video exists AND allows embedding (oEmbed returns 401 when embedding is disabled, 404 when the video is gone). Re-check an entry with: curl -s -o /dev/null -w '%{http_code}' 'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VIDEO_ID&format=json' — keep only 200s.",
+ "version": 1,
+ "videos": [
+  {
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "song": "Nỗi Buồn Hoa Phượng",
+   "title": "Nỗi Buồn Hoa Phượng Karaoke Tone Nữ Nhạc Sống | Trọng Hiếu",
+   "tone": "nữ",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "8Q_VF3QUlJ0"
+  },
+  {
+   "channel": "SANGC9",
+   "song": "Nỗi Buồn Hoa Phượng",
+   "title": "Karaoke NỖI BUỒN HOA PHƯỢNG Tone Nam",
+   "tone": "nam",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "nNoK8T_fdeA"
+  },
+  {
+   "channel": "Nhật Nguyễn",
+   "song": "Nỗi Buồn Hoa Phượng",
+   "title": "Nỗi Buồn Hoa Phượng Karaoke Tone Nữ Nhạc Sống - Phối Mới Dễ Hát - Nhật Nguyễn",
+   "tone": "nữ",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "FZsWRJng6KA"
+  },
+  {
+   "channel": "Dương Hồng Loan",
+   "song": "Duyên Phận",
+   "title": "DUYÊN PHẬN - KARAOKE FULL HD // BEAT CHUẨN",
+   "tone": "",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "4baJSLPUa40"
+  },
+  {
+   "channel": "",
+   "song": "Duyên Phận",
+   "title": "Duyên phận - Karaoke",
+   "tone": "",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "lacu5Ox408Q"
+  },
+  {
+   "channel": "Karaoke Hà Nhi",
+   "song": "Duyên Phận",
+   "title": "Duyên Phận Karaoke Tone Nữ Beat Chuẩn Dễ Hát | Karaoke Hà Nhi",
+   "tone": "nữ",
+   "verified": true,
+   "verified_on": "2026-12-09",
+   "videoId": "3dnCq370Wao"
+  },
+  {
+   "song": "Biển Nỗi Nhớ Và Em",
+   "videoId": "OwYkKg9Mb2w",
+   "tone": "nam",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Karaoke Biển Nỗi Nhớ Và Em Tone Nam Nhạc Sống | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Bài Thánh Ca Buồn",
+   "videoId": "U_z86udWc24",
+   "tone": "nam",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Karaoke Bài Thánh Ca Buồn Tone Nam Nhạc Sống | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Thành Phố Buồn",
+   "videoId": "lcCqNbq5Iig",
+   "tone": "nam",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Karaoke Thành Phố Buồn Tone Nam ( Fm) Nhạc Sống | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Vùng Lá Me Bay",
+   "videoId": "9p8U87j9wSs",
+   "tone": "nam",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Vùng Lá Me Bay Karaoke Tone Nam ( Cm) Nhạc Sống 2027 Hát Rất Nhẹ | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Chút Kỷ Niệm Buồn",
+   "videoId": "3KRBbO-pAu4",
+   "tone": "nam",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Chút Kỷ Niệm Buồn Karaoke Tone Nam ( Dm) Nhạc Sống 2026 Đẳng Cấp | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Biển Tình",
+   "videoId": "Wawj9BR0aRY",
+   "tone": "nữ",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Biển Tình Karaoke Tone Nữ ( C) Nhạc Sống Chất Lượng Cao | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Con Đường Xưa Em Đi",
+   "videoId": "3YkDRQPHswo",
+   "tone": "nữ",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Con Đường Xưa Em Đi Karaoke Tone Nữ ( F#m) Nhạc Sống 2026 Hát Rất Nhẹ | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Đừng Nói Xa Nhau",
+   "videoId": "CFG4vr8OL88",
+   "tone": "nữ",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Đừng Nói Xa Nhau Karaoke Tone Nữ ( F#m) Nhạc Sống Hát Dễ Thuộc | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Giã Từ",
+   "videoId": "Sq8ajKboX8E",
+   "tone": "nữ",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Giã Từ Karaoke Tone Nữ ( Em) Nhạc Sống 2027 Siêu Hay | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Đắp Mộ Cuộc Tình",
+   "videoId": "wuXTbdFbkfY",
+   "tone": "nữ",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Đắp Mộ Cuộc Tình Karaoke Tone Nữ ( A#m) Nhạc Sống 2027 Siêu Hay | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Sầu Tím Thiệp Hồng",
+   "videoId": "7y0W2-urGOI",
+   "tone": "song ca",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Sầu Tím Thiệp Hồng Karaoke ( Song Ca) Âm Thanh Nhạc Sống 2027 | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Tình Nghèo Có Nhau",
+   "videoId": "rXth1ldwNP4",
+   "tone": "song ca",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Tình Nghèo Có Nhau Karaoke ( Song Ca) Nhạc Sống 2027 Hát Rất Nhẹ | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Đường Về Hai Thôn",
+   "videoId": "4m0vVnt-W3s",
+   "tone": "song ca",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Đường Về Hai Thôn Karaoke ( Song Ca) Nhạc Sống 2026 Siêu Hay | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Chín Bậc Tình Yêu",
+   "videoId": "Yc956Hgh2mI",
+   "tone": "song ca",
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Chín Bậc Tình Yêu Karaoke ( Song Ca) Nhạc Sống Hát Siêu Hay | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  }
+ ],
+ "popular": [
+  {
+   "song": "Biển Nỗi Nhớ Và Em",
+   "key": null,
+   "category": "nam",
+   "videoId": "OwYkKg9Mb2w",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Karaoke Biển Nỗi Nhớ Và Em Tone Nam Nhạc Sống | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Bài Thánh Ca Buồn",
+   "key": null,
+   "category": "nam",
+   "videoId": "U_z86udWc24",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Karaoke Bài Thánh Ca Buồn Tone Nam Nhạc Sống | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Thành Phố Buồn",
+   "key": "Fm",
+   "category": "nam",
+   "videoId": "lcCqNbq5Iig",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Karaoke Thành Phố Buồn Tone Nam ( Fm) Nhạc Sống | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Vùng Lá Me Bay",
+   "key": "Cm",
+   "category": "nam",
+   "videoId": "9p8U87j9wSs",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Vùng Lá Me Bay Karaoke Tone Nam ( Cm) Nhạc Sống 2027 Hát Rất Nhẹ | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Chút Kỷ Niệm Buồn",
+   "key": "Dm",
+   "category": "nam",
+   "videoId": "3KRBbO-pAu4",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Chút Kỷ Niệm Buồn Karaoke Tone Nam ( Dm) Nhạc Sống 2026 Đẳng Cấp | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Biển Tình",
+   "key": null,
+   "category": "nu",
+   "videoId": "Wawj9BR0aRY",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Biển Tình Karaoke Tone Nữ ( C) Nhạc Sống Chất Lượng Cao | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Con Đường Xưa Em Đi",
+   "key": "F#m",
+   "category": "nu",
+   "videoId": "3YkDRQPHswo",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Con Đường Xưa Em Đi Karaoke Tone Nữ ( F#m) Nhạc Sống 2026 Hát Rất Nhẹ | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Đừng Nói Xa Nhau",
+   "key": "F#m",
+   "category": "nu",
+   "videoId": "CFG4vr8OL88",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Đừng Nói Xa Nhau Karaoke Tone Nữ ( F#m) Nhạc Sống Hát Dễ Thuộc | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Giã Từ",
+   "key": "Em",
+   "category": "nu",
+   "videoId": "Sq8ajKboX8E",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Giã Từ Karaoke Tone Nữ ( Em) Nhạc Sống 2027 Siêu Hay | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Đắp Mộ Cuộc Tình",
+   "key": "A#m",
+   "category": "nu",
+   "videoId": "wuXTbdFbkfY",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Đắp Mộ Cuộc Tình Karaoke Tone Nữ ( A#m) Nhạc Sống 2027 Siêu Hay | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Con Đường Xưa Em Đi 2",
+   "key": null,
+   "category": "songca",
+   "videoId": null,
+   "needsVideo": true,
+   "channel": "",
+   "title": "",
+   "verified": false,
+   "verified_on": null,
+   "note": "Không tìm thấy video riêng của Hiếu Organ — “Con đường xưa em đi 2” là đoạn 2 của bài, không phải một bài riêng. Bản đầy đủ đã có trong mục Tone Nữ; bản Song Ca nằm trong playlist KARAOKE Song Ca (#13). / No separate Hiếu Organ video found — this is the song's second verse, not a separate song; the full song is in Tone Nữ and a duet version is in the KARAOKE Song Ca playlist."
+  },
+  {
+   "song": "Sầu Tím Thiệp Hồng",
+   "key": null,
+   "category": "songca",
+   "videoId": "7y0W2-urGOI",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Sầu Tím Thiệp Hồng Karaoke ( Song Ca) Âm Thanh Nhạc Sống 2027 | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Tình Nghèo Có Nhau",
+   "key": null,
+   "category": "songca",
+   "videoId": "rXth1ldwNP4",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Tình Nghèo Có Nhau Karaoke ( Song Ca) Nhạc Sống 2027 Hát Rất Nhẹ | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Đường Về Hai Thôn",
+   "key": null,
+   "category": "songca",
+   "videoId": "4m0vVnt-W3s",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Đường Về Hai Thôn Karaoke ( Song Ca) Nhạc Sống 2026 Siêu Hay | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  },
+  {
+   "song": "Chín Bậc Tình Yêu",
+   "key": null,
+   "category": "songca",
+   "videoId": "Yc956Hgh2mI",
+   "needsVideo": false,
+   "channel": "Trọng Hiếu / Hiếu Organ",
+   "title": "Chín Bậc Tình Yêu Karaoke ( Song Ca) Nhạc Sống Hát Siêu Hay | Trọng Hiếu",
+   "verified": true,
+   "verified_on": "2026-12-09"
+  }
+ ],
+ "popular_note": "Popular Tracks by Category — 15 tracks Henry picked (5 per vocal-key category). 14 have a verified Hiếu Organ karaoke video (oEmbed title check, 2026-12-09); 1 (Con Đường Xưa Em Đi 2) has no verified video and is listed with needsVideo true — never invent an ID to fill it. The page renders this list from here, not from hardcoded HTML."
+}
