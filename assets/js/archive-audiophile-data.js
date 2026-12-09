@@ -69075,6 +69075,662 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-tu-vol-1-cau-hat-que-huong-697d8d/track-12.mp3"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-camvan-camvan-81a748",
+      "title": "CamVan-CamVan",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-11.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-canban-luongvietquang-abec86",
+      "title": "CanBan-LuongVietQuang",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-12.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8",
+      "title": "CanhDieuLacPho-NgDinhThanhTam_mp3",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-06.mp3"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-07.mp3"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-09.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c",
+      "title": "CanhDongTinhYeu-ThanhTam",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-10.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8",
+      "title": "Canh Hoa Duyen Kiep",
+      "creator": "Lan Ngoc",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8",
+      "tracks": [
+        {
+          "title": "Dem Dong",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-01.wav"
+        },
+        {
+          "title": "Buon Tan Thu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-02.wav"
+        },
+        {
+          "title": "Con Thuyen Khong Ben",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-03.wav"
+        },
+        {
+          "title": "Suoi Mo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-04.wav"
+        },
+        {
+          "title": "Giot Mua Thu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-05.wav"
+        },
+        {
+          "title": "Canh Hoa Duyen Kiep",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-06.wav"
+        },
+        {
+          "title": "La Thu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-07.wav"
+        },
+        {
+          "title": "Mot Buoi Chieu Mo",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-08.wav"
+        },
+        {
+          "title": "Ben Xuan",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-09.wav"
+        },
+        {
+          "title": "Ta Ao Xanh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-10.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-catbuitinhdoi-8349a6",
+      "title": "CatBuiTinhDoi",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-12.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff",
+      "title": "CauHatNguoiThuong-LuongNguyetAnh",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-06.mp3"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-07.mp3"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-09.mp3"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-10.mp3"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauhatnguoithuong-luongnguyetanh-847bff/track-11.mp3"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-cb4-ed1e34",
+      "title": "CB4",
+      "creator": "01 - Public Enemy - The 13Th Message & Livin' In A Zoo",
+      "year": "1992",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-cb4-ed1e34",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cb4-ed1e34/track-12.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-chacgi-phinhung-d32bf9",
+      "title": "Chac Gi",
+      "creator": "Phi Nhung",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9",
+      "tracks": [
+        {
+          "title": "Cho Anh Hat Ly Duyen Tinh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-01.wav"
+        },
+        {
+          "title": "Sai Gon Nho Em",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-02.wav"
+        },
+        {
+          "title": "Duyen Que",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-03.wav"
+        },
+        {
+          "title": "Chuyen Tinh Quan Ben Ho",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-04.wav"
+        },
+        {
+          "title": "Mong Ao",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-05.wav"
+        },
+        {
+          "title": "Phan To Tam",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-06.wav"
+        },
+        {
+          "title": "Dinh Menh",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-07.wav"
+        },
+        {
+          "title": "Dong Sau Xu La",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-08.wav"
+        },
+        {
+          "title": "Ngay Buon",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-09.wav"
+        },
+        {
+          "title": "Ai Yeu Khong Kho Vi Yeu",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-10.wav"
+        },
+        {
+          "title": "Chac Gi",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-11.wav"
+        },
+        {
+          "title": "Ao Moi Ca Mau",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-12.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-chanque-trungduc-bba537",
+      "title": "ChanQue-TrungDuc",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-10.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d",
+      "title": "ChayTronTinhYeu-PhungNgocHuy",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-10.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59",
+      "title": "ChieuCuoiTuan-BichTuyen",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-09.wav"
+        }
+      ]
     }
   ]
 };
