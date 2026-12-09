@@ -63311,6 +63311,22 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-11.flac"
         }
       ]
+    },
+    {
+      "id": "nhac-khong-loi-violin-masterworks-collection-cd20-782344",
+      "title": "CD20",
+      "creator": "Violin MasterWorks Collection",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd20-782344/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd20-782344",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-violin-masterworks-collection-cd20-782344/track-01.ape"
+        }
+      ]
     }
   ]
 };
