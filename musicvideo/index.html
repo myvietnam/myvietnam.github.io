@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="../assets/css/style.css">
 <script src="../assets/js/main.js" defer></script>
 <style>
-  :root { --bg:#14100f; --panel:#1f1a17; --panel2:#2a231f; --text:#f5efe9; --muted:#c9b8a8; --accent:#ffb347; --accent2:#ff8c1a; --ok:#7fd08a; --warn:#ff9d9d; --line:#3d332c; }
+  :root { --bg:#0a0e1a; --panel:#121a2e; --panel2:#1a2440; --text:#f5f7fa; --muted:#9aa5b8; --accent:#ff2d2d; --accent2:#ff7a1a; --ok:#7fd08a; --warn:#ff9d9d; --line:#26304a; }
   * { box-sizing:border-box; }
   html { font-size:20px; }
   body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif; line-height:1.5; }
@@ -16,16 +16,50 @@
   button, select, input { font:inherit; color:inherit; }
   button { cursor:pointer; }
   :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
-  header.page-head { padding:0.8rem 1.2rem; background:#0d0a09; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:0.4rem 1.2rem; align-items:baseline; }
+  header.page-head { padding:0.8rem 1.2rem; background:#0a0e1a; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:0.4rem 1.2rem; align-items:baseline; }
   header.page-head h1 { font-size:1.5rem; margin:0; }
   header.page-head h1 .sub { font-size:1rem; color:var(--muted); font-weight:400; }
-  /* Global top nav (same as the main site) restyled for this page's dark theme. */
-  .site-header { background:#0d0a09; border-bottom:1px solid var(--line); }
+  /* Global top nav (same as the main site) restyled for this page's dark navy theme. */
+  .site-header { background:#0a0e1a; border-bottom:1px solid var(--line); }
   .site-header .brand { color:var(--text); }
   .site-header .brand-text small { color:var(--muted); }
   .site-header .site-nav a { color:var(--text); }
-  .site-header .site-nav a:hover, .site-header .site-nav a[aria-current="page"] { background:#3a2a16; color:var(--accent); }
+  .site-header .site-nav a:hover, .site-header .site-nav a[aria-current="page"] { background:#1a2440; color:#fff; box-shadow:inset 0 -3px 0 var(--accent); }
   .site-header .menu-toggle { color:var(--text); background:var(--panel2); border-color:var(--line); }
+  /* VTVgo-style sections and cards. */
+  section.panel h2 { text-transform:uppercase; letter-spacing:.05em; font-size:1.25rem; }
+  section.panel h2 .en { text-transform:none; letter-spacing:0; }
+  .chips { flex-wrap:nowrap; overflow-x:auto; padding-bottom:0.35rem; scrollbar-width:thin; }
+  .chips button { flex:0 0 auto; }
+  .chips button.active { border-color:var(--accent); background:#3a1520; color:#fff; }
+  .card { border-radius:12px; }
+  .card .t b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .card.current { border-color:var(--accent); }
+  /* Featured row: horizontal scroll, VTVgo card size. */
+  .frow { display:flex; gap:1rem; overflow-x:auto; padding-bottom:0.5rem; scrollbar-width:thin; scroll-snap-type:x proximity; }
+  .frow .card { flex:0 0 272px; scroll-snap-align:start; }
+  .frow .card .rowbtns button { min-height:44px; padding:0.3rem 0.7rem; font-size:0.9rem; }
+  footer.site-foot { max-width:1500px; margin:0 auto; padding:1.5rem 1.2rem 3rem; color:var(--muted); font-size:0.95rem; border-top:1px solid var(--line); }
+  footer.site-foot a { color:var(--text); }
+  /* Phone interface (VTVgo app style): 2-across cards, compact header, big touch targets. */
+  body.is-phone main { padding:0.75rem 0.75rem 2.5rem; }
+  body.is-phone header.page-head { padding:0.6rem 0.75rem; }
+  body.is-phone header.page-head h1 { font-size:1.2rem; }
+  body.is-phone section.panel { padding:0.75rem; border-radius:12px; }
+  body.is-phone section.panel h2 { font-size:1.1rem; }
+  body.is-phone .vgrid { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0.75rem; }
+  body.is-phone .frow .card { flex-basis:240px; }
+  body.is-phone .rowbtns button, body.is-phone .rowbtns a, body.is-phone .rowbtns select { min-height:52px; }
+  body.is-phone .chips button { min-height:48px; font-size:1rem; }
+  body.is-phone #mv-title { font-size:1.3rem; }
+  @media (max-width: 768px) {
+    main { padding:0.75rem 0.75rem 2.5rem; }
+    header.page-head { padding:0.6rem 0.75rem; }
+    header.page-head h1 { font-size:1.2rem; }
+    section.panel { padding:0.75rem; }
+    .vgrid { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0.75rem; }
+    .frow .card { flex-basis:240px; }
+  }
   main { max-width:1500px; margin:0 auto; padding:1rem 1.2rem 3rem; }
   section.panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; margin-bottom:1rem; }
   h2 { font-size:1.3rem; margin:0 0 0.6rem; }
@@ -42,12 +76,12 @@
   #mv-title { font-size:1.6rem; font-weight:700; margin:0.6rem 0 0; }
   #mv-meta { font-size:1.1rem; color:var(--muted); margin:0; }
   .rowbtns { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0.7rem 0 0.2rem; }
-  .rowbtns button, .rowbtns a, .rowbtns select { min-height:48px; padding:0.4rem 1rem; border-radius:10px; border:1px solid var(--line); background:#0d0a09; color:var(--text); font-size:1rem; text-decoration:none; display:inline-block; line-height:1.4; }
+  .rowbtns button, .rowbtns a, .rowbtns select { min-height:48px; padding:0.4rem 1rem; border-radius:10px; border:1px solid var(--line); background:#0a0e1a; color:var(--text); font-size:1rem; text-decoration:none; display:inline-block; line-height:1.4; }
   .rowbtns button.primary { border-color:var(--accent2); color:var(--accent); }
   .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0.5rem 0; }
   .chips button { min-height:52px; padding:0.4rem 1rem; border-radius:12px; border:2px solid var(--line); background:var(--panel2); font-size:1.05rem; }
   .chips button.active { border-color:var(--accent2); background:#3a2a16; color:var(--accent); }
-  input[type="search"], input[type="text"], select { width:100%; min-height:56px; font-size:1.05rem; padding:0.5rem 0.8rem; border-radius:10px; border:2px solid var(--line); background:#0d0a09; margin-top:0.5rem; }
+  input[type="search"], input[type="text"], select { width:100%; min-height:56px; font-size:1.05rem; padding:0.5rem 0.8rem; border-radius:10px; border:2px solid var(--line); background:#0a0e1a; margin-top:0.5rem; }
   .vgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1rem; margin-top:0.8rem; }
   .card { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel2); }
   .card.current { border-color:var(--accent2); }
@@ -114,11 +148,17 @@
     <div class="rowbtns">
       <button type="button" id="btn-wl" class="primary">🕑 Xem sau · Watch later</button>
       <button type="button" id="btn-q">＋ Hàng chờ · Queue</button>
+      <button type="button" id="btn-random" title="Mở một video YouTube mới nhất ngẫu nhiên / Play a random latest YouTube video">🔀 Ngẫu nhiên · Random</button>
       <select id="pl-add" aria-label="Thêm vào danh sách phát"><option value="">＋ Thêm vào danh sách… / Add to playlist…</option></select>
       <a id="btn-ia" href="https://archive.org/" target="_blank" rel="noopener" style="display:none">Mở trên archive.org ↗</a>
     </div>
     <h3>Video liên quan <span class="en">· Related videos</span></h3>
     <div class="vgrid" id="related"><p class="hint">Chưa có video liên quan — chọn một video để xem. / No related videos yet — pick a video to watch.</p></div>
+  </section>
+
+  <section class="panel" aria-label="Featured">
+    <h2>Nổi bật <span class="en">· Featured</span></h2>
+    <div class="frow" id="mv-featured"><p class="hint">Đang tải… / Loading…</p></div>
   </section>
 
   <section class="panel" aria-label="Browse">
@@ -156,9 +196,15 @@
       <li><b>Phát video:</b> archive.org ưu tiên file MP4 trực tiếp trong trình phát của trang. Mục nào không có file MP4 xem được (thường là đĩa VCD/ISO hoặc CD MP3, ví dụ “MYMP: Under The Covers”) và các video tổng hợp quảng cáo (“TỔNG HỢP QUẢNG CÁO”) đã được loại khỏi danh sách. Video YouTube không tự chuyển sang video tiếp theo trong hàng chờ — bấm ▶ video tiếp theo. / <b>Playback:</b> archive.org items prefer direct MP4 files in this page's own player. Items with no playable MP4 (usually VCD/ISO discs or MP3 CDs, e.g. “MYMP: Under The Covers”) and ads compilations (“TỔNG HỢP QUẢNG CÁO”) are removed from the list. YouTube videos do not auto-advance the queue — press ▶ on the next video.</li>
       <li><b>Không có:</b> trang này là trang tĩnh — <b>không đăng nhập, không tải lên, không bình luận, không gợi ý theo lịch sử xem, không đếm lượt xem</b>. Chỉ có tìm kiếm, xem theo kênh, hàng chờ, xem sau và danh sách phát. / <b>Not included:</b> this is a static page — <b>no sign-in, no uploads, no comments, no watch-history recommendations, no view counts</b>. Only search, browse by channel, queue, watch later and playlists.</li>
       <li><b>Karaoke:</b> muốn hát karaoke thì qua trang <a href="../karaoke/">Karaoke TV</a> — trang này chỉ để xem MV. / <b>Karaoke:</b> to sing karaoke, use the <a href="../karaoke/">Karaoke TV</a> page — this page is for watching MVs.</li>
+      <li><b>Mở trang là có video:</b> mỗi lần mở trang, trình phát tự tải một video YouTube mới nhất ngẫu nhiên (bấm ▶ để xem; trình duyệt chặn tự phát có tiếng nên video chờ bấm phát). Bấm “🔀 Ngẫu nhiên” để đổi video khác. / <b>Video on load:</b> every time the page opens, the player loads a random latest YouTube video (press ▶ to watch; browsers block autoplay with sound, so it waits for play). Press “🔀 Random” for another one.</li>
     </ul>
   </section>
 </main>
+
+<footer class="site-foot">
+  <b>🎬 Music Video · MyVietnam</b> — Xem MV Việt trên archive.org và YouTube. Giao diện theo mẫu VTVgo, tự chuyển điện thoại / máy tính. / Watch Vietnamese MVs on archive.org and YouTube. VTVgo-style interface, switches automatically between phone and PC.<br>
+  <a href="../index.html">Trang chủ · Home</a> · <a href="../karaoke/">Karaoke TV</a> · <a href="../audioplayer/">Audio Player</a> · <a href="../audiobooks.html">Sách nói · Audiobooks</a> · <a href="../audiophile.html">Audiophile</a>
+</footer>
 
 <script>
 'use strict';
@@ -185,6 +231,40 @@ var currentItem = null;
 var searchMode = false;     // true when showing live-search results
 var queue = [], watchLater = [], playlists = [];
 var mp4cache = {};
+
+/* ---------- device detection: phone vs PC interface (VTVgo app vs website) ---------- */
+function detectDevice() {
+  var phone = false;
+  try { phone = window.matchMedia('(max-width: 768px)').matches; } catch (e) {}
+  if (!phone && typeof navigator !== 'undefined' && /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '')) phone = true;
+  if (!phone && navigator.maxTouchPoints > 0 && window.innerWidth < 1024) phone = true;
+  document.body.classList.toggle('is-phone', phone);
+  document.body.classList.toggle('is-pc', !phone);
+}
+var resizeTimer = null;
+window.addEventListener('resize', function () {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(detectDevice, 200);
+});
+
+/* ---------- random latest YouTube video ---------- */
+function randomYoutubeItem() {
+  var items = (LOADED['youtube'] || { items: [] }).items || [];
+  if (!items.length) return null;
+  return items[Math.floor(Math.random() * items.length)];
+}
+function autoLoadRandom() {
+  if (currentItem) return;
+  var pick = randomYoutubeItem();
+  if (pick) playItem(pick, { noScroll: true });
+}
+function renderFeatured() {
+  var box = $('mv-featured');
+  if (!box) return;
+  var items = (LOADED['youtube'] || { items: [] }).items || [];
+  var pls = items.filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 8);
+  box.innerHTML = pls.map(cardHTML).join('') || '<p class="hint">Chưa có video nổi bật. / No featured videos yet.</p>';
+}
 
 function setStatus(msg, warn) {
   var el = $('status');
@@ -493,8 +573,9 @@ function showVideo(item, res) {
     empty.style.display = 'flex';
   }
 }
-function playItem(item) {
+function playItem(item, opts) {
   if (!item) return;
+  var noScroll = !!(opts && opts.noScroll);
   currentItem = item;
   $('mv-title').textContent = item.title;
   var ia = $('btn-ia');
@@ -505,7 +586,7 @@ function playItem(item) {
       : 'https://www.youtube.com/watch?v=' + item.yt;
     ia.textContent = 'Mở trên YouTube ↗';
     ia.style.display = '';
-    $('mv-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (!noScroll) $('mv-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
     renderGrid();
     renderRelated();
     $('mv-empty').style.display = 'none';
@@ -516,7 +597,7 @@ function playItem(item) {
   ia.href = 'https://archive.org/details/' + item.id;
   ia.textContent = 'Mở trên archive.org ↗';
   ia.style.display = '';
-  $('mv-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  if (!noScroll) $('mv-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
   renderGrid();
   renderRelated();
   $('mv-empty').style.display = 'none';
@@ -633,6 +714,10 @@ $('btn-q').addEventListener('click', function () {
   if (!currentItem) return;
   if (!inList(queue, currentItem.id)) { queue.push(currentItem); saveStore('mv-queue-v1', queue); renderQueue(); }
 });
+$('btn-random').addEventListener('click', function () {
+  var pick = randomYoutubeItem();
+  if (pick) playItem(pick);
+});
 $('pl-add').addEventListener('change', function () {
   var i = parseInt($('pl-add').value, 10);
   if (!currentItem || isNaN(i) || !playlists[i]) { $('pl-add').value = ''; return; }
@@ -659,13 +744,14 @@ $('mv-video').addEventListener('ended', function () {
 
 /* ---------- init ---------- */
 (function init() {
+  detectDevice();
   loadSaved();
   loadUnplayable();
   renderAllLists();
   var chips = '<button type="button" data-ch="all" class="active">Tất cả · All</button>' +
     CHANNELS.map(function (c) { return '<button type="button" data-ch="' + c.id + '">' + esc(c.short) + '</button>'; }).join('');
   $('mv-channels').innerHTML = chips;
-  loadYoutube().then(function () { loadAllChannels(1); });
+  loadYoutube().then(function () { renderFeatured(); return loadAllChannels(1); }).then(function () { autoLoadRandom(); });
 })();
 </script>
 </body>
