@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Music Video — Xem MV theo kênh trên archive.org | MyVietnam</title>
-<meta name="description" content="Xem video ca nhạc Việt theo kênh trên archive.org (Paris By Night, Asia, Vân Sơn, Maseco): tìm kiếm, xem theo kênh, hàng chờ, xem sau, danh sách phát. Không phải YouTube, không cần đăng nhập.">
+<title>Music Video — MV Việt trên archive.org và YouTube | MyVietnam</title>
+<meta name="description" content="Xem video ca nhạc Việt theo kênh: archive.org (Paris By Night, Asia, Vân Sơn, Maseco) và YouTube (nhạc show VTV: Giai Điệu Tự Hào, V Concert, Sao Mai). Tìm kiếm, xem theo kênh, hàng chờ, xem sau, danh sách phát. Không cần đăng nhập.">
 <style>
   :root { --bg:#14100f; --panel:#1f1a17; --panel2:#2a231f; --text:#f5efe9; --muted:#c9b8a8; --accent:#ffb347; --accent2:#ff8c1a; --ok:#7fd08a; --warn:#ff9d9d; --line:#3d332c; }
   * { box-sizing:border-box; }
@@ -28,6 +28,7 @@
   .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
   #mv-player-wrap { position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:12px; overflow:hidden; }
   #mv-player-wrap video { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
+  #mv-player-wrap iframe { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
   .novideo { color:var(--warn); font-size:0.9rem; }
   #mv-title { font-size:1.6rem; font-weight:700; margin:0.6rem 0 0; }
   #mv-meta { font-size:1.1rem; color:var(--muted); margin:0; }
@@ -61,17 +62,18 @@
 </head>
 <body>
 <header>
-  <h1>🎬 Music Video <span class="sub">· Xem MV theo kênh trên archive.org — giống YouTube, nguồn là archive.org</span></h1>
+  <h1>🎬 Music Video <span class="sub">· Xem MV theo kênh — nguồn archive.org và YouTube (VTV)</span></h1>
   <a class="back" href="../karaoke/">← Karaoke TV</a>
   <a class="back" href="../audioplayer/">← Audio Player</a>
 </header>
 <main>
-  <p class="status" id="status">Đang tải video ca nhạc từ archive.org… / Loading music videos from archive.org…</p>
+  <p class="status" id="status">Đang tải video ca nhạc từ archive.org và YouTube… / Loading music videos from archive.org and YouTube…</p>
 
   <section class="panel" aria-label="Watch">
     <h2>Đang xem <span class="en">· Now watching</span></h2>
     <div id="mv-player-wrap">
       <video id="mv-video" controls preload="metadata" style="display:none"></video>
+      <iframe id="mv-yt" style="display:none" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
       <div id="mv-empty" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);padding:1rem;text-align:center">Chọn một video bên dưới để xem. / Pick a video below to watch.</div>
     </div>
     <p id="mv-title">Chưa chọn video nào</p>
@@ -117,8 +119,8 @@
   <section class="panel" aria-label="About">
     <h2>Giới thiệu <span class="en">· About</span></h2>
     <ul class="about">
-      <li><b>Nguồn video:</b> toàn bộ video lấy từ <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Vân Sơn Entertainment, Maseco) — <b>không phải YouTube</b>, không cần đăng nhập, không quảng cáo. / <b>Video sources:</b> everything comes from <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Vân Sơn Entertainment, Maseco) — <b>not YouTube</b>, no sign-in, no ads.</li>
-      <li><b>Phát video:</b> ưu tiên file MP4 trực tiếp trong trình phát của trang. Mục nào không có file MP4 xem được (thường là đĩa VCD/ISO hoặc CD MP3, ví dụ “MYMP: Under The Covers”) và các video tổng hợp quảng cáo (“TỔNG HỢP QUẢNG CÁO”) đã được loại khỏi danh sách. / <b>Playback:</b> direct MP4 files in this page's own player first. Items with no playable MP4 (usually VCD/ISO discs or MP3 CDs, e.g. “MYMP: Under The Covers”) and ads compilations (“TỔNG HỢP QUẢNG CÁO”) are removed from the list.</li>
+      <li><b>Nguồn video:</b> <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Vân Sơn Entertainment, Maseco) và <b>YouTube</b> (nhạc show VTV chính thức: Giai Điệu Tự Hào, V Concert - Rạng Rỡ Việt Nam, Sao Mai) — không cần đăng nhập. Video YouTube phát bằng nhúng chính thức của YouTube, có thể có quảng cáo nếu tài khoản chưa có Premium. / <b>Video sources:</b> <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Asia Entertainment, Vân Sơn Entertainment, Maseco) and <b>YouTube</b> (official VTV music shows: Giai Điệu Tự Hào, V Concert - Rạng Rỡ Việt Nam, Sao Mai) — no sign-in. YouTube videos play through YouTube's official embed and may show ads without Premium.</li>
+      <li><b>Phát video:</b> archive.org ưu tiên file MP4 trực tiếp trong trình phát của trang. Mục nào không có file MP4 xem được (thường là đĩa VCD/ISO hoặc CD MP3, ví dụ “MYMP: Under The Covers”) và các video tổng hợp quảng cáo (“TỔNG HỢP QUẢNG CÁO”) đã được loại khỏi danh sách. Video YouTube không tự chuyển sang video tiếp theo trong hàng chờ — bấm ▶ video tiếp theo. / <b>Playback:</b> archive.org items prefer direct MP4 files in this page's own player. Items with no playable MP4 (usually VCD/ISO discs or MP3 CDs, e.g. “MYMP: Under The Covers”) and ads compilations (“TỔNG HỢP QUẢNG CÁO”) are removed from the list. YouTube videos do not auto-advance the queue — press ▶ on the next video.</li>
       <li><b>Không có:</b> trang này là trang tĩnh — <b>không đăng nhập, không tải lên, không bình luận, không gợi ý theo lịch sử xem, không đếm lượt xem</b>. Chỉ có tìm kiếm, xem theo kênh, hàng chờ, xem sau và danh sách phát. / <b>Not included:</b> this is a static page — <b>no sign-in, no uploads, no comments, no watch-history recommendations, no view counts</b>. Only search, browse by channel, queue, watch later and playlists.</li>
       <li><b>Karaoke:</b> muốn hát karaoke thì qua trang <a href="../karaoke/">Karaoke TV</a> — trang này chỉ để xem MV. / <b>Karaoke:</b> to sing karaoke, use the <a href="../karaoke/">Karaoke TV</a> page — this page is for watching MVs.</li>
     </ul>
@@ -134,12 +136,13 @@ function fold(s) {
   return s.toLowerCase();
 }
 
-/* ---------- channels (archive.org creators) ---------- */
+/* ---------- channels (archive.org creators + YouTube) ---------- */
 var CHANNELS = [
   { id: 'thuynga', name: 'Thúy Nga Productions', short: 'Thúy Nga · Paris By Night', q: 'creator:"Thúy Nga Productions" AND mediatype:movies' },
   { id: 'asia', name: 'Asia Entertainment', short: 'Asia', q: 'creator:"Asia Entertainment" AND mediatype:movies' },
   { id: 'vanson', name: 'Vân Sơn Entertainment', short: 'Vân Sơn', q: 'creator:"Vân Sơn Entertainment" AND mediatype:movies' },
-  { id: 'maseco', name: 'Maseco', short: 'Maseco', q: 'creator:Maseco AND mediatype:movies' }
+  { id: 'maseco', name: 'Maseco', short: 'Maseco', q: 'creator:Maseco AND mediatype:movies' },
+  { id: 'youtube', name: 'YouTube · VTV', short: 'YouTube · VTV', q: null }
 ];
 var PAGE_SIZE = 100;
 var LOADED = {};            // channelId -> { page, total, items: [] }
@@ -175,11 +178,13 @@ function saveMp4Cache() {
 
 /* ---------- exclusions: no playable video + ads compilations ----------
    UNPLAYABLE comes from musicvideo/unplayable.json, generated by scanning
-   every item in the 5 channels for a playable MP4 (same rule as pickMp4).
+   every item in the 4 archive.org channels for a playable MP4 (same rule
+   as pickMp4).
    An item is also excluded when a previous open found no MP4 (mp4cache
    "none") or when its title starts with "TỔNG HỢP QUẢNG CÁO" (ads
    compilations, e.g. the ASIA 42-68 ones) — those are commercials, not
-   music videos. Excluded items never appear in the grid or search. */
+   music videos. Excluded items never appear in the grid or search.
+   YouTube items are hand-curated (youtube.json) and never excluded. */
 var UNPLAYABLE = {};
 function loadUnplayable() {
   return fetch('unplayable.json', { cache: 'no-cache' }).then(function (r) {
@@ -193,6 +198,7 @@ function loadUnplayable() {
 }
 function isExcluded(it) {
   if (!it) return true;
+  if (it.yt) return false; // hand-curated YouTube items are never excluded
   if (UNPLAYABLE[it.id]) return true;
   if (mp4cache[it.id] && mp4cache[it.id].none) return true;
   return fold(it.title || '').indexOf('tong hop quang cao') === 0;
@@ -205,6 +211,36 @@ function purgeExcluded() {
     if (st && st.items) st.items = st.items.filter(function (it) { return !isExcluded(it); });
   });
   if (currentItems.length !== before) renderGrid();
+}
+
+/* ---------- YouTube source (curated list, youtube.json) ----------
+   Playlists are single cards: the YouTube embed plays the whole playlist.
+   Individual videos are standalone cards. Thumbnails come from
+   i.ytimg.com (public, hotlinkable). Items get ids "yt:<videoId>" and
+   "ytpl:<playlistId>" so they never collide with archive.org ids. */
+function normYt(e) {
+  var isPl = e.kind === 'playlist';
+  var thumbId = e.thumb || e.yt;
+  return {
+    id: (isPl ? 'ytpl:' : 'yt:') + e.yt,
+    title: e.title,
+    creator: e.creator || '',
+    year: '',
+    ch: 'youtube',
+    yt: e.yt,
+    ytKind: e.kind || 'video',
+    thumb: 'https://i.ytimg.com/vi/' + thumbId + '/hqdefault.jpg',
+    note: e.note || ''
+  };
+}
+function loadYoutube() {
+  return fetch('youtube.json', { cache: 'no-cache' }).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(function (data) {
+    var items = (data.items || []).map(normYt);
+    LOADED['youtube'] = { page: 1, total: items.length, items: items };
+  }).catch(function () { LOADED['youtube'] = { page: 1, total: 0, items: [] }; });
 }
 
 /* ---------- archive.org API ---------- */
@@ -262,10 +298,12 @@ function resolveMp4(item) {
 /* ---------- grid ---------- */
 function cardHTML(it) {
   var meta = esc(it.creator || '') + (it.year ? ' · ' + esc(it.year) : '');
-  var noVideo = mp4cache[it.id] && mp4cache[it.id].none;
+  if (it.yt) meta += ' · YouTube' + (it.ytKind === 'playlist' ? ' · Danh sách phát · Playlist' + (it.note ? ' (' + esc(it.note) + ')' : '') : '');
+  var noVideo = !it.yt && mp4cache[it.id] && mp4cache[it.id].none;
   if (noVideo) meta += ' · <span class="novideo">Không có video phát được · No playable video</span>';
+  var thumbSrc = it.thumb ? esc(it.thumb) : 'https://archive.org/services/img/' + esc(it.id);
   return '<div class="card' + (currentItem && currentItem.id === it.id ? ' current' : '') + '">' +
-    '<button type="button" class="thumb" data-watch="' + esc(it.id) + '" title="Xem / Watch"><img src="https://archive.org/services/img/' + esc(it.id) + '" alt="" loading="lazy"></button>' +
+    '<button type="button" class="thumb" data-watch="' + esc(it.id) + '" title="Xem / Watch"><img src="' + thumbSrc + '" alt="" loading="lazy"></button>' +
     '<div class="t"><b>' + esc(it.title) + '</b><span>' + meta + '</span></div>' +
     '<div class="rowbtns"><button type="button" data-watch="' + esc(it.id) + '">▶ Xem · Watch</button>' +
     '<button type="button" data-q="' + esc(it.id) + '">＋ Hàng chờ</button>' +
@@ -308,6 +346,11 @@ function loadChannel(id, page) {
   var ch = CHANNELS.filter(function (c) { return c.id === id; })[0];
   if (!ch) return Promise.resolve();
   var st = LOADED[id] || (LOADED[id] = { page: 0, total: 0, items: [] });
+  if (id === 'youtube') {
+    // Curated list from youtube.json, already loaded at startup.
+    if (currentChannel === id || currentChannel === 'all') { mergeItems(st.items); renderGrid(); }
+    return Promise.resolve(st.items);
+  }
   return iaSearch(ch.q, PAGE_SIZE, page).then(function (res) {
     st.page = page;
     st.total = res.total;
@@ -322,8 +365,9 @@ function loadAllChannels(page) {
   var chain = Promise.resolve();
   CHANNELS.forEach(function (c) { chain = chain.then(function () { return loadChannel(c.id, page); }); });
   return chain.then(function () {
-    var total = CHANNELS.reduce(function (n, c) { return n + (LOADED[c.id] ? LOADED[c.id].total : 0); }, 0);
-    setStatus('Đã tải ' + currentItems.length + ' video từ ' + CHANNELS.length + ' kênh (tổng ' + total.toLocaleString('en-US') + ' mục trên archive.org) · Loaded ' + currentItems.length + ' videos from ' + CHANNELS.length + ' channels (' + total.toLocaleString('en-US') + ' items on archive.org). Bấm “Tải thêm” để xem tiếp.', false);
+    var iaTotal = CHANNELS.filter(function (c) { return c.q; }).reduce(function (n, c) { return n + (LOADED[c.id] ? LOADED[c.id].total : 0); }, 0);
+    var ytTotal = LOADED['youtube'] ? LOADED['youtube'].total : 0;
+    setStatus('Đã tải ' + currentItems.length + ' video từ ' + CHANNELS.length + ' kênh (tổng ' + iaTotal.toLocaleString('en-US') + ' mục trên archive.org + ' + ytTotal + ' video YouTube) · Loaded ' + currentItems.length + ' videos from ' + CHANNELS.length + ' channels (' + iaTotal.toLocaleString('en-US') + ' items on archive.org + ' + ytTotal + ' YouTube videos). Bấm “Tải thêm” để xem tiếp.', false);
     renderGrid();
   }).catch(function () {
     setStatus('⚠ Không tải được danh sách video từ archive.org — kiểm tra mạng rồi tải lại trang. / Could not load the video list from archive.org — check the connection and reload.', true);
@@ -361,7 +405,7 @@ function liveSearch(term) {
     return;
   }
   setStatus('Đang tìm “' + term + '” trên archive.org… / Searching archive.org…', false);
-  var creatorOr = CHANNELS.map(function (c) {
+  var creatorOr = CHANNELS.filter(function (c) { return c.q; }).map(function (c) {
     return c.id === 'maseco' ? 'creator:Maseco' : 'creator:"' + c.name + '"';
   }).join(' OR ');
   var q = '(title:(' + term + ') OR creator:(' + term + ')) AND mediatype:movies AND (' + creatorOr + ')';
@@ -377,8 +421,25 @@ function liveSearch(term) {
 }
 
 /* ---------- player ---------- */
+function hideYt() {
+  var f = $('mv-yt');
+  f.style.display = 'none';
+  f.removeAttribute('src');
+}
+function showYoutube(item) {
+  var v = $('mv-video'), empty = $('mv-empty'), f = $('mv-yt');
+  v.style.display = 'none';
+  v.removeAttribute('src');
+  v.load();
+  empty.style.display = 'none';
+  f.src = item.ytKind === 'playlist'
+    ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(item.yt)
+    : 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(item.yt) + '?rel=0';
+  f.style.display = 'block';
+}
 function showVideo(item, res) {
   var v = $('mv-video'), empty = $('mv-empty');
+  hideYt();
   var iaLink = '<a href="https://archive.org/details/' + encodeURIComponent(item.id) + '" target="_blank" rel="noopener">archive.org ↗</a>';
   if (res.mp4) {
     empty.style.display = 'none';
@@ -403,9 +464,24 @@ function playItem(item) {
   if (!item) return;
   currentItem = item;
   $('mv-title').textContent = item.title;
-  $('mv-meta').textContent = (item.creator || '') + (item.year ? ' · ' + item.year : '') + ' · archive.org';
   var ia = $('btn-ia');
+  if (item.yt) {
+    $('mv-meta').textContent = (item.creator || '') + ' · YouTube' + (item.ytKind === 'playlist' ? ' · Danh sách phát · Playlist' : '');
+    ia.href = item.ytKind === 'playlist'
+      ? 'https://www.youtube.com/playlist?list=' + item.yt
+      : 'https://www.youtube.com/watch?v=' + item.yt;
+    ia.textContent = 'Mở trên YouTube ↗';
+    ia.style.display = '';
+    $('mv-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    renderGrid();
+    renderRelated();
+    $('mv-empty').style.display = 'none';
+    showYoutube(item);
+    return;
+  }
+  $('mv-meta').textContent = (item.creator || '') + (item.year ? ' · ' + item.year : '') + ' · archive.org';
   ia.href = 'https://archive.org/details/' + item.id;
+  ia.textContent = 'Mở trên archive.org ↗';
   ia.style.display = '';
   $('mv-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
   renderGrid();
@@ -556,7 +632,7 @@ $('mv-video').addEventListener('ended', function () {
   var chips = '<button type="button" data-ch="all" class="active">Tất cả · All</button>' +
     CHANNELS.map(function (c) { return '<button type="button" data-ch="' + c.id + '">' + esc(c.short) + '</button>'; }).join('');
   $('mv-channels').innerHTML = chips;
-  loadAllChannels(1);
+  loadYoutube().then(function () { loadAllChannels(1); });
 })();
 </script>
 </body>
