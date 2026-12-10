@@ -130,8 +130,8 @@
   .shelf-head h4 span { color:var(--muted); font-size:0.95rem; font-weight:400; }
   .shelf-more { background:none; border:0; color:var(--accent); font-size:1rem; font-weight:700; cursor:pointer; padding:0.2rem 0; white-space:nowrap; }
   .shelf-more:hover { text-decoration:underline; }
-  /* DVD / MV shelves — like the Audio Player: one shelf per creator
-     (category), cover-art cards in a grid, 5 columns and 3 rows shown
+  /* MV karaoke shelf — like the Audio Player: one shelf (Pro Karaoke
+     Singer), cover-art cards in a grid, 5 columns and 3 rows shown
      per shelf on wide screens (2 / 3 / 4 cols at narrower widths). */
   .dvd-grid { display:grid; gap:18px 14px; grid-template-columns:repeat(2, minmax(0, 1fr)); margin-bottom:0.9rem; }
   @media (min-width:560px) { .dvd-grid { grid-template-columns:repeat(3, minmax(0, 1fr)); } }
@@ -162,7 +162,7 @@
   details.howto:not([open]) .more-open { display:none; }
   details.howto[open] .more-closed { display:none; }
   details.howto ul { margin-top:0.6rem; }
-  /* Collapsible full-size windows (Queue, YouTube Karaoke, DVD/MV): the
+  /* Collapsible full-size windows (Queue, YouTube Karaoke, MV Karaoke): the
      <details> itself is the panel; its summary is the window header.
      Same More / Show less pattern as the How-to box, so it works with
      keyboard and TV remote and needs no JavaScript. */
@@ -414,12 +414,12 @@
       <p class="hint" id="yt-status"></p>
     </details>
 
-    <details class="panel" aria-label="Karaoke DVDs and MVs on archive.org">
-      <summary><span class="win-title">DVD / MV Karaoke trên archive.org <span class="en">· Karaoke DVDs / MVs on archive.org</span></span><span class="win-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
-      <p class="hint">Đĩa karaoke và DVD ca nhạc / MV trên archive.org — bấm ảnh bìa (hoặc ▶) trên một đĩa để xem video ngay trong trang (file MP4, không tải về). Gồm đĩa karaoke (Synergy, Thúy Nga Karaoke, VCD karaoke tiếng Việt) và DVD ca nhạc (Paris By Night, Asia) — hát theo phần trình diễn. Một số DVD chỉ có file ISO nên không xem được trong trình duyệt (ví dụ Paris By Night Karaoke 09 và 71) và không có trong danh sách này. / Karaoke discs and music-video DVDs on archive.org — press a disc's cover (or ▶) to watch it right here (MP4, no downloading). Karaoke discs (Synergy, Thúy Nga Karaoke, Vietnamese VCD karaoke) plus concert DVDs (Paris By Night, Asia) — sing along to the performances. Some DVDs are ISO-only and cannot play in a browser (e.g. Paris By Night Karaoke 09 and 71) and are not listed.</p>
+    <details class="panel" aria-label="Karaoke MVs on archive.org">
+      <summary><span class="win-title">MV Karaoke trên archive.org <span class="en">· Karaoke MVs on archive.org</span></span><span class="win-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
+      <p class="hint">MV karaoke từng bài hát trên tài khoản archive.org Pro Karaoke Singer — bấm ảnh bìa (hoặc ▶) để xem video ngay trong trang (file MP4, không tải về), lời đã có trên màn hình video. Danh sách đang tăng dần theo các video được tải lên, mục tiêu 500 bài. / Single-song karaoke MVs from the Pro Karaoke Singer account on archive.org — press a cover (or ▶) to watch it right here (MP4, no downloading), lyrics on screen. The list grows as more videos are uploaded, aiming for 500 songs.</p>
       <p class="meta" id="dvd-now"></p>
-      <input id="dvd-filter" type="search" placeholder="Lọc DVD / MV theo tên hoặc hãng… / Filter DVDs / MVs by title or creator…" autocomplete="off">
-      <div id="dvd-list"><p class="hint">Đang tải danh sách DVD / MV… / Loading DVDs / MVs…</p></div>
+      <input id="dvd-filter" type="search" placeholder="Lọc MV karaoke theo tên bài hoặc ca sĩ… / Filter karaoke MVs by song or singer…" autocomplete="off">
+      <div id="dvd-list"><p class="hint">Đang tải danh sách MV karaoke… / Loading karaoke MVs…</p></div>
       <p class="hint">Xem tất cả video ca nhạc theo kênh tại <a href="../musicvideo/">Music Video — xem MV theo kênh trên archive.org · Watch music videos by channel on archive.org</a>. / Browse all music videos by channel at <a href="../musicvideo/">Music Video</a>.</p>
     </details>
   </div>
@@ -457,17 +457,17 @@
     <details class="howto">
       <summary><span class="howto-title">Cách dùng <span class="en">· How to use</span></span><span class="howto-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
     <ul>
-      <li><b>Cửa sổ thu gọn:</b> Hàng chờ, YouTube Karaoke và DVD / MV nằm trong ba cửa sổ riêng — mỗi cửa sổ chỉ hiện tiêu đề khi đóng, bấm tiêu đề để mở ra xem hết, bấm lại để thu gọn. Hàng chờ nằm ngay dưới khung video, rồi đến YouTube Karaoke, rồi DVD / MV. Khi thêm bài vào hàng chờ, cửa sổ Hàng chờ tự mở để thấy bài vừa thêm. / <b>Collapsible windows:</b> the Queue, YouTube Karaoke and DVD / MV sections live in three separate windows — each shows only its title when closed; press the title to open it, press again to collapse it. The Queue sits right under the video window, then YouTube Karaoke, then DVD / MV. Adding a song opens the Queue window so you can see it.</li>
-      <li><b>Cửa sổ video:</b> khung video 16:9 ở đầu trang là sân khấu chính — hiện video và lời cùng lúc. Video YouTube: lời LRCLIB chạy ở dải dưới khung (tắt bằng nút “Lời · Lyrics” vì video đã có lời sẵn). Dải lời chỉ hiện khi video đang chạy — lúc video mới tải, dải lời ẩn đi để thấy nút ▶ trên video: bấm ▶ trên video để phát (một số trình duyệt trên điện thoại chặn tự phát). Đĩa DVD/MV: video MP4 trong khung, lời đã có trên video. Bài chỉ có audio (Bản gốc): khung trở thành màn hình karaoke — lời lớn trên nền tối cùng ảnh bìa album. Nút “⛶ Toàn màn hình” mở khung đầy màn hình TV. / <b>Video window:</b> the 16:9 window at the top is the main stage — video and lyrics together. YouTube videos: LRCLIB lyrics run in a strip at the bottom (hide with “Lời · Lyrics” since the video already has lyrics). The strip only shows while the video is actually playing — while it is still loading, the strip stays hidden so the video's own ▶ button is visible: tap ▶ on the video to play (some phone browsers block autoplay). DVD/MV: the MP4 plays in the window with its on-screen lyrics. Audio-only songs (Original): the window becomes a karaoke screen — big synced lyrics over the album cover. “⛶ Fullscreen” fills the TV screen.</li>
+      <li><b>Cửa sổ thu gọn:</b> Hàng chờ, YouTube Karaoke và MV Karaoke nằm trong ba cửa sổ riêng — mỗi cửa sổ chỉ hiện tiêu đề khi đóng, bấm tiêu đề để mở ra xem hết, bấm lại để thu gọn. Hàng chờ nằm ngay dưới khung video, rồi đến YouTube Karaoke, rồi MV Karaoke. Khi thêm bài vào hàng chờ, cửa sổ Hàng chờ tự mở để thấy bài vừa thêm. / <b>Collapsible windows:</b> the Queue, YouTube Karaoke and MV Karaoke sections live in three separate windows — each shows only its title when closed; press the title to open it, press again to collapse it. The Queue sits right under the video window, then YouTube Karaoke, then MV Karaoke. Adding a song opens the Queue window so you can see it.</li>
+      <li><b>Cửa sổ video:</b> khung video 16:9 ở đầu trang là sân khấu chính — hiện video và lời cùng lúc. Video YouTube: lời LRCLIB chạy ở dải dưới khung (tắt bằng nút “Lời · Lyrics” vì video đã có lời sẵn). Dải lời chỉ hiện khi video đang chạy — lúc video mới tải, dải lời ẩn đi để thấy nút ▶ trên video: bấm ▶ trên video để phát (một số trình duyệt trên điện thoại chặn tự phát). MV karaoke: video MP4 trong khung, lời đã có trên video. Bài chỉ có audio (Bản gốc): khung trở thành màn hình karaoke — lời lớn trên nền tối cùng ảnh bìa album. Nút “⛶ Toàn màn hình” mở khung đầy màn hình TV. / <b>Video window:</b> the 16:9 window at the top is the main stage — video and lyrics together. YouTube videos: LRCLIB lyrics run in a strip at the bottom (hide with “Lời · Lyrics” since the video already has lyrics). The strip only shows while the video is actually playing — while it is still loading, the strip stays hidden so the video's own ▶ button is visible: tap ▶ on the video to play (some phone browsers block autoplay). DVD/MV: the MP4 plays in the window with its on-screen lyrics. Audio-only songs (Original): the window becomes a karaoke screen — big synced lyrics over the album cover. “⛶ Fullscreen” fills the TV screen.</li>
       <li><b>Trình chiếu MV:</b> khi chưa phát bài nào, khung video tự xoay 100 MV karaoke ngẫu nhiên từ các hãng khác nhau, mỗi 6 giây đổi một MV — bấm ▶ để xem MV đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn MV. Mỗi lần mở trang là một bộ 100 MV khác nhau. / <b>MV slideshow:</b> when nothing is playing, the video window auto-rotates 100 random karaoke MVs from different channels, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Every visit shows a different set of 100.</li>
-      <li><b>Kênh &amp; danh sách gọn:</b> playlist YouTube và DVD/MV được gom theo kênh — mỗi kênh chỉ hiện vài mục, bấm “Xem tất cả” để mở hết, “Thu gọn” để xếp lại. / <b>Channel shelves:</b> YouTube playlists and DVD/MVs are grouped by channel — each shelf shows a few items, press “Xem tất cả” to expand it, “Thu gọn” to collapse it again.</li>
+      <li><b>Kênh &amp; danh sách gọn:</b> playlist YouTube được gom theo kênh, MV karaoke nằm trong một kệ duy nhất — mỗi kệ chỉ hiện vài mục, bấm “Xem tất cả” để mở hết, “Thu gọn” để xếp lại. / <b>Channel shelves:</b> YouTube playlists are grouped by channel, karaoke MVs sit on a single shelf — each shelf shows a few items, press “See all” to expand it, “Show less” to collapse it again.</li>
       <li><b>Chế độ Bản gốc:</b> hát theo bản thu có lời trong thư viện — dùng được với mọi bài. / <b>Original:</b> sing along to the vocal recording — works for every song.</li>
       <li><b>Bản karaoke:</b> chỉ hiện khi bài đó có sẵn bản karaoke trong thư viện (16 bản audio) hoặc MV karaoke trên archive.org — bấm nút để phát video MV. / <b>Karaoke version:</b> only when the library already holds a karaoke version of that song (16 audio versions) or a karaoke MV on archive.org — press the button to play the MV video.</li>
       <li><b>Hàng chờ &amp; đã hát:</b> hàng chờ và lịch sử bài đã hát đều lưu trên chính TV box — tắt trang mở lại vẫn còn nguyên, mở lại là hát tiếp từ chỗ cũ. Lịch sử giữ 100 bài gần nhất. Mục đầu trang (“Bản karaoke có sẵn trong thư viện”) hiện danh sách bài trong hàng chờ và bài đã hát; bấm ▶ để hát lại, ＋ để thêm lại vào hàng chờ. Các bản karaoke và MV karaoke vẫn xem được bằng nhóm “Bản karaoke” ở mục Duyệt theo album. / <b>Queue &amp; played:</b> the queue and the played history are saved on the TV box — close the page and reopen it, everything is still there. History keeps the last 100 songs. The top section shows queued and played songs; ▶ replays, ＋ re-adds to the queue. The karaoke versions and karaoke MVs are still under the “Karaoke versions” filter in Browse.</li>
       <li><b>Ưu tiên (★):</b> bấm ★ trên một bài trong hàng chờ để đưa bài đó lên hát ngay sau bài đang phát, không làm ngắt bài đang hát (kiểu Smart Karaoke Player / MKPlayer). Bài ưu tiên được tô sáng và gắn nhãn “★ Ưu tiên · Priority”; hát xong là hết ưu tiên. Trạng thái ưu tiên lưu cùng hàng chờ. / <b>Priority (★):</b> press ★ on a queued song to make it play right after the current song, without interrupting the singer (Smart Karaoke Player / MKPlayer style). Priority songs are highlighted and labelled; the flag clears once the song plays. Priority is saved with the queue.</li>
       <li><b>Bỏ qua (⏭):</b> nút “Bỏ qua · Skip” ở đầu trang phát (hoặc phím <span class="kbd">S</span> / <span class="kbd">N</span>) bỏ bài đang hát và chuyển sang bài tiếp theo trong hàng chờ. / <b>Skip (⏭):</b> the “Bỏ qua · Skip” button at the top of the player (or the <span class="kbd">S</span> / <span class="kbd">N</span> keys) skips the current song and moves to the next in the queue.</li>
       <li><b>YouTube karaoke:</b> mở video karaoke trên YouTube (nhúng chính thức, không tải về). Chỉ những bài đã có video trong danh sách mới dùng được — mục “Video karaoke YouTube” có <b>1000 video đã kiểm chứng</b> (xem <code>karaoke/videos.json</code>), xoay vòng bằng nút “Tải thêm” — bấm “▶” để phát trong khung video. Mục “Tìm karaoke trên YouTube” tìm trong thư viện đã kiểm chứng, hoặc dán link YouTube để phát ngay. Nếu bài có nhiều video, chọn tone trong hộp xổ xuống trên khung video. Mục “YouTube Karaoke” có 27 playlist chính thức từ Hiếu Organ (~4,8 triệu subs), Karaoke Tuấn Cò (~2 triệu), Karaoke Huỳnh Lê (~1,4 triệu), Thúy Nga Paris By Night Karaoke, ASIA Karaoke và Thích Nghe Nhạc Sống — bấm “▶ Phát playlist” để hát cả playlist, hoặc “Mở trên YouTube” để xem trên YouTube. 4 playlist theo tone (Nam / Nữ / Song Ca / Liên Khúc) và 15 bài hay theo tone, hầu hết đã có video Hiếu Organ đã kiểm chứng. / <b>YouTube karaoke:</b> plays an official YouTube embed (no downloading). Only mapped songs work — the “YouTube karaoke videos” list has <b>1000 verified videos</b> (see <code>karaoke/videos.json</code>), rotating with the “Load more” button — press “▶” to play in the video window. “Search YouTube karaoke” searches the verified library, or paste a YouTube link to play it right away. The “YouTube Karaoke” section has 27 official playlists from Hiếu Organ (~4.8M subs), Karaoke Tuấn Cò (~2M), Karaoke Huỳnh Lê (~1.4M), Thúy Nga Paris By Night Karaoke, ASIA Karaoke and Thích Nghe Nhạc Sống — “▶ Phát playlist” plays the whole playlist, “Mở trên YouTube” opens it on YouTube. Four vocal-key playlists (Male / Female / Duet / Medley) and 15 popular tracks by key, most with a verified Hiếu Organ video.</li>
-      <li><b>DVD / MV trên archive.org:</b> mục “DVD / MV Karaoke trên archive.org” liệt kê 279 đĩa karaoke và DVD ca nhạc đã kiểm chứng có file MP4 xem được, xếp theo hãng, mỗi đĩa có ảnh bìa — mỗi hãng hiện 3 hàng, 5 cột trên màn hình rộng (Synergy, Thúy Nga, Asia, Maseco, Vân Sơn, VCD karaoke tiếng Việt…) — bấm ảnh bìa hoặc ▶ để xem video trong khung video ở đầu trang; đĩa có nhiều video thì bấm ↗ để xem các video còn lại trên archive.org. Lọc nhanh bằng ô tìm kiếm của mục. Trang <a href="../musicvideo/">Music Video</a> xem MV theo kênh. / <b>DVDs / MVs on archive.org:</b> the “Karaoke DVDs / MVs on archive.org” section lists 279 verified karaoke discs and concert DVDs with playable MP4s, grouped by creator with a cover image on each disc — each creator shows 3 rows of 5 columns on wide screens (Synergy, Thúy Nga, Asia, Maseco, Vân Sơn, Vietnamese VCD karaoke…) — press the cover or ▶ to watch the video in the video window at the top of the page; for multi-video discs press ↗ to see the rest on archive.org. Filter with the section's search box. The <a href="../musicvideo/">Music Video</a> page browses MVs by channel.</li>
+      <li><b>MV Karaoke trên archive.org:</b> mục “MV Karaoke trên archive.org” liệt kê các MV karaoke từng bài hát trên tài khoản Pro Karaoke Singer, mỗi MV có ảnh bìa — bấm ảnh bìa hoặc ▶ để xem video trong khung video ở đầu trang. Lọc nhanh bằng ô tìm kiếm của mục. Trang <a href="../musicvideo/">Music Video</a> xem MV theo kênh. / <b>Karaoke MVs on archive.org:</b> the “MV Karaoke on archive.org” section lists single-song karaoke MVs from the Pro Karaoke Singer account, each with a cover image — press the cover or ▶ to watch the video in the video window at the top of the page. Filter with the section's search box. The <a href="../musicvideo/">Music Video</a> page browses MVs by channel.</li>
       <li><b>Đăng nhập YouTube:</b> bấm “🔑 Đăng nhập YouTube” để mở YouTube trong Chrome trên TV box và đăng nhập một lần bằng tài khoản Google của bạn. Ứng dụng không tự đăng nhập giúp bạn và không biết tài khoản có Premium hay không — nhưng các video nhúng sẽ dùng chung phiên đăng nhập đó, nên nếu tài khoản có YouTube Premium thì video phát không quảng cáo. / <b>YouTube log in:</b> press “🔑 Đăng nhập YouTube” to open YouTube in Chrome on the TV box and sign in once with your Google account. The app cannot sign you in and cannot tell whether the account has Premium — but embedded videos share that browser session, so if the account has YouTube Premium they play without ads.</li>
       <li><b>Yêu thích (★):</b> bấm ★ trên một bài để đánh dấu yêu thích — bấm lại để bỏ. Nhóm “★ Yêu thích” ở mục Duyệt theo album liệt kê tất cả bài đã đánh dấu. / <b>Favourites (★):</b> press ★ on a song to mark it a favourite — press again to unmark. The “★ Favourites” filter in Browse lists them all.</li>
       <li><b>Danh sách của tôi:</b> thêm bài vào hàng chờ, đặt tên rồi bấm “💾 Lưu hàng chờ” để lưu thành một danh sách hát (ví dụ “Tối thứ 7”, “Bolero hay”). Mỗi danh sách có “▶ Phát tất cả” và “＋ Thêm tất cả vào hàng chờ”, xóa từng bài bằng ✕, xóa cả danh sách bằng “✕ Xóa danh sách”. Lưu trên TV box. / <b>My lists:</b> build a queue, name it, press “💾 Save queue” to keep it as a singing list (e.g. “Saturday night”, “Best bolero”). Each list has “▶ Play all” and “＋ Queue all”, ✕ removes one song, “✕ Delete list” removes the list. Saved on the TV box.</li>
@@ -788,7 +788,7 @@ function ytSearch() {
 }
 
 /* ---------- Karaoke DVDs / MVs on archive.org ---------- */
-var DVDS = [];              // from dvds.json (verified playable MP4s)
+var DVDS = [];              // Pro Karaoke Singer MVs, built from ARCH_MVS (archive-mvs.json)
 var DVD_LOADED = false;
 var DVD_SHELF_ROWS = 3;     // rows shown per creator before "Xem tất cả" (Audio Player grid: 3 rows x 5 cols on wide screens)
 function dvdCols() {        // columns of the DVD grid at the current width (same breakpoints as the Audio Player grid)
@@ -815,7 +815,7 @@ function renderDvds() {
     return fold(d.title + ' ' + (d.creator || '')).indexOf(q) !== -1;
   });
   if (!DVDS.length) {
-    box.innerHTML = DVD_LOADED ? '<p class="hint">Không tải được danh sách DVD / MV — thử tải lại trang. / Could not load the DVD / MV list — reload the page.</p>' : '';
+    box.innerHTML = DVD_LOADED ? '<p class="hint">Chưa có MV karaoke nào — thử tải lại trang. / No karaoke MVs yet — reload the page.</p>' : '';
     return;
   }
   var groups = {};
@@ -827,7 +827,7 @@ function renderDvds() {
     var shown = open ? items : items.slice(0, DVD_SHELF_ROWS * dvdCols());
     var cards = shown.map(function (d) {
       var idx = DVDS.indexOf(d);
-      var sub = (d.year ? esc(d.year) : '') + (d.tracks > 1 ? (d.year ? ' · ' : '') + d.tracks + ' video' : '');
+      var sub = d.singer ? esc(d.singer) : (d.year ? esc(d.year) : '') + (d.tracks > 1 ? (d.year ? ' · ' : '') + d.tracks + ' video' : '');
       var initial = esc((d.title || '?').replace(/^\s+/, '').charAt(0).toUpperCase());
       return '<div class="dvd-card">' +
         '<button type="button" class="dvd-cover" data-dvd="' + idx + '" title="Xem video / Watch video">' +
@@ -856,17 +856,17 @@ function playDvd(idx) {
   var itemLink = '<a href="https://archive.org/details/' + esc(d.id) + '" target="_blank" rel="noopener">archive.org ↗</a>';
   $('dvd-now').innerHTML = '<b>' + esc(d.title) + '</b> — ' + esc(d.creator || '') + (d.tracks > 1 ? ' · ' + d.tracks + ' video trong đĩa này — xem các video còn lại tại ' + itemLink : ' · ' + itemLink);
   $('now-title').textContent = d.title;
-  $('now-artist').textContent = (d.creator || '') + ' · DVD / MV karaoke';
+  $('now-artist').textContent = (d.creator || '') + ' · MV karaoke';
   $('btn-play').textContent = '⏸ Dừng · Pause';
   setPlaybackState('playing');
-  // The mode buttons/hint describe song modes, not a DVD — clear them so no
+  // The mode buttons/hint describe song modes, not an MV — clear them so no
   // stale "playing YouTube" hint survives from the previous track.
   $('mode-original').classList.remove('active');
   $('mode-karaoke').classList.remove('active');
   $('mode-youtube').classList.remove('active');
-  $('mode-hint').textContent = 'Đang phát video DVD / MV trên archive.org. / Playing a DVD / MV video from archive.org.';
-  // Karaoke DVDs already have lyrics burned into the video; the disc title
-  // is not a song title, so no LRCLIB lookup — show the honest note.
+  $('mode-hint').textContent = 'Đang phát MV karaoke trên archive.org. / Playing a karaoke MV from archive.org.';
+  // MVs already have lyrics burned into the video, so no LRCLIB lookup —
+  // show the honest note.
   lyricsLoading = false;
   lyricLines = []; lyricPlain = null;
   renderLyrics();
@@ -875,22 +875,28 @@ function playDvd(idx) {
   v.play().catch(function () {});
   $('stage').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
+/* The MV shelf now shows ONLY the Pro Karaoke Singer MVs from
+   archive-mvs.json (vn-karaoke-wb-*); the old multi-source dvds.json
+   (Synergy, Thúy Nga, Paris By Night, Asia…) is no longer loaded. */
+function buildDvdList() {
+  DVDS = ARCH_MVS.filter(function (mv) { return mv.mp4; }).map(function (mv) {
+    return { id: mv.id, title: mv.song, creator: 'Pro Karaoke Singer', singer: mv.singer || '', mp4: mv.mp4, tracks: 1, year: '' };
+  });
+  DVD_LOADED = true;
+  renderDvds();
+  buildKkSlides();
+  if (KK_SLIDES.length && stageSource === 'none') {
+    $('stage-empty').classList.remove('on');
+    $('kk-slider').classList.add('on');
+    showKkSlide(0);
+    startKkSlider();
+  }
+}
 function loadDvds() {
-  return fetch('dvds.json', { cache: 'no-cache' }).then(function (r) {
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return r.json();
-  }).then(function (data) {
-    DVDS = data.items || [];
-    DVD_LOADED = true;
-    renderDvds();
-    buildKkSlides();
-    if (KK_SLIDES.length && stageSource === 'none') {
-      $('stage-empty').classList.remove('on');
-      $('kk-slider').classList.add('on');
-      showKkSlide(0);
-      startKkSlider();
-    }
-  }).catch(function () { DVD_LOADED = true; renderDvds(); });
+  // Renders whatever ARCH_MVS holds so far; the real build runs from
+  // loadArchiveMvs() once archive-mvs.json arrives.
+  if (ARCH_MVS.length) buildDvdList();
+  else renderDvds();
 }
 
 /* ---------- Archive.org karaoke MVs (prokaraokesinger) ----------
@@ -920,7 +926,8 @@ function loadArchiveMvs() {
     });
     renderBrowse();
     updateModeButtons();
-  }).catch(function () {});
+    buildDvdList();
+  }).catch(function () { DVD_LOADED = true; renderDvds(); });
 }
 function ensureArchMvSelect(mvs) {
   var t = currentTrack;
@@ -974,36 +981,16 @@ function playArchiveMv(t) {
 }
 
 /* ---------- Karaoke MV auto slider (idle stage) ----------
-   100 random MVs from different channels, like the Music Video page's
+   Up to 100 Pro Karaoke Singer MVs, like the Music Video page's
    featured slider: auto-advances every 6s, ▶ plays the MV in the stage,
-   ‹ › and dots pick one, hovering pauses. Slides are picked fresh on
-   every page load: one shuffled MV per channel, round-robin, so the 100
-   always span different channels (61 channels, so 39 channels appear
-   twice). All 100 thumbnails are preloaded on load so rotation never
-   waits on the network. */
+   ‹ › and dots pick one, hovering pauses. Slides are shuffled fresh on
+   every page load. All thumbnails are preloaded on load so rotation
+   never waits on the network. */
 var KK_SLIDES = [], kkSlideIdx = 0, kkSlideTimer = null, KK_SLIDE_MS = 6000;
 function shuffleArr(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 function buildKkSlides() {
-  var groups = {};
-  DVDS.forEach(function (d) { var g = dvdGroupName(d.creator); (groups[g] = groups[g] || []).push(d); });
-  var names = Object.keys(groups);
-  names.forEach(function (g) { shuffleArr(groups[g]); });
-  shuffleArr(names); // random channel order, so each visit spans a different 20 channels
-  var counts = {};
-  var picked = [];
-  var round = 0;
-  while (picked.length < 100 && round < 100) {
-    var added = false;
-    names.forEach(function (g) {
-      if (picked.length >= 100) return;
-      var c = counts[g] || 0;
-      if (c < groups[g].length) { picked.push(groups[g][c]); counts[g] = c + 1; added = true; }
-    });
-    if (!added) break;
-    round++;
-  }
-  KK_SLIDES = shuffleArr(picked).map(function (d) { return { dvd: d, dvdIdx: DVDS.indexOf(d) }; });
-  // Preload all 100 thumbnails so the rotation never waits on the network.
+  KK_SLIDES = shuffleArr(DVDS.slice()).slice(0, 100).map(function (d) { return { dvd: d, dvdIdx: DVDS.indexOf(d) }; });
+  // Preload all thumbnails so the rotation never waits on the network.
   KK_SLIDES.forEach(function (s) { var im = new Image(); im.src = 'https://archive.org/services/img/' + encodeURIComponent(s.dvd.id); });
 }
 function showKkSlide(i) {
@@ -1014,7 +1001,7 @@ function showKkSlide(i) {
   img.src = 'https://archive.org/services/img/' + encodeURIComponent(s.dvd.id);
   img.alt = s.dvd.title || '';
   $('kk-slide-title').textContent = s.dvd.title || '';
-  $('kk-slide-creator').textContent = (s.dvd.creator || 'Karaoke khác · Other karaoke') + (s.dvd.tracks > 1 ? ' · ' + s.dvd.tracks + ' video' : '');
+  $('kk-slide-creator').textContent = s.dvd.singer || s.dvd.creator || '';
   $('kk-slide-dots').innerHTML = KK_SLIDES.map(function (x, k) {
     return '<button type="button" data-kkdot="' + k + '" aria-label="MV ' + (k + 1) + '"' + (k === kkSlideIdx ? ' class="active"' : '') + '></button>';
   }).join('');
