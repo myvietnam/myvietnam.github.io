@@ -70415,6 +70415,162 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-phuong-thanh-bang-kieu-chi-toi-57ea32/track-11.flac"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-chotinh-tkkinhkha-b78003",
+      "title": "ChoTinh-TKKinhKha",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-11.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97",
+      "title": "ChoVoiNheLong-NgoKienHuyV3",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-08.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-chucxuan-ngocthuy-1d8b2c",
+      "title": "ChucXuan-NgocThuy",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-11.wav"
+        }
+      ]
     }
   ]
 };
