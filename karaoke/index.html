@@ -40,7 +40,13 @@
   /* Unified video window (main stage): 16:9, shows video + lyrics together.
      Layers stack inside #stage-screen; only the active layer gets .on.
      The strip overlays the bottom of the video (pointer-events:none) so the
-     video controls stay clickable. */
+     video controls stay clickable — and it only shows while the video is
+     actually playing (see updateStageLyrics): while a YouTube video is
+     merely cued or paused, the strip stays hidden so the video's own ▶
+     button and control bar are fully visible. That matters because in
+     strict-gesture browsers (Android WebView / in-app browser) only a
+     direct tap on the video itself can start it — page-JS playVideo() is
+     blocked there. */
   #stage { margin:0.4rem 0 0.8rem; }
   #stage-screen { position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:12px; overflow:hidden; }
   #stage-screen > * { display:none; position:absolute; inset:0; }
@@ -374,7 +380,7 @@
       <summary><span class="howto-title">Cách dùng <span class="en">· How to use</span></span><span class="howto-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
     <ul>
       <li><b>Cửa sổ thu gọn:</b> Hàng chờ, YouTube Karaoke và DVD / MV nằm trong ba cửa sổ riêng — mỗi cửa sổ chỉ hiện tiêu đề khi đóng, bấm tiêu đề để mở ra xem hết, bấm lại để thu gọn. Hàng chờ nằm ngay dưới khung video, rồi đến YouTube Karaoke, rồi DVD / MV. Khi thêm bài vào hàng chờ, cửa sổ Hàng chờ tự mở để thấy bài vừa thêm. / <b>Collapsible windows:</b> the Queue, YouTube Karaoke and DVD / MV sections live in three separate windows — each shows only its title when closed; press the title to open it, press again to collapse it. The Queue sits right under the video window, then YouTube Karaoke, then DVD / MV. Adding a song opens the Queue window so you can see it.</li>
-      <li><b>Cửa sổ video:</b> khung video 16:9 ở đầu trang là sân khấu chính — hiện video và lời cùng lúc. Video YouTube: lời LRCLIB chạy ở dải dưới khung (tắt bằng nút “Lời · Lyrics” vì video đã có lời sẵn). Đĩa DVD/MV: video MP4 trong khung, lời đã có trên video. Bài chỉ có audio (Bản gốc): khung trở thành màn hình karaoke — lời lớn trên nền tối cùng ảnh bìa album. Nút “⛶ Toàn màn hình” mở khung đầy màn hình TV. / <b>Video window:</b> the 16:9 window at the top is the main stage — video and lyrics together. YouTube videos: LRCLIB lyrics run in a strip at the bottom (hide with “Lời · Lyrics” since the video already has lyrics). DVD/MV: the MP4 plays in the window with its on-screen lyrics. Audio-only songs (Original): the window becomes a karaoke screen — big synced lyrics over the album cover. “⛶ Fullscreen” fills the TV screen.</li>
+      <li><b>Cửa sổ video:</b> khung video 16:9 ở đầu trang là sân khấu chính — hiện video và lời cùng lúc. Video YouTube: lời LRCLIB chạy ở dải dưới khung (tắt bằng nút “Lời · Lyrics” vì video đã có lời sẵn). Dải lời chỉ hiện khi video đang chạy — lúc video mới tải, dải lời ẩn đi để thấy nút ▶ trên video: bấm ▶ trên video để phát (một số trình duyệt trên điện thoại chặn tự phát). Đĩa DVD/MV: video MP4 trong khung, lời đã có trên video. Bài chỉ có audio (Bản gốc): khung trở thành màn hình karaoke — lời lớn trên nền tối cùng ảnh bìa album. Nút “⛶ Toàn màn hình” mở khung đầy màn hình TV. / <b>Video window:</b> the 16:9 window at the top is the main stage — video and lyrics together. YouTube videos: LRCLIB lyrics run in a strip at the bottom (hide with “Lời · Lyrics” since the video already has lyrics). The strip only shows while the video is actually playing — while it is still loading, the strip stays hidden so the video's own ▶ button is visible: tap ▶ on the video to play (some phone browsers block autoplay). DVD/MV: the MP4 plays in the window with its on-screen lyrics. Audio-only songs (Original): the window becomes a karaoke screen — big synced lyrics over the album cover. “⛶ Fullscreen” fills the TV screen.</li>
       <li><b>Trình chiếu MV:</b> khi chưa phát bài nào, khung video tự xoay 100 MV karaoke ngẫu nhiên từ các hãng khác nhau, mỗi 6 giây đổi một MV — bấm ▶ để xem MV đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn MV. Mỗi lần mở trang là một bộ 100 MV khác nhau. / <b>MV slideshow:</b> when nothing is playing, the video window auto-rotates 100 random karaoke MVs from different channels, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Every visit shows a different set of 100.</li>
       <li><b>Kênh &amp; danh sách gọn:</b> playlist YouTube và DVD/MV được gom theo kênh — mỗi kênh chỉ hiện vài mục, bấm “Xem tất cả” để mở hết, “Thu gọn” để xếp lại. / <b>Channel shelves:</b> YouTube playlists and DVD/MVs are grouped by channel — each shelf shows a few items, press “Xem tất cả” to expand it, “Thu gọn” to collapse it again.</li>
       <li><b>Chế độ Bản gốc:</b> hát theo bản thu có lời trong thư viện — dùng được với mọi bài. / <b>Original:</b> sing along to the vocal recording — works for every song.</li>
@@ -1270,7 +1276,7 @@ function updateModeButtons() {
   my.disabled = !yts && !isYTItem;
   var hint = '';
   if (!t) hint = 'Chọn một bài để hát. / Pick a song to sing.';
-  else if (mode === 'youtube') hint = 'Đang phát video YouTube (nhúng chính thức). Lời LRCLIB có thể lệch nhịp so với video. / Playing the YouTube video (official embed). LRCLIB lyrics may drift from the video timing.';
+  else if (mode === 'youtube') hint = ytPlaying ? 'Đang phát video YouTube (nhúng chính thức). Lời LRCLIB có thể lệch nhịp so với video. / Playing the YouTube video (official embed). LRCLIB lyrics may drift from the video timing.' : 'Video YouTube đã tải — bấm ▶ trên video để phát (trình duyệt này chặn tự phát). / YouTube video loaded — tap ▶ on the video to play (this browser blocks autoplay).';
   else if (t.karaoke) hint = 'Bài này có sẵn bản karaoke trong thư viện. / This song has a karaoke version in the library.';
   else if (yts) hint = 'Chưa có bản karaoke của bài này trong thư viện — bấm “YouTube karaoke” để hát theo video. / No karaoke version in the library yet — use “YouTube karaoke” to sing along to the video.';
   else hint = 'Hát theo bản gốc. Chưa có bản karaoke hay video YouTube cho bài này. / Sing along to the original. No karaoke version or YouTube video mapped for this song yet.';
@@ -1332,6 +1338,20 @@ function updateStageBar() {
   $('stage-state').textContent = s;
   $('stage-lyrics-toggle').textContent = 'Lời · Lyrics: ' + (stageLyricsOn ? 'Bật · On' : 'Tắt · Off');
 }
+/* Is the stage video actually playing right now? The lyrics strip must
+   stay hidden while a YouTube video is merely cued or paused: the strip
+   sits over the bottom of the video (the player's own control bar, and —
+   when a long lyric line wraps tall on a phone — the ▶ button itself),
+   and in strict-gesture browsers (Android WebView / in-app browser) only
+   a direct tap on the video can start it. The strip is pointer-events:
+   none, so taps pass through it — but the user cannot see or aim at
+   controls hidden under big lyrics text. (DVDs never show the strip:
+   their lyrics are burned into the video, so lyricLines is empty.) */
+function stageIsPlaying() {
+  if (stageSource === 'youtube') return ytPlaying;
+  if (stageSource === 'dvd') return !!(stageVideo && !stageVideo.paused && !stageVideo.ended);
+  return true;
+}
 function updateStageLyrics(t) {
   var has = lyricLines.length > 0;
   var idx = -1, line = '', next = '';
@@ -1342,7 +1362,7 @@ function updateStageLyrics(t) {
   }
   $('stage-strip-line').textContent = line;
   $('stage-strip-next').textContent = next;
-  $('stage-strip').classList.toggle('on', !!(stageLyricsOn && has && (stageSource === 'youtube' || stageSource === 'dvd')));
+  $('stage-strip').classList.toggle('on', !!(stageLyricsOn && has && (stageSource === 'youtube' || stageSource === 'dvd') && stageIsPlaying()));
   var full = $('stage-full');
   if (!has) {
     $('stage-full-line').textContent = lyricsLoading ? 'Đang tải lời từ LRCLIB… / Loading lyrics from LRCLIB…' : 'Không tìm thấy lời trên LRCLIB. / No lyrics found on LRCLIB.';
@@ -1397,9 +1417,14 @@ function playTrack(key, wantMode) {
   loadSettingsForTrack(key);
   $('now-title').textContent = t.song + (t.karaoke ? ' 🎵' : '');
   $('now-artist').textContent = (t.artist || '—') + ' · ' + t.album;
-  $('btn-play').textContent = '⏸ Dừng · Pause';
+  /* YouTube mode: do NOT claim "playing" here — loadVideoById runs
+     asynchronously after the API/player is ready, and strict-gesture
+     browsers may leave the video merely cued. The button follows the
+     player's real PLAYING event instead (see onStateChange). Audio modes
+     call audio.play() synchronously in the tap handler, so the Pause
+     label is honest there. */
+  if (mode !== 'youtube') { $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); }
   setMediaSession();
-  setPlaybackState('playing');
   updateModeButtons();
   recordPlayed(key);
   var qi = queueIndexOf(key);
@@ -1626,7 +1651,7 @@ function fetchLyrics(track) {
 }
 
 /* ---------- YouTube mode (official IFrame embed only) ---------- */
-var ytPlayer = null, ytReady = null, ytDuration = 0, ytTimer = null, ytToneSelect = null, ytPlayingPlaylist = false;
+var ytPlayer = null, ytReady = null, ytDuration = 0, ytTimer = null, ytToneSelect = null, ytPlayingPlaylist = false, ytPlaying = false;   // ytPlaying: the player really reported PLAYING (not the optimistic "playing" the page used to claim)
 
 function loadYTAPI() {
   if (ytReady) return ytReady;
@@ -1677,9 +1702,14 @@ function ensureYTPlayer(onReady) {
         playerVars: { autoplay: 1, controls: 1, rel: 0, modestbranding: 1, playsinline: 1 },
         events: {
           onStateChange: function (e) {
-            if (e.data === YT.PlayerState.ENDED) { if (!ytPlayingPlaylist) playNext(); }
-            else if (e.data === YT.PlayerState.PLAYING) { if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); }
-            else if (e.data === YT.PlayerState.PAUSED) { if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); }
+            /* ytPlaying tracks the player's REAL state, never the optimistic
+               "playing" the page used to claim on tap. PLAYING/PAUSED/CUED
+               refresh the lyrics strip (hidden while cued/paused so the
+               video's own ▶ button stays visible) and the mode hint. */
+            if (e.data === YT.PlayerState.ENDED) { ytPlaying = false; updateStageLyrics(stageTime()); updateModeButtons(); if (!ytPlayingPlaylist) playNext(); }
+            else if (e.data === YT.PlayerState.PLAYING) { ytPlaying = true; if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); updateStageLyrics(stageTime()); updateModeButtons(); }
+            else if (e.data === YT.PlayerState.PAUSED) { ytPlaying = false; if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); updateStageLyrics(stageTime()); updateModeButtons(); }
+            else if (e.data === YT.PlayerState.CUED) { ytPlaying = false; updateStageLyrics(stageTime()); updateModeButtons(); }
           },
           onError: function () {
             var cur = currentTrack;
@@ -1734,9 +1764,11 @@ function playPopular(entry) {
   playYouTube([{ videoId: entry.videoId, tone: '', channel: entry.channel, title: entry.title }]);
   $('now-title').textContent = t.song;
   $('now-artist').textContent = (t.artist || '—') + ' · YouTube karaoke';
-  $('btn-play').textContent = '⏸ Dừng · Pause';
+  /* No optimistic "Pause" here: the video only starts when the player
+     reports PLAYING (onStateChange sets the button then). Until then the
+     button honestly shows ▶ Play — and the hint says to tap ▶ on the
+     video itself. */
   setMediaSession();
-  setPlaybackState('playing');
   updateModeButtons();
   fetchLyrics(t);
 }
@@ -1758,9 +1790,9 @@ function playPlaylist(pl) {
   $('yt-attr').innerHTML = 'Playlist: YouTube — <a href="https://www.youtube.com/playlist?list=' + esc(pl.playlistId) + '" target="_blank" rel="noopener">' + esc(pl.title) + '</a>' + (pl.channel ? ' · ' + esc(pl.channel) : '');
   $('now-title').textContent = t.song;
   $('now-artist').textContent = (t.artist || '—') + ' · YouTube playlist';
-  $('btn-play').textContent = '⏸ Dừng · Pause';
+  /* No optimistic "Pause" here either — the button follows the player's
+     real PLAYING event (see onStateChange), as in playPopular. */
   setMediaSession();
-  setPlaybackState('playing');
   updateModeButtons();
   renderQueue();
   ensureYTPlayer(function () {
@@ -1899,6 +1931,7 @@ document.addEventListener('keydown', function (e) {
     updateModeButtons();
     renderHomeList();
   });
+  loadYTAPI();   // preload the IFrame API script so the first tap's loadVideoById lands inside the tap's gesture window; the player itself is still created on demand
   loadFamous();
   loadPlaylists();
   loadDvds();
