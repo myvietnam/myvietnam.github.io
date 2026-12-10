@@ -57,7 +57,21 @@
   .lesson .t span { color:var(--muted); font-size:0.9rem; }
   .lesson .dur { color:var(--muted); font-size:0.9rem; white-space:nowrap; flex:0 0 auto; }
   .lesson button { min-width:56px; min-height:48px; border-radius:10px; border:1px solid var(--line); background:var(--panel2); font-size:1.05rem; flex:0 0 auto; }
-  @media (max-width:560px) { .lesson img { width:96px; } }
+  /* Phone: the fixed-width children (thumb + ▶ button + duration) must
+     not eat the whole row, or the title column collapses to ~one word
+     wide and every row grows to ~2000px tall (seen Dec 10 in the phone
+     check). Shrink the thumb and button, fold the duration into the
+     subtitle line, and trim the paddings. */
+  @media (max-width:640px) {
+    main { padding:0.75rem 0.75rem 2.5rem; }
+    .panel { padding:0.75rem; }
+    header.page-head h1 { font-size:1.25rem; }
+    .lesson { gap:0.5rem; padding:0.45rem 0.1rem; }
+    .lesson img { width:72px; }
+    .lesson .t b { font-size:1rem; }
+    .lesson .dur { display:none; }
+    .lesson button { min-width:44px; min-height:44px; font-size:1rem; }
+  }
   footer.site-foot { padding:1.2rem; border-top:1px solid var(--line); color:var(--muted); font-size:0.95rem; }
   footer.site-foot a { color:var(--muted); }
   footer.site-foot .credit { display:block; margin-top:0.5rem; color:var(--text); }
@@ -141,7 +155,7 @@ function playLesson(i, autoplay) {
 function renderList() {
   document.getElementById('lesson-list').innerHTML = LESSONS.map(function (l, i) {
     return '<div class="lesson" data-lesson="' + i + '"><img src="' + thumb(l.id) + '" alt="" loading="lazy">' +
-      '<div class="t"><b>' + esc(l.title) + '</b><span>Mỹ Linh Vocal Coach · YouTube</span></div>' +
+      '<div class="t"><b>' + esc(l.title) + '</b><span>Mỹ Linh Vocal Coach · YouTube' + (l.dur ? ' · ' + l.dur : '') + '</span></div>' +
       '<span class="dur">' + esc(l.dur || 'Trực tiếp · Live') + '</span>' +
       '<button type="button" data-lesson="' + i + '" title="Xem bài này · Watch this lesson">▶</button></div>';
   }).join('');
