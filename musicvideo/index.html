@@ -677,9 +677,15 @@ function showYoutube(item) {
   v.removeAttribute('src');
   v.load();
   empty.style.display = 'none';
+  /* NOTE: use www.youtube.com, NOT youtube-nocookie.com. The nocookie
+     embed cannot see the user's YouTube sign-in, so when YouTube shows
+     "Sign in to confirm you're not a bot" inside the player, signing in
+     opens youtube.com and the embed keeps asking forever — the loop Henry
+     hit on his phone Dec 9 2026 with "Anh Trai 'Say Hi' 2025". The regular
+     embed shares the Chrome YouTube sign-in, so signing in applies. */
   f.src = item.ytKind === 'playlist'
-    ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(item.yt)
-    : 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(item.yt) + '?rel=0';
+    ? 'https://www.youtube.com/embed/videoseries?list=' + encodeURIComponent(item.yt)
+    : 'https://www.youtube.com/embed/' + encodeURIComponent(item.yt) + '?rel=0';
   f.style.display = 'block';
 }
 function showVideo(item, res) {
