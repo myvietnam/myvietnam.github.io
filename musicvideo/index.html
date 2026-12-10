@@ -43,8 +43,8 @@
     .site-header .site-nav a:hover, .site-header .site-nav a[aria-current="page"] { background:#1a2440; color:#fff; box-shadow:inset 0 -3px 0 var(--accent); }
   }
   /* Sections and cards. */
-  section.panel h2 { text-transform:uppercase; letter-spacing:.05em; font-size:1.25rem; }
-  section.panel h2 .en { text-transform:none; letter-spacing:0; }
+  .panel h2 { text-transform:uppercase; letter-spacing:.05em; font-size:1.25rem; }
+  .panel h2 .en { text-transform:none; letter-spacing:0; }
   .chips { flex-wrap:nowrap; overflow-x:auto; padding-bottom:0.35rem; scrollbar-width:thin; }
   .chips button { flex:0 0 auto; }
   .chips button.active { border-color:var(--accent); background:#3a1520; color:#fff; }
@@ -66,8 +66,8 @@
   body.is-phone main { padding:0.75rem 0.75rem 2.5rem; }
   body.is-phone header.page-head { padding:0.6rem 0.75rem; }
   body.is-phone header.page-head h1 { font-size:1.2rem; }
-  body.is-phone section.panel { padding:0.75rem; border-radius:12px; }
-  body.is-phone section.panel h2 { font-size:1.1rem; }
+  body.is-phone .panel { padding:0.75rem; border-radius:12px; }
+  body.is-phone .panel h2 { font-size:1.1rem; }
   body.is-phone .vgrid { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0.75rem; }
   body.is-phone .frow .card { flex-basis:240px; }
   body.is-phone .rowbtns button, body.is-phone .rowbtns a, body.is-phone .rowbtns select { min-height:52px; }
@@ -81,7 +81,7 @@
     main { padding:0.75rem 0.75rem 2.5rem; }
     header.page-head { padding:0.6rem 0.75rem; }
     header.page-head h1 { font-size:1.2rem; }
-    section.panel { padding:0.75rem; }
+    .panel { padding:0.75rem; }
     .vgrid { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0.75rem; }
     .frow .card { flex-basis:240px; }
     .card .t b { font-size:0.95rem; line-height:1.3; }
@@ -90,7 +90,7 @@
     .card .rowbtns button { min-height:40px; padding:0.25rem 0.6rem; font-size:0.85rem; }
   }
   main { max-width:1500px; margin:0 auto; padding:1rem 1.2rem 3rem; }
-  section.panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; margin-bottom:1rem; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; margin-bottom:1rem; }
   h2 { font-size:1.3rem; margin:0 0 0.6rem; }
   h2 .en { font-size:0.95rem; color:var(--muted); font-weight:400; }
   h3 { font-size:1.15rem; margin:1.1rem 0 0.5rem; }
@@ -144,6 +144,17 @@
   .loadmore { display:block; width:100%; min-height:56px; margin-top:0.8rem; border-radius:12px; border:2px solid var(--line); background:var(--panel2); font-size:1.05rem; }
   ul.about { margin:0.4rem 0; padding-left:1.3rem; }
   ul.about li { margin-bottom:0.35rem; }
+  /* Collapsible About window: the <details> itself is the panel; its
+     summary is the window header. Same More / Show less pattern as the
+     Karaoke page windows, keyboard/TV-remote friendly, no JavaScript. */
+  details.panel > summary { cursor:pointer; list-style:none; display:flex; align-items:baseline; justify-content:space-between; gap:0.8rem; flex-wrap:wrap; }
+  details.panel > summary::-webkit-details-marker { display:none; }
+  details.panel > summary::marker { display:none; }
+  details.panel > summary .win-title { text-transform:uppercase; letter-spacing:.05em; font-size:1.25rem; font-weight:700; min-width:0; }
+  details.panel > summary .win-title .en { text-transform:none; letter-spacing:0; font-size:0.95rem; color:var(--muted); font-weight:400; }
+  details.panel > summary .win-more { color:var(--accent); font-size:1rem; font-weight:700; white-space:nowrap; }
+  details.panel:not([open]) .more-open { display:none; }
+  details.panel[open] .more-closed { display:none; }
 </style>
 </head>
 <body>
@@ -241,8 +252,8 @@
     <p class="hint">Hàng chờ, Xem sau và danh sách phát đều lưu trên chính thiết bị này (TV box) — tắt trang mở lại vẫn còn. / Queue, Watch later and playlists are saved on this device (the TV box) — close the page and reopen it, everything is still there.</p>
   </section>
 
-  <section class="panel" aria-label="About">
-    <h2>Giới thiệu <span class="en">· About</span></h2>
+  <details class="panel" aria-label="About">
+    <summary><span class="win-title">Giới thiệu <span class="en">· About</span></span><span class="win-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
     <ul class="about">
       <li><b>Nguồn video:</b> <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Maseco) — kênh Thúy Nga còn có 54 danh sách phát YouTube chính thức của Paris By Night, từ “Paris By Night Full Program” (129 chương trình) đến các show PBN 52–138 — và <b>YouTube</b> (Táo Quân - Gặp Nhau Cuối Năm, Gặp Nhau Cuối Tuần, Gala Sao Mai, Sao Mai, Bài Hát Việt, Bài Hát Tôi Yêu, Trò Chơi Âm Nhạc, bolero &amp; trữ tình: Thần tượng Bolero, Cặp đôi hoàn hảo, Giọng ca vàng Bolero Việt Nam; Anh Trai Vượt Ngàn Chông Gai, Anh Trai Say Hi, Giọng Ải Giọng Ai, Chị Đẹp Đạp Gió Rẽ Sóng) — không cần đăng nhập. Video YouTube phát bằng nhúng chính thức của YouTube, có thể có quảng cáo nếu tài khoản chưa có Premium. Một số video YouTube là bản đăng lại, không phải kênh chính thức (xem tên kênh trên từng thẻ). / <b>Video sources:</b> <b>archive.org</b> (Thúy Nga Productions / Paris By Night, Maseco) — the Thúy Nga channel also carries 54 official Paris By Night YouTube playlists, from “Paris By Night Full Program” (129 full shows) to the PBN 52–138 shows — and <b>YouTube</b> (Táo Quân - Gặp Nhau Cuối Năm, Gặp Nhau Cuối Tuần, Gala Sao Mai, Sao Mai, Bài Hát Việt, Bài Hát Tôi Yêu, Trò Chơi Âm Nhạc, bolero &amp; trữ tình: Thần tượng Bolero, Cặp đôi hoàn hảo, Giọng ca vàng Bolero Việt Nam; Anh Trai Vượt Ngàn Chông Gai, Anh Trai Say Hi, Giọng Ải Giọng Ai, Chị Đẹp Đạp Gió Rẽ Sóng) — no sign-in. YouTube videos play through YouTube's official embed and may show ads without Premium. Some YouTube videos are re-uploads, not official channels (see the channel name on each card).</li>
       <li><b>Phát video:</b> archive.org ưu tiên file MP4 trực tiếp trong trình phát của trang. Mục nào không có file MP4 xem được (thường là đĩa VCD/ISO hoặc CD MP3, ví dụ “MYMP: Under The Covers”) và các video tổng hợp quảng cáo (“TỔNG HỢP QUẢNG CÁO”) đã được loại khỏi danh sách. Video YouTube không tự chuyển sang video tiếp theo trong hàng chờ — bấm ▶ video tiếp theo. / <b>Playback:</b> archive.org items prefer direct MP4 files in this page's own player. Items with no playable MP4 (usually VCD/ISO discs or MP3 CDs, e.g. “MYMP: Under The Covers”) and ads compilations (“TỔNG HỢP QUẢNG CÁO”) are removed from the list. YouTube videos do not auto-advance the queue — press ▶ on the next video.</li>
@@ -251,7 +262,7 @@
       <li><b>Mở trang là có trình chiếu:</b> cửa sổ video tự xoay 10 video nổi bật, mỗi 6 giây đổi một video — bấm ▶ để xem video đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn video. Bấm “🔀 Ngẫu nhiên” để mở một video YouTube ngẫu nhiên. / <b>Video on load:</b> the video window auto-rotates the 10 featured videos, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Press “🔀 Random” for a random YouTube video.</li>
       <li><b>Danh sách xoay vòng:</b> lưới video chỉ hiện một cửa sổ 30 video — bấm “Tải thêm” thì các video cũ nhất ra ngoài, video tiếp theo vào (vào trước ra trước · First in, First out); hết danh sách lại quay về đầu, nên danh sách không bao giờ hết, và mở lại trang vẫn tiếp tục từ chỗ đang xem. Tìm kiếm vẫn tìm trên toàn bộ thư viện. / <b>Rotating list:</b> the grid shows a window of 30 videos — press “Load more” and the oldest videos leave while the next ones enter (first in, first out); past the end it wraps to the start, so the list never ends, and reopening the page resumes where you left off. Search still covers the whole library.</li>
     </ul>
-  </section>
+  </details>
 </main>
 
 <footer class="site-foot">
