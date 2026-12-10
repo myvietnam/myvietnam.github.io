@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-10",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "vn-karaoke-wb-bo-pho-len-rung-ngoc-son",
@@ -41,6 +41,14 @@
       "singer": "Dam Vinh Hung",
       "title": "Giot le dai trang - Dam Vinh Hung (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-wb-giot-le-dai-trang-dam-vinh-hung/Giot%20le%20dai%20trang%20-%20Dam%20Vinh%20Hung%20%28Karaoke%29.mp4",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vn-karaoke-wb-khuya-nay-anh-di-roi-le-trinh",
+      "song": "Khuya nay anh di roi",
+      "singer": "Le Trinh",
+      "title": "Khuya nay anh di roi - Le Trinh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-wb-khuya-nay-anh-di-roi-le-trinh/Khuya%20nay%20anh%20di%20roi%20-%20Le%20Trinh%20%28Karaoke%29.mp4",
       "added": "2026-12-10"
     }
   ]
