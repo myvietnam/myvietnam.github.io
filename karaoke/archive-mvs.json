@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-10",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*",
-  "count": 6,
+  "count": 11,
   "items": [
     {
       "id": "vn-karaoke-wb-bo-pho-len-rung-ngoc-son",
@@ -49,6 +49,46 @@
       "singer": "Le Trinh",
       "title": "Khuya nay anh di roi - Le Trinh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-wb-khuya-nay-anh-di-roi-le-trinh/Khuya%20nay%20anh%20di%20roi%20-%20Le%20Trinh%20%28Karaoke%29.mp4",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vn-karaoke-wb-mien-trung-thuong-nho-van-khanh",
+      "song": "Mien Trung thuong nho",
+      "singer": "Van Khanh",
+      "title": "Mien Trung thuong nho - Van Khanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-wb-mien-trung-thuong-nho-van-khanh/Mien%20Trung%20thuong%20nho%20-%20Van%20Khanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vn-karaoke-wb-nua-vang-trang-song-giang",
+      "song": "Nua vang trang",
+      "singer": "Song Giang",
+      "title": "Nua vang trang - Song Giang (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-wb-nua-vang-trang-song-giang/Nua%20vang%20trang%20-%20Song%20Giang%20%28Karaoke%29.mp4",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vn-karaoke-wb-sao-chua-thay-hoi-am-nhieu-ca-si",
+      "song": "Sao chua thay hoi am",
+      "singer": "Nhieu ca si",
+      "title": "Sao chua thay hoi am - Nhieu ca si (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-wb-sao-chua-thay-hoi-am-nhieu-ca-si/Sao%20chua%20thay%20hoi%20am%20-%20Nhieu%20ca%20si%20%28Karaoke%29.mp4",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vn-karaoke-wb-sau-dong-tuan-vu",
+      "song": "Sau dong",
+      "singer": "Tuan Vu",
+      "title": "Sau dong - Tuan Vu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-wb-sau-dong-tuan-vu/Sau%20dong%20-%20Tuan%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vn-karaoke-wb-tro-ve-song-giang",
+      "song": "Tro ve",
+      "singer": "Song Giang",
+      "title": "Tro ve - Song Giang (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-wb-tro-ve-song-giang/Tro%20ve%20-%20Song%20Giang%20%28Karaoke%29.mp4",
       "added": "2026-12-10"
     }
   ]
