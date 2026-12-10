@@ -469,6 +469,35 @@ function normYt(e) {
     note: e.note || ''
   };
 }
+/* Heal saved YouTube stubs: entries in the queue / watch later / named
+   playlists that were saved from a findItem stub carry a raw "ytpl:..."/"yt:"
+   id as their title and no yt fields, so they render as "ytpl:..." and would
+   misroute. Once the curated list is loaded, restore their yt fields and
+   real titles, then save + re-render. Runs once per page load. */
+function healSavedYouTube() {
+  if (!ALL_YT || !ALL_YT.length) return;
+  var changed = false;
+  function healOne(it) {
+    if (!it || it.yt || typeof it.id !== 'string') return;
+    var m = it.id.match(/^yt(pl)?:(.+)$/);
+    if (!m) return;
+    it.yt = m[2]; it.ytKind = m[1] ? 'playlist' : 'video'; changed = true;
+    if (it.title === it.id) {
+      for (var k = 0; k < ALL_YT.length; k++) {
+        if (ALL_YT[k].id === it.id) { it.title = ALL_YT[k].title; it.creator = ALL_YT[k].creator || it.creator; break; }
+      }
+    }
+  }
+  queue.forEach(healOne);
+  watchLater.forEach(healOne);
+  playlists.forEach(function (p) { (p.items || []).forEach(healOne); });
+  if (changed) {
+    saveStore('mv-queue-v1', queue);
+    saveStore('mv-watchlater-v1', watchLater);
+    saveStore('mv-playlists-v1', playlists);
+    renderAllLists();
+  }
+}
 function loadYoutube() {
   return fetch('youtube.json', { cache: 'no-cache' }).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -484,6 +513,7 @@ function loadYoutube() {
       st.items.push(it);
       st.total = st.items.length;
     });
+    healSavedYouTube();
   }).catch(function () { LOADED['youtube'] = { page: 1, total: 0, items: [] }; });
 }
 
@@ -731,6 +761,13 @@ function playItem(item, opts) {
   if (!item.yt && typeof item.id === 'string') {
     var ym = item.id.match(/^yt(pl)?:(.+)$/);
     if (ym) { item.yt = ym[2]; item.ytKind = ym[1] ? 'playlist' : 'video'; }
+  }
+  // A healed stub still shows the raw id as its title ("ytpl:PLpw...") — take
+  // the real title/creator from the curated YouTube list when it is there.
+  if (item.yt && item.title === item.id && typeof ALL_YT !== 'undefined' && ALL_YT) {
+    for (var hk = 0; hk < ALL_YT.length; hk++) {
+      if (ALL_YT[hk].id === item.id) { item.title = ALL_YT[hk].title; item.creator = ALL_YT[hk].creator || item.creator; break; }
+    }
   }
   hideSlider();
   var noScroll = !!(opts && opts.noScroll);
