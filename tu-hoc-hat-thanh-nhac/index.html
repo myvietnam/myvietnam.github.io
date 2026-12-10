@@ -145,6 +145,11 @@ function playLesson(i, autoplay) {
   if (i < 0 || i >= LESSONS.length) return;
   current = i;
   var l = LESSONS[i];
+  /* Keep the current lesson in the URL so a trip to YouTube (or a
+     reload) comes back to the same lesson instead of resetting to #1. */
+  if (window.history && history.replaceState) {
+    try { history.replaceState(null, '', '#v-' + l.id); } catch (e) { /* ignore */ }
+  }
   document.getElementById('lesson-player').src = 'https://www.youtube.com/embed/' + l.id + '?rel=0' + (autoplay ? '&autoplay=1' : '');
   document.getElementById('now-title').textContent = l.title;
   document.getElementById('now-meta').textContent = 'Mỹ Linh Vocal Coach · YouTube' + (l.dur ? ' · ' + l.dur : '');
@@ -166,7 +171,14 @@ document.getElementById('lesson-list').addEventListener('click', function (e) {
   playLesson(parseInt(el.getAttribute('data-lesson'), 10), true);
 });
 renderList();
-playLesson(0, false);
+/* Restore the lesson named in the URL hash (#v-<videoId>), if any;
+   otherwise start at lesson #1. */
+var startAt = 0;
+if (location.hash && location.hash.indexOf('#v-') === 0) {
+  var hid = location.hash.slice(3);
+  LESSONS.forEach(function (l, i) { if (l.id === hid) startAt = i; });
+}
+playLesson(startAt, false);
 </script>
 </body>
 </html>
