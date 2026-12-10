@@ -436,7 +436,17 @@ function purgeExcluded() {
     var st = LOADED[chId];
     if (st && st.items) st.items = st.items.filter(function (it) { return !isExcluded(it); });
   });
+  // Also drop them from the saved lists, so a previously queued/saved ISO or
+  // MP3-only disc never comes back as a dead card ("remove all").
+  var qBefore = queue.length, wBefore = watchLater.length, pBefore = 0, pAfter = 0;
+  queue = queue.filter(function (it) { return !isExcluded(it); });
+  watchLater = watchLater.filter(function (it) { return !isExcluded(it); });
+  playlists.forEach(function (p) { pBefore += (p.items || []).length; p.items = (p.items || []).filter(function (it) { return !isExcluded(it); }); pAfter += p.items.length; });
+  if (queue.length !== qBefore) saveStore('mv-queue-v1', queue);
+  if (watchLater.length !== wBefore) saveStore('mv-watchlater-v1', watchLater);
+  if (pAfter !== pBefore) saveStore('mv-playlists-v1', playlists);
   if (currentItems.length !== before) renderGrid();
+  if (queue.length !== qBefore || watchLater.length !== wBefore || pAfter !== pBefore) renderAllLists();
 }
 
 /* ---------- YouTube source (curated list, youtube.json) ----------
@@ -713,6 +723,15 @@ function showVideo(item, res) {
 }
 function playItem(item, opts) {
   if (!item) return;
+  // Heal a YouTube item whose stored object lost its yt fields (e.g. a queue
+  // entry saved from a findItem stub): an id "ytpl:<list>" / "yt:<video>" is
+  // a YouTube item. Without this, playItem routes it to archive.org, finds
+  // no MP4, and shows the "VCD/ISO, no playable video" message for a video
+  // that plays fine on YouTube — the "ytpl:PLpw..." bug Henry hit Dec 9.
+  if (!item.yt && typeof item.id === 'string') {
+    var ym = item.id.match(/^yt(pl)?:(.+)$/);
+    if (ym) { item.yt = ym[2]; item.ytKind = ym[1] ? 'playlist' : 'video'; }
+  }
   hideSlider();
   var noScroll = !!(opts && opts.noScroll);
   currentItem = item;
@@ -752,6 +771,11 @@ function playItem(item, opts) {
 function findItem(id) {
   var all = currentItems.concat(queue, watchLater);
   playlists.forEach(function (p) { all = all.concat(p.items || []); });
+  // The Featured row and slider show items from the full curated YouTube
+  // list, which is usually outside the current 30-video window — search it
+  // too, or those cards fall through to the stub below and misroute to
+  // archive.org (the "ytpl:..." bug).
+  if (typeof ALL_YT !== 'undefined' && ALL_YT) all = all.concat(ALL_YT);
   for (var i = 0; i < all.length; i++) if (all[i].id === id) return all[i];
   return { id: id, title: id, creator: '', year: '', ch: '' };
 }
