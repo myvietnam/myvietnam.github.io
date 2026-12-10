@@ -14,10 +14,37 @@
   button, select, input { font:inherit; color:inherit; }
   button { cursor:pointer; }
   :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
-  header { padding:0.8rem 1.2rem; background:#0d0a09; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:0.4rem 1.2rem; align-items:baseline; }
-  header h1 { font-size:1.5rem; margin:0; }
-  header h1 .sub { font-size:1rem; color:var(--muted); font-weight:400; }
-  header .back { font-size:1rem; }
+  header.page-head { padding:0.8rem 1.2rem; background:#0d0a09; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:0.4rem 1.2rem; align-items:baseline; }
+  header.page-head h1 { font-size:1.5rem; margin:0; }
+  header.page-head h1 .sub { font-size:1rem; color:var(--muted); font-weight:400; }
+  header.page-head .back { font-size:1rem; }
+  /* Global top nav (same menu as the main site), restyled for this page's
+     warm dark theme. Copied from the main stylesheet + the Music Video
+     page's dark restyle; the menu-toggle script sits just below the
+     header markup. The page does NOT load main.js — its language code
+     would touch this app's document, so the toggle is wired inline. */
+  .wrap { width:min(1140px, calc(100% - 40px)); margin:0 auto; }
+  .site-header { position:sticky; top:0; z-index:30; background:#0d0a09; border-bottom:1px solid var(--line); }
+  .header-inner { display:flex; align-items:center; gap:24px; min-height:72px; }
+  .brand { display:inline-flex; align-items:center; gap:11px; text-decoration:none; color:var(--text); flex-shrink:0; }
+  .brand-mark { width:38px; height:38px; border-radius:50%; background:var(--accent2); color:#0d0a09; display:grid; place-items:center; font-size:22px; line-height:1; box-shadow:inset 0 0 0 3px rgba(255,255,255,.22); }
+  .brand-text { display:flex; flex-direction:column; line-height:1.15; }
+  .brand-text strong { font-size:17px; letter-spacing:.01em; }
+  .brand-text small { font-size:10px; letter-spacing:.17em; text-transform:uppercase; color:var(--muted); }
+  .site-nav { display:flex; align-items:center; gap:1px; margin-left:auto; }
+  .site-nav a { color:var(--text); text-decoration:none; font-size:13px; font-weight:600; padding:9px 9px; border-radius:8px; white-space:nowrap; }
+  .site-nav a:hover { background:var(--panel2); color:#fff; box-shadow:inset 0 -3px 0 var(--accent); }
+  .menu-toggle { display:none; border:1px solid var(--line); background:var(--panel2); border-radius:8px; padding:8px 11px; cursor:pointer; color:var(--text); font-size:18px; }
+  /* Bottom nav (same full menu as the Music Video page footer). */
+  footer.site-foot { padding:1.2rem; border-top:1px solid var(--line); color:var(--muted); font-size:0.95rem; }
+  footer.site-foot a { color:var(--muted); }
+  footer.site-foot .credit { display:block; margin-top:0.5rem; color:var(--text); }
+  @media (max-width:860px) {
+    .site-nav { display:none; position:absolute; top:71px; left:0; right:0; background:#0d0a09; border-bottom:1px solid var(--line); flex-direction:column; align-items:stretch; padding:12px 20px 18px; }
+    .site-nav.is-open { display:flex; }
+    .site-nav a { font-size:1rem; padding:12px 9px; }
+    .menu-toggle { display:inline-block; margin-left:auto; }
+  }
   main { max-width:1500px; margin:0 auto; padding:1rem 1.2rem 3rem; }
   .status { padding:0.6rem 0.9rem; border:1px solid var(--line); border-radius:10px; background:var(--panel); color:var(--muted); font-size:1rem; margin-bottom:1rem; }
   .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
@@ -223,7 +250,49 @@
 </style>
 </head>
 <body>
-<header>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">❋</span>
+      <span class="brand-text">
+        <strong>Văn hóa Việt · Vietnam Culture</strong>
+        <small>Thư viện song ngữ · Bilingual library</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html">Trang chủ · Home</a>
+      <a href="../index.html#topics">Chủ đề · Themes</a>
+      <a href="../history.html">Lịch sử · History</a>
+      <a href="../library.html">Thư viện · Library</a>
+      <a href="../music.html">Âm nhạc · Music</a>
+      <a href="../audiobooks.html">Sách nói · Audiobooks</a>
+      <a href="../audiophile.html">Audiophile</a>
+      <a href="../musicvideo/">Music Video</a>
+      <a href="../tu-hoc-hat-thanh-nhac/">🎤 Tự Học Hát Thanh Nhạc</a>
+      <a href="../books.html">Sách · Books</a>
+      <a href="../about.html">Giới thiệu · About</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+  </div>
+</header>
+<script>
+(function () {
+  var menuBtn = document.querySelector('.menu-toggle');
+  var nav = document.querySelector('.site-nav');
+  if (!menuBtn || !nav) return;
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      nav.classList.remove('is-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+</script>
+<header class="page-head">
   <a class="back" href="../index.html">← MyVietnam</a>
   <h1>Karaoke <span class="sub">— Hát cùng thư viện · Sing along with the library</span></h1>
 </header>
@@ -417,6 +486,12 @@
     </details>
   </section>
 </main>
+
+<footer class="site-foot">
+  <b>🎤 Karaoke TV · MyVietnam</b> — Hát cùng thư viện lossless MyVietnam. Tự chuyển điện thoại / máy tính. / Sing along with the MyVietnam lossless library. Switches automatically between phone and PC.<br>
+  <a href="../index.html">Trang chủ · Home</a> · <a href="../index.html#topics">Chủ đề · Themes</a> · <a href="../history.html">Lịch sử · History</a> · <a href="../library.html">Thư viện · Library</a> · <a href="../music.html">Âm nhạc · Music</a> · <a href="../audiobooks.html">Sách nói · Audiobooks</a> · <a href="../audiophile.html">Audiophile</a> · <a href="../musicvideo/">Music Video</a> · <a href="../books.html">Sách · Books</a> · <a href="../about.html">Giới thiệu · About</a> · <a href="index.html">Karaoke TV</a> · <a href="../apps/#mv-audio-player">MV Audio Player</a> · <a href="../apps/#mv-video-player">📲 Cài đặt ứng dụng · Install the app</a>
+  <span class="credit">Trang web này được xây dựng với ❤️ cho người Việt Nam by Henry Phạm</span>
+</footer>
 
 <script src="../assets/js/archive-audiophile-data.js"></script>
 <script src="../assets/js/music-player-data.js"></script>
