@@ -156,6 +156,14 @@
       }
       .card .meta { margin: 2px 0 0; color: var(--faint); font-size: 0.78rem; }
       .card .fav-dot { color: var(--accent); }
+      .card .expand-btn {
+        margin-top: 6px; padding: 0; border: 0; background: none; color: var(--accent);
+        font-size: 0.82rem; font-weight: 600; cursor: pointer; text-align: left;
+      }
+      .card .card-tracks { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 4px; }
+      .card .card-tracks .track-row { padding: 7px 2px; }
+      .card .card-tracks .track-row .t-title { font-size: 0.86rem; }
+      .card .card-more { margin: 10px auto 4px; min-height: 38px; padding: 0 16px; font-size: 0.85rem; }
 
       /* ---------- continue listening ---------- */
       .continue-list { display: grid; gap: 10px; }
@@ -1130,6 +1138,8 @@
     var progress = {};           /* itemId -> {track, time, pct, ts} */
     var recent = [];             /* itemIds, most recent first */
     var expandedShelves = {};    /* shelf key -> true */
+    var expandedCards = {};      /* item id -> true (inline episode list open on the card) */
+    var expandedShown = {};      /* item id -> how many tracks shown in the inline list */
     var detailState = { id: null, shown: 200 };
     var currentTab = 'home';
 
@@ -1404,12 +1414,40 @@
 
     function cardHtml(item) {
       var fav = favorites[item.id] ? ' <span class="fav-dot" title="Đã yêu thích">♥</span>' : '';
-      return '<div class="card" role="button" tabindex="0" data-open="' + esc(item.id) + '" aria-label="' + esc(item.title) + '">' +
+      var expanded = !!expandedCards[item.id];
+      var html = '<div class="card" role="button" tabindex="0" data-open="' + esc(item.id) + '" aria-label="' + esc(item.title) + '">' +
         '<div class="cover-wrap">' + coverImg(item) +
         '<button type="button" class="play-fab" data-play="' + esc(item.id) + '" aria-label="Nghe ' + esc(item.title) + '">' + ICON_PLAY + '</button></div>' +
         '<h3>' + esc(item.title) + fav + '</h3>' +
         (item.sub ? '<p class="sub">' + esc(item.sub) + '</p>' : '') +
-        '<p class="meta">' + item.tracks.length + ' ' + trackWord(item) + '</p></div>';
+        '<p class="meta">' + item.tracks.length + ' ' + trackWord(item) + '</p>' +
+        '<button type="button" class="expand-btn" data-expand="' + esc(item.id) + '" aria-expanded="' + expanded + '">' +
+        (expanded ? '▴ Thu gọn danh sách' : '▾ Xem danh sách ' + trackWord(item)) + '</button>';
+      if (expanded) html += cardTracksHtml(item);
+      return html + '</div>';
+    }
+
+    /* Inline episode/track list under an expanded card. Shows the first
+       10, then 50 more per tap — the full list lives on the detail page. */
+    function cardTracksHtml(item) {
+      var shown = expandedShown[item.id] || 10;
+      var rows = item.tracks.slice(0, shown).map(function (t, i) {
+        var cur = player.itemId === item.id && player.index === i;
+        return '<button type="button" class="track-row' + (cur ? ' current' + (player.playing ? ' playing' : '') : '') +
+          '" data-ctrack="' + i + '"><span class="no">' + (i + 1) + '</span>' +
+          '<span class="t-title">' + esc(t.title) + '</span>' +
+          (t.duration ? '<span class="t-dur">' + fmtTime(t.duration) + '</span>' : '') +
+          '<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>';
+      }).join('');
+      var more = item.tracks.length > shown
+        ? '<button type="button" class="show-more card-more" data-expand-more="' + esc(item.id) + '">Hiện thêm ' + Math.min(50, item.tracks.length - shown) + ' ' + trackWord(item) + ' nữa</button>'
+        : '';
+      return '<div class="card-tracks">' + rows + more + '</div>';
+    }
+
+    function rerenderCurrent() {
+      if (currentTab === 'library') renderLibrary();
+      else if (currentTab === 'home') renderHome();
     }
 
     function renderHome() {
@@ -2515,6 +2553,31 @@
       if (play) { resumeOrPlay(play.getAttribute('data-play')); return; }
       var res = t.closest('[data-resume]');
       if (res) { resumeOrPlay(res.getAttribute('data-resume')); return; }
+      var ct = t.closest('[data-ctrack]');
+      if (ct) {
+        var card = ct.closest('.card');
+        if (card) {
+          playItem(card.getAttribute('data-open'), parseInt(ct.getAttribute('data-ctrack'), 10), 0);
+          card.querySelectorAll('.card-tracks .track-row').forEach(function (r) { r.classList.remove('current', 'playing'); });
+          ct.classList.add('current', 'playing');
+        }
+        return;
+      }
+      var xm = t.closest('[data-expand-more]');
+      if (xm) {
+        var mid = xm.getAttribute('data-expand-more');
+        expandedShown[mid] = (expandedShown[mid] || 10) + 50;
+        rerenderCurrent();
+        return;
+      }
+      var ex = t.closest('[data-expand]');
+      if (ex) {
+        var eid = ex.getAttribute('data-expand');
+        expandedCards[eid] = !expandedCards[eid];
+        if (!expandedCards[eid]) delete expandedShown[eid];
+        rerenderCurrent();
+        return;
+      }
       var sh = t.closest('[data-shelf]');
       if (sh) {
         var k = sh.getAttribute('data-shelf');
