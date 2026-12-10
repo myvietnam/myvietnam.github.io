@@ -125,8 +125,20 @@
   details.howto:not([open]) .more-open { display:none; }
   details.howto[open] .more-closed { display:none; }
   details.howto ul { margin-top:0.6rem; }
+  /* Collapsible full-size windows (Queue, YouTube Karaoke, DVD/MV): the
+     <details> itself is the panel; its summary is the window header.
+     Same More / Show less pattern as the How-to box, so it works with
+     keyboard and TV remote and needs no JavaScript. */
+  details.panel > summary { cursor:pointer; list-style:none; display:flex; align-items:baseline; justify-content:space-between; gap:0.8rem; flex-wrap:wrap; }
+  details.panel > summary::-webkit-details-marker { display:none; }
+  details.panel > summary::marker { display:none; }
+  details.panel > summary .win-title { font-size:1.5rem; font-weight:700; min-width:0; }
+  details.panel > summary .win-title .en { font-size:0.95rem; color:var(--muted); font-weight:400; }
+  details.panel > summary .win-more { color:var(--accent); font-size:1rem; font-weight:700; white-space:nowrap; }
+  details.panel:not([open]) .more-open { display:none; }
+  details.panel[open] .more-closed { display:none; }
   .needs-video { color:var(--warn); font-size:0.9rem; }
-  section.panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; margin-bottom:1rem; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; margin-bottom:1rem; }
   h2 { font-size:1.3rem; margin:0 0 0.6rem; }
   h2 .en { font-size:0.95rem; color:var(--muted); font-weight:400; }
   #now-title { font-size:1.7rem; font-weight:700; margin:0.2rem 0 0; }
@@ -266,8 +278,8 @@
   </section>
 
   <div class="grid">
-    <section class="panel" aria-label="Queue">
-      <h2>Hàng chờ <span class="en">· Queue</span> <span id="queue-count"></span></h2>
+    <details class="panel" id="queue-win" aria-label="Queue">
+      <summary><span class="win-title">Hàng chờ <span class="en">· Queue</span> <span id="queue-count"></span></span><span class="win-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
       <div class="rowbtns" style="margin-bottom:0.5rem">
         <button id="queue-clear" type="button" style="min-height:48px;padding:0.4rem 1rem;border-radius:10px;border:1px solid var(--line);background:var(--panel2)">Xóa hết · Clear</button>
       </div>
@@ -276,10 +288,10 @@
         <button id="mylist-save" type="button" style="min-height:48px;padding:0.4rem 1rem;border-radius:10px;border:1px solid var(--line);background:var(--panel2)">💾 Lưu hàng chờ · Save queue</button>
       </div>
       <div id="queue-list"><p class="hint">Hàng chờ trống. Bấm “+” ở kết quả tìm kiếm để thêm bài. / Queue is empty. Press “+” on a search result to add a song.</p></div>
-    </section>
+    </details>
 
-    <section class="panel" aria-label="YouTube karaoke">
-      <h2>YouTube Karaoke <span class="en">· Karaoke on YouTube</span></h2>
+    <details class="panel" aria-label="YouTube karaoke">
+      <summary><span class="win-title">YouTube Karaoke <span class="en">· Karaoke on YouTube</span></span><span class="win-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
       <h3>Video karaoke YouTube <span class="en">· YouTube karaoke videos</span></h3>
       <p class="hint" id="yt-video-count"></p>
       <div id="yt-videos"><p class="hint">Đang tải… / Loading…</p></div>
@@ -307,16 +319,16 @@
       <div class="pl-card"><b>MyKaraoke.world</b><p class="meta">mykaraoke.world · phát karaoke qua YouTube, đặt bài từ nhiều thiết bị / mở phòng hát chung — dịch vụ riêng, không phải ứng dụng này; từng sập tháng 1/2026 do chưa trả phí dịch vụ, đã hoạt động lại · streams karaoke via YouTube with multi-device song reservation / host a session — a separate service, not part of this app; briefly down in Jan 2026 for unpaid services, back now</p><div class="rowbtns"><a href="https://mykaraoke.world" target="_blank" rel="noopener">Mở MyKaraoke.world ↗</a></div></div>
       <div class="pl-card"><b>Music Video — xem MV theo kênh</b><p class="meta">Trang xem video ca nhạc của thư viện (nguồn archive.org, không phải YouTube): Paris By Night, Asia, Synergy và các kênh nhạc Việt khác — tìm kiếm, xem theo kênh, hàng chờ, danh sách phát · The library's music-video page (archive.org sources, not YouTube): Paris By Night, Asia, Synergy and other Vietnamese music channels — search, browse by channel, queue, playlists</p><div class="rowbtns"><a href="../musicvideo/">Mở Music Video ↗</a></div></div>
       <p class="hint" id="yt-status"></p>
-    </section>
+    </details>
 
-    <section class="panel" aria-label="Karaoke DVDs and MVs on archive.org">
-      <h2>DVD / MV Karaoke trên archive.org <span class="en">· Karaoke DVDs / MVs on archive.org</span></h2>
+    <details class="panel" aria-label="Karaoke DVDs and MVs on archive.org">
+      <summary><span class="win-title">DVD / MV Karaoke trên archive.org <span class="en">· Karaoke DVDs / MVs on archive.org</span></span><span class="win-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
       <p class="hint">Đĩa karaoke và DVD ca nhạc / MV trên archive.org — bấm ảnh bìa (hoặc ▶) trên một đĩa để xem video ngay trong trang (file MP4, không tải về). Gồm đĩa karaoke (Synergy, Thúy Nga Karaoke, VCD karaoke tiếng Việt) và DVD ca nhạc (Paris By Night, Asia) — hát theo phần trình diễn. Một số DVD chỉ có file ISO nên không xem được trong trình duyệt (ví dụ Paris By Night Karaoke 09 và 71) và không có trong danh sách này. / Karaoke discs and music-video DVDs on archive.org — press a disc's cover (or ▶) to watch it right here (MP4, no downloading). Karaoke discs (Synergy, Thúy Nga Karaoke, Vietnamese VCD karaoke) plus concert DVDs (Paris By Night, Asia) — sing along to the performances. Some DVDs are ISO-only and cannot play in a browser (e.g. Paris By Night Karaoke 09 and 71) and are not listed.</p>
       <p class="meta" id="dvd-now"></p>
       <input id="dvd-filter" type="search" placeholder="Lọc DVD / MV theo tên hoặc hãng… / Filter DVDs / MVs by title or creator…" autocomplete="off">
       <div id="dvd-list"><p class="hint">Đang tải danh sách DVD / MV… / Loading DVDs / MVs…</p></div>
       <p class="hint">Xem tất cả video ca nhạc theo kênh tại <a href="../musicvideo/">Music Video — xem MV theo kênh trên archive.org · Watch music videos by channel on archive.org</a>. / Browse all music videos by channel at <a href="../musicvideo/">Music Video</a>.</p>
-    </section>
+    </details>
   </div>
 
   <section class="panel" aria-label="My playlists">
@@ -343,6 +355,7 @@
     <details class="howto">
       <summary><span class="howto-title">Cách dùng <span class="en">· How to use</span></span><span class="howto-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
     <ul>
+      <li><b>Cửa sổ thu gọn:</b> Hàng chờ, YouTube Karaoke và DVD / MV nằm trong ba cửa sổ riêng — mỗi cửa sổ chỉ hiện tiêu đề khi đóng, bấm tiêu đề để mở ra xem hết, bấm lại để thu gọn. Hàng chờ nằm ngay dưới khung video, rồi đến YouTube Karaoke, rồi DVD / MV. Khi thêm bài vào hàng chờ, cửa sổ Hàng chờ tự mở để thấy bài vừa thêm. / <b>Collapsible windows:</b> the Queue, YouTube Karaoke and DVD / MV sections live in three separate windows — each shows only its title when closed; press the title to open it, press again to collapse it. The Queue sits right under the video window, then YouTube Karaoke, then DVD / MV. Adding a song opens the Queue window so you can see it.</li>
       <li><b>Cửa sổ video:</b> khung video 16:9 ở đầu trang là sân khấu chính — hiện video và lời cùng lúc. Video YouTube: lời LRCLIB chạy ở dải dưới khung (tắt bằng nút “Lời · Lyrics” vì video đã có lời sẵn). Đĩa DVD/MV: video MP4 trong khung, lời đã có trên video. Bài chỉ có audio (Bản gốc): khung trở thành màn hình karaoke — lời lớn trên nền tối cùng ảnh bìa album. Nút “⛶ Toàn màn hình” mở khung đầy màn hình TV. / <b>Video window:</b> the 16:9 window at the top is the main stage — video and lyrics together. YouTube videos: LRCLIB lyrics run in a strip at the bottom (hide with “Lời · Lyrics” since the video already has lyrics). DVD/MV: the MP4 plays in the window with its on-screen lyrics. Audio-only songs (Original): the window becomes a karaoke screen — big synced lyrics over the album cover. “⛶ Fullscreen” fills the TV screen.</li>
       <li><b>Trình chiếu MV:</b> khi chưa phát bài nào, khung video tự xoay 100 MV karaoke ngẫu nhiên từ các hãng khác nhau, mỗi 6 giây đổi một MV — bấm ▶ để xem MV đang hiện, di chuột vào để tạm dừng, hoặc bấm ‹ › và các chấm để chọn MV. Mỗi lần mở trang là một bộ 100 MV khác nhau. / <b>MV slideshow:</b> when nothing is playing, the video window auto-rotates 100 random karaoke MVs from different channels, changing every 6 seconds — press ▶ to watch the one showing, hover to pause, or use ‹ › and the dots to pick one. Every visit shows a different set of 100.</li>
       <li><b>Kênh &amp; danh sách gọn:</b> playlist YouTube và DVD/MV được gom theo kênh — mỗi kênh chỉ hiện vài mục, bấm “Xem tất cả” để mở hết, “Thu gọn” để xếp lại. / <b>Channel shelves:</b> YouTube playlists and DVD/MVs are grouped by channel — each shelf shows a few items, press “Xem tất cả” to expand it, “Thu gọn” to collapse it again.</li>
@@ -961,6 +974,7 @@ function queueAdd(key, announce) {
   if (queueIndexOf(key) === -1) { queue.push({ key: key, priority: false }); saveQueue(); }
   renderQueue();
   renderHomeList();
+  var qw = $('queue-win'); if (qw) qw.open = true; // adding a song opens the queue window so the added song is visible
   if (announce) setStatus('Đã thêm vào hàng chờ · Added to queue: ' + BY_KEY[key].song, false);
 }
 function queueRemove(i) { queue.splice(i, 1); saveQueue(); renderQueue(); renderHomeList(); }
