@@ -280,6 +280,10 @@
 
     <section class="panel" aria-label="YouTube karaoke">
       <h2>YouTube Karaoke <span class="en">· Karaoke on YouTube</span></h2>
+      <h3>Video karaoke YouTube <span class="en">· YouTube karaoke videos</span></h3>
+      <p class="hint" id="yt-video-count"></p>
+      <div id="yt-videos"><p class="hint">Đang tải… / Loading…</p></div>
+      <div class="rowbtns"><button type="button" id="yt-videos-more" hidden>Tải thêm · Load more</button></div>
       <a id="yt-login" class="yt-login" href="https://www.youtube.com/" target="_blank" rel="noopener">🔑 Đăng nhập YouTube · YouTube Log In</a>
       <p class="hint">Ứng dụng không thể tự đăng nhập giúp bạn, và không biết tài khoản có Premium hay không. Mở YouTube bằng nút trên (trong Chrome trên TV box), đăng nhập một lần bằng tài khoản Google của bạn — các video karaoke nhúng trong ứng dụng sẽ dùng chung phiên đăng nhập đó, nên nếu tài khoản có YouTube Premium thì video phát không quảng cáo. / This app cannot sign you in and cannot tell whether the account has Premium. Open YouTube with the button above (in Chrome on the TV box) and sign in once with your Google account — embedded karaoke videos share that browser session, so if the account has YouTube Premium they play without ads.</p>
       <h3>Tìm karaoke trên YouTube <span class="en">· Search YouTube karaoke</span></h3>
@@ -287,12 +291,8 @@
         <input id="yt-search" type="search" placeholder="Tên bài hát, hoặc dán link YouTube… / Song name, or paste a YouTube link…" aria-label="Tìm karaoke trên YouTube" style="flex:1;min-width:0">
         <button type="button" id="yt-search-btn">🔍 Tìm · Search</button>
       </div>
-      <p class="hint">Tìm trong thư viện karaoke đã kiểm chứng bên dưới. Dán link YouTube (video hoặc playlist) để phát ngay trong khung video. YouTube không cho phát kết quả tìm kiếm của nó trong ứng dụng, nên bài nào chưa có trong danh sách thì bấm “Mở kết quả trên YouTube” để xem rồi dán link về đây. / Searches the verified karaoke library below. Paste a YouTube link (video or playlist) to play it right in the video window. YouTube does not let its own search results play inside the app, so for a song not in the list yet, open the results on YouTube, then paste the link back here.</p>
+      <p class="hint">Tìm trong thư viện karaoke đã kiểm chứng bên trên. Dán link YouTube (video hoặc playlist) để phát ngay trong khung video. YouTube không cho phát kết quả tìm kiếm của nó trong ứng dụng, nên bài nào chưa có trong danh sách thì bấm “Mở kết quả trên YouTube” để xem rồi dán link về đây. / Searches the verified karaoke library above. Paste a YouTube link (video or playlist) to play it right in the video window. YouTube does not let its own search results play inside the app, so for a song not in the list yet, open the results on YouTube, then paste the link back here.</p>
       <div id="yt-search-results"></div>
-      <h3>Video karaoke YouTube <span class="en">· YouTube karaoke videos</span></h3>
-      <p class="hint" id="yt-video-count"></p>
-      <div id="yt-videos"><p class="hint">Đang tải… / Loading…</p></div>
-      <div class="rowbtns"><button type="button" id="yt-videos-more" hidden>Tải thêm · Load more</button></div>
       <h3>Official YouTube Playlists by Vocal Key <span class="en">· Playlist chính thức theo tone</span></h3>
       <div id="yt-vocalkey"><p class="hint">Đang tải danh sách playlist… / Loading playlists…</p></div>
       <h3>Bài hay theo tone <span class="en">· Popular tracks by category</span></h3>
