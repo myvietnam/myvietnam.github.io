@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chương trình học nhạc hàng ngày — Học hát thanh nhạc mỗi ngày | MyVietnam</title>
+<meta name="description" content="Mỗi ngày một bài học hát bằng podcast — từ cơ bản đến nâng cao, 3 năm, 1.095 tập. Hai huấn luyện viên Lan và Minh hướng dẫn theo 118 bài học từ Mỹ Linh Vocal Coach, Ramsey Voice Studio, Singeo và Học Thanh Nhạc.">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta name="theme-color" content="#0a0e1a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script src="../assets/js/main.js" defer></script>
+<style>
+  :root { --bg:#0a0e1a; --panel:#121a2e; --panel2:#1a2440; --text:#f5f7fa; --muted:#9aa5b8; --accent:#ff2d2d; --line:#26304a; }
+  * { box-sizing:border-box; }
+  html { font-size:20px; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif; line-height:1.5; }
+  a { color:var(--accent); }
+  button, select, input { font:inherit; color:inherit; }
+  button { cursor:pointer; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  header.page-head { padding:0.8rem 1.2rem; background:#0a0e1a; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:0.4rem 1.2rem; align-items:baseline; }
+  header.page-head h1 { font-size:1.5rem; margin:0; }
+  header.page-head h1 .sub { font-size:1rem; color:var(--muted); font-weight:400; }
+  .site-header { background:#0a0e1a; border-bottom:1px solid var(--line); }
+  .site-header .brand { color:var(--text); }
+  .site-header .brand-text small { color:var(--muted); }
+  .site-header .site-nav a { color:var(--text); }
+  .site-header .site-nav a:hover { background:#1a2440; color:#fff; box-shadow:inset 0 -3px 0 var(--accent); }
+  .site-header .menu-toggle { color:var(--text); background:var(--panel2); border-color:var(--line); }
+  /* Same nav-wrap fix as the lessons page (shared nav overflows at desktop widths). */
+  .site-header .site-nav { flex-wrap:wrap; justify-content:flex-end; }
+  @media (max-width: 860px) {
+    .site-header .site-nav { background:#0a0e1a; border-bottom:1px solid var(--line); }
+    .site-header .site-nav a { color:var(--text); }
+    .site-header .site-nav a:hover { background:#1a2440; color:#fff; box-shadow:inset 0 -3px 0 var(--accent); }
+  }
+  main { max-width:1500px; margin:0 auto; padding:1rem 1.2rem 3rem; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:1rem 1.2rem; margin-bottom:1rem; }
+  .panel h2 { text-transform:uppercase; letter-spacing:.05em; font-size:1.25rem; margin:0 0 0.6rem; }
+  .panel h2 .en { text-transform:none; letter-spacing:0; }
+  .hint { color:var(--muted); }
+  .levels { display:grid; grid-template-columns:repeat(3, 1fr); gap:0.8rem; }
+  .levels .panel { margin-bottom:0; }
+  .levels h3 { margin:0 0 0.3rem; font-size:1.1rem; }
+  .levels p { margin:0; color:var(--muted); font-size:0.95rem; }
+  @media (max-width:860px) { .levels { grid-template-columns:1fr; } }
+  .ep { display:flex; gap:0.7rem; align-items:center; padding:0.55rem 0.3rem; border-bottom:1px solid var(--line); }
+  .ep:last-child { border-bottom:0; }
+  .ep .t { flex:1; min-width:0; }
+  .ep .t b { display:block; font-size:1.05rem; overflow-wrap:break-word; }
+  .ep .t span { color:var(--muted); font-size:0.9rem; }
+  .ep audio { width:100%; max-width:340px; }
+  @media (max-width:640px) {
+    main { padding:0.75rem 0.75rem 2.5rem; }
+    .panel { padding:0.75rem; }
+    header.page-head h1 { font-size:1.25rem; }
+    .ep { flex-wrap:wrap; }
+    .ep audio { max-width:100%; }
+  }
+  footer.site-foot { padding:1.2rem; border-top:1px solid var(--line); color:var(--muted); font-size:0.95rem; }
+  footer.site-foot a { color:var(--muted); }
+  footer.site-foot .credit { display:block; margin-top:0.5rem; color:var(--text); }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">❋</span>
+      <span class="brand-text">
+        <strong>Văn hóa Việt · Vietnam Culture</strong>
+        <small>Thư viện song ngữ · Bilingual library</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html">Trang chủ · Home</a>
+      <a href="../index.html#topics">Chủ đề · Themes</a>
+      <a href="../history.html">Lịch sử · History</a>
+      <a href="../library.html">Thư viện · Library</a>
+      <a href="../music.html">Âm nhạc · Music</a>
+      <a href="../audiobooks.html">Sách nói · Audiobooks</a>
+      <a href="../audiophile.html">Audiophile</a>
+      <a href="../musicvideo/">Music Video</a>
+      <a href="../books.html">Sách · Books</a>
+      <a href="../about.html">Giới thiệu · About</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+  </div>
+</header>
+<header class="page-head">
+  <h1>🎤 Chương trình học nhạc hàng ngày <span class="sub">· Daily Singing Lessons — mỗi ngày một bài học hát, 3 năm, 1.095 tập</span></h1>
+  <a class="back" href="../musicvideo/">← Music Video</a>
+  <a class="back" href="../tu-hoc-hat-thanh-nhac/">Tự Học Hát Thanh Nhạc ↗</a>
+</header>
+<main>
+  <section class="panel" aria-label="About">
+    <h2>Về chương trình <span class="en">· About the program</span></h2>
+    <p>Mỗi ngày một bài học hát bằng podcast, từ cơ bản đến nâng cao, trong 3 năm — 1.095 tập, từ 11/12/2026 đến 10/12/2029. Hai huấn luyện viên <b>Lan</b> và <b>Minh</b> hướng dẫn theo 118 bài học từ 4 kênh YouTube: Mỹ Linh Vocal Coach, Ramsey Voice Studio, Singeo và Học Thanh Nhạc. Mỗi chủ đề quay lại nhiều lần, càng về sau càng sâu — hôm nay học lấy hơi, sang năm lại lấy hơi nhưng đã hát được cả bài.</p>
+    <p class="hint">One singing lesson a day as a podcast — beginner to advanced over 3 years, 1,095 episodes, Dec 11, 2026 to Dec 10, 2029. Coaches Lan and Minh teach from 118 YouTube lessons by Mỹ Linh Vocal Coach, Ramsey Voice Studio, Singeo and Học Thanh Nhạc. · <a href="../hoc-nhac-hang-ngay.xml">RSS feed ↗</a> · <a href="../tu-hoc-hat-thanh-nhac/">Xem 118 bài học gốc · Watch the 118 source lessons</a></p>
+  </section>
+
+  <div class="levels">
+    <section class="panel" aria-label="Year 1 beginner">
+      <h3>Năm 1 · Sơ cấp · Beginner</h3>
+      <p>Ngày 1–365: nền tảng — lấy hơi, khởi động giọng, nốt cao, hát rõ lời. Một bài tập đơn giản mỗi ngày.</p>
+    </section>
+    <section class="panel" aria-label="Year 2 intermediate">
+      <h3>Năm 2 · Trung cấp · Intermediate</h3>
+      <p>Ngày 366–730: áp dụng vào bài hát thật, sửa lỗi, kết hợp các kỹ thuật với nhau.</p>
+    </section>
+    <section class="panel" aria-label="Year 3 advanced">
+      <h3>Năm 3 · Nâng cao · Advanced</h3>
+      <p>Ngày 731–1.095: làm chủ kỹ thuật, phong cách, trình diễn — và dạy lại cho người khác.</p>
+    </section>
+  </div>
+
+  <section class="panel" aria-label="Episodes" style="margin-top:1rem;">
+    <h2>Các tập <span class="en">· Episodes</span></h2>
+    <p class="hint" id="episodes-note">Tập 1 ra mắt 11/12/2026 — đang được sản xuất. / Episode 1 airs Dec 11, 2026 — in production.</p>
+    <div id="episodes"></div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <b>🎤 Chương trình học nhạc hàng ngày · MyVietnam</b> — Học hát thanh nhạc mỗi ngày cùng Lan và Minh, theo 118 bài học từ Mỹ Linh Vocal Coach, Ramsey Voice Studio, Singeo và Học Thanh Nhạc. Tự chuyển điện thoại / máy tính. / Daily singing lessons with Lan and Minh, from 118 lessons by Mỹ Linh Vocal Coach, Ramsey Voice Studio, Singeo and Học Thanh Nhạc. Switches automatically between phone and PC.<br>
+  <a href="../index.html">Trang chủ · Home</a> · <a href="../index.html#topics">Chủ đề · Themes</a> · <a href="../history.html">Lịch sử · History</a> · <a href="../library.html">Thư viện · Library</a> · <a href="../music.html">Âm nhạc · Music</a> · <a href="../audiobooks.html">Sách nói · Audiobooks</a> · <a href="../audiophile.html">Audiophile</a> · <a href="../musicvideo/">Music Video</a> · <a href="../books.html">Sách · Books</a> · <a href="../about.html">Giới thiệu · About</a> · <a href="../karaoke/">Karaoke TV</a> · <a href="../apps/#mv-audio-player">MV Audio Player</a> · <a href="../apps/#mv-video-player">📲 Cài đặt ứng dụng · Install the app</a>
+  <span class="credit">Trang web này được xây dựng với ❤️ cho người Việt Nam by Henry Phạm</span>
+</footer>
+</body>
+</html>
