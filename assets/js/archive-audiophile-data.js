@@ -70831,6 +70831,74 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhoptan-hanguyen-mp3-5a937a/track-10.mp3"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-chuyenla-bangkieu-4643eb",
+      "title": "ChuyenLa-BangKieu",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-12.wav"
+        },
+        {
+          "title": "track-13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-13.wav"
+        },
+        {
+          "title": "track-14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-14.wav"
+        }
+      ]
     }
   ]
 };
