@@ -858,7 +858,7 @@ function ytFor(track) { return YT_MAP[fold(track.song)] || null; }
 function trackRowHTML(t) {
   var badges = '';
   if (t.karaoke) badges += '<span class="badge">Karaoke</span>';
-  if (ytFor(t)) badges += '<span class="badge">YouTube</span>';
+  if (ytFor(t)) badges += '<span class="badge" title="Có video karaoke trên YouTube — bấm nút YouTube ở khung video để hát theo video / A YouTube karaoke video exists — use the YouTube button in the video window to sing along to it">YouTube ✓</span>';
   if (isFav(t.key)) badges += '<span class="badge">★ Yêu thích</span>';
   return '<div class="track"><div class="t"><b>' + esc(t.song) + badges + '</b>' +
     '<span>' + esc(t.artist || '—') + ' · ' + esc(t.album) + '</span></div>' +
@@ -1094,7 +1094,7 @@ function homeRowHTML(t, opts) {
   if (opts.priority) badges += '<span class="badge">★ Ưu tiên · Priority</span>';
   if (opts.inQueue) badges += '<span class="badge">Hàng chờ · In queue</span>';
   if (opts.playedCount) badges += '<span class="badge">Đã hát' + (opts.playedCount > 1 ? ' ×' + opts.playedCount : '') + ' · Played' + (opts.playedCount > 1 ? ' ×' + opts.playedCount : '') + '</span>';
-  if (ytFor(t)) badges += '<span class="badge">YouTube</span>';
+  if (ytFor(t)) badges += '<span class="badge" title="Có video karaoke trên YouTube — bấm nút YouTube ở khung video để hát theo video / A YouTube karaoke video exists — use the YouTube button in the video window to sing along to it">YouTube ✓</span>';
   if (isFav(t.key)) badges += '<span class="badge">★ Yêu thích</span>';
   var addBtn = opts.inQueue ? '' : '<button type="button" data-add="' + esc(t.key) + '" title="Thêm vào hàng chờ / Add to queue">＋</button>';
   return '<div class="track"><div class="t"><b>' + esc(t.song) + badges + '</b>' +
@@ -1599,7 +1599,10 @@ function highlightLyric(t) {
     if (el) {
       el.classList.add('active');
       for (var k = 0; k < idx; k++) { var p = box.querySelector('.line[data-i="' + k + '"]'); if (p) p.classList.add('past'); }
-      if ($('autoscroll').checked) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      /* Scroll the lyrics box only — never the page: scrollIntoView on a
+         line also scrolls the page when the box itself cannot scroll
+         (short lyrics), yanking the view to the top mid-session. */
+      if ($('autoscroll').checked && box.scrollHeight > box.clientHeight) { var r = el.getBoundingClientRect(), br = box.getBoundingClientRect(); box.scrollTop += (r.top - br.top) - box.clientHeight / 2 + r.height / 2; }
     }
   }
 }
@@ -1741,6 +1744,12 @@ function playYouTube(videos) {
   ytPlayingPlaylist = false;
   showStage('youtube');
   $('yt-wrap').classList.add('show');
+  /* Reset the transport at once: the previous track's time (e.g. 2:34 /
+     4:07) would otherwise linger until the player's first timer tick. */
+  ytDuration = 0;
+  $('progress').value = 0;
+  $('time-now').textContent = '0:00';
+  $('time-total').textContent = '0:00';
   ensureToneSelect(videos);
   var v = videos[parseInt(ytToneSelect.value || '0', 10)] || videos[0];
   ensureYTPlayer(function () { playYouTubeVideo(v); });
@@ -1786,6 +1795,11 @@ function playPlaylist(pl) {
   dvdActive = false;
   showStage('youtube');
   $('yt-wrap').classList.add('show');
+  /* Same transport reset as playYouTube: do not show the previous track's time. */
+  ytDuration = 0;
+  $('progress').value = 0;
+  $('time-now').textContent = '0:00';
+  $('time-total').textContent = '0:00';
   if (ytToneSelect) ytToneSelect.style.display = 'none';
   $('yt-attr').innerHTML = 'Playlist: YouTube — <a href="https://www.youtube.com/playlist?list=' + esc(pl.playlistId) + '" target="_blank" rel="noopener">' + esc(pl.title) + '</a>' + (pl.channel ? ' · ' + esc(pl.channel) : '');
   $('now-title').textContent = t.song;
@@ -1851,6 +1865,11 @@ $('yt-videos-more').addEventListener('click', function () {
   ytVideoOffset = (ytVideoOffset + YT_STEP) % total;
   saveYtVideoOffset();
   renderYtVideos();
+  /* Keep the button in view after the re-render: the new rows can be
+     taller/shorter than the old ones, so the button can slide off-screen
+     (a tap that then misses it looks like "Load more did nothing").
+     'nearest' scrolls only if it is off-screen. */
+  $('yt-videos-more').scrollIntoView({ block: 'nearest' });
 });
 $('kk-slide-play').addEventListener('click', function () { var s = KK_SLIDES[kkSlideIdx]; if (s) playDvd(s.dvdIdx); });
 $('kk-slide-prev').addEventListener('click', function () { showKkSlide(kkSlideIdx - 1); startKkSlider(); });
