@@ -182,6 +182,11 @@
   .queue-item .t span { color:var(--muted); font-size:0.9rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
   .queue-item button { min-width:48px; min-height:48px; border-radius:10px; border:1px solid var(--line); background:var(--panel2); font-size:1rem; }
   .rowbtns { display:flex; gap:0.4rem; }
+  /* Buttons in a plain .rowbtns row had NO background rule, so they showed
+     the browser's white button with the page's light inherited text —
+     illegible (the "Tải thêm · Load more" button Henry flagged Dec 9).
+     Same dark field as the playlist-card buttons, larger per his ask. */
+  .rowbtns button { min-height:56px; padding:0.7rem 1.4rem; border-radius:12px; border:2px solid var(--line); background:#0d0a09; color:var(--text); font-size:1.15rem; font-weight:700; }
   #search-input { width:100%; min-height:60px; font-size:1.25rem; padding:0.5rem 0.9rem; border-radius:12px; border:2px solid var(--line); background:#0d0a09; color:var(--text); }
   /* The YouTube search box and the DVD filter had no background, so they
      showed the browser's white field with the page's light inherited text
