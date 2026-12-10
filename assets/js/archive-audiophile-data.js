@@ -43936,22 +43936,6 @@ window.ARCHIVE_AUDIOPHILE = {
       ]
     },
     {
-      "id": "nhac-viet-nam-nhac-xua-tuan-hung-vol7-221ec6",
-      "title": "Nhac Xua Tuan Hung Vol7",
-      "creator": "Nhac Viet nam",
-      "year": "",
-      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhac-xua-tuan-hung-vol7-221ec6/cover.jpg",
-      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-nhac-xua-tuan-hung-vol7-221ec6",
-      "tracks": [
-        {
-          "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhac-xua-tuan-hung-vol7-221ec6/track-01.iso"
-        }
-      ]
-    },
-    {
       "id": "nhac-viet-nam-nhat-kim-anh-vol-4-nang-la-2010-ben-thanh-av-93aba0",
       "title": "Nhat Kim Anh - Vol.4 - Nang La (2010) [Ben Thanh AV]",
       "creator": "Nhac Viet nam",
@@ -73074,34 +73058,6 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "track-10",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-10.wav"
-        }
-      ]
-    },
-    {
-      "id": "nhac-vang-0caaa0",
-      "title": "Nhac Vang",
-      "creator": "",
-      "year": "",
-      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
-      "category": "nhac-vang",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/cover.jpg",
-      "item": "https://archive.org/details/vn-audiophile-nhac-vang-0caaa0",
-      "tracks": [
-        {
-          "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-01.iso"
-        },
-        {
-          "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-02.iso"
-        },
-        {
-          "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-03.iso"
-        },
-        {
-          "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-04.iso"
         }
       ]
     },
