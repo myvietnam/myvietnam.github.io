@@ -880,7 +880,8 @@ function loadDvds() {
    tracks by folded song title; a matched track's "Bản karaoke" button
    plays the MV in the stage. */
 var ARCH_MVS = [];          // from archive-mvs.json
-var ARCHMV_MAP = {};        // fold(song) -> mv
+var ARCHMV_MAP = {};        // fold(song) -> [mv, ...] — every MV of a song attaches to every track with that name
+var archMvIdx = 0;          // selected MV for the current track
 function loadArchiveMvs() {
   return fetch('archive-mvs.json', { cache: 'no-cache' }).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -890,15 +891,48 @@ function loadArchiveMvs() {
     ARCH_MVS.forEach(function (mv) {
       if (!mv.song || !mv.mp4) return;
       var key = fold(mv.song);
-      if (!ARCHMV_MAP[key]) ARCHMV_MAP[key] = mv;
+      (ARCHMV_MAP[key] = ARCHMV_MAP[key] || []).push(mv);
     });
-    TRACKS.forEach(function (t) { var mv = ARCHMV_MAP[fold(t.song)]; if (mv) t.archMv = mv; });
+    TRACKS.forEach(function (t) {
+      var mvs = ARCHMV_MAP[fold(t.song)];
+      if (mvs) { t.archMvs = mvs; t.archMv = mvs[0]; }
+    });
     renderBrowse();
     updateModeButtons();
   }).catch(function () {});
 }
+function ensureArchMvSelect(mvs) {
+  var t = currentTrack;
+  if (!archMvSelect) {
+    archMvSelect = document.createElement('select');
+    archMvSelect.id = 'archmv-select';
+    archMvSelect.setAttribute('aria-label', 'Chọn bản MV karaoke / Choose karaoke MV version');
+    archMvSelect.style.cssText = 'width:100%;min-height:52px;font-size:1.05rem;padding:0.4rem;border-radius:10px;border:2px solid var(--line);background:#0d0a09;margin-bottom:0.6rem';
+    archMvSelect.addEventListener('change', function () {
+      archMvIdx = parseInt(archMvSelect.value, 10) || 0;
+      if (currentTrack) playTrack(currentKey, 'karaoke');
+    });
+    var hint = $('mode-hint');
+    hint.parentNode.insertBefore(archMvSelect, hint);
+  }
+  var key = t ? t.key : '';
+  if (mvs && mvs.length > 1) {
+    archMvSelect.style.display = '';
+    if (archMvSelectKey !== key + ':' + mvs.length) {
+      archMvSelectKey = key + ':' + mvs.length;
+      archMvSelect.innerHTML = mvs.map(function (mv, i) {
+        return '<option value="' + i + '">' + esc(mv.title) + '</option>';
+      }).join('');
+    }
+    archMvSelect.value = String(archMvIdx);
+  } else {
+    archMvSelect.style.display = 'none';
+    archMvSelectKey = '';
+  }
+}
+var archMvSelect = null, archMvSelectKey = '';
 function playArchiveMv(t) {
-  var mv = t.archMv;
+  var mv = (t.archMvs && t.archMvs[archMvIdx]) || t.archMv;
   if (!mv) return;
   dvdActive = true;
   audio.pause();
@@ -988,7 +1022,8 @@ function ytFor(track) { return YT_MAP[fold(track.song)] || null; }
 function trackRowHTML(t) {
   var badges = '';
   if (t.karaoke) badges += '<span class="badge">Karaoke</span>';
-  if (t.archMv) badges += '<span class="badge">MV karaoke</span>';
+  if (t.archMvs && t.archMvs.length > 1) badges += '<span class="badge">MV karaoke ×' + t.archMvs.length + '</span>';
+  else if (t.archMv) badges += '<span class="badge">MV karaoke</span>';
   if (ytFor(t)) badges += '<span class="badge" title="Có video karaoke trên YouTube — bấm nút YouTube ở khung video để hát theo video / A YouTube karaoke video exists — use the YouTube button in the video window to sing along to it">YouTube ✓</span>';
   if (isFav(t.key)) badges += '<span class="badge">★ Yêu thích</span>';
   return '<div class="track"><div class="t"><b>' + esc(t.song) + badges + '</b>' +
@@ -1402,12 +1437,14 @@ function updateModeButtons() {
   mk.classList.toggle('active', mode === 'karaoke');
   my.classList.toggle('active', mode === 'youtube');
   mk.disabled = !(t && (t.karaoke || t.archMv));
+  ensureArchMvSelect(t && t.archMvs);
   var yts = t ? ytFor(t) : null;
   var isYTItem = t && (t.key.indexOf('yt:') === 0 || t.key.indexOf('pl:') === 0);
   my.disabled = !yts && !isYTItem;
   var hint = '';
   if (!t) hint = 'Chọn một bài để hát. / Pick a song to sing.';
   else if (mode === 'youtube') hint = ytPlaying ? 'Đang phát video YouTube (nhúng chính thức). Lời LRCLIB có thể lệch nhịp so với video. / Playing the YouTube video (official embed). LRCLIB lyrics may drift from the video timing.' : 'Video YouTube đã tải — bấm ▶ trên video để phát (trình duyệt này chặn tự phát). / YouTube video loaded — tap ▶ on the video to play (this browser blocks autoplay).';
+  else if (t.archMvs && t.archMvs.length > 1) hint = 'Bài này có ' + t.archMvs.length + ' MV karaoke trên archive.org — chọn bản trong hộp xổ xuống rồi bấm “Bản karaoke”. / This song has ' + t.archMvs.length + ' karaoke MVs on archive.org — pick one from the dropdown, then press “Karaoke version”.';
   else if (t.archMv) hint = 'Bài này có MV karaoke trên archive.org — bấm “Bản karaoke” để phát video. / This song has a karaoke MV on archive.org — press “Karaoke version” to play the video.';
   else if (t.karaoke) hint = 'Bài này có sẵn bản karaoke trong thư viện. / This song has a karaoke version in the library.';
   else if (yts) hint = 'Chưa có bản karaoke của bài này trong thư viện — bấm “YouTube karaoke” để hát theo video. / No karaoke version in the library yet — use “YouTube karaoke” to sing along to the video.';
@@ -1529,6 +1566,7 @@ function showStage(source) {
 function playTrack(key, wantMode) {
   var t = BY_KEY[key];
   if (!t) return;
+  if (currentKey !== key) archMvIdx = 0;  // new song: back to its first MV version
   currentKey = key;
   currentTrack = t;
   dvdActive = false;
