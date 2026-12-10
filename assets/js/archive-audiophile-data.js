@@ -70571,6 +70571,118 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-11.wav"
         }
       ]
+    },
+    {
+      "id": "nhac-viet-nam-chuttinhthongay-lamtruong-fba656",
+      "title": "ChutTinhThoNgay-LamTruong",
+      "creator": "Nhac Viet nam",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-01.wav"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-02.wav"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-03.wav"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-04.wav"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-05.wav"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-06.wav"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-07.wav"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-08.wav"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-09.wav"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-10.wav"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-11.wav"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-12.wav"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162",
+      "title": "ChuyenChungMinh-HaNguyen_mp3",
+      "creator": "ChuyenChungMinh-HaNguyen_mp3",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-05.mp3"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-06.mp3"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-07.mp3"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-08.mp3"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-09.mp3"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-10.mp3"
+        }
+      ]
     }
   ]
 };
