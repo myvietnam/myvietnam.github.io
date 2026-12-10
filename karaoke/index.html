@@ -87,6 +87,10 @@
   #stage:fullscreen #stage-strip-line { font-size:2.6rem; }
   #dvd-now { overflow-wrap:anywhere; }
   .pop-track { display:flex; gap:0.5rem; align-items:center; padding:0.45rem 0.3rem; border-bottom:1px solid var(--line); }
+  /* YouTube-list rows are tappable across the whole row (Dec 9: on Henry's
+     phone, tapping a row did nothing — only the small ▶ button had the
+     handler, and in the in-app browser taps on it often don't land). */
+  .pop-track.yt-row { cursor:pointer; }
   .pop-track .t { flex:1; min-width:0; }
   .pop-track .t b { font-size:1.05rem; }
   .pop-track .t span { color:var(--muted); font-size:0.9rem; display:block; }
@@ -637,7 +641,7 @@ function renderYtVideos() {
   box.innerHTML = shown.map(function (v) {
     var idx = YT_VIDEOS.indexOf(v);
     var meta = esc(v.channel || '') + (v.tone ? ' · tone ' + esc(v.tone) : '');
-    return '<div class="pop-track"><div class="t"><b>' + esc(v.song) + '</b><span>' + meta + '</span></div>' +
+    return '<div class="pop-track yt-row" data-ytv="' + idx + '"><div class="t"><b>' + esc(v.song) + '</b><span>' + meta + '</span></div>' +
       '<button type="button" data-ytv="' + idx + '" title="Phát video karaoke / Play karaoke video">▶</button></div>';
   }).join('');
   $('yt-video-count').textContent = shown.length + ' / ' + total + ' video · cửa sổ xoay — bấm “Tải thêm” để xem tiếp, danh sách không bao giờ hết / rotating window — press “Load more” for the next set, the list never ends';
@@ -672,7 +676,7 @@ function ytSearch() {
     html += hits.map(function (v) {
       var idx = YT_VIDEOS.indexOf(v);
       var meta = esc(v.channel || '') + (v.tone ? ' · tone ' + esc(v.tone) : '');
-      return '<div class="pop-track"><div class="t"><b>' + esc(v.song) + '</b><span>' + meta + '</span></div>' +
+      return '<div class="pop-track yt-row" data-ytv="' + idx + '"><div class="t"><b>' + esc(v.song) + '</b><span>' + meta + '</span></div>' +
         '<button type="button" data-ytv="' + idx + '" title="Phát video karaoke / Play karaoke video">▶</button></div>';
     }).join('');
   }
