@@ -328,7 +328,11 @@ function randomYoutubeItem() {
 /* ---------- featured auto slider in the video window ---------- */
 var SLIDES = [], slideIdx = 0, slideTimer = null, SLIDE_MS = 6000;
 function featuredSlides() {
-  return (ALL_YT || []).filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 10);
+  /* Dec 10 (Henry: replace the featured list with videos playable from
+     YouTube): Featured is the last 10 single videos, not playlists —
+     single-video embeds play reliably on phones, and the 10 new videos
+     (Dec 10, oEmbed-verified) sit at the end of youtube.json. */
+  return (ALL_YT || []).filter(function (it) { return it.ytKind === 'video'; }).slice().reverse().slice(0, 10);
 }
 function slideThumb(it) {
   // Use the verified hqdefault thumbnail directly. Upgrading to
@@ -374,8 +378,8 @@ function startFeaturedSlider() {
 function renderFeatured() {
   var box = $('mv-featured');
   if (!box) return;
-  var pls = (ALL_YT || []).filter(function (it) { return it.ytKind === 'playlist'; }).slice().reverse().slice(0, 10);
-  box.innerHTML = pls.map(cardHTML).join('') || '<p class="hint">Chưa có video nổi bật. / No featured videos yet.</p>';
+  var vids = (ALL_YT || []).filter(function (it) { return it.ytKind === 'video'; }).slice().reverse().slice(0, 10);
+  box.innerHTML = vids.map(cardHTML).join('') || '<p class="hint">Chưa có video nổi bật. / No featured videos yet.</p>';
 }
 
 function setStatus(msg, warn) {

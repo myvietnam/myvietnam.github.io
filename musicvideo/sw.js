@@ -5,7 +5,7 @@
    archive.org and YouTube streams/embeds: never cached (video data
    must pass through untouched). Bump CACHE below whenever the shell
    files change. */
-var CACHE = 'myvn-mvplayer-v6';
+var CACHE = 'myvn-mvplayer-v7';
 var SHELL = ['./', 'index.html', 'manifest.json', 'youtube.json', 'unplayable.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
