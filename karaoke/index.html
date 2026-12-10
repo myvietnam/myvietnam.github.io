@@ -1510,7 +1510,7 @@ function updateStageBar() {
   var s = '';
   if (stageSource === 'none') s = 'Chưa có video · No video yet';
   else if (stageSource === 'youtube') s = lyricLines.length ? 'Video YouTube + lời LRCLIB · YouTube video + LRCLIB lyrics' : 'Video YouTube — không tìm thấy lời trên LRCLIB, xem lời trên video. / YouTube video — no LRCLIB lyrics; use the lyrics on the video.';
-  else if (stageSource === 'dvd') s = 'Video DVD — lời đã có trên màn hình video. / DVD video — lyrics are on the video screen.';
+  else if (stageSource === 'dvd') s = 'Video MV karaoke — lời đã có trên màn hình video. / Karaoke MV — lyrics are on the video screen.';
   else s = lyricLines.length ? 'Màn hình karaoke — lời đồng bộ · Karaoke screen — synced lyrics' : 'Màn hình karaoke — không tìm thấy lời trên LRCLIB. / Karaoke screen — no lyrics found on LRCLIB.';
   $('stage-state').textContent = s;
   $('stage-lyrics-toggle').textContent = 'Lời · Lyrics: ' + (stageLyricsOn ? 'Bật · On' : 'Tắt · Off');
