@@ -79,6 +79,10 @@
 <!-- ARCHIVE_SECTION_START -->
   <section class="section" id="archive-releases" aria-label="Kệ đĩa chất lượng cao / High-fidelity discs">
     <div class="wrap">
+      <div class="arc-shelf-top">
+        <a class="arc-shelf-link" href="https://archive.org/details/@phamduchai2025_gmail_com" target="_blank" rel="noopener noreferrer"><img class="arc-shelf-logo" src="assets/img/internet-archive-logo.png" alt="Internet Archive" width="146" height="48"><span data-lang="vi">Kệ archive.org →</span><span data-lang="en">The archive.org shelf →</span></a>
+        <p class="arc-count" id="arc-total"></p>
+      </div>
       <div class="arc-player">
         <div class="arc-cover-wrap" id="arc-cover-wrap"><span aria-hidden="true">♪</span><img id="arc-cover" src="" alt="" width="120" height="120" hidden></div>
         <div class="arc-now">
@@ -102,8 +106,6 @@
         <label class="searchbar" for="arc-search"><span aria-hidden="true">⌕</span>
           <input id="arc-search" type="search" autocomplete="off" placeholder="Tìm đĩa, nghệ sĩ / Search discs, artists…" aria-label="Search the archive.org shelf">
         </label>
-        <p class="arc-count" id="arc-total"></p>
-        <a class="arc-open" href="https://archive.org/details/@phamduchai2025_gmail_com" target="_blank" rel="noopener noreferrer"><span data-lang="vi">Kệ archive.org →</span><span data-lang="en">The archive.org shelf →</span></a>
       </div>
       <div class="arc-chips" id="arc-chips" role="group" aria-label="Thể loại / Genre"></div>
       <div class="disc-grid arc-grid" id="arc-grid"></div>
@@ -140,6 +142,11 @@
   .arc-play.is-playing { background: var(--teal-dark, #0f766e); color: #fff; border-color: var(--teal-dark, #0f766e); }
   .arc-open { color: var(--teal-dark, #0f766e); font-size: .82rem; text-decoration: none; }
   .arc-open:hover { text-decoration: underline; }
+  .arc-shelf-top { margin: 2px 0 18px; }
+  .arc-shelf-link { display: inline-flex; align-items: center; gap: 14px; color: var(--teal-dark, #0f766e); font-size: 1.35rem; font-weight: 700; text-decoration: none; }
+  .arc-shelf-link:hover { text-decoration: underline; }
+  .arc-shelf-logo { height: 44px; width: auto; display: block; }
+  .arc-shelf-top .arc-count { margin: 8px 0 0; font-size: .95rem; }
   .arc-bio { margin-top: .7rem; border-top: 1px solid var(--line, #ddd); padding-top: .55rem; }
   .arc-bio summary { cursor: pointer; color: var(--teal-dark, #0f766e); font-size: .85rem; font-weight: 600; list-style-position: inside; }
   .arc-bio p { font-size: .85rem; line-height: 1.55; color: var(--muted, #666); margin: .5rem 0 0; }
