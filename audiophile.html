@@ -79,7 +79,7 @@
   <section class="section" id="archive-releases" aria-label="Kệ đĩa chất lượng cao / High-fidelity discs">
     <div class="wrap">
       <div class="arc-player">
-        <img id="arc-cover" src="" alt="" width="120" height="120">
+        <div class="arc-cover-wrap" id="arc-cover-wrap"><span aria-hidden="true">♪</span><img id="arc-cover" src="" alt="" width="120" height="120" hidden></div>
         <div class="arc-now">
           <p class="eyebrow" data-lang="vi">Đang phát</p><p class="eyebrow" data-lang="en">Now playing</p>
           <h3 id="arc-title">—</h3>
@@ -110,7 +110,10 @@
   </section>
   <style>
   .arc-player { display: flex; gap: 18px; align-items: flex-start; background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.1rem; margin: 18px 0; }
-  .arc-player > img { width: 120px; height: 120px; object-fit: cover; border-radius: 10px; flex: 0 0 120px; background: #eee; }
+  .arc-player > .arc-cover-wrap { width: 120px; height: 120px; flex: 0 0 120px; border-radius: 10px; background: #eee; display: grid; place-items: center; font-size: 52px; color: var(--muted, #999); overflow: hidden; }
+  .arc-player > .arc-cover-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .arc-player > .arc-cover-wrap img[hidden] { display: none; }
+  .arc-card .arc-thumb .arc-thumb-ph { display: grid; place-items: center; width: 100%; height: 100%; font-size: 64px; color: var(--muted, #999); }
   .arc-now { flex: 1 1 auto; min-width: 0; }
   .arc-now h3 { font-size: 1.15rem; margin: .2rem 0 .1rem; }
   .arc-now audio { display: none; }
@@ -141,7 +144,7 @@
   .arc-bio-src { font-size: .78rem !important; }
   .arc-bio-src a { color: var(--teal-dark, #0f766e); text-decoration: none; }
   .arc-bio-src a:hover { text-decoration: underline; }
-  @media (max-width: 640px) { .arc-player { flex-direction: column; } .arc-player > img { width: 96px; height: 96px; flex-basis: 96px; } }
+  @media (max-width: 640px) { .arc-player { flex-direction: column; } .arc-player > .arc-cover-wrap { width: 96px; height: 96px; flex-basis: 96px; font-size: 40px; } }
   </style>
 <!-- ARCHIVE_SECTION_END -->
 </main>

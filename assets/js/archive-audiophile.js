@@ -9,6 +9,19 @@
   var releases = data.releases;
   var audio = document.getElementById('arc-audio');
   var nowCover = document.getElementById('arc-cover');
+  var coverWrap = document.getElementById('arc-cover-wrap');
+  // No cover (or a cover URL that 404s) shows the ♪ tile, never a broken-image icon.
+  function setCover(src) {
+    if (!nowCover) return;
+    if (src) {
+      nowCover.src = src;
+      nowCover.hidden = false;
+    } else {
+      nowCover.removeAttribute('src');
+      nowCover.hidden = true;
+    }
+  }
+  if (nowCover) nowCover.addEventListener('error', function () { setCover(''); });
   var nowTitle = document.getElementById('arc-title');
   var nowArtist = document.getElementById('arc-artist');
   var nowCount = document.getElementById('arc-count');
@@ -95,7 +108,7 @@
     var rel = releases[i];
     var tr = rel.tracks[j];
     audio.src = tr.mp3 || tr.src;
-    if (nowCover) nowCover.src = rel.cover;
+    setCover(rel.cover);
     if (nowTitle) nowTitle.textContent = rel.title;
     if (nowArtist) nowArtist.textContent = rel.creator;
     if (nowCount) nowCount.textContent = (j + 1) + ' / ' + rel.tracks.length;
@@ -190,13 +203,24 @@
     link.href = rel.item;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    var img = el('img');
-    img.src = rel.cover;
-    img.alt = '';
-    img.loading = 'lazy';
-    img.width = 320;
-    img.height = 320;
-    link.appendChild(img);
+    if (rel.cover) {
+      var img = el('img');
+      img.src = rel.cover;
+      img.alt = '';
+      img.loading = 'lazy';
+      img.width = 320;
+      img.height = 320;
+      img.addEventListener('error', function () {
+        var ph = el('span', 'arc-thumb-ph', '♪');
+        ph.setAttribute('aria-hidden', 'true');
+        if (img.parentNode) img.parentNode.replaceChild(ph, img);
+      });
+      link.appendChild(img);
+    } else {
+      var ph = el('span', 'arc-thumb-ph', '♪');
+      ph.setAttribute('aria-hidden', 'true');
+      link.appendChild(ph);
+    }
     a.appendChild(link);
     var info = el('div', 'arc-info');
     var h = el('h3');
