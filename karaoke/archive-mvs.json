@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 58,
+  "count": 63,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -348,6 +348,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-ben-song-cho-manh-quynh",
+      "song": "Ben Song Cho",
+      "singer": "Manh Quynh",
+      "title": "Ben Song Cho - Manh Quynh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ben-song-cho-manh-quynh/Ben%20Song%20Cho%20-%20Manh%20Quynh%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-can-nha-mau-tim-quang-le",
       "song": "Can Nha Mau Tim",
       "singer": "Quang Le",
@@ -361,6 +369,14 @@
       "singer": "Quang Le",
       "title": "Chuyen Tau Hoang Hon - Quang Le (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-tau-hoang-hon-quang-le/Chuyen%20Tau%20Hoang%20Hon%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-dinh-menh-phi-nhung",
+      "song": "Dinh Menh",
+      "singer": "Phi Nhung",
+      "title": "Dinh Menh - Phi Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dinh-menh-phi-nhung/Dinh%20Menh%20-%20Phi%20Nhung%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
@@ -420,6 +436,22 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-nhat-ky-doi-toi-giao-linh",
+      "song": "Nhat Ky Doi Toi",
+      "singer": "Giao Linh",
+      "title": "Nhat Ky Doi Toi - Giao Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhat-ky-doi-toi-giao-linh/Nhat%20Ky%20Doi%20Toi%20-%20Giao%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-nho-nhau-hoai-cam-ly",
+      "song": "Nho Nhau Hoai",
+      "singer": "Cam Ly",
+      "title": "Nho Nhau Hoai - Cam Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nho-nhau-hoai-cam-ly/Nho%20Nhau%20Hoai%20-%20Cam%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-noi-buon-hoa-phuong-phi-nhung",
       "song": "Noi Buon Hoa Phuong",
       "singer": "Phi Nhung",
@@ -457,6 +489,14 @@
       "singer": "Manh Quynh",
       "title": "Tinh Doi - Manh Quynh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-doi-manh-quynh/Tinh%20Doi%20-%20Manh%20Quynh%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-tra-lai-thoi-gian-le-quyen",
+      "song": "Tra Lai Thoi Gian",
+      "singer": "Le Quyen",
+      "title": "Tra Lai Thoi Gian - Le Quyen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tra-lai-thoi-gian-le-quyen/Tra%20Lai%20Thoi%20Gian%20-%20Le%20Quyen%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
