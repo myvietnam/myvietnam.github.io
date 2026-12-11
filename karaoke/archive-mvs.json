@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
-  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 118,
+  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
+  "count": 140,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -330,6 +330,174 @@
       "title": "Tro ve - Song Giang (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-wb-tro-ve-song-giang/Tro%20ve%20-%20Song%20Giang%20%28Karaoke%29.mp4",
       "added": "2026-12-10"
+    },
+    {
+      "id": "karaoke-tre-em-2026-alibaba",
+      "song": "Alibaba",
+      "singer": "",
+      "title": "Alibaba - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-alibaba/Alibaba%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-ba-ba-di-ban-lon-con-2",
+      "song": "Ba Bà Đi Bán Lợn Con",
+      "singer": "",
+      "title": "Ba Bà Đi Bán Lợn Con - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-ba-ba-di-ban-lon-con-2/ba-ba-di-ban-lon-con-karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-ba-ba-di-ban-lon-con-3",
+      "song": "Ba Bà Đi Bán Lợn Con",
+      "singer": "",
+      "title": "Ba Bà Đi Bán Lợn Con - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-ba-ba-di-ban-lon-con-3/ba-ba-di-ban-lon-con-karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-ba-ngon-nen-lung-linh",
+      "song": "Ba Ngọn Nến Lung Linh",
+      "singer": "",
+      "title": "Ba Ngọn Nến Lung Linh - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-ba-ngon-nen-lung-linh/Ba%20Ng%E1%BB%8Dn%20N%E1%BA%BFn%20Lung%20Linh%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-be-chuc-tet",
+      "song": "Bé Chúc Tết",
+      "singer": "",
+      "title": "Bé Chúc Tết - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-be-chuc-tet/B%C3%A9%20Ch%C3%BAc%20T%E1%BA%BFt%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-be-lat-dat",
+      "song": "Bé Lật Đật",
+      "singer": "",
+      "title": "Bé Lật Đật - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-be-lat-dat/B%C3%A9%20L%E1%BA%ADt%20%C4%90%E1%BA%ADt%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-be-oi-ngu-ngoan",
+      "song": "Bé Ơi Ngủ Ngoan",
+      "singer": "",
+      "title": "Bé Ơi Ngủ Ngoan - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-be-oi-ngu-ngoan/B%C3%A9%20%C6%A0i%20Ng%E1%BB%A7%20Ngoan%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-ca-nha-thuong-nhau",
+      "song": "Cả Nhà Thương Nhau",
+      "singer": "",
+      "title": "Cả Nhà Thương Nhau - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-ca-nha-thuong-nhau/C%E1%BA%A3%20Nh%C3%A0%20Th%C6%B0%C6%A1ng%20Nhau%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-chau-yeu-ba",
+      "song": "Cháu Yêu Bà",
+      "singer": "",
+      "title": "Cháu Yêu Bà - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-chau-yeu-ba/Ch%C3%A1u%20Y%C3%AAu%20B%C3%A0%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-chiec-den-ong-sao",
+      "song": "Chiếc Đèn Ông Sao",
+      "singer": "",
+      "title": "Chiếc Đèn Ông Sao - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-chiec-den-ong-sao/Chi%E1%BA%BFc%20%C4%90%C3%A8n%20%C3%94ng%20Sao%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-chu-khi-con",
+      "song": "Chú Khỉ Con",
+      "singer": "",
+      "title": "Chú Khỉ Con - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-chu-khi-con/Ch%C3%BA%20Kh%E1%BB%89%20Con%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-co-va-me",
+      "song": "Cô Và Mẹ",
+      "singer": "",
+      "title": "Cô Và Mẹ - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-co-va-me/C%C3%B4%20V%C3%A0%20M%E1%BA%B9%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-con-buom-xinh",
+      "song": "Con Bướm Xinh",
+      "singer": "",
+      "title": "Con Bướm Xinh - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-con-buom-xinh/Con%20B%C6%B0%E1%BB%9Bm%20Xinh%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-con-chim-non",
+      "song": "Con Chim Non",
+      "singer": "",
+      "title": "Con Chim Non - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-con-chim-non/Con%20Chim%20Non%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-con-chim-sau",
+      "song": "Con Chim Sâu",
+      "singer": "",
+      "title": "Con Chim Sâu - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-con-chim-sau/Con%20Chim%20S%C3%A2u%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-con-co-be-be",
+      "song": "Con Cò Bé Bé",
+      "singer": "",
+      "title": "Con Cò Bé Bé - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-con-co-be-be/Con%20C%C3%B2%20B%C3%A9%20B%C3%A9%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-em-la-hoa-hong-nho",
+      "song": "Em Là Hoa Hồng Nhỏ",
+      "singer": "",
+      "title": "Em Là Hoa Hồng Nhỏ - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-em-la-hoa-hong-nho/Em%20L%C3%A0%20Hoa%20H%E1%BB%93ng%20Nh%E1%BB%8F%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-hai-con-than-lan-con",
+      "song": "Hai Con Thằn Lằn Con",
+      "singer": "",
+      "title": "Hai Con Thằn Lằn Con - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-hai-con-than-lan-con/Hai%20Con%20Th%E1%BA%B1n%20L%E1%BA%B1n%20Con%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-kia-con-buom-vang",
+      "song": "Kìa Con Bướm Vàng",
+      "singer": "",
+      "title": "Kìa Con Bướm Vàng - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-kia-con-buom-vang/K%C3%ACa%20Con%20B%C6%B0%E1%BB%9Bm%20V%C3%A0ng%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-mot-soi-rom-vang",
+      "song": "Một Sợi Rơm Vàng",
+      "singer": "",
+      "title": "Một Sợi Rơm Vàng - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-mot-soi-rom-vang/M%E1%BB%99t%20S%E1%BB%A3i%20R%C6%A1m%20V%C3%A0ng%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "karaoke-tre-em-2026-mua-xuan-den-roi",
+      "song": "Mùa Xuân Đến Rồi",
+      "singer": "",
+      "title": "Mùa Xuân Đến Rồi - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-mua-xuan-den-roi/M%C3%B9a%20Xu%C3%A2n%20%C4%90%E1%BA%BFn%20R%E1%BB%93i%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
     },
     {
       "id": "vn-karaoke-b500-ai-dua-em-ve-dam-vinh-hung",
@@ -673,6 +841,14 @@
       "singer": "Huong Lan",
       "title": "Ha Thuong - Huong Lan (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ha-thuong-huong-lan/Ha%20Thuong%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-hanh-phuc-lang-thang-dam-vinh-hung",
+      "song": "Hanh Phuc Lang Thang",
+      "singer": "Dam Vinh Hung",
+      "title": "Hanh Phuc Lang Thang - Dam Vinh Hung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hanh-phuc-lang-thang-dam-vinh-hung/Hanh%20Phuc%20Lang%20Thang%20-%20Dam%20Vinh%20Hung%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
