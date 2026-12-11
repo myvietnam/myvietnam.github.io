@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 41,
+  "count": 42,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -330,6 +330,14 @@
       "title": "Tro ve - Song Giang (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-wb-tro-ve-song-giang/Tro%20ve%20-%20Song%20Giang%20%28Karaoke%29.mp4",
       "added": "2026-12-10"
+    },
+    {
+      "id": "vn-karaoke-b500-giot-le-dai-trang-quang-le",
+      "song": "Giot Le Dai Trang",
+      "singer": "Quang Le",
+      "title": "Giot Le Dai Trang - Quang Le (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giot-le-dai-trang-quang-le/Giot%20Le%20Dai%20Trang%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
     }
   ]
 }
