@@ -538,6 +538,7 @@ var TRACKS = [];            // all tracks, unified
 var BY_KEY = {};            // key -> track
 var ALBUMS = [];            // {id, title, category, source, cover}
 var YT_MAP = {};            // folded song title -> [{videoId, tone, channel, title}]
+var mvMusicSig = '';        // videoIds of the last loaded mv-music list — an unchanged re-fetch leaves the page alone
 var YT_LOADED = false;
 
 function addTrack(tr) { TRACKS.push(tr); BY_KEY[tr.key] = tr; }
@@ -619,7 +620,12 @@ function loadMvMusic() {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
   }).then(function (data) {
-    (data.videos || []).forEach(function (v) {
+    var videos = data.videos || [];
+    var sig = videos.map(function (v) { return v.videoId; }).join('|');
+    if (sig === mvMusicSig) return;  // unchanged — leave the page alone
+    mvMusicSig = sig;
+    YT_MAP = {};
+    videos.forEach(function (v) {
       if (!v.videoId || !v.song) return;
       var key = fold(v.song);
       (YT_MAP[key] = YT_MAP[key] || []).push({ videoId: v.videoId, tone: '', channel: 'Pro KaraokeSInger', title: v.title || v.song, song: v.song });
@@ -926,13 +932,19 @@ function loadDvds() {
    plays the MV in the stage. */
 var ARCH_MVS = [];          // from archive-mvs.json
 var ARCHMV_MAP = {};        // fold(song) -> [mv, ...] — every MV of a song attaches to every track with that name
+var archMvSig = '';         // ids of the last loaded MV list — a re-fetch that changes nothing leaves the page alone
 var archMvIdx = 0;          // selected MV for the current track
 function loadArchiveMvs() {
   return fetch('archive-mvs.json', { cache: 'no-cache' }).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
   }).then(function (data) {
-    ARCH_MVS = data.items || [];
+    var items = data.items || [];
+    var sig = items.map(function (m) { return m.id; }).join('|');
+    if (sig === archMvSig) return;  // no new MVs — do not touch the page (a re-render would wipe an open album list)
+    archMvSig = sig;
+    ARCH_MVS = items;
+    ARCHMV_MAP = {};
     ARCH_MVS.forEach(function (mv) {
       if (!mv.song || !mv.mp4) return;
       var key = fold(mv.song);
@@ -941,6 +953,7 @@ function loadArchiveMvs() {
     TRACKS.forEach(function (t) {
       var mvs = ARCHMV_MAP[fold(t.song)];
       if (mvs) { t.archMvs = mvs; t.archMv = mvs[0]; }
+      else { delete t.archMvs; delete t.archMv; }
     });
     renderBrowse();
     updateModeButtons();
@@ -1067,15 +1080,58 @@ function renderResults(list, label) {
     '<p class="hint">Không tìm thấy bài nào. / No songs found.</p>';
 }
 
+/* ---------- Best-match search (Henry, 2026-12-11) ----------
+   The old search required EVERY query word to appear in the track, so
+   one extra or misspelled word returned nothing. This one scores every
+   track and returns the best matches first: a whole-phrase hit in the
+   title wins, then words in the title, then artist, then album; a query
+   word that starts a word in the title still counts (short/typo queries);
+   all words matched and words in title order earn a bonus. A track with
+   a karaoke version sorts a little higher — this is a karaoke page.
+   Folded title/artist/album are cached on the track the first time so
+   typing stays fast on a phone. */
+function searchTracks(q, limit) {
+  var query = fold(q || '');
+  if (!query) return [];
+  var words = query.split(/\s+/).filter(Boolean);
+  var scored = [];
+  for (var i = 0; i < TRACKS.length; i++) {
+    var t = TRACKS[i];
+    var song = t._fs || (t._fs = fold(t.song));
+    var artist = t._fa || (t._fa = fold(t.artist));
+    var album = t._fl || (t._fl = fold(t.album));
+    var score = 0, matched = 0, inOrder = true, lastPos = -1;
+    if (song.indexOf(query) !== -1) score += 100;
+    else if (artist.indexOf(query) !== -1) score += 40;
+    else if (album.indexOf(query) !== -1) score += 20;
+    for (var w = 0; w < words.length; w++) {
+      var word = words[w];
+      var inSong = song.indexOf(word);
+      if (inSong !== -1) {
+        score += 12; matched++;
+        if (inSong < lastPos) inOrder = false;
+        lastPos = inSong;
+      } else if (artist.indexOf(word) !== -1) { score += 5; matched++; }
+      else if (album.indexOf(word) !== -1) { score += 2; matched++; }
+      else if ((' ' + song).indexOf(' ' + word) !== -1) { score += 6; matched++; }
+      else if ((' ' + artist).indexOf(' ' + word) !== -1) { score += 2; matched++; }
+      else if ((' ' + album).indexOf(' ' + word) !== -1) { score += 1; matched++; }
+    }
+    if (!matched) continue;
+    if (matched === words.length) score += 25;
+    if (inOrder && words.length > 1) score += 10;
+    if (song === query) score += 50;
+    if (t.karaoke || t.archMv) score += 3;
+    scored.push({ t: t, score: score });
+  }
+  scored.sort(function (a, b) { return b.score - a.score; });
+  return scored.slice(0, limit || 80).map(function (s) { return s.t; });
+}
+
 function doSearch() {
-  var q = fold($('search-input').value);
-  if (!q) { renderHomeList(); return; }
-  var words = q.split(/\s+/).filter(Boolean);
-  var hits = TRACKS.filter(function (t) {
-    var hay = fold(t.song + ' ' + t.artist + ' ' + t.album);
-    return words.every(function (w) { return hay.indexOf(w) !== -1; });
-  });
-  renderResults(hits, 'Kết quả cho “' + $('search-input').value.trim() + '”');
+  var raw = $('search-input').value;
+  if (!fold(raw)) { renderHomeList(); return; }
+  renderResults(searchTracks(raw, 80), 'Kết quả cho “' + raw.trim() + '”');
 }
 
 function renderChips() {
@@ -2164,6 +2220,11 @@ document.addEventListener('keydown', function (e) {
   loadDvds();
   loadArchiveMvs();
   loadMvMusic();
+  // A tab left open picks up new MVs by itself: the watch adds MVs hourly,
+  // and without this a stale tab keeps the old list (and a missing karaoke
+  // version) until the page is reloaded. The loaders no-op when nothing
+  // changed, so the poll never disturbs what is on screen.
+  setInterval(function () { loadArchiveMvs(); loadMvMusic(); }, 5 * 60 * 1000);
   if (hasMediaSession) {
     updateReadyStatus();
   } else {
@@ -2242,17 +2303,9 @@ document.addEventListener('keydown', function (e) {
   }
 
   function remoteSearch(conn, q) {
-    var query = fold(q || '');
-    var results = [];
-    if (query) {
-      var words = query.split(/\s+/).filter(Boolean);
-      results = TRACKS.filter(function (t) {
-        var hay = fold(t.song + ' ' + t.artist + ' ' + t.album);
-        return words.every(function (w) { return hay.indexOf(w) !== -1; });
-      }).slice(0, 25).map(function (t) {
-        return { key: t.key, song: t.song, artist: t.artist || '', album: t.album || '', karaoke: !!(t.karaoke || t.archMv), youtube: !!ytFor(t) };
-      });
-    }
+    var results = searchTracks(q, 25).map(function (t) {
+      return { key: t.key, song: t.song, artist: t.artist || '', album: t.album || '', karaoke: !!(t.karaoke || t.archMv), youtube: !!ytFor(t) };
+    });
     try { if (conn.open) conn.send({ type: 'search-results', q: q || '', results: results }); } catch (e) {}
   }
 
