@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 113,
+  "count": 114,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -897,6 +897,14 @@
       "singer": "Truong Vu",
       "title": "Xin Anh Giu Tron Tinh Que - Truong Vu (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-xin-anh-giu-tron-tinh-que-truong-vu/Xin%20Anh%20Giu%20Tron%20Tinh%20Que%20-%20Truong%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-xin-goi-nhau-la-co-nhan-quang-le",
+      "song": "Xin Goi Nhau La Co Nhan",
+      "singer": "Quang Le",
+      "title": "Xin Goi Nhau La Co Nhan - Quang Le (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-xin-goi-nhau-la-co-nhan-quang-le/Xin%20Goi%20Nhau%20La%20Co%20Nhan%20-%20Quang%20Le%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
