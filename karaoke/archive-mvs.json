@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 54,
+  "count": 58,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -388,6 +388,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-gio-ve-mien-xuoi-truong-vu",
+      "song": "Gio Ve Mien Xuoi",
+      "singer": "Truong Vu",
+      "title": "Gio Ve Mien Xuoi - Truong Vu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-gio-ve-mien-xuoi-truong-vu/Gio%20Ve%20Mien%20Xuoi%20-%20Truong%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-giot-le-dai-trang-quang-le",
       "song": "Giot Le Dai Trang",
       "singer": "Quang Le",
@@ -396,11 +404,35 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-long-me-nhu-quynh",
+      "song": "Long Me",
+      "singer": "Nhu Quynh",
+      "title": "Long Me - Nhu Quynh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-long-me-nhu-quynh/Long%20Me%20-%20Nhu%20Quynh%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-luu-but-ngay-xanh-luu-ngoc-ha",
+      "song": "Luu But Ngay Xanh",
+      "singer": "Luu Ngoc Ha",
+      "title": "Luu But Ngay Xanh - Luu Ngoc Ha (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-luu-but-ngay-xanh-luu-ngoc-ha/Luu%20But%20Ngay%20Xanh%20-%20Luu%20Ngoc%20Ha%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-noi-buon-hoa-phuong-phi-nhung",
       "song": "Noi Buon Hoa Phuong",
       "singer": "Phi Nhung",
       "title": "Noi Buon Hoa Phuong - Phi Nhung (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-noi-buon-hoa-phuong-phi-nhung/Noi%20Buon%20Hoa%20Phuong%20-%20Phi%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-rieng-mot-goc-troi-tuan-ngoc",
+      "song": "Rieng Mot Goc Troi",
+      "singer": "Tuan Ngoc",
+      "title": "Rieng Mot Goc Troi - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-rieng-mot-goc-troi-tuan-ngoc/Rieng%20Mot%20Goc%20Troi%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
