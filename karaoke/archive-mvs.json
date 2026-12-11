@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 140,
+  "count": 147,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -340,6 +340,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "karaoke-tre-em-2026-ba-ba-di-ban-lon-con",
+      "song": "Ba Bà Đi Bán Lợn Con",
+      "singer": "",
+      "title": "Ba Bà Đi Bán Lợn Con - Karaoke",
+      "mp4": "https://archive.org/download/karaoke-tre-em-2026-ba-ba-di-ban-lon-con/Ba%20B%C3%A0%20%C4%90i%20B%C3%A1n%20L%E1%BB%A3n%20Con%20-%20Karaoke.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "karaoke-tre-em-2026-ba-ba-di-ban-lon-con-2",
       "song": "Ba Bà Đi Bán Lợn Con",
       "singer": "",
@@ -580,6 +588,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-ben-xuan-thai-thanh",
+      "song": "Ben Xuan",
+      "singer": "Thai Thanh",
+      "title": "Ben Xuan - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ben-xuan-thai-thanh/Ben%20Xuan%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-can-nha-mau-tim-quang-le",
       "song": "Can Nha Mau Tim",
       "singer": "Quang Le",
@@ -593,6 +609,14 @@
       "singer": "Mai Thien Van",
       "title": "Cau Chuyen Dau Nam - Mai Thien Van (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-cau-chuyen-dau-nam-mai-thien-van/Cau%20Chuyen%20Dau%20Nam%20-%20Mai%20Thien%20Van%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-cay-dan-bo-quen-thai-thanh",
+      "song": "Cay Dan Bo Quen",
+      "singer": "Thai Thanh",
+      "title": "Cay Dan Bo Quen - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cay-dan-bo-quen-thai-thanh/Cay%20Dan%20Bo%20Quen%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
@@ -628,6 +652,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-chuyen-tinh-buon-khanh-ly",
+      "song": "Chuyen Tinh Buon",
+      "singer": "Khanh Ly",
+      "title": "Chuyen Tinh Buon - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-tinh-buon-khanh-ly/Chuyen%20Tinh%20Buon%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-chuyen-tinh-khong-di-vang-quang-le",
       "song": "Chuyen Tinh Khong Di Vang",
       "singer": "Quang Le",
@@ -644,11 +676,35 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-co-bac-ky-nho-nho-thai-thanh",
+      "song": "Co Bac Ky Nho Nho",
+      "singer": "Thai Thanh",
+      "title": "Co Bac Ky Nho Nho - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-co-bac-ky-nho-nho-thai-thanh/Co%20Bac%20Ky%20Nho%20Nho%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-co-hang-xom-quang-le",
       "song": "Co Hang Xom",
       "singer": "Quang Le",
       "title": "Co Hang Xom - Quang Le (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-co-hang-xom-quang-le/Co%20Hang%20Xom%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-con-chut-gi-de-nho-duc-tuan",
+      "song": "Con Chut Gi De Nho",
+      "singer": "Duc Tuan",
+      "title": "Con Chut Gi De Nho - Duc Tuan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-con-chut-gi-de-nho-duc-tuan/Con%20Chut%20Gi%20De%20Nho%20-%20Duc%20Tuan%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-con-duong-tinh-ta-di-tuan-ngoc",
+      "song": "Con Duong Tinh Ta Di",
+      "singer": "Tuan Ngoc",
+      "title": "Con Duong Tinh Ta Di - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-con-duong-tinh-ta-di-tuan-ngoc/Con%20Duong%20Tinh%20Ta%20Di%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
