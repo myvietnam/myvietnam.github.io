@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 94,
+  "count": 97,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -332,6 +332,14 @@
       "added": "2026-12-10"
     },
     {
+      "id": "vn-karaoke-b500-ai-kho-vi-ai-dan-truong",
+      "song": "Ai Kho Vi Ai",
+      "singer": "Dan Truong",
+      "title": "Ai Kho Vi Ai - Dan Truong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ai-kho-vi-ai-dan-truong/Ai%20Kho%20Vi%20Ai%20-%20Dan%20Truong%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-ao-em-chua-mac-mot-lan-truong-vu",
       "song": "Ao Em Chua Mac Mot Lan",
       "singer": "Truong Vu",
@@ -385,6 +393,14 @@
       "singer": "Ly Hai",
       "title": "Cho Vua Long Em - Ly Hai (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-cho-vua-long-em-ly-hai/Cho%20Vua%20Long%20Em%20-%20Ly%20Hai%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-chuyen-hop-tan-mai-thien-van",
+      "song": "Chuyen Hop Tan",
+      "singer": "Mai Thien Van",
+      "title": "Chuyen Hop Tan - Mai Thien Van (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-hop-tan-mai-thien-van/Chuyen%20Hop%20Tan%20-%20Mai%20Thien%20Van%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
@@ -521,6 +537,14 @@
       "singer": "Tuan Vu",
       "title": "Duong Xua Loi Cu - Tuan Vu (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-duong-xua-loi-cu-tuan-vu/Duong%20Xua%20Loi%20Cu%20-%20Tuan%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-em-ve-keo-troi-mua-le-quyen",
+      "song": "Em Ve Keo Troi Mua",
+      "singer": "Le Quyen",
+      "title": "Em Ve Keo Troi Mua - Le Quyen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-ve-keo-troi-mua-le-quyen/Em%20Ve%20Keo%20Troi%20Mua%20-%20Le%20Quyen%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
