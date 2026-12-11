@@ -877,7 +877,7 @@ function playDvd(idx) {
   $('stage').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 /* The MV shelf now shows ONLY the Pro Karaoke Singer MVs from
-   archive-mvs.json (vn-karaoke-wb-*); the old multi-source dvds.json
+   archive-mvs.json (vn-karaoke-wb-* and vn-karaoke-b500-*); the old multi-source dvds.json
    (Synergy, Thúy Nga, Paris By Night, Asia…) is no longer loaded. */
 function buildDvdList() {
   DVDS = ARCH_MVS.filter(function (mv) { return mv.mp4; }).map(function (mv) {
@@ -903,7 +903,7 @@ function loadDvds() {
 /* ---------- Archive.org karaoke MVs (prokaraokesinger) ----------
    Single-song karaoke MVs uploaded to archive.org account
    @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers
-   vn-karaoke-wb-*. Data file karaoke/archive-mvs.json is regenerated
+   vn-karaoke-wb-* and vn-karaoke-b500-*. Data file karaoke/archive-mvs.json is regenerated
    by ~/workspace/karaoke-player/gen-archive-mvs.py. Matched to catalog
    tracks by folded song title; a matched track's "Bản karaoke" button
    plays the MV in the stage. */
