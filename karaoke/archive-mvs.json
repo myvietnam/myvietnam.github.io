@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 114,
+  "count": 118,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -356,6 +356,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-ao-anh-sut-chi-duong-ta-thai-thanh",
+      "song": "Ao Anh Sut Chi Duong Ta",
+      "singer": "Thai Thanh",
+      "title": "Ao Anh Sut Chi Duong Ta - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ao-anh-sut-chi-duong-ta-thai-thanh/Ao%20Anh%20Sut%20Chi%20Duong%20Ta%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-ao-em-chua-mac-mot-lan-truong-vu",
       "song": "Ao Em Chua Mac Mot Lan",
       "singer": "Truong Vu",
@@ -385,6 +393,14 @@
       "singer": "Minh Tuyet",
       "title": "Bai Ca Ky Niem - Minh Tuyet (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bai-ca-ky-niem-minh-tuyet/Bai%20Ca%20Ky%20Niem%20-%20Minh%20Tuyet%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-ben-cau-bien-gioi-thai-thanh",
+      "song": "Ben Cau Bien Gioi",
+      "singer": "Thai Thanh",
+      "title": "Ben Cau Bien Gioi - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ben-cau-bien-gioi-thai-thanh/Ben%20Cau%20Bien%20Gioi%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
@@ -580,6 +596,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-du-tinh-yeu-da-mat-thai-chau",
+      "song": "Du Tinh Yeu Da Mat",
+      "singer": "Thai Chau",
+      "title": "Du Tinh Yeu Da Mat - Thai Chau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-du-tinh-yeu-da-mat-thai-chau/Du%20Tinh%20Yeu%20Da%20Mat%20-%20Thai%20Chau%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-duoc-tin-em-lay-chong-giao-linh",
       "song": "Duoc Tin Em Lay Chong",
       "singer": "Giao Linh",
@@ -745,6 +769,14 @@
       "singer": "Le Quyen",
       "title": "Ngon Truc Dao - Le Quyen (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ngon-truc-dao-le-quyen/Ngon%20Truc%20Dao%20-%20Le%20Quyen%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-nguoi-da-quen-giao-linh",
+      "song": "Nguoi Da Quen",
+      "singer": "Giao Linh",
+      "title": "Nguoi Da Quen - Giao Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-da-quen-giao-linh/Nguoi%20Da%20Quen%20-%20Giao%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
