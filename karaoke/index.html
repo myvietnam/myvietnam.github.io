@@ -945,6 +945,7 @@ function loadArchiveMvs() {
     renderBrowse();
     updateModeButtons();
     buildDvdList();
+    updateReadyStatus();  // MVs are in: refresh the "N bản karaoke" count
   }).catch(function () { DVD_LOADED = true; renderDvds(); });
 }
 function ensureArchMvSelect(mvs) {
@@ -1453,6 +1454,20 @@ var audio = $('audio');
 var mode = 'original';       // 'original' | 'karaoke' | 'youtube'
 var currentTrack = null;
 var hasMediaSession = ('mediaSession' in navigator);
+
+/* Ready line ("17.278 bài · N bản karaoke"): N counts karaoke versions —
+   archive.org MV items plus in-library karaoke audio tracks (17). It is
+   NOT the "Karaoke versions" filter's row count: one MV attaches to every
+   album version of its song, so the filter lists far more rows than there
+   are MVs. The count is refreshed once the MV list arrives
+   (loadArchiveMvs), because at init time the MVs have not loaded yet and
+   it would only show the 17 audio versions. */
+function updateReadyStatus() {
+  if (!hasMediaSession) return;  // the warning line stays put instead
+  var audioKaraoke = TRACKS.filter(function (t) { return t.karaoke; }).length;
+  var n = ARCH_MVS.length + audioKaraoke;
+  setStatus('Sẵn sàng · Ready — ' + TRACKS.length.toLocaleString('vi-VN') + ' bài / songs · ' + n + ' bản karaoke · dùng Chrome trên TV box để nút tai nghe hoạt động. / Use Chrome on the TV box so headphone buttons work.', false);
+}
 
 function audioURL(t) { return t.mp3 || t.src || ''; }
 
@@ -2129,7 +2144,7 @@ document.addEventListener('keydown', function (e) {
 
 /* ---------- init ---------- */
 (function init() {
-  var karaokeCount = buildCatalog();
+  buildCatalog();
   loadQueue();
   loadPlayed();
   loadFavs();
@@ -2153,9 +2168,8 @@ document.addEventListener('keydown', function (e) {
   loadDvds();
   loadArchiveMvs();
   loadMvMusic();
-  var total = TRACKS.length;
   if (hasMediaSession) {
-    setStatus('Sẵn sàng · Ready — ' + total.toLocaleString('vi-VN') + ' bài / songs · ' + karaokeCount + ' bản karaoke · dùng Chrome trên TV box để nút tai nghe hoạt động. / Use Chrome on the TV box so headphone buttons work.', false);
+    updateReadyStatus();
   } else {
     setStatus('⚠ Trình duyệt này không có Media Session — nút tai nghe / điều khiển media sẽ không hoạt động ở đây. Mở trang bằng Chrome trên Android TV box. / This browser has no Media Session — headphone / media buttons will not work here. Open this page in Chrome on the Android TV box.', true);
   }
