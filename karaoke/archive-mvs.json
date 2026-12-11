@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 70,
+  "count": 72,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -452,6 +452,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-khong-phai-tai-chung-minh-quang-le",
+      "song": "Khong Phai Tai Chung Minh",
+      "singer": "Quang Le",
+      "title": "Khong Phai Tai Chung Minh - Quang Le (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-khong-phai-tai-chung-minh-quang-le/Khong%20Phai%20Tai%20Chung%20Minh%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-long-me-nhu-quynh",
       "song": "Long Me",
       "singer": "Nhu Quynh",
@@ -465,6 +473,14 @@
       "singer": "Luu Ngoc Ha",
       "title": "Luu But Ngay Xanh - Luu Ngoc Ha (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-luu-but-ngay-xanh-luu-ngoc-ha/Luu%20But%20Ngay%20Xanh%20-%20Luu%20Ngoc%20Ha%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-neu-chung-minh-cach-tro-luu-anh-loan",
+      "song": "Neu Chung Minh Cach Tro",
+      "singer": "Luu Anh Loan",
+      "title": "Neu Chung Minh Cach Tro - Luu Anh Loan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-neu-chung-minh-cach-tro-luu-anh-loan/Neu%20Chung%20Minh%20Cach%20Tro%20-%20Luu%20Anh%20Loan%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
