@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-11",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-* and vn-karaoke-b500-*",
-  "count": 67,
+  "count": 70,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -380,6 +380,22 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-da-khuc-cho-tinh-nhan-dam-vinh-hung",
+      "song": "Da Khuc Cho Tinh Nhan",
+      "singer": "Dam Vinh Hung",
+      "title": "Da Khuc Cho Tinh Nhan - Dam Vinh Hung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-da-khuc-cho-tinh-nhan-dam-vinh-hung/Da%20Khuc%20Cho%20Tinh%20Nhan%20-%20Dam%20Vinh%20Hung%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-dap-vo-cay-dan-quang-le",
+      "song": "Dap Vo Cay Dan",
+      "singer": "Quang Le",
+      "title": "Dap Vo Cay Dan - Quang Le (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dap-vo-cay-dan-quang-le/Dap%20Vo%20Cay%20Dan%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-dem-buon-tinh-le-quang-le",
       "song": "Dem Buon Tinh Le",
       "singer": "Quang Le",
@@ -489,6 +505,14 @@
       "singer": "Tuan Ngoc",
       "title": "Rieng Mot Goc Troi - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-rieng-mot-goc-troi-tuan-ngoc/Rieng%20Mot%20Goc%20Troi%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-sao-anh-no-danh-quen-thanh-tuyen",
+      "song": "Sao Anh No Danh Quen",
+      "singer": "Thanh Tuyen",
+      "title": "Sao Anh No Danh Quen - Thanh Tuyen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-sao-anh-no-danh-quen-thanh-tuyen/Sao%20Anh%20No%20Danh%20Quen%20-%20Thanh%20Tuyen%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
