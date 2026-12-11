@@ -24403,31 +24403,38 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-aia-ghitaleminhson-e737bb/track-07.mp3"
         }
       ]
     },
@@ -24927,43 +24934,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5/track-10.mp3"
         }
       ]
     },
@@ -25243,43 +25260,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2/track-10.mp3"
         }
       ]
     },
@@ -26659,43 +26686,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-imlang-saxophoneletanquoc-0330a1/track-10.mp3"
         }
       ]
     },
@@ -29431,75 +29468,93 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-14.mp3"
         },
         {
           "title": "track-15",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-15.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-15.mp3"
         },
         {
           "title": "track-16",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-16.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-16.mp3"
         },
         {
           "title": "track-17",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-17.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-17.mp3"
         },
         {
           "title": "track-18",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-18.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-18.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-18.mp3"
         }
       ]
     },
@@ -29683,7 +29738,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-audio-space-various-artists-chieu-ben-giao-duo-f2de29/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-audio-space-various-artists-chieu-ben-giao-duo-f2de29/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-audio-space-various-artists-chieu-ben-giao-duo-f2de29/track-01.mp3"
         }
       ]
     },
@@ -29699,59 +29755,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yeunguoinhuthedo-longnhat-b68ae8/track-14.mp3"
         }
       ]
     },
@@ -30479,39 +30549,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Neo Dau Ben Que",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-01.mp3"
         },
         {
           "title": "Ben Xua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-02.mp3"
         },
         {
           "title": "Giua Mac Tu Khoa Nghe Cau Ho Vi Dam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-03.mp3"
         },
         {
           "title": "Cau Ho Ben Bo Hien Luong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-04.mp3"
         },
         {
           "title": "Nho Dong Song Tuoi Tho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-05.mp3"
         },
         {
           "title": "Chi Tai Dong Song Da Tinh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-06.mp3"
         },
         {
           "title": "Con Song La",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-07.mp3"
         },
         {
           "title": "Loi Co May",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-08.mp3"
         },
         {
           "title": "Du Thuyen Tren Song Lam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benxua-honghanhv2-11e5db/track-09.mp3"
         }
       ]
     },
@@ -30575,43 +30654,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienmantinhanh-hoquang8-c79a36/track-10.mp3"
         }
       ]
     },
@@ -30627,43 +30716,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientrangphale-camly-c55ef9/track-10.mp3"
         }
       ]
     },
@@ -30679,7 +30778,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bien-tinh-cd-016-v-a-chung-ta-ra-di-mang-theo--67e582/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bien-tinh-cd-016-v-a-chung-ta-ra-di-mang-theo--67e582/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bien-tinh-cd-016-v-a-chung-ta-ra-di-mang-theo--67e582/track-01.mp3"
         }
       ]
     },
@@ -30695,47 +30795,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-camly-2d0092/track-11.mp3"
         }
       ]
     },
@@ -30751,51 +30862,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencan-baoyen-eaede9/track-12.mp3"
         }
       ]
     },
@@ -30811,51 +30934,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-boithetayeunhau-vuquocvietandfriends-7b74b8/track-12.mp3"
         }
       ]
     },
@@ -30927,39 +31062,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bosuutap09-khoiminh-e636d8/track-09.mp3"
         }
       ]
     },
@@ -31079,43 +31223,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bovo-tuanhiep-e55c87/track-10.mp3"
         }
       ]
     },
@@ -31131,39 +31285,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocphieubong-minhquan-71599a/track-09.mp3"
         }
       ]
     },
@@ -31595,43 +31758,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cali001-c580b4/track-10.mp3"
         }
       ]
     },
@@ -31647,43 +31820,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cakhucvancao-anhtuyet-0cefde/track-10.mp3"
         }
       ]
     },
@@ -32087,43 +32270,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357/track-10.mp3"
         }
       ]
     },
@@ -32139,39 +32332,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camthu-thanhhoai-7e5b97/track-09.mp3"
         }
       ]
     },
@@ -32187,43 +32389,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Khat Vong Binh Minh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-01.mp3"
         },
         {
           "title": "Tinh Em Mai Trao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-02.mp3"
         },
         {
           "title": "Hanh Phuc Quanh Ta",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-03.mp3"
         },
         {
           "title": "Em Khong Muon Co Don",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-04.mp3"
         },
         {
           "title": "Lang Thang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-05.mp3"
         },
         {
           "title": "Van Hoai Yeu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-06.mp3"
         },
         {
           "title": "Thap Sang Hy Vong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-07.mp3"
         },
         {
           "title": "Canh Hoa Hien",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-08.mp3"
         },
         {
           "title": "Tinh Em Mai Trao - Instrumental",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-09.mp3"
         },
         {
           "title": "Thap Sang Hy Vong - Instrumental",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoahien-dieuhien-15ace4/track-10.mp3"
         }
       ]
     },
@@ -32239,39 +32451,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cannhanho-nsmaixuanvy-4a648f/track-09.mp3"
         }
       ]
     },
@@ -32347,47 +32568,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoayeu-thachthao-d13aaf/track-11.mp3"
         }
       ]
     },
@@ -32403,71 +32635,88 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-14.mp3"
         },
         {
           "title": "track-15",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-15.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-15.mp3"
         },
         {
           "title": "track-16",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-16.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-16.mp3"
         },
         {
           "title": "track-17",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-17.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhlandai-donglan-canhlandai-donglan-743629/track-17.mp3"
         }
       ]
     },
@@ -32483,47 +32732,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauchuyen-hoaiphuong-274bbd/track-11.mp3"
         }
       ]
     },
@@ -32539,43 +32799,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cauvongsaumua-caothaison-758d46/track-10.mp3"
         }
       ]
     },
@@ -32591,51 +32861,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-caytrucxinh-thuyhuong-02a9a1/track-12.mp3"
         }
       ]
     },
@@ -32651,35 +32933,43 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chandungthoigian-quanglyquynhlien-f00be1/track-08.mp3"
         }
       ]
     },
@@ -32695,39 +32985,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Nguoi Ngoai Pho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-01.mp3"
         },
         {
           "title": "Sau Tim Thiep Hong - song ca Che Phong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-02.mp3"
         },
         {
           "title": "Nho Nguoi Yeu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-03.mp3"
         },
         {
           "title": "Bac Trang Lua Hong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-04.mp3"
         },
         {
           "title": "Cay Cau Dua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-05.mp3"
         },
         {
           "title": "Giot Le Dai Trang - song ca Dinh Van",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-06.mp3"
         },
         {
           "title": "Lan Va Diep",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-07.mp3"
         },
         {
           "title": "Mat Nhau Roi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-08.mp3"
         },
         {
           "title": "LK Dem Cuoi_Gian Hon - song ca Ngoc Son",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanhbolero-phuongthanh-362f8c/track-09.mp3"
         }
       ]
     },
@@ -32743,43 +33042,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaoemchaoxinhtuoi-thuphuong-119e67/track-10.mp3"
         }
       ]
     },
@@ -32795,55 +33104,68 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-changtraiviet-conglam-3cfadb/track-13.mp3"
         }
       ]
     },
@@ -32911,11 +33233,13 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cham-phamthuha-fd50a5/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cham-phamthuha-fd50a5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cham-phamthuha-fd50a5/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cham-phamthuha-fd50a5/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cham-phamthuha-fd50a5/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cham-phamthuha-fd50a5/track-02.mp3"
         }
       ]
     },
@@ -32983,35 +33307,43 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Chay Di Song Oi - Hong Hanh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-01.mp3"
         },
         {
           "title": "Ho Tren Nui - Quang Ly",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-02.mp3"
         },
         {
           "title": "Con Song Tuoi Tho - Cao Minh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-03.mp3"
         },
         {
           "title": "Mat Troi Bien Cat Va Em - My Hanh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-04.mp3"
         },
         {
           "title": "Nhung Co Gai Quan Ho - Trung Anh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-05.mp3"
         },
         {
           "title": "Loi Nguyen Cua Tinh Yeu - Cao Minh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-06.mp3"
         },
         {
           "title": "Nguoi Di Tam Dao - Duy Thuong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-07.mp3"
         },
         {
           "title": "Noi Ao Cham Ho Xanh Ba Be - Xuan Ai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94/track-08.mp3"
         }
       ]
     },
@@ -33027,7 +33359,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd046-hoatrangvuoncu-4b7737/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd046-hoatrangvuoncu-4b7737/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd046-hoatrangvuoncu-4b7737/track-01.mp3"
         }
       ]
     },
@@ -33043,11 +33376,13 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd035-chiecbongbendoi-cbe10c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd035-chiecbongbendoi-cbe10c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd035-chiecbongbendoi-cbe10c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd035-chiecbongbendoi-cbe10c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd035-chiecbongbendoi-cbe10c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd035-chiecbongbendoi-cbe10c/track-02.mp3"
         }
       ]
     },
@@ -33063,47 +33398,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieclathuphai-thaihoa-e6888e/track-11.mp3"
         }
       ]
     },
@@ -33119,43 +33465,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieu-tren-pha-tam-giang-11b08c/track-10.mp3"
         }
       ]
     },
@@ -33223,11 +33579,13 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd051-motlanlobuoc-12949a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd051-motlanlobuoc-12949a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd051-motlanlobuoc-12949a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd051-motlanlobuoc-12949a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd051-motlanlobuoc-12949a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaucd051-motlanlobuoc-12949a/track-02.mp3"
         }
       ]
     },
@@ -33243,39 +33601,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunay0coem-saxophonedonghoa-163cfb/track-09.mp3"
         }
       ]
     },
@@ -33343,43 +33710,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunaykhongcoem-xuanphu-614baa/track-10.mp3"
         }
       ]
     },
@@ -33395,47 +33772,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemvacunglachoanh-quangly-1cd23d/track-11.mp3"
         }
       ]
     },
@@ -33451,43 +33839,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bolero-maiquochuysen2-8fd184/track-10.mp3"
         }
       ]
     },
@@ -33503,43 +33901,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chamvaodem-tktranviettan-a80353/track-10.mp3"
         }
       ]
     },
@@ -33555,43 +33963,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Co Mot Dong Song Da Qua Doi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-01.mp3"
         },
         {
           "title": "Hoa Vang May Do",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-02.mp3"
         },
         {
           "title": "Cho Doi Chut On",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-03.mp3"
         },
         {
           "title": "Toi Dang Lang Nghe",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-04.mp3"
         },
         {
           "title": "Chiec La Thu Phai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-05.mp3"
         },
         {
           "title": "Nho Mua Thu Ha Noi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-06.mp3"
         },
         {
           "title": "Co Nghe Doi Nghieng",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-07.mp3"
         },
         {
           "title": "Quynh Huong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-08.mp3"
         },
         {
           "title": "Co Nhung Con Duong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-09.mp3"
         },
         {
           "title": "Mot Coi Di Ve",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chodoichuton-trinhvinhtrinhtrinhcongson-00a4bf/track-10.mp3"
         }
       ]
     },
@@ -33607,43 +34025,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-10.mp3"
         }
       ]
     },
@@ -33659,47 +34087,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1/track-11.mp3"
         }
       ]
     },
@@ -33715,43 +34154,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-10.mp3"
         }
       ]
     },
@@ -33767,47 +34216,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotnho-duongquochung-2a0500/track-11.mp3"
         }
       ]
     },
@@ -33823,51 +34283,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuctetdauxuan2009-camlyhoailinhquocdai-33a5cb/track-12.mp3"
         }
       ]
     },
@@ -33999,39 +34471,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chunhatbuon-nhungcakhucbattu-42385a/track-09.mp3"
         }
       ]
     },
@@ -34047,11 +34528,13 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyen-tinh-lan-va-diep-full-702756/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyen-tinh-lan-va-diep-full-702756/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyen-tinh-lan-va-diep-full-702756/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyen-tinh-lan-va-diep-full-702756/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyen-tinh-lan-va-diep-full-702756/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyen-tinh-lan-va-diep-full-702756/track-02.mp3"
         }
       ]
     },
@@ -34067,43 +34550,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Cho Em Mot Ngay - Thanh Lam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-01.mp3"
         },
         {
           "title": "The Roi - Thanh Long Bass",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-02.mp3"
         },
         {
           "title": "Cuoi Cung Cho Mot Tinh Yeu - Thanh Lam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-03.mp3"
         },
         {
           "title": "Noi Buon - My Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-04.mp3"
         },
         {
           "title": "May Xua - Hong Nhung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-05.mp3"
         },
         {
           "title": "Mot Coi Di Ve - Thanh Lam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-06.mp3"
         },
         {
           "title": "Im Lang - Hong Nhung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-07.mp3"
         },
         {
           "title": "Mat Troi Em Diu - Thanh Lam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-08.mp3"
         },
         {
           "title": "Chuyen Binh Thuong Cuoi Cung - My Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-09.mp3"
         },
         {
           "title": "Xin Mat Troi Ngu Yen - My Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-comotchieunhuthe-dihavina-2ae42d/track-10.mp3"
         }
       ]
     },
@@ -34119,43 +34612,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-conmainhungkhuctinhca-phuongdung-303406/track-10.mp3"
         }
       ]
     },
@@ -34171,51 +34674,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhenho-quachthanhdanh-e6e0b0/track-12.mp3"
         }
       ]
     },
@@ -34283,43 +34798,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Hon Vong Phu 1_2_3 - Top Nam Nu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-01.mp3"
         },
         {
           "title": "Dem Dong - Cam Van",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-02.mp3"
         },
         {
           "title": "Gai Xuan - Hong Ngoc",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-03.mp3"
         },
         {
           "title": "Loi Du Tu - Thuy Duong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-04.mp3"
         },
         {
           "title": "Giot Mua Thu - Lan Ngoc",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-05.mp3"
         },
         {
           "title": "Lang Toi - Bao Yen",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-06.mp3"
         },
         {
           "title": "Co Hang Ca Phe - Khac Dung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-07.mp3"
         },
         {
           "title": "Suoi Mo - Lan Ngoc",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-08.mp3"
         },
         {
           "title": "Trang Sang Vuon Che - Thu Hien",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-09.mp3"
         },
         {
           "title": "Son Nu Ca - Nhat Sinh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cohangcaphe-mauthoigianv3-d62f10/track-10.mp3"
         }
       ]
     },
@@ -34335,43 +34860,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Dieu Gian Di - Le Dung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-01.mp3"
         },
         {
           "title": "Mot Dai Kho Mot Toi - Thu Phuong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-02.mp3"
         },
         {
           "title": "Muon - My Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-03.mp3"
         },
         {
           "title": "Tinh Khuc 24 - Hong Nhung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-04.mp3"
         },
         {
           "title": "Trong Con Mua - Ngoc Anh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-05.mp3"
         },
         {
           "title": "Chuyen Binh Thuong So 7 - My Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-06.mp3"
         },
         {
           "title": "Bien Noi Nho Va Em - Thu Phuong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-07.mp3"
         },
         {
           "title": "Giot Nuoc Mat Dau Tien - Thanh Lam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-08.mp3"
         },
         {
           "title": "Bong Chu - My Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-09.mp3"
         },
         {
           "title": "Bang Quo - Le Dung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-daikhotoi-phuquangv2-93afe3/track-10.mp3"
         }
       ]
     },
@@ -34387,43 +34922,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Niem Khuc Cuoi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-01.mp3"
         },
         {
           "title": "Co Ua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-02.mp3"
         },
         {
           "title": "Toi Di Giua Hoang Hon",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-03.mp3"
         },
         {
           "title": "Mot Lan Dang Do",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-04.mp3"
         },
         {
           "title": "Vet Thuong Cuoi Cung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-05.mp3"
         },
         {
           "title": "Thuong Nhau Ngay Mua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-06.mp3"
         },
         {
           "title": "Sao Em No Danh Quen",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-07.mp3"
         },
         {
           "title": "Ao Lua Ha Dong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-08.mp3"
         },
         {
           "title": "Nang Chieu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-09.mp3"
         },
         {
           "title": "Tinh Khuc Chieu Mua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-coua-quangha-1f9bc9/track-10.mp3"
         }
       ]
     },
@@ -34855,35 +35400,43 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd2-e6bcb5/track-08.mp3"
         }
       ]
     },
@@ -36639,67 +37192,83 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-14.mp3"
         },
         {
           "title": "track-15",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-15.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-15.mp3"
         },
         {
           "title": "track-16",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-16.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-con-mai-dam-me-duy-manh-4ece7c/track-16.mp3"
         }
       ]
     },
@@ -37027,43 +37596,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946/track-10.mp3"
         }
       ]
     },
@@ -37223,39 +37802,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dauchamhoi-cola-4d301d/track-09.mp3"
         }
       ]
     },
@@ -37323,43 +37911,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demnhotrangsaigon-thaithanh-016e29/track-10.mp3"
         }
       ]
     },
@@ -37375,43 +37973,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Dat Nuoc",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-01.mp3"
         },
         {
           "title": "Mot Doi Nguoi Mot Rung Cay",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-02.mp3"
         },
         {
           "title": "Mat Troi Be Con",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-03.mp3"
         },
         {
           "title": "Nhanh Lan Rung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-04.mp3"
         },
         {
           "title": "Mua Xuan",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-05.mp3"
         },
         {
           "title": "Dem Thanh Pho Day Sao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-06.mp3"
         },
         {
           "title": "Nho Ve Ha Noi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-07.mp3"
         },
         {
           "title": "Thanh Pho Tinh Yeu Va Noi Nho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-08.mp3"
         },
         {
           "title": "Noi Vong Tay Lon",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-09.mp3"
         },
         {
           "title": "Bai Ca Khong Quen",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demthanhphodaysao-quangdung-wav-f2fd4a/track-10.mp3"
         }
       ]
     },
@@ -37487,43 +38095,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dieu-huong-bai-tinh-ca-cua-em-2003-cb83b1/track-10.mp3"
         }
       ]
     },
@@ -37595,55 +38213,68 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-diem-xua-noel-noel-30448d/track-13.mp3"
         }
       ]
     },
@@ -37779,43 +38410,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doi-mat-nguoi-son-tay-phoi-pha-cd1-fbaaff/track-10.mp3"
         }
       ]
     },
@@ -39191,43 +39832,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-demmomuadong-dinhnguyen-f0b8cb/track-10.mp3"
         }
       ]
     },
@@ -39635,43 +40286,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Tinh Nghe Si - Anh Tuyet",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-01.mp3"
         },
         {
           "title": "Ta Ao Xanh - Bich Hong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-02.mp3"
         },
         {
           "title": "Gui Nguoi Em Gai - Anh Tuyet",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-03.mp3"
         },
         {
           "title": "La Thu - Lan Ngoc",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-04.mp3"
         },
         {
           "title": "Canh Hoa Duyen Kiep - Anh Tuyet",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-05.mp3"
         },
         {
           "title": "Chuyen Ben - Thanh Long",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-06.mp3"
         },
         {
           "title": "La Do Muon Chieu - Anh Tuyet",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-07.mp3"
         },
         {
           "title": "Goi Gio Cho May Ngan Bay - Thu Ha",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-08.mp3"
         },
         {
           "title": "Thu Quyen Ru - Tram Tu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-09.mp3"
         },
         {
           "title": "Vinh Biet - Anh Tuyet",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-goigiochomaynganbay-doanchuantulinh-b65ccf/track-10.mp3"
         }
       ]
     },
@@ -40003,43 +40664,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Hoi Nguoi Doi Gian",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-01.mp3"
         },
         {
           "title": "Duyen So Cam Ca",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-02.mp3"
         },
         {
           "title": "Dong Tim",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-03.mp3"
         },
         {
           "title": "Noi Dau Trong Tim",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-04.mp3"
         },
         {
           "title": "Khoang Cach",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-05.mp3"
         },
         {
           "title": "Loi Tu Biet Tinh Yeu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-06.mp3"
         },
         {
           "title": "Ngu Di Em",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-07.mp3"
         },
         {
           "title": "Vi Ngot Doi Moi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-08.mp3"
         },
         {
           "title": "Noi Dau Trong Tim (remix)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-09.mp3"
         },
         {
           "title": "Chan Tinh (remix)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoinguoidoigian-vantruongv4-aeee55/track-10.mp3"
         }
       ]
     },
@@ -40711,51 +41382,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hxcd11-thai-thanh-nghin-trung-xa-cach-5ce16d/track-12.mp3"
         }
       ]
     },
@@ -40847,43 +41530,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-k-entertainment-013-phi-nhung-bot-mua-ae54ed/track-10.mp3"
         }
       ]
     },
@@ -41195,39 +41888,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Nguoi Ngoai Pho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-01.mp3"
         },
         {
           "title": "Thu Sau",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-02.mp3"
         },
         {
           "title": "Hoa Muoi Gio",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-03.mp3"
         },
         {
           "title": "Go Cua Trai Tim - song ca Le Anh Dung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-04.mp3"
         },
         {
           "title": "Ban Tinh Cuoi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-05.mp3"
         },
         {
           "title": "Mua Rung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-06.mp3"
         },
         {
           "title": "Thuong Hoai Ngan Nam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-07.mp3"
         },
         {
           "title": "Nhung Doi Hoa Sim",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-08.mp3"
         },
         {
           "title": "Dam Cuoi Tren Duong Que - song ca Le Anh Dung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lang-thanhlevol2-6860ee/track-09.mp3"
         }
       ]
     },
@@ -41943,43 +42645,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mai-ngoc-khanh-34-xuan-hop-mat-7c68f1/track-10.mp3"
         }
       ]
     },
@@ -41995,43 +42707,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-melodiesoftime-mytam-e06002/track-10.mp3"
         }
       ]
     },
@@ -42047,7 +42769,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mhcd241-chuyentinhhoabuom-theson-58e8c5/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mhcd241-chuyentinhhoabuom-theson-58e8c5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mhcd241-chuyentinhhoabuom-theson-58e8c5/track-01.mp3"
         }
       ]
     },
@@ -42063,43 +42786,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-megocong-baoyen-1db13b/track-10.mp3"
         }
       ]
     },
@@ -42167,7 +42900,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mhcd346-mienqueyeudau-thachthaongochai-09441e/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mhcd346-mienqueyeudau-thachthaongochai-09441e/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-mhcd346-mienqueyeudau-thachthaongochai-09441e/track-01.mp3"
         }
       ]
     },
@@ -42235,43 +42969,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muathukhongtrolai-mylinh-d364c4/track-10.mp3"
         }
       ]
     },
@@ -42287,43 +43031,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-motthoiyeunhau-hoami-d81c60/track-10.mp3"
         }
       ]
     },
@@ -42339,43 +43093,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-muatrenphohue-baoyen-71c0f4/track-10.mp3"
         }
       ]
     },
@@ -42599,43 +43363,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngaychoem-dinhnguyen-vuquocviet-033e66/track-10.mp3"
         }
       ]
     },
@@ -42651,43 +43425,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nang-enterprises-13-5f9ed4/track-10.mp3"
         }
       ]
     },
@@ -43287,43 +44071,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngochuecd-dongxanh-2d6cf6/track-10.mp3"
         }
       ]
     },
@@ -43339,43 +44133,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngodautinhda-honghanh-ac8bcf/track-10.mp3"
         }
       ]
     },
@@ -43391,39 +44195,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngovangxonxao-trongtan-97f9e6/track-09.mp3"
         }
       ]
     },
@@ -43439,43 +44252,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoiyeutoikhoc-lamtruong-6ab1c1/track-10.mp3"
         }
       ]
     },
@@ -43543,59 +44366,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa/track-14.mp3"
         }
       ]
     },
@@ -43739,55 +44576,68 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguoihaique-dantruong-d22b5c/track-13.mp3"
         }
       ]
     },
@@ -43855,31 +44705,38 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhatthuc1-tranthuha-20ed1a/track-07.mp3"
         }
       ]
     },
@@ -44055,43 +44912,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhovequehuong-nguyentam-f35e48/track-10.mp3"
         }
       ]
     },
@@ -44107,43 +44974,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhomechosinhnhatlancuoi-huonglanduongngocthai-4c9677/track-10.mp3"
         }
       ]
     },
@@ -44315,35 +45192,43 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungconmuavothuong-mocquockhanh-8f07a9/track-08.mp3"
         }
       ]
     },
@@ -44423,51 +45308,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247/track-12.mp3"
         }
       ]
     },
@@ -44483,59 +45380,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhungkhuctinhca-nhacsihoangtrang-a7ebb5/track-14.mp3"
         }
       ]
     },
@@ -44603,39 +45514,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noibinhyen-thanhlam-6f29b7/track-09.mp3"
         }
       ]
     },
@@ -44651,43 +45571,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Em Di Bo Mac Con Duong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-01.mp3"
         },
         {
           "title": "Ra Dong Giua Ngo",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-02.mp3"
         },
         {
           "title": "Xin Tra No Nguoi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-03.mp3"
         },
         {
           "title": "Bong Khong La Bong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-04.mp3"
         },
         {
           "title": "Toi Oi Dung Tuyet Vong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-05.mp3"
         },
         {
           "title": "Co Mot Ngay Nhu The",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-06.mp3"
         },
         {
           "title": "Hoa Xuan Ca",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-07.mp3"
         },
         {
           "title": "Nhu Tieng Tho Dai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-08.mp3"
         },
         {
           "title": "Hom Nay Toi Nghe",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-09.mp3"
         },
         {
           "title": "Chiec La Thu Phai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhutiengthodai-trinhcongson-e62b50/track-10.mp3"
         }
       ]
     },
@@ -44703,59 +45633,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-no-phamtruong-f8788e/track-14.mp3"
         }
       ]
     },
@@ -44771,43 +45715,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noicuoinoicodon-xuanphu-6bffe1/track-10.mp3"
         }
       ]
     },
@@ -44823,59 +45777,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-niukeohaybuongtay-phandinhtung-2c2ee5/track-14.mp3"
         }
       ]
     },
@@ -44891,43 +45859,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-noinhomuadong-quangly-71f152/track-10.mp3"
         }
       ]
     },
@@ -45047,43 +46025,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nqcd-02-noel-noel-afc3f1/track-10.mp3"
         }
       ]
     },
@@ -45099,43 +46087,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nv-cd-44-33442e/track-10.mp3"
         }
       ]
     },
@@ -45151,31 +46149,38 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phovaem-tonthatson-025493/track-07.mp3"
         }
       ]
     },
@@ -45527,39 +46532,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-quang-dung-ru-mai-ngan-nam-0787b1/track-09.mp3"
         }
       ]
     },
@@ -46919,47 +47933,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieunhoem-dinhnguyen-b741d5/track-11.mp3"
         }
       ]
     },
@@ -46975,43 +48000,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-kim-dang-cds-kim-dang-pre-75-1b-a8e08b/track-10.mp3"
         }
       ]
     },
@@ -47199,35 +48234,43 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phoipha-ngoquangvinh-7a7cc8/track-08.mp3"
         }
       ]
     },
@@ -47243,51 +48286,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Cho Con - Thanh Mai_Tuan Tung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-01.mp3"
         },
         {
           "title": "Loi Me Ru - Thanh Mai_Phuong Trang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-02.mp3"
         },
         {
           "title": "Khuc Ru",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-03.mp3"
         },
         {
           "title": "Ky Niem",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-04.mp3"
         },
         {
           "title": "Ca Dao Me - Thanh Mai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-05.mp3"
         },
         {
           "title": "Loi Ru Cho Con",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-06.mp3"
         },
         {
           "title": "Ngay Xua Hoang Thi - voi Phuong Trang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-07.mp3"
         },
         {
           "title": "Ngay Em Hat",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-08.mp3"
         },
         {
           "title": "Gia Dinh - PVy_TTung_TMai_PTrang_TMinh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-09.mp3"
         },
         {
           "title": "Xin Cho Toi - voi Thanh Mai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-10.mp3"
         },
         {
           "title": "60 Nam Cuoc Doi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-11.mp3"
         },
         {
           "title": "Thuong Nhau Ngay Mua - voi Tuan Tung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phuongvy20-2-thefamilyalbum-7ad2c8/track-12.mp3"
         }
       ]
     },
@@ -47459,43 +48514,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Roi Day Anh Se Dua Em Ve Nha",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-01.mp3"
         },
         {
           "title": "Ai Len Xu Hoa Dao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-02.mp3"
         },
         {
           "title": "Mat Le Cho Nguoi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-03.mp3"
         },
         {
           "title": "Khi Nguoi Yeu Toi Khoc",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-04.mp3"
         },
         {
           "title": "Nha Trang Ngay Ve",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-05.mp3"
         },
         {
           "title": "Lanh Lung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-06.mp3"
         },
         {
           "title": "Thu Quyen Ru",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-07.mp3"
         },
         {
           "title": "Con Thuyen Khong Ben",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-08.mp3"
         },
         {
           "title": "Ao Lua Ha Dong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-09.mp3"
         },
         {
           "title": "Tinh Ca",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-roidayanhse-leanhv2-a28bc5/track-10.mp3"
         }
       ]
     },
@@ -47663,43 +48728,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Chieu Xuan - Minh Tuyet",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-01.mp3"
         },
         {
           "title": "Vui Trong Mua Cuoi - Kieu Oanh_Tan Hoang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-02.mp3"
         },
         {
           "title": "Ao Hoa - Manh Dinh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-03.mp3"
         },
         {
           "title": "Ruou Cuoi Ngay Xuan - Hoai Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-04.mp3"
         },
         {
           "title": "Don Tet - Phi Nhung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-05.mp3"
         },
         {
           "title": "Ra Gieng Anh Cuoi Em - Huong Lan_Hoai Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-06.mp3"
         },
         {
           "title": "Anh Cho Em Mua Xuan - Manh Quynh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-07.mp3"
         },
         {
           "title": "Uoc Nguyen Dau Xuan - Manh Quynh_My Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-08.mp3"
         },
         {
           "title": "Don Xuan Nay Nho Xuan Xua - My Linh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-09.mp3"
         },
         {
           "title": "LK Mua Xuan Oi_Tinh Xuan - My Linh_Gia Huy_Diep Thanh Thanh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruoucuoingayxuan-rangdong-e59343/track-10.mp3"
         }
       ]
     },
@@ -47811,71 +48886,88 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-14.mp3"
         },
         {
           "title": "track-15",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-15.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-15.mp3"
         },
         {
           "title": "track-16",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-16.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-16.mp3"
         },
         {
           "title": "track-17",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-17.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ruby20-gianghongngoc-b0d54a/track-17.mp3"
         }
       ]
     },
@@ -47943,35 +49035,43 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Gian Ma Thuong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-01.mp3"
         },
         {
           "title": "Xa Khoi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-02.mp3"
         },
         {
           "title": "Dua Em Ve Kien Giang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-03.mp3"
         },
         {
           "title": "Gui Hue",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-04.mp3"
         },
         {
           "title": "Doi Mat Do Ngang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-05.mp3"
         },
         {
           "title": "Dung Vi Em La Bien",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-06.mp3"
         },
         {
           "title": "Gieng Que",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-07.mp3"
         },
         {
           "title": "Song Oi Dung Chay",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca/track-08.mp3"
         }
       ]
     },
@@ -48279,39 +49379,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tatu-nhungtinhkhuctienchien-46a47d/track-09.mp3"
         }
       ]
     },
@@ -48591,51 +49700,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Tha Lam Hat Mua Bay",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-01.mp3"
         },
         {
           "title": "Cung Em Vui Dem Nay",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-02.mp3"
         },
         {
           "title": "Ngay Em Di",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-03.mp3"
         },
         {
           "title": "Con Mua Lao Xao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-04.mp3"
         },
         {
           "title": "Noi Mua Thu Bat Dau",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-05.mp3"
         },
         {
           "title": "Co Phai Em Mua Thu Ha Noi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-06.mp3"
         },
         {
           "title": "Con Gai Bay Gio",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-07.mp3"
         },
         {
           "title": "Khi Tinh Yeu Da Mat",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-08.mp3"
         },
         {
           "title": "Lung Linh Hat Mua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-09.mp3"
         },
         {
           "title": "Dong Song Lo Dang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-10.mp3"
         },
         {
           "title": "My Heart Will Go On (techno version)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-11.mp3"
         },
         {
           "title": "Tha Lam Hat Mua Bay - Instrumental",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thalamhatmuabay-thuphuong-57fe50/track-12.mp3"
         }
       ]
     },
@@ -48703,7 +49824,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thaihiencd01-huyenthoai-fefa3d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thaihiencd01-huyenthoai-fefa3d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thaihiencd01-huyenthoai-fefa3d/track-01.mp3"
         }
       ]
     },
@@ -48859,7 +49981,8 @@ window.ARCHIVE_AUDIOPHILE = {
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thanh-le-khuc-hoai-huong-61ec03/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thanh-le-khuc-hoai-huong-61ec03/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thanh-le-khuc-hoai-huong-61ec03/track-10.mp3"
         }
       ]
     },
@@ -48927,39 +50050,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Bai Ca Tren Nui",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-01.mp3"
         },
         {
           "title": "Huong Hoi Xu Lang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-02.mp3"
         },
         {
           "title": "Nguoi Dep Thai Nguyen",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-03.mp3"
         },
         {
           "title": "Dieu Xoe Thuong Nhau",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-04.mp3"
         },
         {
           "title": "Tu Tren Dinh Nui",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-05.mp3"
         },
         {
           "title": "Chiec Dan Moi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-06.mp3"
         },
         {
           "title": "Sin Ho Que Anh Va Em - song ca Luong Huy",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-07.mp3"
         },
         {
           "title": "Chi Mai Xuong Cho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-08.mp3"
         },
         {
           "title": "Thuong Ve Xu Hoa Dao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongvexuhoadao-honghanhv1-060306/track-09.mp3"
         }
       ]
     },
@@ -48975,39 +50107,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Cat Bui",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-01.mp3"
         },
         {
           "title": "Diem Xua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-02.mp3"
         },
         {
           "title": "Loi Buon Thanh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-03.mp3"
         },
         {
           "title": "Thuong Mot Nguoi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-04.mp3"
         },
         {
           "title": "Tinh Xa",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-05.mp3"
         },
         {
           "title": "Rung Xua Da Khep",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-06.mp3"
         },
         {
           "title": "Uot Mi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-07.mp3"
         },
         {
           "title": "Bien Nho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-08.mp3"
         },
         {
           "title": "Ca Dao Me",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-phuongthanh-4023ad/track-09.mp3"
         }
       ]
     },
@@ -49023,51 +50164,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Thien Duong Vang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-01.mp3"
         },
         {
           "title": "Tinh Yeu Dau Tien",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-02.mp3"
         },
         {
           "title": "Co Bao Gio",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-03.mp3"
         },
         {
           "title": "Tai Sao? Why",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-04.mp3"
         },
         {
           "title": "Cang Xa Cang Yeu - song ca Thanh Thao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-05.mp3"
         },
         {
           "title": "Dan Ong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-06.mp3"
         },
         {
           "title": "Dung Chia Tay",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-07.mp3"
         },
         {
           "title": "Chuc Mung Sinh Nhat",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-08.mp3"
         },
         {
           "title": "Ban Than",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-09.mp3"
         },
         {
           "title": "Gio Ta Chi Mot Minh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-10.mp3"
         },
         {
           "title": "Trang Khuyet",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-11.mp3"
         },
         {
           "title": "Lac Buoc Tinh Yeu - song ca Cam Ly",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thienduongvang-dantruongv23-e29e4e/track-12.mp3"
         }
       ]
     },
@@ -49083,43 +50236,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Toi Oi Dung Tuyet Vong - Le Dung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-01.mp3"
         },
         {
           "title": "Tieng Song Bien - Hong Nhung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-02.mp3"
         },
         {
           "title": "Thuong Mot Nguoi - Phuong Thao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-03.mp3"
         },
         {
           "title": "Cho Mot Nguoi Tinh Xa - Ngoc Anh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-04.mp3"
         },
         {
           "title": "La Thu - Le Dung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-05.mp3"
         },
         {
           "title": "Tinh Khuc Chieu Mua - Thu Ha",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-06.mp3"
         },
         {
           "title": "Roi Nhu Da Ngay Ngo - Le Dung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-07.mp3"
         },
         {
           "title": "Ve Voi Em - Thanh Lam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-08.mp3"
         },
         {
           "title": "Ngay Mua Hay Den Voi Em - Hong Nhung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-09.mp3"
         },
         {
           "title": "Rock Buon - Ngoc Anh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuongmotnguoi-716b21/track-10.mp3"
         }
       ]
     },
@@ -49187,7 +50350,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuong-haphuongandfriends-2697bc/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuong-haphuongandfriends-2697bc/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thuong-haphuongandfriends-2697bc/track-01.mp3"
         }
       ]
     },
@@ -49335,7 +50499,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tienggio-danbauduonghuyenly-8b4ec8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tienggio-danbauduonghuyenly-8b4ec8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tienggio-danbauduonghuyenly-8b4ec8/track-01.mp3"
         }
       ]
     },
@@ -49351,51 +50516,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timlainguoixua-nsphamanhcuong-10444f/track-12.mp3"
         }
       ]
     },
@@ -49411,7 +50588,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timvenoinho-nguyenphuongthanh-f0c702/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timvenoinho-nguyenphuongthanh-f0c702/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-timvenoinho-nguyenphuongthanh-f0c702/track-01.mp3"
         }
       ]
     },
@@ -49427,43 +50605,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Lo Cung Dan",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-01.mp3"
         },
         {
           "title": "Huong Ve Ha Noi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-02.mp3"
         },
         {
           "title": "Dem Thu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-03.mp3"
         },
         {
           "title": "Dan Chim Viet",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-04.mp3"
         },
         {
           "title": "Nu Cuoi Son Cuoc",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-05.mp3"
         },
         {
           "title": "Tren Song Huong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-06.mp3"
         },
         {
           "title": "Oi Que Xua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-07.mp3"
         },
         {
           "title": "Trang Mo Ben Suoi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-08.mp3"
         },
         {
           "title": "Gio Mua Xuan Toi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-09.mp3"
         },
         {
           "title": "Tieng Thoi Gian",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tiengthoigian-ledung-af7630/track-10.mp3"
         }
       ]
     },
@@ -49479,51 +50667,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Tinh Chia Doi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-01.mp3"
         },
         {
           "title": "Don Phuong Mot Cuoc Tinh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-02.mp3"
         },
         {
           "title": "Thoi Ve Di",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-03.mp3"
         },
         {
           "title": "Nguoi Tinh Lac Loi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-04.mp3"
         },
         {
           "title": "Doi Nhe Theng Thang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-05.mp3"
         },
         {
           "title": "Xin Con Nho Nhau",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-06.mp3"
         },
         {
           "title": "Xe Thoi Gian",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-07.mp3"
         },
         {
           "title": "Trai Tim Hu Hao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-08.mp3"
         },
         {
           "title": "Am Trong Vong Tay",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-09.mp3"
         },
         {
           "title": "Anh Don Em Ve",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-10.mp3"
         },
         {
           "title": "Khuc Yeu Thuong Ron Rang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-11.mp3"
         },
         {
           "title": "Yeu Mot Minh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhchiadoixinconnhonhau-quachthanhdanh-b5fe19/track-12.mp3"
         }
       ]
     },
@@ -49539,43 +50739,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcontrongmat-thanhnganguyenhoangdung-d8153f/track-10.mp3"
         }
       ]
     },
@@ -49591,19 +50801,23 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tinhcollectioncd010-lkvietnamesetophits-lkchac-8ff4e3/track-04.mp3"
         }
       ]
     },
@@ -50575,43 +51789,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tutinhvoihue-dale-630770/track-10.mp3"
         }
       ]
     },
@@ -50903,43 +52127,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-13ngaytrendatphap-xuanhieu-f95cfe/track-10.mp3"
         }
       ]
     },
@@ -52055,39 +53289,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a/track-09.mp3"
         }
       ]
     },
@@ -54435,59 +55678,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Track 1",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-01.mp3"
         },
         {
           "title": "Track 2",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-02.mp3"
         },
         {
           "title": "Track 3",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-03.mp3"
         },
         {
           "title": "Track 4",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-04.mp3"
         },
         {
           "title": "Track 5",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-05.mp3"
         },
         {
           "title": "Track 6",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-06.mp3"
         },
         {
           "title": "Track 7",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-07.mp3"
         },
         {
           "title": "Track 8",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-08.mp3"
         },
         {
           "title": "Track 9",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-09.mp3"
         },
         {
           "title": "Track 10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-10.mp3"
         },
         {
           "title": "Track 11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-11.mp3"
         },
         {
           "title": "Track 12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-12.mp3"
         },
         {
           "title": "Track 13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-13.mp3"
         },
         {
           "title": "Track 14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-mua-noel-do-119b92/track-14.mp3"
         }
       ]
     },
@@ -54567,51 +55824,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-rutinhquenlang-tkquocdung-638302/track-12.mp3"
         }
       ]
     },
@@ -54627,7 +55896,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-song-trieulochatram-5ec909/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-song-trieulochatram-5ec909/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-song-trieulochatram-5ec909/track-01.mp3"
         }
       ]
     },
@@ -54695,47 +55965,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Trinh Cong Son Pho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-01.mp3"
         },
         {
           "title": "Trong Noi Dau Tinh Co",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-02.mp3"
         },
         {
           "title": "Chieu Mot Minh Qua Pho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-03.mp3"
         },
         {
           "title": "Yeu Dau Tan Theo",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-04.mp3"
         },
         {
           "title": "Nghe Nhung Tan Phai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-05.mp3"
         },
         {
           "title": "Tuong Rang Da Quen",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-06.mp3"
         },
         {
           "title": "Ben Doi Hiu Quanh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-07.mp3"
         },
         {
           "title": "Cat Bui Tinh Xa",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-08.mp3"
         },
         {
           "title": "Con Co Bao Ngay",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-09.mp3"
         },
         {
           "title": "Roi Nhu Da Ngay Ngo",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-10.mp3"
         },
         {
           "title": "Hoa Vang May Do",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinhcongsonpho-tanson-acae56/track-11.mp3"
         }
       ]
     },
@@ -54751,51 +56032,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Em Toi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-01.mp3"
         },
         {
           "title": "Vi Dang Tinh Yeu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-02.mp3"
         },
         {
           "title": "Tu Su",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-03.mp3"
         },
         {
           "title": "Doi Cho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-04.mp3"
         },
         {
           "title": "Tinh Ca Mua Thu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-05.mp3"
         },
         {
           "title": "Mua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-06.mp3"
         },
         {
           "title": "Tim Anh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-07.mp3"
         },
         {
           "title": "Thanh Pho Vang Anh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-08.mp3"
         },
         {
           "title": "Tinh Yeu Khong Loi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-09.mp3"
         },
         {
           "title": "Khat Vong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-10.mp3"
         },
         {
           "title": "Khat Vong - karaoke",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-11.mp3"
         },
         {
           "title": "Em Toi - karaoke",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tusu-thanhlam-wav-73294c/track-12.mp3"
         }
       ]
     },
@@ -54947,31 +56240,38 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-chaconvajazz-quyenvanminh-cd1-30f81c/track-07.mp3"
         }
       ]
     },
@@ -55287,31 +56587,38 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd1-cc469c/track-07.mp3"
         }
       ]
     },
@@ -55327,31 +56634,38 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-jazzvoicakhucvietnam-quyenvanminh-cd2-1e4e1c/track-07.mp3"
         }
       ]
     },
@@ -58788,67 +60102,67 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-01.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-01.mp3"
         },
         {
           "title": "Track 02",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-02.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-02.mp3"
         },
         {
           "title": "Track 03",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-03.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-03.mp3"
         },
         {
           "title": "Track 04",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-04.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-04.mp3"
         },
         {
           "title": "Track 05",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-05.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-05.mp3"
         },
         {
           "title": "Track 06",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-06.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-06.mp3"
         },
         {
           "title": "Track 07",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-07.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-07.mp3"
         },
         {
           "title": "Track 08",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-08.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-08.mp3"
         },
         {
           "title": "Track 09",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-09.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-09.mp3"
         },
         {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-10.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-10.mp3"
         },
         {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-11.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-11.mp3"
         },
         {
           "title": "Track 12",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-12.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-12.mp3"
         },
         {
           "title": "Track 13",
           "src": "https://archive.org/download/vn-audiophile-high-dj/track-13.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-high-dj/track-13.mp3"
         }
       ]
     },
@@ -59441,7 +60755,7 @@ window.ARCHIVE_AUDIOPHILE = {
         {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-10cd-nhac-organ-khong-loi-thap-nien-9x/track-01.wav",
-          "mp3": null
+          "mp3": "https://archive.org/download/vn-audiophile-10cd-nhac-organ-khong-loi-thap-nien-9x/track-01.mp3"
         }
       ]
     },
@@ -63885,43 +65199,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-saoanhnodanhquen-letanquoc-7b9dd8/track-10.mp3"
         }
       ]
     },
@@ -63993,43 +65317,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-thanhphobuon-letanquoc-942a1a/track-10.mp3"
         }
       ]
     },
@@ -64045,43 +65379,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tinhkhucbuon-letanquoc-e7d21f/track-10.mp3"
         }
       ]
     },
@@ -65217,63 +66561,78 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-14.mp3"
         },
         {
           "title": "track-15",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-15.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thangbom-nguyenhoangnam-30d833/track-15.mp3"
         }
       ]
     },
@@ -65869,11 +67228,13 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-quyenvanminhvabanbevoijazz-c320fa/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-quyenvanminhvabanbevoijazz-c320fa/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-quyenvanminhvabanbevoijazz-c320fa/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-quyenvanminhvabanbevoijazz-c320fa/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-quyenvanminhvabanbevoijazz-c320fa/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-quyenvanminhvabanbevoijazz-c320fa/track-02.mp3"
         }
       ]
     },
@@ -66605,59 +67966,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Rythm Of The Rain",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-01.mp3"
         },
         {
           "title": "Dahil Sayo",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-02.mp3"
         },
         {
           "title": "Summer Kisses Winter Tears",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-03.mp3"
         },
         {
           "title": "Blowing In The Wind",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-04.mp3"
         },
         {
           "title": "Winter Love",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-05.mp3"
         },
         {
           "title": "Ginnie Come Lately",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-06.mp3"
         },
         {
           "title": "River Of No Return",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-07.mp3"
         },
         {
           "title": "Love Letter In The Night",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-08.mp3"
         },
         {
           "title": "Maria My Own",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-09.mp3"
         },
         {
           "title": "Crying Rain",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-10.mp3"
         },
         {
           "title": "End Of The World",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-11.mp3"
         },
         {
           "title": "I Just Called To Say I Love You",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-12.mp3"
         },
         {
           "title": "Under The Boardwalk",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-13.mp3"
         },
         {
           "title": "Take Me Home Country Road",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268/track-14.mp3"
         }
       ]
     },
@@ -66673,59 +68048,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Amor Amor Amor",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-01.mp3"
         },
         {
           "title": "More Than I Can Say",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-02.mp3"
         },
         {
           "title": "Sunshine Love",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-03.mp3"
         },
         {
           "title": "Tell Laura I Love Her",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-04.mp3"
         },
         {
           "title": "I Love You Because",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-05.mp3"
         },
         {
           "title": "Moon River",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-06.mp3"
         },
         {
           "title": "Love Is Blue",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-07.mp3"
         },
         {
           "title": "I Can't Stop Loving You",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-08.mp3"
         },
         {
           "title": "I Will Follow Him",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-09.mp3"
         },
         {
           "title": "Blue Spanish Eyes",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-10.mp3"
         },
         {
           "title": "Roses Are Red",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-11.mp3"
         },
         {
           "title": "Girl You Are My Love",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-12.mp3"
         },
         {
           "title": "Sealed With A Kiss",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-13.mp3"
         },
         {
           "title": "Guantanamera",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-romantic-mood-roses-ar-3f1b3d/track-14.mp3"
         }
       ]
     },
@@ -66741,59 +68130,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "El Condo Pasa",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-01.mp3"
         },
         {
           "title": "Its Now Or Never",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-02.mp3"
         },
         {
           "title": "Born Free",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-03.mp3"
         },
         {
           "title": "I Really Don't Want To Know",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-04.mp3"
         },
         {
           "title": "You Mean Everything To Me",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-05.mp3"
         },
         {
           "title": "Besame Mucho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-06.mp3"
         },
         {
           "title": "Sound Of Silence",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-07.mp3"
         },
         {
           "title": "Over The Rainbow",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-08.mp3"
         },
         {
           "title": "How Can I Tell Her",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-09.mp3"
         },
         {
           "title": "Devotion",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-10.mp3"
         },
         {
           "title": "Crying In The Rain",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-11.mp3"
         },
         {
           "title": "Always In My Heart",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-12.mp3"
         },
         {
           "title": "Unchained Melody",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-13.mp3"
         },
         {
           "title": "Sayonara",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-serene-mood-over-the-r-71b90f/track-14.mp3"
         }
       ]
     },
@@ -66809,59 +68212,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Maria Elena",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-01.mp3"
         },
         {
           "title": "The Night Is Over",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-02.mp3"
         },
         {
           "title": "And I Love You So",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-03.mp3"
         },
         {
           "title": "La Paloma",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-04.mp3"
         },
         {
           "title": "Catch The Rain",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-05.mp3"
         },
         {
           "title": "Stranger On The Shore",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-06.mp3"
         },
         {
           "title": "Dreamlover",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-07.mp3"
         },
         {
           "title": "You Belong To My Heart",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-08.mp3"
         },
         {
           "title": "Magic Is The Moonlight",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-09.mp3"
         },
         {
           "title": "Forever Dream",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-10.mp3"
         },
         {
           "title": "500 Miles",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-11.mp3"
         },
         {
           "title": "Your Cheating Heart",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-12.mp3"
         },
         {
           "title": "Love Portion No.9",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-13.mp3"
         },
         {
           "title": "Blue Moon",
-          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-warm-mood-magic-is-the-73e78d/track-14.mp3"
         }
       ]
     },
@@ -68221,7 +69638,8 @@ window.ARCHIVE_AUDIOPHILE = {
         },
         {
           "title": "track-337",
-          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-337.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-337.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/track-337.mp3"
         },
         {
           "title": "Waiting For A Girl Like You",
@@ -68325,51 +69743,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-12h-nguyenduyhung-5ba7eb/track-12.mp3"
         }
       ]
     },
@@ -68385,51 +69815,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-1traitimtinhsi-damvinhhung-f7ce8d/track-12.mp3"
         }
       ]
     },
@@ -68445,43 +69887,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-4giongcavanghanoi-4ea013/track-10.mp3"
         }
       ]
     },
@@ -68497,71 +69949,88 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-14.mp3"
         },
         {
           "title": "track-15",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-15.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-15.mp3"
         },
         {
           "title": "track-16",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-16.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-16.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-16.mp3"
         },
         {
           "title": "track-17",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-17.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-17.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-6959-ngocanh-aad03d/track-17.mp3"
         }
       ]
     },
@@ -68577,39 +70046,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-09.mp3"
         }
       ]
     },
@@ -68625,39 +70103,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784/track-09.mp3"
         }
       ]
     },
@@ -68673,47 +70160,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-aiconchoai-anhkhang-708d01/track-11.mp3"
         }
       ]
     },
@@ -68929,43 +70427,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6/track-10.mp3"
         }
       ]
     },
@@ -68981,43 +70489,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd2-3f8c01/track-10.mp3"
         }
       ]
     },
@@ -69033,43 +70551,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhvemientay-camlyquocdai-d83714/track-10.mp3"
         }
       ]
     },
@@ -69085,59 +70613,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhyeuem-haanhtuanphuonglinh-3767c7/track-14.mp3"
         }
       ]
     },
@@ -69153,43 +70695,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anmua-nguyenhongan-758aea/track-10.mp3"
         }
       ]
     },
@@ -69265,7 +70817,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-applecd033-muabui-tancogiaoduyen-e3d62b/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-applecd033-muabui-tancogiaoduyen-e3d62b/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-applecd033-muabui-tancogiaoduyen-e3d62b/track-01.mp3"
         }
       ]
     },
@@ -69281,7 +70834,8 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Track 1",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bactrangtinhdoi-thanhthao-bactrangtinhdoi-than-03d21a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bactrangtinhdoi-thanhthao-bactrangtinhdoi-than-03d21a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bactrangtinhdoi-thanhthao-bactrangtinhdoi-than-03d21a/track-01.mp3"
         }
       ]
     },
@@ -69349,59 +70903,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3/track-14.mp3"
         }
       ]
     },
@@ -69417,59 +70985,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicatangem-34b24c/track-14.mp3"
         }
       ]
     },
@@ -69485,63 +71067,78 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-14.mp3"
         },
         {
           "title": "track-15",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-15.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicathongnhat-thanglongcd1-8073f4/track-15.mp3"
         }
       ]
     },
@@ -69557,47 +71154,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Bai Cho Em (Tu Cong Phung)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-01.mp3"
         },
         {
           "title": "Chieu Nay Khong Co Em (Ngo Thuy Mien)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-02.mp3"
         },
         {
           "title": "Mat Le Cho Nang (Tu Cong Phung)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-03.mp3"
         },
         {
           "title": "Nhu Mot Loi Chia Tay (TCS)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-04.mp3"
         },
         {
           "title": "Doan Khuc Thu Ha Noi (TCS)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-05.mp3"
         },
         {
           "title": "Ao Anh Sut Chi Duong Ta (Pham Duy)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-06.mp3"
         },
         {
           "title": "Ky Niem (Pham Duy)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-07.mp3"
         },
         {
           "title": "Niem Khuc Cuoi (Ngo Thuy Mien)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-08.mp3"
         },
         {
           "title": "Suoi Toc (Van Phung)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-09.mp3"
         },
         {
           "title": "Nhac (Khac Dung)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-10.mp3"
         },
         {
           "title": "Toi Di Giua Hoang Hon (Van Phung)",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baichoem-khacdunghatvoitinh-4d1b48/track-11.mp3"
         }
       ]
     },
@@ -69613,63 +71221,78 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-14.mp3"
         },
         {
           "title": "track-15",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-15.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-15.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baihatchonguoithuythu-duymanhxuanhieu-7bcdf1/track-15.mp3"
         }
       ]
     },
@@ -69685,39 +71308,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoem-hoainam-9995bd/track-09.mp3"
         }
       ]
     },
@@ -69733,39 +71365,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhcachoemvol1-ngothuymien-6537dd/track-09.mp3"
         }
       ]
     },
@@ -69781,43 +71422,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baitinhchogiainhan-tranthuha-be9467/track-10.mp3"
         }
       ]
     },
@@ -69833,51 +71484,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bantinhcahuyenthoai-thanhthuy-e76c6a/track-12.mp3"
         }
       ]
     },
@@ -69945,43 +71608,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Thuong Ba Me Hue",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-01.mp3"
         },
         {
           "title": "Nuoc Mat Muon Mang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-02.mp3"
         },
         {
           "title": "Ca Dao Me",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-03.mp3"
         },
         {
           "title": "Bai Ca Dao Dau Doi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-04.mp3"
         },
         {
           "title": "Ve Voi Me",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-05.mp3"
         },
         {
           "title": "On Nghia Sinh Thanh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-06.mp3"
         },
         {
           "title": "Vong Vu Lan",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-07.mp3"
         },
         {
           "title": "Me La Bong Trang Gay",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-08.mp3"
         },
         {
           "title": "Xa Me",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-09.mp3"
         },
         {
           "title": "Hue Dong Chieu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-yen-ca-dao-me-c0abf8/track-10.mp3"
         }
       ]
     },
@@ -69997,35 +71670,43 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Giot Mua Thu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-01.mp3"
         },
         {
           "title": "Niem Khuc Cuoi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-02.mp3"
         },
         {
           "title": "Du Am",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-03.mp3"
         },
         {
           "title": "Mua Thu Khong Tro Lai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-04.mp3"
         },
         {
           "title": "Bai Tho Hoa Dao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-05.mp3"
         },
         {
           "title": "Ru Ta Ngam Ngui",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-06.mp3"
         },
         {
           "title": "Chiec La Cuoi Cung",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-07.mp3"
         },
         {
           "title": "Tinh Nghe Si",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogiochotoiquen-ngocquyv1-342e71/track-08.mp3"
         }
       ]
     },
@@ -70041,55 +71722,68 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baogionguoitrolai-damvinhhung-054493/track-13.mp3"
         }
       ]
     },
@@ -70105,43 +71799,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baoyenvanhungtuyetphambolero-69fb2a/track-10.mp3"
         }
       ]
     },
@@ -70157,59 +71861,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baubichunggian-khoinguyen-af4054/track-14.mp3"
         }
       ]
     },
@@ -70225,43 +71943,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytoituonglai-khachuyphuongphuong-8c2235/track-10.mp3"
         }
       ]
     },
@@ -70277,43 +72005,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baytrongdem-hongngocdance-9f51cd/track-10.mp3"
         }
       ]
     },
@@ -70329,43 +72067,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bayvaongayxanh-baoyen-fcbf3b/track-10.mp3"
         }
       ]
     },
@@ -70453,43 +72201,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-mat-biec-1bef43/track-10.mp3"
         }
       ]
     },
@@ -70505,39 +72263,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-benboaonhaminh-ngockhue-655256/track-09.mp3"
         }
       ]
     },
@@ -70553,43 +72320,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bencu-anhtuyet-fe4a06/track-10.mp3"
         }
       ]
     },
@@ -70605,47 +72382,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bendoicoem-quangdung-e9d921/track-11.mp3"
         }
       ]
     },
@@ -70661,51 +72449,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bensongxua-tannhantuananhthuha-2ab30c/track-12.mp3"
         }
       ]
     },
@@ -70833,43 +72633,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-biencho-tkbaochan-lamtruong-ed89c6/track-10.mp3"
         }
       ]
     },
@@ -70885,43 +72695,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bienem-phuonganhacoustic-92a8ba/track-10.mp3"
         }
       ]
     },
@@ -70937,43 +72757,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bientinh-duongngocthai-27519c/track-10.mp3"
         }
       ]
     },
@@ -70989,43 +72819,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Mot Mai Em Di",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-01.mp3"
         },
         {
           "title": "Nho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-02.mp3"
         },
         {
           "title": "Cafe Mot Minh - voi Thai Tran",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-03.mp3"
         },
         {
           "title": "Con Duong Mau Xanh - voi Le Thuy_Le Duy",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-04.mp3"
         },
         {
           "title": "Tinh Khuc O Bai - Thuy Tien",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-05.mp3"
         },
         {
           "title": "Con Tuoi Nao Cho Em",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-06.mp3"
         },
         {
           "title": "Anh Con No Em",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-07.mp3"
         },
         {
           "title": "Chieu Nay Khong Co Em - Huu Huan",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-08.mp3"
         },
         {
           "title": "Neu Co Yeu Toi - Hoang Hai_Tan Son_Thanh Huong_Ba Thong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-09.mp3"
         },
         {
           "title": "My Way",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-blues40-ducthinhandfriends-1c2640/track-10.mp3"
         }
       ]
     },
@@ -71041,43 +72881,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bongmat-baoyen-9b0e9f/track-10.mp3"
         }
       ]
     },
@@ -71093,43 +72943,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-botinhphuthe-maiquochuysen3-316912/track-10.mp3"
         }
       ]
     },
@@ -71145,43 +73005,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bucthutinhthu5-tanminh-f988ff/track-10.mp3"
         }
       ]
     },
@@ -71293,39 +73163,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buocchanphudu-khangviet-47ff97/track-09.mp3"
         }
       ]
     },
@@ -71341,43 +73220,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-buontrongkyniem-camlyquocdai-2787ef/track-10.mp3"
         }
       ]
     },
@@ -71505,43 +73394,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-baoyen-ef953f/track-10.mp3"
         }
       ]
     },
@@ -71557,51 +73456,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cadaome-damvinhhung-29a614/track-12.mp3"
         }
       ]
     },
@@ -71885,47 +73796,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-camvan-camvan-81a748/track-11.mp3"
         }
       ]
     },
@@ -71941,51 +73863,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canban-luongvietquang-abec86/track-12.mp3"
         }
       ]
     },
@@ -72049,43 +73983,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c/track-10.mp3"
         }
       ]
     },
@@ -72101,43 +74045,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Dem Dong",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-01.mp3"
         },
         {
           "title": "Buon Tan Thu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-02.mp3"
         },
         {
           "title": "Con Thuyen Khong Ben",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-03.mp3"
         },
         {
           "title": "Suoi Mo",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-04.mp3"
         },
         {
           "title": "Giot Mua Thu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-05.mp3"
         },
         {
           "title": "Canh Hoa Duyen Kiep",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-06.mp3"
         },
         {
           "title": "La Thu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-07.mp3"
         },
         {
           "title": "Mot Buoi Chieu Mo",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-08.mp3"
         },
         {
           "title": "Ben Xuan",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-09.mp3"
         },
         {
           "title": "Ta Ao Xanh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhhoaduyenkiep-lanngoc-5fe4f8/track-10.mp3"
         }
       ]
     },
@@ -72153,51 +74107,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-catbuitinhdoi-8349a6/track-12.mp3"
         }
       ]
     },
@@ -72329,51 +74295,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Cho Anh Hat Ly Duyen Tinh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-01.mp3"
         },
         {
           "title": "Sai Gon Nho Em",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-02.mp3"
         },
         {
           "title": "Duyen Que",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-03.mp3"
         },
         {
           "title": "Chuyen Tinh Quan Ben Ho",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-04.mp3"
         },
         {
           "title": "Mong Ao",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-05.mp3"
         },
         {
           "title": "Phan To Tam",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-06.mp3"
         },
         {
           "title": "Dinh Menh",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-07.mp3"
         },
         {
           "title": "Dong Sau Xu La",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-08.mp3"
         },
         {
           "title": "Ngay Buon",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-09.mp3"
         },
         {
           "title": "Ai Yeu Khong Kho Vi Yeu",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-10.mp3"
         },
         {
           "title": "Chac Gi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-11.mp3"
         },
         {
           "title": "Ao Moi Ca Mau",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chacgi-phinhung-d32bf9/track-12.mp3"
         }
       ]
     },
@@ -72389,43 +74367,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chanque-trungduc-bba537/track-10.mp3"
         }
       ]
     },
@@ -72441,43 +74429,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chaytrontinhyeu-phungngochuy-e1810d/track-10.mp3"
         }
       ]
     },
@@ -72493,39 +74491,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituan-bichtuyen-5ebe59/track-09.mp3"
         }
       ]
     },
@@ -72541,43 +74548,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieucuoituanthiendangaian-camly-30d4c0/track-10.mp3"
         }
       ]
     },
@@ -72593,43 +74610,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieuhavang-baoyen-9b8ffa/track-10.mp3"
         }
       ]
     },
@@ -72645,43 +74672,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chieumotminhquapho-xuankhoi-a2203c/track-10.mp3"
         }
       ]
     },
@@ -72697,43 +74734,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chilamothoi-vankhanh-8a759c/track-10.mp3"
         }
       ]
     },
@@ -72801,47 +74848,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chinbactinhyeu-thuhuong-996f1c/track-11.mp3"
         }
       ]
     },
@@ -72857,43 +74915,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cho1nguoitinhxa-phuquangv1-e4c928/track-10.mp3"
         }
       ]
     },
@@ -72961,51 +75029,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomottinhyeu-mytam-34e821/track-12.mp3"
         }
       ]
     },
@@ -73021,43 +75101,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chonguoi-dieuhien-fc82a6/track-10.mp3"
         }
       ]
     },
@@ -73197,47 +75287,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chotinh-tkkinhkha-b78003/track-11.mp3"
         }
       ]
     },
@@ -73253,35 +75354,43 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chovoinhelong-ngokienhuyv3-b89c97/track-08.mp3"
         }
       ]
     },
@@ -73297,47 +75406,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chucxuan-ngocthuy-1d8b2c/track-11.mp3"
         }
       ]
     },
@@ -73353,51 +75473,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuttinhthongay-lamtruong-fba656/track-12.mp3"
         }
       ]
     },
@@ -73465,39 +75597,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49-fix1/track-09.mp3"
         }
       ]
     },
@@ -73513,39 +75654,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyendoitoi-diemthuy-b5a0fa/track-09.mp3"
         }
       ]
     },
@@ -73613,59 +75763,73 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-10.mp3"
         },
         {
           "title": "track-11",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-11.mp3"
         },
         {
           "title": "track-12",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-12.mp3"
         },
         {
           "title": "track-13",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-13.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-13.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-13.mp3"
         },
         {
           "title": "track-14",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-14.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-14.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenla-bangkieu-4643eb/track-14.mp3"
         }
       ]
     },
@@ -73681,43 +75845,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentinhtrenthaonguyen-vbstar-c6f2de/track-10.mp3"
         }
       ]
     },
@@ -73733,47 +75907,58 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Chuyen Toi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-01.mp3"
         },
         {
           "title": "Tuoi Teen Noi Mien Que Ngheo",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-02.mp3"
         },
         {
           "title": "Ngay Em Vao Dai Hoc",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-03.mp3"
         },
         {
           "title": "Vong Tay Am",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-04.mp3"
         },
         {
           "title": "Nu Hong Ban Mai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-05.mp3"
         },
         {
           "title": "Cuoc Tinh Phoi Phai",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-06.mp3"
         },
         {
           "title": "Em Cua Toi Oi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-07.mp3"
         },
         {
           "title": "Em Ve Voi Toi Chua",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-08.mp3"
         },
         {
           "title": "Quen Tinh Doi Gian",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-09.mp3"
         },
         {
           "title": "Giot Dang",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-10.mp3"
         },
         {
           "title": "Mot Minh Toi Giua Doi",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyentoi-sakhangvol1-2681cb/track-11.mp3"
         }
       ]
     },
@@ -73789,39 +75974,48 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-classicmeetschillout-phamthuha-aa2969/track-09.mp3"
         }
       ]
     },
@@ -73837,43 +76031,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "track-01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-01.mp3"
         },
         {
           "title": "track-02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-02.mp3"
         },
         {
           "title": "track-03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-03.mp3"
         },
         {
           "title": "track-04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-04.mp3"
         },
         {
           "title": "track-05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-05.mp3"
         },
         {
           "title": "track-06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-06.mp3"
         },
         {
           "title": "track-07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-07.mp3"
         },
         {
           "title": "track-08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-08.mp3"
         },
         {
           "title": "track-09",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-09.mp3"
         },
         {
           "title": "track-10",
-          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobengayxua-lyhai-499860/track-10.mp3"
         }
       ]
     },
@@ -73913,43 +76117,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "01 Chiều một mình qua phố",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-01.mp3"
         },
         {
           "title": "02 Nghìn trùng xa cách",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-02.mp3"
         },
         {
           "title": "03 Bài Tình ca cho em",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-03.mp3"
         },
         {
           "title": "04 Xin thời gian qua mau",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-04.mp3"
         },
         {
           "title": "05 Biển nhớ",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-05.mp3"
         },
         {
           "title": "06 Tình khúc buồn",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-06.mp3"
         },
         {
           "title": "07 Rôi mai tôi đưa em",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-07.mp3"
         },
         {
           "title": "08 Một mai em đi",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-08.mp3"
         },
         {
           "title": "09 Hoài cảm",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-09.mp3"
         },
         {
           "title": "10 Hẹn hò",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-tinh-khuc-trinh-cong-son-77fd77/track-10.mp3"
         }
       ]
     },
@@ -73965,43 +76179,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Bac Trang Lua Hong",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-01.mp3"
         },
         {
           "title": "Tinh Yeu Cach Tro",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-02.mp3"
         },
         {
           "title": "Han Do Ban",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-03.mp3"
         },
         {
           "title": "Mat Nhau Roi",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-04.mp3"
         },
         {
           "title": "Co Bao Gio",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-05.mp3"
         },
         {
           "title": "Dem Tren Dinh Sau",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-06.mp3"
         },
         {
           "title": "Thoi",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-07.mp3"
         },
         {
           "title": "Doan Nguoi Lu Thu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-08.mp3"
         },
         {
           "title": "Net Buon Thoi Chien",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-09.mp3"
         },
         {
           "title": "Nguoi Xa Ve Thanh Pho",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nhung-tinh-khuc-yeu-cau-tuan-vu-73e725/track-10.mp3"
         }
       ]
     },
@@ -74017,43 +76241,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Nguoi Chet Tro Ve - Tuan Vu_Huong Lan",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-01.mp3"
         },
         {
           "title": "Tinh Van Chua Yen",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-02.mp3"
         },
         {
           "title": "Toi Van Nho - Tuan Vu_Son Tuyen",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-03.mp3"
         },
         {
           "title": "Mot Minh Thoi",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-04.mp3"
         },
         {
           "title": "Mua Dem Doc Hanh",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-05.mp3"
         },
         {
           "title": "Cho Nguoi - Tuan Vu_Bang Chau",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-06.mp3"
         },
         {
           "title": "Thuong Qua Viet Nam",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-07.mp3"
         },
         {
           "title": "Tron Doi Thuong Nhau - Tuan Vu_Giao Linh",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-08.mp3"
         },
         {
           "title": "Nguoi Xa Toi",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-09.mp3"
         },
         {
           "title": "Trong Con Hy Vong",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-da-vu-tinh-dau-tuan-vu-e7e6ab/track-10.mp3"
         }
       ]
     },
@@ -74069,43 +76303,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Thanh Pho Buon",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-01.mp3"
         },
         {
           "title": "Con Duong Mang Ten Em",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-02.mp3"
         },
         {
           "title": "Doan Buon Dem Mua",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-03.mp3"
         },
         {
           "title": "Loai Hoa Khong Ten - Tuan Vu_Giao Linh",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-04.mp3"
         },
         {
           "title": "Pho Vang Em Roi",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-05.mp3"
         },
         {
           "title": "Loi Hua Ban Dau",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-06.mp3"
         },
         {
           "title": "Mua Dong Ve Chua Em - Tuan Vu_Huong Lan",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-07.mp3"
         },
         {
           "title": "Nguoi Tinh Va Que Huong",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-08.mp3"
         },
         {
           "title": "Thu Sai Gon",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-09.mp3"
         },
         {
           "title": "Doan Tai But",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-pho-vang-em-roi-tuan-vu-1879de/track-10.mp3"
         }
       ]
     },
@@ -74121,43 +76365,53 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Muoi Nam Tinh Cu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-01.mp3"
         },
         {
           "title": "Tinh Chet Theo Mua Dong",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-02.mp3"
         },
         {
           "title": "Giot Le Sau",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-03.mp3"
         },
         {
           "title": "Han Tinh",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-04.mp3"
         },
         {
           "title": "Mot Lan Cuoi",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-05.mp3"
         },
         {
           "title": "Nghen Ngao",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-06.mp3"
         },
         {
           "title": "Sao Danh Xa Anh",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-07.mp3"
         },
         {
           "title": "Tinh Phu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-08.mp3"
         },
         {
           "title": "Thanh Pho Mua Bay",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-09.mp3"
         },
         {
           "title": "Loi Cho Nguoi Tinh Phu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-hat-cho-nguoi-tinh-phu-che-linh-2c6c39/track-10.mp3"
         }
       ]
     },
@@ -74173,51 +76427,63 @@ window.ARCHIVE_AUDIOPHILE = {
       "tracks": [
         {
           "title": "Nguoi Yeu Co Don - Tuan Vu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-01.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-01.mp3"
         },
         {
           "title": "Hinh Bong Cu - Luu Hong",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-02.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-02.mp3"
         },
         {
           "title": "Sao Em Vo Tinh - Tuan Vu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-03.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-03.mp3"
         },
         {
           "title": "Neu Doi Khong Co Anh - Thanh Tuyen",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-04.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-04.mp3"
         },
         {
           "title": "Ngay Sau Se Ra Sao - Tuan Vu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-05.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-05.mp3"
         },
         {
           "title": "Thanh Pho Sau Lung - Tuan Vu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-06.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-06.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-06.mp3"
         },
         {
           "title": "Tien Nguoi Di - Giao Linh",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-07.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-07.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-07.mp3"
         },
         {
           "title": "Gui Nguoi Ngan Dam - Hai Ly",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-08.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-08.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-08.mp3"
         },
         {
           "title": "Mua Mua Di Qua - Tuan Vu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-09.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-09.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-09.mp3"
         },
         {
           "title": "Chieu Tan - Ngoc Lan",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-10.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-10.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-10.mp3"
         },
         {
           "title": "Yeu Nguoi Nhu The Do - Tuan Vu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-11.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-11.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-11.mp3"
         },
         {
           "title": "Chuyen Do Khong Em - Tuan Vu",
-          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-12.wav"
+          "src": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-12.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-12.mp3"
         }
       ]
     }
