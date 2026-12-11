@@ -122,6 +122,20 @@
    commands; the TV page executes them and pushes state back. */
 (function () {
   var PEER_PREFIX = 'myvn-karaoke-';
+  /* ICE servers for the phone remote. STUN first for direct links; the
+     Open Relay TURN servers are the fallback relay when the phone and the
+     PC cannot reach each other directly (phone hotspot, mobile data, or
+     strict NAT). Free shared relay by the Open Relay Project (Metered),
+     best-effort — the room code is still the only thing pairing a phone
+     to a PC. */
+  var ICE_SERVERS = [
+    { urls: 'stun:stun.l.google.com:19302' },
+    { urls: 'stun:stun1.l.google.com:19302' },
+    { urls: 'stun:openrelay.metered.ca:80' },
+    { urls: 'turn:openrelay.metered.ca:80', username: 'openrelayproject', credential: 'openrelayproject' },
+    { urls: 'turn:openrelay.metered.ca:443', username: 'openrelayproject', credential: 'openrelayproject' },
+    { urls: 'turns:openrelay.metered.ca:443', username: 'openrelayproject', credential: 'openrelayproject' }
+  ];
   var peer = null, conn = null, roomCode = '', connectTimer = null, connected = false;
   var state = { now: null, queue: [], volume: 0.9 };
   var searchTimer = null, volTimer = null;
@@ -225,7 +239,7 @@
       if (!connected) setStatus('Chưa kết nối được — kiểm tra mã phòng và chắc chắn trang Karaoke TV đang mở trên TV / PC. / Could not connect — check the room code and make sure the Karaoke TV page is open on the TV / PC.', 'bad');
     }, 10000);
     try {
-      peer = new Peer();
+      peer = new Peer({ config: { iceServers: ICE_SERVERS } });
     } catch (e) {
       setStatus('Không tạo được kết nối — tải lại trang để thử lại. / Could not start a connection — reload the page to retry.', 'bad');
       return;

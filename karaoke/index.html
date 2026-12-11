@@ -2245,6 +2245,20 @@ document.addEventListener('keydown', function (e) {
 (function () {
   var ROOM_KEY = 'myvn-remote-room';
   var PEER_PREFIX = 'myvn-karaoke-';
+  /* ICE servers for the phone remote. STUN first for direct links; the
+     Open Relay TURN servers are the fallback relay when the phone and the
+     PC cannot reach each other directly (phone hotspot, mobile data, or
+     strict NAT). Free shared relay by the Open Relay Project (Metered),
+     best-effort — the room code is still the only thing pairing a phone
+     to a PC. */
+  var ICE_SERVERS = [
+    { urls: 'stun:stun.l.google.com:19302' },
+    { urls: 'stun:stun1.l.google.com:19302' },
+    { urls: 'stun:openrelay.metered.ca:80' },
+    { urls: 'turn:openrelay.metered.ca:80', username: 'openrelayproject', credential: 'openrelayproject' },
+    { urls: 'turn:openrelay.metered.ca:443', username: 'openrelayproject', credential: 'openrelayproject' },
+    { urls: 'turns:openrelay.metered.ca:443', username: 'openrelayproject', credential: 'openrelayproject' }
+  ];
   var code = '';
   try { code = localStorage.getItem(ROOM_KEY) || ''; } catch (e) {}
   if (!/^[A-Z0-9]{6}$/.test(code)) {
@@ -2405,7 +2419,7 @@ document.addEventListener('keydown', function (e) {
     } catch (e) {}
   }
   try {
-    peer = new Peer(PEER_PREFIX + code);
+    peer = new Peer(PEER_PREFIX + code, { config: { iceServers: ICE_SERVERS } });
   } catch (e) {
     setStatus('Điều khiển từ xa không khả dụng — tải lại trang để thử lại. / Remote unavailable — reload the page to retry.');
     return;
