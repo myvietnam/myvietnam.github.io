@@ -327,6 +327,7 @@
         <span id="stage-state" class="hint">Chưa có video · No video yet</span>
         <button id="stage-lyrics-toggle" type="button">Lời · Lyrics: Bật · On</button>
         <button id="stage-fullscreen" type="button">⛶ Toàn màn hình · Fullscreen</button>
+        <button id="remote-open" type="button">📱 Điều khiển từ xa · Remote</button>
       </div>
     </div>
     <p id="now-title">Chưa chọn bài — tìm bài bên dưới để bắt đầu.</p>
@@ -382,6 +383,20 @@
         <button id="mylist-save" type="button" style="min-height:48px;padding:0.4rem 1rem;border-radius:10px;border:1px solid var(--line);background:var(--panel2)">💾 Lưu hàng chờ · Save queue</button>
       </div>
       <div id="queue-list"><p class="hint">Hàng chờ trống. Bấm “+” ở kết quả tìm kiếm để thêm bài. / Queue is empty. Press “+” on a search result to add a song.</p></div>
+    </details>
+
+    <details class="panel" id="remote-win" aria-label="Phone remote">
+      <summary><span class="win-title">📱 Điều khiển từ xa <span class="en">· Phone remote</span> <span id="remote-count"></span></span><span class="win-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
+      <p class="hint">Mở trang điều khiển trên điện thoại rồi quét mã hoặc nhập mã phòng — điện thoại sẽ tìm bài, thêm vào hàng chờ và điều khiển phát / dừng / chuyển bài trên màn hình này. Không cần cài app. / Open the remote page on your phone, scan the code or enter the room code — the phone searches, queues songs and controls play / pause / skip on this screen. No app to install.</p>
+      <div style="display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap">
+        <div id="remote-qr" style="background:#fff;padding:8px;border-radius:12px;min-width:196px;min-height:196px;flex:0 0 auto"></div>
+        <div style="min-width:0">
+          <p style="margin:0 0 0.4rem">Mã phòng · Room code: <b id="remote-code" style="font-size:1.6rem;letter-spacing:0.25em">…</b></p>
+          <p class="hint" style="margin:0 0 0.4rem;overflow-wrap:anywhere"><a id="remote-url" href="remote.html" target="_blank" rel="noopener">karaoke/remote.html</a></p>
+          <p class="hint" id="remote-status" style="margin:0">Đang chờ kết nối… · Waiting for connection…</p>
+        </div>
+      </div>
+      <p class="hint">Nút Toàn màn hình phải bấm trên màn hình này — trình duyệt không cho điện thoại bấm hộ. Âm lượng trên điện thoại chỉ áp dụng cho bản audio và MV; video YouTube dùng âm lượng riêng của YouTube. / Fullscreen must be pressed on this screen — browsers do not let the phone press it remotely. Phone volume controls audio and MV playback; YouTube videos use YouTube's own volume.</p>
     </details>
 
     <details class="panel" aria-label="YouTube karaoke">
@@ -497,6 +512,8 @@
 
 <script src="../assets/js/archive-audiophile-data.js"></script>
 <script src="../assets/js/music-player-data.js"></script>
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 'use strict';
 /* Karaoke TV player — MyVietnam. Static page; data from the site's own
@@ -2142,6 +2159,209 @@ document.addEventListener('keydown', function (e) {
   } else {
     setStatus('⚠ Trình duyệt này không có Media Session — nút tai nghe / điều khiển media sẽ không hoạt động ở đây. Mở trang bằng Chrome trên Android TV box. / This browser has no Media Session — headphone / media buttons will not work here. Open this page in Chrome on the Android TV box.', true);
   }
+})();
+</script>
+<script>
+'use strict';
+/* ---------- Phone remote (PeerJS) ----------
+   The TV/PC screen shows a room code + QR; a phone opens
+   karaoke/remote.html?room=CODE and connects over a WebRTC data channel
+   (free PeerJS cloud signalling — no server, no account, no app install).
+   The phone sends JSON commands; this page executes them with the
+   player's own functions and pushes state back to every connected phone.
+   Fullscreen can NOT be triggered from here — browsers require a user
+   gesture on this screen itself — so the TV/PC user presses it. */
+(function () {
+  var ROOM_KEY = 'myvn-remote-room';
+  var PEER_PREFIX = 'myvn-karaoke-';
+  var code = '';
+  try { code = localStorage.getItem(ROOM_KEY) || ''; } catch (e) {}
+  if (!/^[A-Z0-9]{6}$/.test(code)) {
+    var chars = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+    code = '';
+    for (var i = 0; i < 6; i++) code += chars.charAt(Math.floor(Math.random() * chars.length));
+    try { localStorage.setItem(ROOM_KEY, code); } catch (e) {}
+  }
+  var remoteURL = 'https://myvietnam.github.io/karaoke/remote.html?room=' + code;
+
+  function setStatus(text) { var el = $('remote-status'); if (el) el.textContent = text; }
+  function setCount() {
+    var el = $('remote-count');
+    if (el) el.textContent = peers.length ? '· ' + peers.length + ' 📱' : '';
+  }
+
+  var codeEl = $('remote-code');
+  if (codeEl) codeEl.textContent = code;
+  var urlEl = $('remote-url');
+  if (urlEl) { urlEl.textContent = remoteURL; urlEl.href = remoteURL; }
+  var openBtn = $('remote-open');
+  if (openBtn) openBtn.addEventListener('click', function () {
+    var w = $('remote-win');
+    if (w) { w.open = true; w.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+  });
+
+  var peers = [];   // open DataConnections, one per connected phone
+  var peer = null;
+
+  function isPlaying() {
+    try {
+      if (mode === 'youtube') return !!(typeof ytPlayer !== 'undefined' && ytPlayer && ytPlayer.getPlayerState && ytPlayer.getPlayerState() === 1);
+      if (dvdActive) return !stageVideo.paused;
+      return !!currentTrack && !audio.paused;
+    } catch (e) { return false; }
+  }
+  function buildState() {
+    var now = null;
+    if (currentTrack) {
+      now = {
+        key: currentKey, song: currentTrack.song, artist: currentTrack.artist || '',
+        album: currentTrack.album || '', mode: mode, playing: isPlaying(),
+        hasKaraoke: !!(currentTrack.karaoke || currentTrack.archMv),
+        hasYoutube: !!ytFor(currentTrack)
+      };
+    }
+    var q = queue.map(function (e) {
+      var t = BY_KEY[e.key];
+      return { key: e.key, song: t ? t.song : e.key, artist: t ? (t.artist || '') : '', priority: !!e.priority };
+    });
+    return { type: 'state', now: now, queue: q, volume: audio.volume };
+  }
+  function broadcastState() {
+    var s = buildState();
+    peers.slice().forEach(function (c) { try { if (c.open) c.send(s); } catch (e) {} });
+  }
+
+  function remoteSearch(conn, q) {
+    var query = fold(q || '');
+    var results = [];
+    if (query) {
+      var words = query.split(/\s+/).filter(Boolean);
+      results = TRACKS.filter(function (t) {
+        var hay = fold(t.song + ' ' + t.artist + ' ' + t.album);
+        return words.every(function (w) { return hay.indexOf(w) !== -1; });
+      }).slice(0, 25).map(function (t) {
+        return { key: t.key, song: t.song, artist: t.artist || '', album: t.album || '', karaoke: !!(t.karaoke || t.archMv), youtube: !!ytFor(t) };
+      });
+    }
+    try { if (conn.open) conn.send({ type: 'search-results', q: q || '', results: results }); } catch (e) {}
+  }
+
+  function handleMsg(conn, msg) {
+    if (!msg || typeof msg.type !== 'string') return;
+    if (msg.type === 'search') { remoteSearch(conn, msg.q); return; }
+    try {
+      switch (msg.type) {
+        case 'toggle': togglePlay(); break;
+        case 'next': case 'skip': playNext(); break;
+        case 'prev': playPrev(); break;
+        case 'volume': {
+          var v = parseFloat(msg.value);
+          if (isFinite(v)) {
+            v = Math.max(0, Math.min(1, v));
+            audio.volume = v;
+            stageVideo.volume = v;
+            var vol = $('vol');
+            if (vol) vol.value = String(v);
+          }
+          break;
+        }
+        case 'mode':
+          if (currentTrack && (msg.mode === 'original' || msg.mode === 'karaoke' || msg.mode === 'youtube')) playTrack(currentKey, msg.mode);
+          break;
+        case 'play-now':
+          if (msg.key && BY_KEY[msg.key]) {
+            var t = BY_KEY[msg.key];
+            var m = msg.mode;
+            if (m !== 'original' && m !== 'karaoke' && m !== 'youtube') m = (t.karaoke || t.archMv) ? 'karaoke' : 'original';
+            playTrack(msg.key, m);
+          }
+          break;
+        case 'queue-add':
+          if (msg.key && BY_KEY[msg.key]) queueAdd(msg.key, false);
+          break;
+        case 'queue-remove': {
+          var ri = parseInt(msg.index, 10);
+          if (ri >= 0 && ri < queue.length) queueRemove(ri);
+          break;
+        }
+        case 'queue-move': {
+          var mi = parseInt(msg.index, 10);
+          var md = parseInt(msg.dir, 10);
+          if (mi >= 0 && mi < queue.length && (md === 1 || md === -1)) queueMove(mi, md);
+          break;
+        }
+        case 'queue-priority': {
+          var pi = parseInt(msg.index, 10);
+          if (pi >= 0 && pi < queue.length) queuePriority(pi);
+          break;
+        }
+        case 'clear':
+          queue = [];
+          saveQueue();
+          renderQueue();
+          renderHomeList();
+          break;
+      }
+    } catch (e) { /* a bad remote command must never break the TV page */ }
+    broadcastState();
+  }
+
+  function removePeer(conn) {
+    var i = peers.indexOf(conn);
+    if (i !== -1) peers.splice(i, 1);
+    setCount();
+  }
+  function onConn(conn) {
+    conn.on('open', function () {
+      peers.push(conn);
+      setCount();
+      try { conn.send(buildState()); } catch (e) {}
+    });
+    conn.on('data', function (data) { handleMsg(conn, data); });
+    conn.on('close', function () { removePeer(conn); });
+    conn.on('error', function () { removePeer(conn); });
+  }
+
+  var stateTimer = null;
+  function scheduleStatePush() {
+    if (stateTimer) return;
+    stateTimer = setTimeout(function () { stateTimer = null; broadcastState(); }, 300);
+  }
+  ['play', 'pause', 'ended'].forEach(function (ev) {
+    audio.addEventListener(ev, scheduleStatePush);
+    stageVideo.addEventListener(ev, scheduleStatePush);
+  });
+
+  if (typeof window.Peer === 'undefined') {
+    setStatus('Điều khiển từ xa không khả dụng — kiểm tra mạng rồi tải lại trang. / Remote unavailable — check the network and reload the page.');
+    return;
+  }
+  if (window.QRCode) {
+    try {
+      new QRCode($('remote-qr'), { text: remoteURL, width: 180, height: 180, correctLevel: QRCode.CorrectLevel.M });
+    } catch (e) {}
+  }
+  try {
+    peer = new Peer(PEER_PREFIX + code);
+  } catch (e) {
+    setStatus('Điều khiển từ xa không khả dụng — tải lại trang để thử lại. / Remote unavailable — reload the page to retry.');
+    return;
+  }
+  peer.on('open', function () {
+    setStatus('Sẵn sàng · Ready — quét mã trên điện thoại để kết nối. / Scan the code on your phone to connect.');
+    setInterval(function () { if (peers.length) broadcastState(); }, 4000);
+  });
+  peer.on('connection', onConn);
+  peer.on('disconnected', function () { try { peer.reconnect(); } catch (e) {} });
+  peer.on('error', function (err) {
+    if (err && err.type === 'unavailable-id') {
+      setStatus('Mã phòng đang mở ở một tab khác — đóng tab karaoke kia rồi tải lại trang. / This room code is open in another tab — close that karaoke tab and reload.');
+    } else if (err && err.type === 'peer-unavailable') {
+      /* a phone tried a wrong/old code — nothing to do on the TV side */
+    } else {
+      setStatus('Điều khiển từ xa mất kết nối — tải lại trang để thử lại. / Remote lost connection — reload the page to retry.');
+    }
+  });
 })();
 </script>
 </body>
