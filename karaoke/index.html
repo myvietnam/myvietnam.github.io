@@ -550,6 +550,7 @@ function buildCatalog() {
       var albumId = 'a' + ri;
       ALBUMS.push({ id: albumId, title: rel.title || rel.id || '', category: rel.category || '', source: 'audiophile', cover: rel.cover || '' });
       (rel.tracks || []).forEach(function (t, ti) {
+        if (/karaoke/i.test(t.title || '')) return;  // audio karaoke versions removed (Henry, 2026-12-11) — the archive.org MVs are the karaoke versions now
         var parts = splitSongArtist(t.title, rel.creator || '');
         addTrack({
           key: albumId + ':' + ti, song: parts.song, artist: parts.artist,
@@ -569,6 +570,7 @@ function buildCatalog() {
       ALBUMS.push({ id: albumId, title: itemId, category: 'music', source: 'music', cover: item.c || '' });
       (item.t || []).forEach(function (pair, ti) {
         if (!pair || !pair[0]) return;
+        if (/karaoke/i.test(pair[0])) return;  // audio karaoke versions removed (Henry, 2026-12-11)
         var parts = splitSongArtist(pair[0], '');
         addTrack({
           key: albumId + ':' + ti, song: parts.song, artist: parts.artist,
@@ -580,13 +582,11 @@ function buildCatalog() {
     });
   } else { problems.push('không tải được dữ liệu Music (music-player-data.js)'); }
 
-  var karaokeCount = TRACKS.filter(function (t) { return t.karaoke; }).length;
   var st = $('data-status');
   if (problems.length) {
     st.hidden = false;
     st.textContent = '⚠ ' + problems.join(' · ') + ' — một phần thư viện có thể thiếu. / Part of the library failed to load.';
   }
-  return karaokeCount;
 }
 
 function loadVideos() {
@@ -1455,18 +1455,14 @@ var mode = 'original';       // 'original' | 'karaoke' | 'youtube'
 var currentTrack = null;
 var hasMediaSession = ('mediaSession' in navigator);
 
-/* Ready line ("17.278 bài · N bản karaoke"): N counts karaoke versions —
-   archive.org MV items plus in-library karaoke audio tracks (17). It is
-   NOT the "Karaoke versions" filter's row count: one MV attaches to every
-   album version of its song, so the filter lists far more rows than there
-   are MVs. The count is refreshed once the MV list arrives
-   (loadArchiveMvs), because at init time the MVs have not loaded yet and
-   it would only show the 17 audio versions. */
+/* Ready line ("17.261 bài · N bản karaoke"): N is the archive.org MV
+   count — the MVs are the karaoke versions now (the 17 audio karaoke
+   tracks were removed from this page 2026-12-11). Refreshed once the MV
+   list arrives (loadArchiveMvs), because at init time the MVs have not
+   loaded yet and the count would read 0. */
 function updateReadyStatus() {
   if (!hasMediaSession) return;  // the warning line stays put instead
-  var audioKaraoke = TRACKS.filter(function (t) { return t.karaoke; }).length;
-  var n = ARCH_MVS.length + audioKaraoke;
-  setStatus('Sẵn sàng · Ready — ' + TRACKS.length.toLocaleString('vi-VN') + ' bài / songs · ' + n + ' bản karaoke · dùng Chrome trên TV box để nút tai nghe hoạt động. / Use Chrome on the TV box so headphone buttons work.', false);
+  setStatus('Sẵn sàng · Ready — ' + TRACKS.length.toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length + ' bản karaoke · dùng Chrome trên TV box để nút tai nghe hoạt động. / Use Chrome on the TV box so headphone buttons work.', false);
 }
 
 function audioURL(t) { return t.mp3 || t.src || ''; }
