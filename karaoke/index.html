@@ -1919,7 +1919,7 @@ function fetchLyrics(track) {
 }
 
 /* ---------- YouTube mode (official IFrame embed only) ---------- */
-var ytPlayer = null, ytReady = null, ytDuration = 0, ytTimer = null, ytToneSelect = null, ytPlayingPlaylist = false, ytPlaying = false, ytAutoMuted = false, ytExpectPlaying = false, ytResumeTries = 0, ytResumeTimer = null;   // ytPlaying: the player really reported PLAYING (not the optimistic "playing" the page used to claim)
+var ytPlayer = null, ytReady = null, ytDuration = 0, ytTimer = null, ytToneSelect = null, ytPlayingPlaylist = false, ytPlaying = false, ytAutoMuted = false, ytExpectPlaying = false, ytResumeTries = 0, ytResumeTimer = null, ytPlayStartAt = 0;   // ytPlaying: the player really reported PLAYING (not the optimistic "playing" the page used to claim)
 
 function loadYTAPI() {
   if (ytReady) return ytReady;
@@ -1980,8 +1980,8 @@ function ensureYTPlayer(onReady) {
                refresh the lyrics strip (hidden while cued/paused so the
                video's own ▶ button stays visible) and the mode hint. */
             if (e.data === YT.PlayerState.ENDED) { ytPlaying = false; ytExpectPlaying = false; updateStageLyrics(stageTime()); updateModeButtons(); if (!ytPlayingPlaylist) playNext(); }
-            else if (e.data === YT.PlayerState.PLAYING) { ytPlaying = true; if (ytAutoMuted) { try { ytPlayer.unMute(); } catch (e) {} ytAutoMuted = false; } if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); updateStageLyrics(stageTime()); updateModeButtons(); try { broadcastState(); } catch (e) {} }
-            else if (e.data === YT.PlayerState.PAUSED) { ytPlaying = false; if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); updateStageLyrics(stageTime()); updateModeButtons(); try { broadcastState(); } catch (e) {} if (ytExpectPlaying && ytResumeTries < 3) { ytResumeTries++; clearTimeout(ytResumeTimer); ytResumeTimer = setTimeout(function () { if (!ytExpectPlaying || mode !== 'youtube') return; try { ytPlayer.mute(); ytAutoMuted = true; } catch (e) {} try { ytPlayer.playVideo(); } catch (e) {} }, 1500); } }
+            else if (e.data === YT.PlayerState.PLAYING) { ytPlaying = true; ytPlayStartAt = Date.now(); if (ytAutoMuted) { try { ytPlayer.unMute(); } catch (e) {} ytAutoMuted = false; } if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); updateStageLyrics(stageTime()); updateModeButtons(); try { broadcastState(); } catch (e) {} }
+            else if (e.data === YT.PlayerState.PAUSED) { ytPlaying = false; if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); updateStageLyrics(stageTime()); updateModeButtons(); try { broadcastState(); } catch (e) {} if (ytExpectPlaying) { if (Date.now() - ytPlayStartAt > 30000) ytResumeTries = 0; if (ytResumeTries < 10) { ytResumeTries++; clearTimeout(ytResumeTimer); ytResumeTimer = setTimeout(function () { if (!ytExpectPlaying || mode !== 'youtube') return; try { ytPlayer.mute(); ytAutoMuted = true; } catch (e) {} try { ytPlayer.playVideo(); } catch (e) {} }, 1500); } } }
             else if (e.data === YT.PlayerState.CUED) { ytPlaying = false; updateStageLyrics(stageTime()); updateModeButtons(); }
           },
           onError: function () {
