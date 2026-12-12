@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 251,
+  "count": 252,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1221,9 +1221,9 @@
     },
     {
       "id": "vn-karaoke-b500-ban-tinh-cuoi-tuan-ngoc",
-      "song": "Ban Tinh Cuoi",
-      "singer": "Tuan Ngoc",
-      "title": "Ban Tinh Cuoi - Tuan Ngoc (Karaoke)",
+      "song": "Bản Tình Cuối",
+      "singer": "Tuấn Ngọc",
+      "title": "Bản Tình Cuối - Tuấn Ngọc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ban-tinh-cuoi-tuan-ngoc/Ban%20Tinh%20Cuoi%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
@@ -1513,6 +1513,14 @@
       "singer": "Che Linh",
       "title": "Giot Buon Khong Ten - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-giot-buon-khong-ten-che-linh/Giot%20Buon%20Khong%20Ten%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-giot-nang-ben-them-tuan-ngoc",
+      "song": "Giot Nang Ben Them",
+      "singer": "Tuan Ngoc",
+      "title": "Giot Nang Ben Them - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giot-nang-ben-them-tuan-ngoc/Giot%20Nang%20Ben%20Them%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
