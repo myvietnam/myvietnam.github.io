@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 184,
+  "count": 189,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1404,6 +1404,22 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-nho-mua-thu-ha-noi-hong-nhung",
+      "song": "Nho Mua Thu Ha Noi",
+      "singer": "Hong Nhung",
+      "title": "Nho Mua Thu Ha Noi - Hong Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nho-mua-thu-ha-noi-hong-nhung/Nho%20Mua%20Thu%20Ha%20Noi%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-nhu-canh-vac-bay-khanh-ly",
+      "song": "Nhu Canh Vac Bay",
+      "singer": "Khanh Ly",
+      "title": "Nhu Canh Vac Bay - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-canh-vac-bay-khanh-ly/Nhu%20Canh%20Vac%20Bay%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-nuoc-mat-mua-thu-le-thu",
       "song": "Nuoc Mat Mua Thu",
       "singer": "Le Thu",
@@ -1460,6 +1476,22 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-tinh-xa-khanh-ly",
+      "song": "Tinh Xa",
+      "singer": "Khanh Ly",
+      "title": "Tinh Xa - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-xa-khanh-ly/Tinh%20Xa%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-toi-oi-dung-tuyet-vong-khanh-ly",
+      "song": "Toi Oi Dung Tuyet Vong",
+      "singer": "Khanh Ly",
+      "title": "Toi Oi Dung Tuyet Vong - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-toi-oi-dung-tuyet-vong-khanh-ly/Toi%20Oi%20Dung%20Tuyet%20Vong%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-tra-lai-em-yeu-thai-thanh",
       "song": "Tra Lai Em Yeu",
       "singer": "Thai Thanh",
@@ -1473,6 +1505,14 @@
       "singer": "Che Linh",
       "title": "Vet Thu Tren Lung Ngua Hoang - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-vet-thu-tren-lung-ngua-hoang-che-linh/Vet%20Thu%20Tren%20Lung%20Ngua%20Hoang%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-xin-tra-no-nguoi-khanh-ly",
+      "song": "Xin Tra No Nguoi",
+      "singer": "Khanh Ly",
+      "title": "Xin Tra No Nguoi - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-xin-tra-no-nguoi-khanh-ly/Xin%20Tra%20No%20Nguoi%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     }
   ]
