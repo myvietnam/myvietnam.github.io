@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 180,
+  "count": 184,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1236,6 +1236,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-cat-bui-khanh-ly",
+      "song": "Cat Bui",
+      "singer": "Khanh Ly",
+      "title": "Cat Bui - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cat-bui-khanh-ly/Cat%20Bui%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-cho-em-quen-tuoi-ngoc-khanh-ly",
       "song": "Cho Em Quen Tuoi Ngoc",
       "singer": "Khanh Ly",
@@ -1268,6 +1276,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-con-tuoi-nao-cho-em-khanh-ly",
+      "song": "Con Tuoi Nao Cho Em",
+      "singer": "Khanh Ly",
+      "title": "Con Tuoi Nao Cho Em - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-con-tuoi-nao-cho-em-khanh-ly/Con%20Tuoi%20Nao%20Cho%20Em%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-den-khuya-che-linh",
       "song": "Den Khuya",
       "singer": "Che Linh",
@@ -1292,6 +1308,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-ha-trang-khanh-ly",
+      "song": "Ha Trang",
+      "singer": "Khanh Ly",
+      "title": "Ha Trang - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-trang-khanh-ly/Ha%20Trang%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-khoc-tham-che-linh",
       "song": "Khoc Tham",
       "singer": "Che Linh",
@@ -1313,6 +1337,14 @@
       "singer": "Thai Thanh",
       "title": "Ky Vat Cho Em - Thai Thanh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ky-vat-cho-em-thai-thanh/Ky%20Vat%20Cho%20Em%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-mot-coi-di-ve-khanh-ly",
+      "song": "Mot Coi Di Ve",
+      "singer": "Khanh Ly",
+      "title": "Mot Coi Di Ve - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mot-coi-di-ve-khanh-ly/Mot%20Coi%20Di%20Ve%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
