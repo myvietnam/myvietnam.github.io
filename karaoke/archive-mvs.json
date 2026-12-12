@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 156,
+  "count": 160,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1188,6 +1188,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-bao-gio-biet-tuong-tu-tuan-ngoc",
+      "song": "Bao Gio Biet Tuong Tu",
+      "singer": "Tuan Ngoc",
+      "title": "Bao Gio Biet Tuong Tu - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bao-gio-biet-tuong-tu-tuan-ngoc/Bao%20Gio%20Biet%20Tuong%20Tu%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-ky-vat-cho-em-thai-thanh",
       "song": "Ky Vat Cho Em",
       "singer": "Thai Thanh",
@@ -1249,6 +1257,30 @@
       "singer": "Quang Linh",
       "title": "Que Ngheo - Quang Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-que-ngheo-quang-linh/Que%20Ngheo%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-thuyen-vien-xu-thai-thanh",
+      "song": "Thuyen Vien Xu",
+      "singer": "Thai Thanh",
+      "title": "Thuyen Vien Xu - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thuyen-vien-xu-thai-thanh/Thuyen%20Vien%20Xu%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-tien-em-thai-thanh",
+      "song": "Tien Em",
+      "singer": "Thai Thanh",
+      "title": "Tien Em - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tien-em-thai-thanh/Tien%20Em%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-tra-lai-em-yeu-thai-thanh",
+      "song": "Tra Lai Em Yeu",
+      "singer": "Thai Thanh",
+      "title": "Tra Lai Em Yeu - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tra-lai-em-yeu-thai-thanh/Tra%20Lai%20Em%20Yeu%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     }
   ]
