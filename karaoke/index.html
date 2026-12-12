@@ -897,7 +897,7 @@ function playDvd(idx) {
   renderLyrics();
   setLyricsStatus('Video karaoke đã có lời trên màn hình. / This karaoke video has lyrics on screen.');
   updateStageLyrics(0);
-  v.play().catch(function () {});
+  v.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; });
   $('stage').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 /* The MV shelf now shows ONLY the Pro Karaoke Singer MVs from
@@ -1009,7 +1009,7 @@ function playArchiveMv(t) {
   renderLyrics();
   setLyricsStatus('Video karaoke đã có lời trên màn hình. / This karaoke video has lyrics on screen.');
   updateStageLyrics(0);
-  v.play().catch(function () {});
+  v.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; });
   $('stage').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
@@ -1677,7 +1677,7 @@ function playTrack(key, wantMode) {
     var url = audioURL(t);
     if (!url) { setStatus('Bài này không có đường phát. / This song has no playable URL.', true); return; }
     if (audio.getAttribute('data-key') !== key) { audio.src = url; audio.setAttribute('data-key', key); }
-    audio.play().catch(function () { setStatus('Bấm Phát để bắt đầu — trình duyệt chặn tự phát. / Press Play — the browser blocked autoplay.', true); });
+    audio.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; setStatus('Bấm Phát để bắt đầu — trình duyệt chặn tự phát. / Press Play — the browser blocked autoplay.', true); });
   }
   loadSettingsForTrack(key);
   $('now-title').textContent = t.song + ((t.karaoke || t.archMv) ? ' 🎵' : '');
@@ -1701,10 +1701,10 @@ function playTrack(key, wantMode) {
 }
 
 function resumePlayback() {
-  if (dvdActive) { stageVideo.play().catch(function () {}); return; }
+  if (dvdActive) { stageVideo.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; }); return; }
   if (mode === 'youtube') { if (ytPlayer && ytPlayer.playVideo) ytPlayer.playVideo(); return; }
-  if (!currentTrack) { if (queue.length) playTrack(queue[0]); return; }
-  audio.play().catch(function () {});
+  if (!currentTrack) { if (queue.length) playTrack(queue[0].key); return; }
+  audio.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; });
 }
 function pausePlayback() {
   if (dvdActive) { stageVideo.pause(); return; }
@@ -2300,6 +2300,11 @@ document.addEventListener('keydown', function (e) {
       return !!currentTrack && !audio.paused;
     } catch (e) { return false; }
   }
+  /* A remote play command is not a user gesture on this page, so the
+     browser may refuse autoplay until someone taps or clicks here once.
+     playBlocked tracks that refusal so the phone can show it, and the
+     first real gesture here retries playback to unlock sound. */
+  var playBlocked = false;
   function buildState() {
     var now = null;
     if (currentTrack) {
@@ -2314,7 +2319,7 @@ document.addEventListener('keydown', function (e) {
       var t = BY_KEY[e.key];
       return { key: e.key, song: t ? t.song : e.key, artist: t ? (t.artist || '') : '', priority: !!e.priority };
     });
-    return { type: 'state', now: now, queue: q, volume: audio.volume };
+    return { type: 'state', now: now, queue: q, volume: audio.volume, blocked: playBlocked };
   }
   function broadcastState() {
     var s = buildState();
@@ -2358,6 +2363,11 @@ document.addEventListener('keydown', function (e) {
             playTrack(msg.key, m);
           }
           break;
+        case 'play-queue': {
+          var qi = parseInt(msg.index, 10);
+          if (qi >= 0 && qi < queue.length) playTrack(queue[qi].key);
+          break;
+        }
         case 'queue-add':
           if (msg.key && BY_KEY[msg.key]) queueAdd(msg.key, false);
           break;
@@ -2412,6 +2422,14 @@ document.addEventListener('keydown', function (e) {
   ['play', 'pause', 'ended'].forEach(function (ev) {
     audio.addEventListener(ev, scheduleStatePush);
     stageVideo.addEventListener(ev, scheduleStatePush);
+  });
+  /* First real gesture on this page retries a blocked remote playback:
+     a remote command alone is not a user gesture, so the browser may
+     refuse autoplay until someone taps or clicks here once. */
+  ['pointerdown', 'keydown'].forEach(function (ev) {
+    document.addEventListener(ev, function () {
+      if (playBlocked && currentTrack) resumePlayback();
+    });
   });
 
   if (typeof window.Peer === 'undefined') {

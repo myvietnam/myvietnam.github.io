@@ -76,6 +76,7 @@
     <h2>Đang phát <span class="hint">· Now playing</span></h2>
     <p id="now-song">Chưa chọn bài · No song selected</p>
     <p id="now-artist">—</p>
+    <p id="blocked-note" class="hint" style="display:none;color:#ffb347">⚠ Trình duyệt trên TV/PC chặn tự phát — bấm Phát trên TV/PC một lần rồi thử lại. / The TV/PC browser blocked autoplay — press Play on the TV/PC once, then try again.</p>
     <div class="transport">
       <button id="btn-prev" type="button" title="Bài trước · Previous">⏮</button>
       <button id="btn-play" type="button" class="primary" title="Phát / Dừng · Play / Pause">▶ Phát · Play</button>
@@ -205,6 +206,8 @@
         '<button type="button" data-qact="priority" data-i="' + i + '" title="Ưu tiên hát tiếp / Play next" class="' + (e.priority ? 'star-on' : '') + '">★</button>' +
         '<button type="button" data-qact="remove" data-i="' + i + '" title="Xóa khỏi hàng chờ / Remove">✕</button></div>';
     }).join('') || '<p class="hint">Hàng chờ trống. / Queue is empty.</p>';
+    var bn = $('blocked-note');
+    if (bn) bn.style.display = state.blocked ? '' : 'none';
   }
 
   function renderResults(list, q) {
@@ -226,6 +229,7 @@
       state.now = data.now || null;
       state.queue = data.queue || [];
       if (typeof data.volume === 'number') state.volume = data.volume;
+      state.blocked = !!data.blocked;
       renderState();
     } else if (data.type === 'search-results') {
       renderResults(data.results || [], data.q || '');
@@ -359,7 +363,7 @@
     if (!b) return;
     var act = b.getAttribute('data-qact');
     var i = parseInt(b.getAttribute('data-i'), 10);
-    if (act === 'play') send({ type: 'play-now', key: b.getAttribute('data-key') });
+    if (act === 'play') send({ type: 'play-queue', index: i });
     else if (act === 'remove') send({ type: 'queue-remove', index: i });
     else if (act === 'up') send({ type: 'queue-move', index: i, dir: -1 });
     else if (act === 'down') send({ type: 'queue-move', index: i, dir: 1 });
