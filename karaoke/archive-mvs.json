@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 176,
+  "count": 180,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1204,6 +1204,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-bien-nho-khanh-ly",
+      "song": "Bien Nho",
+      "singer": "Khanh Ly",
+      "title": "Bien Nho - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bien-nho-khanh-ly/Bien%20Nho%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-bien-tinh-dam-vinh-hung",
       "song": "Bien Tinh",
       "singer": "Dam Vinh Hung",
@@ -1249,6 +1257,14 @@
       "singer": "Huong Lan",
       "title": "Chuyen Do Vy Tuyen - Huong Lan (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-do-vy-tuyen-huong-lan/Chuyen%20Do%20Vy%20Tuyen%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-co-ua-che-linh",
+      "song": "Co Ua",
+      "singer": "Che Linh",
+      "title": "Co Ua - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-co-ua-che-linh/Co%20Ua%20-%20Che%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
@@ -1324,6 +1340,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-ngay-buon-che-linh",
+      "song": "Ngay Buon",
+      "singer": "Che Linh",
+      "title": "Ngay Buon - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-buon-che-linh/Ngay%20Buon%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-ngay-xua-hoang-thi-thai-thanh",
       "song": "Ngay Xua Hoang Thi",
       "singer": "Thai Thanh",
@@ -1385,6 +1409,14 @@
       "singer": "Thai Thanh",
       "title": "Tien Em - Thai Thanh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tien-em-thai-thanh/Tien%20Em%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-tien-nguoi-di-che-linh",
+      "song": "Tien Nguoi Di",
+      "singer": "Che Linh",
+      "title": "Tien Nguoi Di - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tien-nguoi-di-che-linh/Tien%20Nguoi%20Di%20-%20Che%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
