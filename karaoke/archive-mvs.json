@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 206,
+  "count": 211,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1228,6 +1228,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-bong-co-may-truong-vu",
+      "song": "Bong Co May",
+      "singer": "Truong Vu",
+      "title": "Bong Co May - Truong Vu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bong-co-may-truong-vu/Bong%20Co%20May%20-%20Truong%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-buon-chi-em-oi-che-linh",
       "song": "Buon Chi Em Oi",
       "singer": "Che Linh",
@@ -1316,11 +1324,27 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-dem-tam-su-thanh-thuy",
+      "song": "Dem Tam Su",
+      "singer": "Thanh Thuy",
+      "title": "Dem Tam Su - Thanh Thuy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dem-tam-su-thanh-thuy/Dem%20Tam%20Su%20-%20Thanh%20Thuy%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-den-khuya-che-linh",
       "song": "Den Khuya",
       "singer": "Che Linh",
       "title": "Den Khuya - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-den-khuya-che-linh/Den%20Khuya%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-do-chieu-tam-doan",
+      "song": "Do Chieu",
+      "singer": "Tam Doan",
+      "title": "Do Chieu - Tam Doan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-do-chieu-tam-doan/Do%20Chieu%20-%20Tam%20Doan%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
@@ -1361,6 +1385,14 @@
       "singer": "Phuong Dung",
       "title": "Hai Chuyen Tau Dem - Phuong Dung (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hai-chuyen-tau-dem-phuong-dung/Hai%20Chuyen%20Tau%20Dem%20-%20Phuong%20Dung%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-hai-loi-mong-thanh-thuy",
+      "song": "Hai Loi Mong",
+      "singer": "Thanh Thuy",
+      "title": "Hai Loi Mong - Thanh Thuy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hai-loi-mong-thanh-thuy/Hai%20Loi%20Mong%20-%20Thanh%20Thuy%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
@@ -1649,6 +1681,14 @@
       "singer": "Khanh Ly",
       "title": "Xin Tra No Nguoi - Khanh Ly (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-xin-tra-no-nguoi-khanh-ly/Xin%20Tra%20No%20Nguoi%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-yeu-nguoi-nhu-the-do-che-linh",
+      "song": "Yeu Nguoi Nhu The Do",
+      "singer": "Che Linh",
+      "title": "Yeu Nguoi Nhu The Do - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-yeu-nguoi-nhu-the-do-che-linh/Yeu%20Nguoi%20Nhu%20The%20Do%20-%20Che%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     }
   ]
