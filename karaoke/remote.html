@@ -145,7 +145,19 @@
   ];
   var peer = null, conn = null, roomCode = '', connectTimer = null, connected = false;
   var reconnectTimer = null, reconnectAttempts = 0;
-  var BUILD = 'remote-v5-reconnect';
+  var BUILD = 'remote-v6-wakelock';
+  var wakeLock = null;
+  function requestWakeLock() {
+    /* Keep the phone screen on while connected: when the screen turns
+       off (often after ~2 min) the browser suspends the page and the
+       data channel drops, so the remote stops until reconnect. */
+    if (!('wakeLock' in navigator)) return;
+    try {
+      var p = navigator.wakeLock.request('screen');
+      if (p && p.then) p.then(function (lock) { wakeLock = lock; }).catch(function () {});
+    } catch (e) {}
+  }
+  function releaseWakeLock() { try { if (wakeLock) wakeLock.release(); } catch (e) {} wakeLock = null; }
   var diagLines = [];
   function diag(msg) {
     diagLines.push(msg);
@@ -313,16 +325,20 @@
         clearConnectTimer();
         diag('data channel open');
         setStatus('Đã kết nối · Connected — phòng ' + code + ' · room ' + code, 'ok');
+        requestWakeLock();
+        diag('wake lock on — screen stays on');
       });
       conn.on('data', onData);
       conn.on('close', function () {
         connected = false;
+        releaseWakeLock();
         diag('data channel closed');
         setStatus('Mất kết nối với màn hình — đang kết nối lại… / Lost connection to the screen — reconnecting…', 'bad');
         scheduleReconnect();
       });
       conn.on('error', function () {
         connected = false;
+        releaseWakeLock();
         diag('data channel error');
         setStatus('Mất kết nối với màn hình — đang kết nối lại… / Lost connection to the screen — reconnecting…', 'bad');
         scheduleReconnect();
@@ -393,6 +409,19 @@
     else if (act === 'up') send({ type: 'queue-move', index: i, dir: -1 });
     else if (act === 'down') send({ type: 'queue-move', index: i, dir: 1 });
     else if (act === 'priority') send({ type: 'queue-priority', index: i });
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) return;
+    if (connected) { requestWakeLock(); return; }
+    /* Woke back up with a dead link and the retry budget already spent
+       (e.g. the phone slept) — try connecting again. */
+    if (roomCode && reconnectAttempts >= 5) {
+      reconnectAttempts = 0;
+      clearReconnectTimer();
+      diag('woke up — retrying connection…');
+      connect(roomCode);
+    }
   });
 
   var initial = roomFromURL();

@@ -2409,15 +2409,25 @@ document.addEventListener('keydown', function (e) {
     broadcastState();
   }
 
+  var tvWakeLock = null;
+  function requestTvWakeLock() {
+    /* Keep the TV/PC display awake while a phone is connected, so the
+       browser never suspends the page mid-session. */
+    if (!('wakeLock' in navigator)) return;
+    try { navigator.wakeLock.request('screen').then(function (l) { tvWakeLock = l; }).catch(function () {}); } catch (e) {}
+  }
+  function releaseTvWakeLock() { try { if (tvWakeLock) tvWakeLock.release(); } catch (e) {} tvWakeLock = null; }
   function removePeer(conn) {
     var i = peers.indexOf(conn);
     if (i !== -1) peers.splice(i, 1);
     setCount();
+    if (!peers.length) releaseTvWakeLock();
   }
   function onConn(conn) {
     conn.on('open', function () {
       peers.push(conn);
       setCount();
+      requestTvWakeLock();
       try { conn.send(buildState()); } catch (e) {}
     });
     conn.on('data', function (data) { handleMsg(conn, data); });
@@ -2463,6 +2473,7 @@ document.addEventListener('keydown', function (e) {
     setInterval(function () { if (peers.length) broadcastState(); }, 4000);
   });
   peer.on('connection', onConn);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && peers.length) requestTvWakeLock(); });
   peer.on('disconnected', function () { try { peer.reconnect(); } catch (e) {} });
   peer.on('error', function (err) {
     if (err && err.type === 'unavailable-id') {
