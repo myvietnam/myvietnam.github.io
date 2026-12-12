@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 211,
+  "count": 212,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1401,6 +1401,14 @@
       "singer": "Khanh Ly",
       "title": "Huyen Thoai Me - Khanh Ly (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-huyen-thoai-me-khanh-ly/Huyen%20Thoai%20Me%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-ke-o-mien-xa-giang-tu",
+      "song": "Ke O Mien Xa",
+      "singer": "Giang Tu",
+      "title": "Ke O Mien Xa - Giang Tu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ke-o-mien-xa-giang-tu/Ke%20O%20Mien%20Xa%20-%20Giang%20Tu%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
