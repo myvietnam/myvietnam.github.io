@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 147,
+  "count": 152,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -892,6 +892,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-giot-mua-tren-la-khanh-ly",
+      "song": "Giot Mua Tren La",
+      "singer": "Khanh Ly",
+      "title": "Giot Mua Tren La - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giot-mua-tren-la-khanh-ly/Giot%20Mua%20Tren%20La%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-ha-thuong-huong-lan",
       "song": "Ha Thuong",
       "singer": "Huong Lan",
@@ -1178,6 +1186,38 @@
       "title": "Xin Thoi Gian Qua Mau - Quang Le (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-xin-thoi-gian-qua-mau-quang-le/Xin%20Thoi%20Gian%20Qua%20Mau%20-%20Quang%20Le%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-ky-vat-cho-em-thai-thanh",
+      "song": "Ky Vat Cho Em",
+      "singer": "Thai Thanh",
+      "title": "Ky Vat Cho Em - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ky-vat-cho-em-thai-thanh/Ky%20Vat%20Cho%20Em%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-mua-thu-chet-khanh-ly",
+      "song": "Mua Thu Chet",
+      "singer": "Khanh Ly",
+      "title": "Mua Thu Chet - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mua-thu-chet-khanh-ly/Mua%20Thu%20Chet%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-ngay-xua-hoang-thi-thai-thanh",
+      "song": "Ngay Xua Hoang Thi",
+      "singer": "Thai Thanh",
+      "title": "Ngay Xua Hoang Thi - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-xua-hoang-thi-thai-thanh/Ngay%20Xua%20Hoang%20Thi%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-nghin-trung-xa-cach-tan-minh",
+      "song": "Nghin Trung Xa Cach",
+      "singer": "Tan Minh",
+      "title": "Nghin Trung Xa Cach - Tan Minh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nghin-trung-xa-cach-tan-minh/Nghin%20Trung%20Xa%20Cach%20-%20Tan%20Minh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
     }
   ]
 }
