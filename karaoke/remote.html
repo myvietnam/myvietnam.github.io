@@ -20,6 +20,7 @@
   #status { padding:0.6rem 0.9rem; border:1px solid #3d332c; border-radius:10px; background:#1f1a17; color:#c9b8a8; font-size:0.95rem; margin-bottom:0.9rem; }
   #status.ok { color:#7fd08a; border-color:#2f6b3a; }
   #status.bad { color:#ff9d9d; border-color:#6b2f2f; }
+  #diag { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:0.8rem; white-space:pre-wrap; word-break:break-word; background:#0d0a09; border:1px solid #3d332c; border-radius:10px; padding:0.6rem 0.9rem; color:#c9b8a8; margin-bottom:0.9rem; }
   .row { display:flex; gap:0.5rem; align-items:center; }
   .row input[type="text"], .row input[type="search"] { flex:1; min-width:0; min-height:56px; font-size:1.15rem; padding:0.4rem 0.8rem; border-radius:12px; border:2px solid #3d332c; background:#0d0a09; color:#f5efe9; text-transform:uppercase; }
   #search-input { text-transform:none; }
@@ -58,6 +59,7 @@
 </header>
 <main>
   <div id="status">Chưa kết nối · Not connected</div>
+  <div id="diag">Chẩn đoán kết nối · Connection diagnostics</div>
 
   <div class="card">
     <div class="row">
@@ -141,6 +143,15 @@
     { urls: 'turns:staticauth.openrelay.metered.ca:443', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' }
   ];
   var peer = null, conn = null, roomCode = '', connectTimer = null, connected = false;
+  var BUILD = 'remote-v3-tcp-25s';
+  var diagLines = [];
+  function diag(msg) {
+    diagLines.push(msg);
+    if (diagLines.length > 10) diagLines.shift();
+    var el = $('diag');
+    if (el) el.textContent = diagLines.join('\n');
+  }
+  diag('version: ' + BUILD);
   var state = { now: null, queue: [], volume: 0.9 };
   var searchTimer = null, volTimer = null;
 
@@ -231,6 +242,8 @@
     }
     roomCode = code;
     $('room-input').value = code;
+    diagLines = ['version: ' + BUILD];
+    diag('connecting to ' + code + '…');
     try { if (peer) peer.destroy(); } catch (e) {}
     peer = null; conn = null; connected = false;
     if (typeof window.Peer === 'undefined') {
@@ -240,7 +253,7 @@
     setStatus('Đang kết nối tới phòng ' + code + '… · Connecting to room ' + code + '…');
     clearConnectTimer();
     connectTimer = setTimeout(function () {
-      if (!connected) setStatus('Chưa kết nối được — kiểm tra mã phòng và chắc chắn trang Karaoke TV đang mở trên TV / PC. / Could not connect — check the room code and make sure the Karaoke TV page is open on the TV / PC.', 'bad');
+      if (!connected) { diag('25s timeout — still not connected'); setStatus('Chưa kết nối được — kiểm tra mã phòng và chắc chắn trang Karaoke TV đang mở trên TV / PC. / Could not connect — check the room code and make sure the Karaoke TV page is open on the TV / PC.', 'bad'); }
     }, 25000);
     try {
       peer = new Peer({ config: { iceServers: ICE_SERVERS } });
@@ -248,16 +261,34 @@
       setStatus('Không tạo được kết nối — tải lại trang để thử lại. / Could not start a connection — reload the page to retry.', 'bad');
       return;
     }
+    diag('peer created — waiting for signalling…');
     peer.on('open', function () {
+      diag('signalling ok — peer registered');
       try {
         conn = peer.connect(PEER_PREFIX + code, { reliable: true });
       } catch (e) {
         setStatus('Không kết nối được — tải lại trang để thử lại. / Could not connect — reload the page to retry.', 'bad');
         return;
       }
+      try {
+        var pc = conn.peerConnection;
+        if (pc) {
+          pc.addEventListener('icecandidate', function (ev) {
+            if (ev.candidate) {
+              var c = ev.candidate.candidate || '';
+              var type = / typ relay /.test(c) ? 'relay' : / typ srflx /.test(c) ? 'srflx' : / typ host /.test(c) ? 'host' : 'other';
+              var proto = / tcp /.test(c) ? 'tcp' : / udp /.test(c) ? 'udp' : '?';
+              diag('candidate: ' + type + ' / ' + proto);
+            } else { diag('gathering done'); }
+          });
+          pc.addEventListener('iceconnectionstatechange', function () { diag('ice: ' + pc.iceConnectionState); });
+          pc.addEventListener('connectionstatechange', function () { diag('conn: ' + pc.connectionState); });
+        }
+      } catch (e) {}
       conn.on('open', function () {
         connected = true;
         clearConnectTimer();
+        diag('data channel open');
         setStatus('Đã kết nối · Connected — phòng ' + code + ' · room ' + code, 'ok');
       });
       conn.on('data', onData);
@@ -271,6 +302,7 @@
       });
     });
     peer.on('error', function (err) {
+      diag('peer error: ' + (err && err.type ? err.type : '?'));
       if (err && err.type === 'peer-unavailable') {
         clearConnectTimer();
         setStatus('Không tìm thấy màn hình này — kiểm tra mã phòng và chắc chắn trang Karaoke TV đang mở trên TV / PC. / Screen not found — check the room code and make sure the Karaoke TV page is open on the TV / PC.', 'bad');
