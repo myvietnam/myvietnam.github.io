@@ -144,8 +144,8 @@
     { urls: 'turns:standard.relay.metered.ca:443?transport=tcp', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' }
   ];
   var peer = null, conn = null, roomCode = '', connectTimer = null, connected = false;
-  var reconnectTimer = null, reconnectAttempts = 0;
-  var BUILD = 'remote-v6-wakelock';
+  var reconnectTimer = null, reconnectAttempts = 0, heartbeatTimer = null, lastPongAt = 0, connectedAt = 0, heartbeatArmed = false, heartbeatWarned = false;
+  var BUILD = 'remote-v7-heartbeat';
   var wakeLock = null;
   function requestWakeLock() {
     /* Keep the phone screen on while connected: when the screen turns
@@ -238,6 +238,7 @@
 
   function onData(data) {
     if (!data || typeof data.type !== 'string') return;
+    if (data.type === 'pong') { lastPongAt = Date.now(); if (!heartbeatArmed) { heartbeatArmed = true; diag('heartbeat on'); } return; }
     if (data.type === 'state') {
       state.now = data.now || null;
       state.queue = data.queue || [];
@@ -254,22 +255,49 @@
   function clearReconnectTimer() { if (reconnectTimer) { clearTimeout(reconnectTimer); reconnectTimer = null; } }
   function scheduleReconnect() {
     /* The link can drop (relay hiccup, network blip) while the TV page
-       is fine — retry a few times on its own before giving up. */
+       is fine — keep retrying for about a minute before giving up. */
     clearReconnectTimer();
-    if (reconnectAttempts >= 5 || !roomCode) {
+    if (reconnectAttempts >= 12 || !roomCode) {
       setStatus('Mất kết nối với màn hình — bấm “Kết nối lại”. / Lost connection to the screen — press “Reconnect”.', 'bad');
       return;
     }
     reconnectAttempts++;
-    diag('reconnect try ' + reconnectAttempts + '/5 in 2s…');
+    diag('reconnect try ' + reconnectAttempts + '/12 in 5s…');
     reconnectTimer = setTimeout(function () {
       reconnectTimer = null;
       if (!connected) connect(roomCode);
-    }, 2000);
+    }, 5000);
   }
+
+  function startHeartbeat() {
+    /* A stale link often gives no 'close' event: conn.open stays true
+       while commands vanish, so the buttons just stop responding. Ping
+       the TV every 10s; if no reply comes back for 30s, the link is
+       stale — close it so the normal reconnect path kicks in. The check
+       only arms once the TV has answered a ping (an old TV page that
+       never answers must not trigger reconnect loops). */
+    stopHeartbeat();
+    lastPongAt = Date.now(); connectedAt = Date.now(); heartbeatArmed = false; heartbeatWarned = false;
+    heartbeatTimer = setInterval(function () {
+      if (!connected || !conn || !conn.open) return;
+      send({ type: 'ping' });
+      if (!heartbeatArmed) {
+        if (Date.now() - connectedAt > 30000 && !heartbeatWarned) { heartbeatWarned = true; diag('no heartbeat from TV — reload the TV page'); }
+        return;
+      }
+      if (Date.now() - lastPongAt > 30000) {
+        diag('link stale (no reply) — reconnecting…');
+        stopHeartbeat();
+        reconnectAttempts = 0; clearReconnectTimer();
+        try { if (conn) conn.close(); } catch (e) {}
+      }
+    }, 10000);
+  }
+  function stopHeartbeat() { if (heartbeatTimer) { clearInterval(heartbeatTimer); heartbeatTimer = null; } }
 
   function connect(code) {
     code = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    stopHeartbeat();
     if (code.length !== 6) {
       setStatus('Nhập đủ 6 ký tự của mã phòng. / Enter all 6 characters of the room code.', 'bad');
       return;
@@ -323,6 +351,7 @@
         reconnectAttempts = 0;
         clearReconnectTimer();
         clearConnectTimer();
+        startHeartbeat();
         diag('data channel open');
         setStatus('Đã kết nối · Connected — phòng ' + code + ' · room ' + code, 'ok');
         requestWakeLock();
@@ -331,6 +360,7 @@
       conn.on('data', onData);
       conn.on('close', function () {
         connected = false;
+        stopHeartbeat();
         releaseWakeLock();
         diag('data channel closed');
         setStatus('Mất kết nối với màn hình — đang kết nối lại… / Lost connection to the screen — reconnecting…', 'bad');
@@ -338,6 +368,7 @@
       });
       conn.on('error', function () {
         connected = false;
+        stopHeartbeat();
         releaseWakeLock();
         diag('data channel error');
         setStatus('Mất kết nối với màn hình — đang kết nối lại… / Lost connection to the screen — reconnecting…', 'bad');
@@ -416,7 +447,7 @@
     if (connected) { requestWakeLock(); return; }
     /* Woke back up with a dead link and the retry budget already spent
        (e.g. the phone slept) — try connecting again. */
-    if (roomCode && reconnectAttempts >= 5) {
+    if (roomCode && reconnectAttempts >= 12) {
       reconnectAttempts = 0;
       clearReconnectTimer();
       diag('woke up — retrying connection…');

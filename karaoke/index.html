@@ -2347,6 +2347,7 @@ document.addEventListener('keydown', function (e) {
 
   function handleMsg(conn, msg) {
     if (!msg || typeof msg.type !== 'string') return;
+    if (msg.type === 'ping') { try { conn.send({ type: 'pong' }); } catch (e) {} return; }
     if (msg.type === 'search') { remoteSearch(conn, msg.q); return; }
     try {
       switch (msg.type) {
