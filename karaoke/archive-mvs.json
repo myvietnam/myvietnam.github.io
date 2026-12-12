@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 152,
+  "count": 156,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1204,6 +1204,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-ngam-ngui-quang-dung",
+      "song": "Ngam Ngui",
+      "singer": "Quang Dung",
+      "title": "Ngam Ngui - Quang Dung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngam-ngui-quang-dung/Ngam%20Ngui%20-%20Quang%20Dung%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-ngay-xua-hoang-thi-thai-thanh",
       "song": "Ngay Xua Hoang Thi",
       "singer": "Thai Thanh",
@@ -1217,6 +1225,30 @@
       "singer": "Tan Minh",
       "title": "Nghin Trung Xa Cach - Tan Minh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-nghin-trung-xa-cach-tan-minh/Nghin%20Trung%20Xa%20Cach%20-%20Tan%20Minh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-nha-trang-ngay-ve-le-thu",
+      "song": "Nha Trang Ngay Ve",
+      "singer": "Le Thu",
+      "title": "Nha Trang Ngay Ve - Le Thu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nha-trang-ngay-ve-le-thu/Nha%20Trang%20Ngay%20Ve%20-%20Le%20Thu%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-nuoc-mat-mua-thu-le-thu",
+      "song": "Nuoc Mat Mua Thu",
+      "singer": "Le Thu",
+      "title": "Nuoc Mat Mua Thu - Le Thu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nuoc-mat-mua-thu-le-thu/Nuoc%20Mat%20Mua%20Thu%20-%20Le%20Thu%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-que-ngheo-quang-linh",
+      "song": "Que Ngheo",
+      "singer": "Quang Linh",
+      "title": "Que Ngheo - Quang Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-que-ngheo-quang-linh/Que%20Ngheo%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     }
   ]
