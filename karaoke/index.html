@@ -1723,7 +1723,7 @@ function togglePlay() {
     }
     return;
   }
-  if (!currentTrack) { if (queue.length) playTrack(queue[0]); return; }
+  if (!currentTrack) { if (queue.length) playTrack(queue[0].key); return; }
   if (audio.paused) resumePlayback(); else pausePlayback();
 }
 function queueIndexAfterCurrent() {
@@ -1986,6 +1986,13 @@ function ensureYTPlayer(onReady) {
           }
         }
       });
+      /* The YouTube iframe must explicitly allow autoplay, or a
+         loadVideoById/playVideo from a remote command (no user gesture
+         on this page) only cues the video and never starts it. */
+      try {
+        var fr = ytPlayer.getIframe();
+        if (fr) fr.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+      } catch (e) {}
       ytPlayer.addEventListener('onReady', function () { if (onReady) onReady(); });
     } else if (onReady) { onReady(); }
     if (!ytTimer) {
