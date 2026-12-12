@@ -1702,7 +1702,7 @@ function playTrack(key, wantMode) {
 
 function resumePlayback() {
   if (dvdActive) { stageVideo.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; }); return; }
-  if (mode === 'youtube') { if (ytPlayer && ytPlayer.playVideo) ytPlayer.playVideo(); return; }
+  if (mode === 'youtube') { if (ytPlayer && ytPlayer.playVideo) { try { ytPlayer.mute(); ytAutoMuted = true; } catch (e) {} ytPlayer.playVideo(); } return; }
   if (!currentTrack) { if (queue.length) playTrack(queue[0].key); return; }
   audio.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; });
 }
@@ -1919,7 +1919,7 @@ function fetchLyrics(track) {
 }
 
 /* ---------- YouTube mode (official IFrame embed only) ---------- */
-var ytPlayer = null, ytReady = null, ytDuration = 0, ytTimer = null, ytToneSelect = null, ytPlayingPlaylist = false, ytPlaying = false;   // ytPlaying: the player really reported PLAYING (not the optimistic "playing" the page used to claim)
+var ytPlayer = null, ytReady = null, ytDuration = 0, ytTimer = null, ytToneSelect = null, ytPlayingPlaylist = false, ytPlaying = false, ytAutoMuted = false;   // ytPlaying: the player really reported PLAYING (not the optimistic "playing" the page used to claim)
 
 function loadYTAPI() {
   if (ytReady) return ytReady;
@@ -1956,6 +1956,10 @@ function ensureToneSelect(videos) {
 function playYouTubeVideo(v) {
   $('yt-attr').innerHTML = 'Video: YouTube — <a href="https://www.youtube.com/watch?v=' + esc(v.videoId) + '" target="_blank" rel="noopener">' + esc(v.title || v.song) + '</a>' + (v.channel ? ' · ' + esc(v.channel) : '');
   if (!ytPlayer) return;
+  /* Muted playback is always allowed without a user gesture; unmute on
+     PLAYING (see onStateChange). A remote command is not a gesture, so
+     an unmuted loadVideoById only cues the video and never starts it. */
+  try { ytPlayer.mute(); ytAutoMuted = true; } catch (e) {}
   ytPlayer.loadVideoById(v.videoId);
   applyAudioSettings();
 }
@@ -1975,7 +1979,7 @@ function ensureYTPlayer(onReady) {
                refresh the lyrics strip (hidden while cued/paused so the
                video's own ▶ button stays visible) and the mode hint. */
             if (e.data === YT.PlayerState.ENDED) { ytPlaying = false; updateStageLyrics(stageTime()); updateModeButtons(); if (!ytPlayingPlaylist) playNext(); }
-            else if (e.data === YT.PlayerState.PLAYING) { ytPlaying = true; if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); updateStageLyrics(stageTime()); updateModeButtons(); }
+            else if (e.data === YT.PlayerState.PLAYING) { ytPlaying = true; if (ytAutoMuted) { try { ytPlayer.unMute(); } catch (e) {} ytAutoMuted = false; } if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); updateStageLyrics(stageTime()); updateModeButtons(); }
             else if (e.data === YT.PlayerState.PAUSED) { ytPlaying = false; if (dvdActive || mode !== 'youtube') return; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); updateStageLyrics(stageTime()); updateModeButtons(); }
             else if (e.data === YT.PlayerState.CUED) { ytPlaying = false; updateStageLyrics(stageTime()); updateModeButtons(); }
           },
