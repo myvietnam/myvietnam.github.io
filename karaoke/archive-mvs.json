@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 248,
+  "count": 251,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1204,6 +1204,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-ao-lua-ha-dong-tuan-ngoc",
+      "song": "Ao Lua Ha Dong",
+      "singer": "Tuan Ngoc",
+      "title": "Ao Lua Ha Dong - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ao-lua-ha-dong-tuan-ngoc/Ao%20Lua%20Ha%20Dong%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-bai-tango-cho-em-elvis-phuong",
       "song": "Bai Tango Cho Em",
       "singer": "Elvis Phuong",
@@ -1305,6 +1313,14 @@
       "singer": "Khanh Ly",
       "title": "Cat Bui - Khanh Ly (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-cat-bui-khanh-ly/Cat%20Bui%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-chieu-nay-khong-co-em-tuan-ngoc",
+      "song": "Chieu Nay Khong Co Em",
+      "singer": "Tuan Ngoc",
+      "title": "Chieu Nay Khong Co Em - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chieu-nay-khong-co-em-tuan-ngoc/Chieu%20Nay%20Khong%20Co%20Em%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
@@ -1473,6 +1489,14 @@
       "singer": "Khanh Ly",
       "title": "Em Con Nho Hay Em Da Quen - Khanh Ly (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-em-con-nho-hay-em-da-quen-khanh-ly/Em%20Con%20Nho%20Hay%20Em%20Da%20Quen%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-em-con-nho-mua-xuan-ngoc-lan",
+      "song": "Em Con Nho Mua Xuan",
+      "singer": "Ngoc Lan",
+      "title": "Em Con Nho Mua Xuan - Ngoc Lan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-con-nho-mua-xuan-ngoc-lan/Em%20Con%20Nho%20Mua%20Xuan%20-%20Ngoc%20Lan%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
