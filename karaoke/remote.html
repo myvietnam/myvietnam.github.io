@@ -144,7 +144,8 @@
     { urls: 'turns:standard.relay.metered.ca:443?transport=tcp', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' }
   ];
   var peer = null, conn = null, roomCode = '', connectTimer = null, connected = false;
-  var BUILD = 'remote-v4-metered';
+  var reconnectTimer = null, reconnectAttempts = 0;
+  var BUILD = 'remote-v5-reconnect';
   var diagLines = [];
   function diag(msg) {
     diagLines.push(msg);
@@ -238,6 +239,23 @@
 
   function clearConnectTimer() { if (connectTimer) { clearTimeout(connectTimer); connectTimer = null; } }
 
+  function clearReconnectTimer() { if (reconnectTimer) { clearTimeout(reconnectTimer); reconnectTimer = null; } }
+  function scheduleReconnect() {
+    /* The link can drop (relay hiccup, network blip) while the TV page
+       is fine — retry a few times on its own before giving up. */
+    clearReconnectTimer();
+    if (reconnectAttempts >= 5 || !roomCode) {
+      setStatus('Mất kết nối với màn hình — bấm “Kết nối lại”. / Lost connection to the screen — press “Reconnect”.', 'bad');
+      return;
+    }
+    reconnectAttempts++;
+    diag('reconnect try ' + reconnectAttempts + '/5 in 2s…');
+    reconnectTimer = setTimeout(function () {
+      reconnectTimer = null;
+      if (!connected) connect(roomCode);
+    }, 2000);
+  }
+
   function connect(code) {
     code = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
     if (code.length !== 6) {
@@ -246,7 +264,6 @@
     }
     roomCode = code;
     $('room-input').value = code;
-    diagLines = ['version: ' + BUILD];
     diag('connecting to ' + code + '…');
     try { if (peer) peer.destroy(); } catch (e) {}
     peer = null; conn = null; connected = false;
@@ -291,6 +308,8 @@
       } catch (e) {}
       conn.on('open', function () {
         connected = true;
+        reconnectAttempts = 0;
+        clearReconnectTimer();
         clearConnectTimer();
         diag('data channel open');
         setStatus('Đã kết nối · Connected — phòng ' + code + ' · room ' + code, 'ok');
@@ -298,17 +317,23 @@
       conn.on('data', onData);
       conn.on('close', function () {
         connected = false;
-        setStatus('Mất kết nối với màn hình — bấm “Kết nối lại”. / Lost connection to the screen — press “Reconnect”.', 'bad');
+        diag('data channel closed');
+        setStatus('Mất kết nối với màn hình — đang kết nối lại… / Lost connection to the screen — reconnecting…', 'bad');
+        scheduleReconnect();
       });
       conn.on('error', function () {
         connected = false;
-        setStatus('Mất kết nối với màn hình — bấm “Kết nối lại”. / Lost connection to the screen — press “Reconnect”.', 'bad');
+        diag('data channel error');
+        setStatus('Mất kết nối với màn hình — đang kết nối lại… / Lost connection to the screen — reconnecting…', 'bad');
+        scheduleReconnect();
       });
     });
     peer.on('error', function (err) {
       diag('peer error: ' + (err && err.type ? err.type : '?'));
       if (err && err.type === 'peer-unavailable') {
         clearConnectTimer();
+        reconnectAttempts = 99;
+        clearReconnectTimer();
         setStatus('Không tìm thấy màn hình này — kiểm tra mã phòng và chắc chắn trang Karaoke TV đang mở trên TV / PC. / Screen not found — check the room code and make sure the Karaoke TV page is open on the TV / PC.', 'bad');
       }
     });
