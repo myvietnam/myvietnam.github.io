@@ -394,7 +394,7 @@
           <p style="margin:0 0 0.4rem">Mã phòng · Room code: <b id="remote-code" style="font-size:1.6rem;letter-spacing:0.25em">…</b></p>
           <p class="hint" style="margin:0 0 0.4rem;overflow-wrap:anywhere"><a id="remote-url" href="remote.html" target="_blank" rel="noopener">karaoke/remote.html</a></p>
           <p class="hint" id="remote-status" style="margin:0">Đang chờ kết nối… · Waiting for connection…</p>
-          <p class="hint" style="margin:0.4rem 0 0">relay v3 · TCP TURN</p>
+          <p class="hint" style="margin:0.4rem 0 0">relay v4 · Metered TURN</p>
         </div>
       </div>
       <p class="hint">Nút Toàn màn hình phải bấm trên màn hình này — trình duyệt không cho điện thoại bấm hộ. Âm lượng trên điện thoại chỉ áp dụng cho bản audio và MV; video YouTube dùng âm lượng riêng của YouTube. / Fullscreen must be pressed on this screen — browsers do not let the phone press it remotely. Phone volume controls audio and MV playback; YouTube videos use YouTube's own volume.</p>
@@ -2249,20 +2249,20 @@ document.addEventListener('keydown', function (e) {
   /* ICE servers for the phone remote. STUN first for direct links; the
      Metered TURN servers are the fallback relay when the phone and the
      PC cannot reach each other directly (phone hotspot, mobile data, or
-     strict NAT). Metered's free Open Relay, staticauth endpoint, with its
-     public static-auth credential (valid to 2030-01-01). The older
-     openrelay.metered.ca hostname is dead (resolves to 192.0.2.1) and
-     must not be used. The room code is still the only thing pairing a
-     phone to a PC. */
+     strict NAT). Henry's own free Metered account (app MVkaraoke),
+     standard relay (free plan), credential created 2026-12-12. The
+     public Open Relay service is dead (no relay candidate from three
+     networks, verified 2026-12-12) and must not be used. The room code
+     is still the only thing pairing a phone to a PC. */
   var ICE_SERVERS = [
     { urls: 'stun:stun.l.google.com:19302' },
     { urls: 'stun:stun1.l.google.com:19302' },
-    { urls: 'stun:staticauth.openrelay.metered.ca:80' },
-    { urls: 'turn:staticauth.openrelay.metered.ca:80', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' },
-    { urls: 'turn:staticauth.openrelay.metered.ca:443', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' },
-    { urls: 'turn:staticauth.openrelay.metered.ca:80?transport=tcp', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' },
-    { urls: 'turn:staticauth.openrelay.metered.ca:443?transport=tcp', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' },
-    { urls: 'turns:staticauth.openrelay.metered.ca:443', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' }
+    { urls: 'stun:stun.relay.metered.ca:80' },
+    { urls: 'turn:standard.relay.metered.ca:80', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' },
+    { urls: 'turn:standard.relay.metered.ca:443', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' },
+    { urls: 'turn:standard.relay.metered.ca:80?transport=tcp', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' },
+    { urls: 'turn:standard.relay.metered.ca:443?transport=tcp', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' },
+    { urls: 'turns:standard.relay.metered.ca:443?transport=tcp', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' }
   ];
   var code = '';
   try { code = localStorage.getItem(ROOM_KEY) || ''; } catch (e) {}

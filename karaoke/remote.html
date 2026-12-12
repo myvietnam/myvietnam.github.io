@@ -127,23 +127,23 @@
   /* ICE servers for the phone remote. STUN first for direct links; the
      Metered TURN servers are the fallback relay when the phone and the
      PC cannot reach each other directly (phone hotspot, mobile data, or
-     strict NAT). Metered's free Open Relay, staticauth endpoint, with its
-     public static-auth credential (valid to 2030-01-01). The older
-     openrelay.metered.ca hostname is dead (resolves to 192.0.2.1) and
-     must not be used. The room code is still the only thing pairing a
-     phone to a PC. */
+     strict NAT). Henry's own free Metered account (app MVkaraoke),
+     standard relay (free plan), credential created 2026-12-12. The
+     public Open Relay service is dead (no relay candidate from three
+     networks, verified 2026-12-12) and must not be used. The room code
+     is still the only thing pairing a phone to a PC. */
   var ICE_SERVERS = [
     { urls: 'stun:stun.l.google.com:19302' },
     { urls: 'stun:stun1.l.google.com:19302' },
-    { urls: 'stun:staticauth.openrelay.metered.ca:80' },
-    { urls: 'turn:staticauth.openrelay.metered.ca:80', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' },
-    { urls: 'turn:staticauth.openrelay.metered.ca:443', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' },
-    { urls: 'turn:staticauth.openrelay.metered.ca:80?transport=tcp', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' },
-    { urls: 'turn:staticauth.openrelay.metered.ca:443?transport=tcp', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' },
-    { urls: 'turns:staticauth.openrelay.metered.ca:443', username: '1893456000:openrelayproject', credential: 'gUbIvQEaswMMo2acHoZL//8Fffo=' }
+    { urls: 'stun:stun.relay.metered.ca:80' },
+    { urls: 'turn:standard.relay.metered.ca:80', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' },
+    { urls: 'turn:standard.relay.metered.ca:443', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' },
+    { urls: 'turn:standard.relay.metered.ca:80?transport=tcp', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' },
+    { urls: 'turn:standard.relay.metered.ca:443?transport=tcp', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' },
+    { urls: 'turns:standard.relay.metered.ca:443?transport=tcp', username: 'a3bd93aebed654646d3a23ff', credential: '5LKTme1RVt83cCgA' }
   ];
   var peer = null, conn = null, roomCode = '', connectTimer = null, connected = false;
-  var BUILD = 'remote-v3-tcp-25s';
+  var BUILD = 'remote-v4-metered';
   var diagLines = [];
   function diag(msg) {
     diagLines.push(msg);
