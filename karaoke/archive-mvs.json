@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 199,
+  "count": 201,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -1244,6 +1244,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-chieu-tren-pha-tam-giang-che-linh",
+      "song": "Chieu Tren Pha Tam Giang",
+      "singer": "Che Linh",
+      "title": "Chieu Tren Pha Tam Giang - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chieu-tren-pha-tam-giang-che-linh/Chieu%20Tren%20Pha%20Tam%20Giang%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-cho-em-quen-tuoi-ngoc-khanh-ly",
       "song": "Cho Em Quen Tuoi Ngoc",
       "singer": "Khanh Ly",
@@ -1257,6 +1265,14 @@
       "singer": "Che Linh",
       "title": "Cho Nguoi - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-cho-nguoi-che-linh/Cho%20Nguoi%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-chuyen-di-ve-sang-giang-tu",
+      "song": "Chuyen Di Ve Sang",
+      "singer": "Giang Tu",
+      "title": "Chuyen Di Ve Sang - Giang Tu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-di-ve-sang-giang-tu/Chuyen%20Di%20Ve%20Sang%20-%20Giang%20Tu%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
