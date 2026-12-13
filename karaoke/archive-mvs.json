@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 267,
+  "count": 270,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2137,6 +2137,30 @@
       "singer": "Tuan Ngoc",
       "title": "Bai Khong Ten Cuoi Cung - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-cuoi-cung-tuan-ngoc/Bai%20Khong%20Ten%20Cuoi%20Cung%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-khong-ten-so-4-tuan-ngoc",
+      "song": "Bai Khong Ten So 4",
+      "singer": "Tuan Ngoc",
+      "title": "Bai Khong Ten So 4 - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-so-4-tuan-ngoc/Bai%20Khong%20Ten%20So%204%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-khong-ten-so-5-tuan-ngoc",
+      "song": "Bai Khong Ten So 5",
+      "singer": "Tuan Ngoc",
+      "title": "Bai Khong Ten So 5 - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-so-5-tuan-ngoc/Bai%20Khong%20Ten%20So%205%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-tuoi-13-ngoc-lan",
+      "song": "Tuoi 13",
+      "singer": "Ngoc Lan",
+      "title": "Tuoi 13 - Ngoc Lan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tuoi-13-ngoc-lan/Tuoi%2013%20-%20Ngoc%20Lan%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     }
   ]
