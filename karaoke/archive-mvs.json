@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-13",
-  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
+  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
   "count": 290,
   "items": [
     {
@@ -1420,14 +1420,6 @@
       "added": "2026-12-12"
     },
     {
-      "id": "vn-karaoke-b500-co-gai-sai-gon-di-tai-dan-trang-nhung",
-      "song": "Co Gai Sai Gon Di Tai Dan",
-      "singer": "Trang Nhung",
-      "title": "Co Gai Sai Gon Di Tai Dan - Trang Nhung (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-b500-co-gai-sai-gon-di-tai-dan-trang-nhung/Co%20Gai%20Sai%20Gon%20Di%20Tai%20Dan%20-%20Trang%20Nhung%20%28Karaoke%29.mp4",
-      "added": "2026-12-12"
-    },
-    {
       "id": "vn-karaoke-b500-co-ua-che-linh",
       "song": "Co Ua",
       "singer": "Che Linh",
@@ -2249,6 +2241,14 @@
       "singer": "Tuan Ngoc",
       "title": "Gui Gio Cho May Ngan Bay - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-gui-gio-cho-may-ngan-bay-tuan-ngoc/Gui%20Gio%20Cho%20May%20Ngan%20Bay%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-gui-nguoi-em-gai-tuan-ngoc",
+      "song": "Gui Nguoi Em Gai",
+      "singer": "Tuan Ngoc",
+      "title": "Gui Nguoi Em Gai - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-gui-nguoi-em-gai-tuan-ngoc/Gui%20Nguoi%20Em%20Gai%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {

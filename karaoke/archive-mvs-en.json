@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 14,
+  "count": 16,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -100,6 +100,14 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-en-are-you-lonesome-tonight",
+      "song": "Elvis Presley",
+      "singer": "Are You Lonesome Tonight",
+      "title": "Elvis Presley - Are You Lonesome Tonight (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-are-you-lonesome-tonight/Elvis%20Presley%20-%20Are%20You%20Lonesome%20Tonight%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-en-i-m-sorry",
       "song": "Brenda Lee",
       "singer": "I'm Sorry",
@@ -113,6 +121,14 @@
       "singer": "It's Now or Never",
       "title": "Elvis Presley - It's Now or Never (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-it-s-now-or-never/Elvis%20Presley%20-%20It%27s%20Now%20or%20Never%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-stuck-on-you",
+      "song": "Elvis Presley",
+      "singer": "Stuck on You",
+      "title": "Elvis Presley - Stuck on You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-stuck-on-you/Elvis%20Presley%20-%20Stuck%20on%20You%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     }
   ]
