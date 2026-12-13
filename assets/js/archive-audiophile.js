@@ -312,4 +312,14 @@
 
   render();
   load(0, 0, false);
+
+  // Exposed for the "Most famous songs" section (assets/js/archive-famous.js):
+  // play any shelf track through this same player — the now-bar follows
+  // #arc-audio, so it lights up exactly as if the track came from a card.
+  window.ARC_PLAYER = {
+    load: load,
+    current: function () {
+      return { release: state.release, track: state.track, paused: audio ? audio.paused : true };
+    }
+  };
 })();

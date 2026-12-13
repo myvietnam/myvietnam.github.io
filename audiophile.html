@@ -12,6 +12,7 @@
 <script src="assets/js/archive-singer-bios.js" defer></script>
 <script src="assets/js/archive-audiophile.js" defer></script>
 <script src="assets/js/audiophile-nowbar.js" defer></script>
+<script src="assets/js/archive-famous.js" defer></script>
 <style>
   .ap-player { background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.25rem; }
   .ap-now h3 { font-size: 1.15rem; margin: .25rem 0 .1rem; }
@@ -98,6 +99,14 @@
           </div>
         </div>
       </div>
+      <div class="arc-famous" id="arc-famous">
+        <h2><span data-lang="vi">Bài hát nổi tiếng nhất</span><span data-lang="en">Most famous songs</span></h2>
+        <p class="arc-famous-count" id="arc-famous-count"><span data-lang="vi">Đang tải danh sách…</span><span data-lang="en">Loading the list…</span></p>
+        <select id="arc-famous-lang" aria-label="Ngôn ngữ · Language"><option value="">— Ngôn ngữ · Language —</option><option value="VI">Tiếng Việt · Vietnamese</option><option value="EN">Quốc tế · Western</option></select>
+        <select id="arc-famous-decade" aria-label="Thập niên · Decade"><option value="">— Thập niên · Decade —</option></select>
+        <select id="arc-famous-composer" aria-label="Nhạc sĩ · Composer"><option value="">— Nhạc sĩ · Composer —</option></select>
+        <div class="arc-famous-tracks" id="arc-famous-tracks"></div>
+      </div>
       <div class="arc-toolbar">
         <label class="searchbar" for="arc-search"><span aria-hidden="true">⌕</span>
           <input id="arc-search" type="search" autocomplete="off" placeholder="Tìm đĩa, nghệ sĩ / Search discs, artists…" aria-label="Search the archive.org shelf">
@@ -141,6 +150,17 @@
   .arc-open { display: inline-flex; align-items: center; gap: 8px; color: var(--teal-dark, #0f766e); font-size: .82rem; text-decoration: none; }
   .arc-open:hover { text-decoration: underline; }
   .arc-open-logo { height: 26px; width: auto; display: block; }
+  .arc-famous { background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.1rem; margin: 18px 0; }
+  .arc-famous h2 { font-size: 1.25rem; margin: 0 0 .35rem; }
+  .arc-famous-count { color: var(--muted, #666); margin: .2rem 0 .8rem; }
+  .arc-famous select { width: 100%; min-height: 48px; font-size: 1rem; padding: .5rem .7rem; border-radius: 10px; border: 1px solid var(--line, #ddd); background: var(--card, #fff); margin-top: .5rem; }
+  .arc-famous-tracks { margin-top: .8rem; display: grid; gap: .45rem; }
+  .arc-famous-track { width: 100%; text-align: left; display: grid; grid-template-columns: 2rem 1fr; gap: 0 .5rem; padding: .6rem .7rem; border: 1px solid var(--line, #ddd); border-radius: 9px; background: var(--card, #fff); cursor: pointer; align-items: center; }
+  .arc-famous-track .af-no { color: var(--teal-dark, #0f766e); font-size: 1.05rem; text-align: center; }
+  .arc-famous-track.is-current { border-color: var(--teal-dark, #0f766e); background: #eefbf8; }
+  .arc-famous-name { display: block; font-weight: 600; line-height: 1.35; }
+  .arc-famous-by { display: block; color: var(--muted, #666); font-size: .85rem; }
+  .arc-famous-empty { color: var(--muted, #666); margin: .2rem 0; }
   .arc-bio { margin-top: .7rem; border-top: 1px solid var(--line, #ddd); padding-top: .55rem; }
   .arc-bio summary { cursor: pointer; color: var(--teal-dark, #0f766e); font-size: .85rem; font-weight: 600; list-style-position: inside; }
   .arc-bio p { font-size: .85rem; line-height: 1.55; color: var(--muted, #666); margin: .5rem 0 0; }
