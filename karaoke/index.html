@@ -46,7 +46,7 @@
     .menu-toggle { display:inline-block; margin-left:auto; }
   }
   main { max-width:1500px; margin:0 auto; padding:1rem 1.2rem 3rem; }
-  .status { padding:0.6rem 0.9rem; border:1px solid var(--line); border-radius:10px; background:var(--panel); color:var(--muted); font-size:1rem; margin-bottom:1rem; }
+  .status { padding:0.6rem 0.9rem; border:1px solid var(--line); border-radius:10px; background:var(--panel); color:var(--muted); font-size:1.25rem; margin-bottom:1rem; }
   .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
   .grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; align-items:start; }
   .grid > * { min-width:0; } /* every grid item must shrink below content width or one long nowrap string blows the whole column out (DVD section, Dec 2026; Queue/details panels, Dec 9 2026 — the old "> section" rule missed the three <details> panels, so at 390px the Queue column rendered 918px wide and pushed every YouTube ▶ button off-screen) */
@@ -1519,7 +1519,7 @@ var hasMediaSession = ('mediaSession' in navigator);
    loaded yet and the count would read 0. */
 function updateReadyStatus() {
   if (!hasMediaSession) return;  // the warning line stays put instead
-  setStatus('Sẵn sàng · Ready — ' + TRACKS.length.toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length + ' bản karaoke · dùng Chrome trên TV box để nút tai nghe hoạt động. / Use Chrome on the TV box so headphone buttons work.', false);
+  setStatus('Sẵn sàng · Ready — ' + TRACKS.length.toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length + ' bản karaoke.', false);
 }
 
 function audioURL(t) { return t.mp3 || t.src || ''; }
