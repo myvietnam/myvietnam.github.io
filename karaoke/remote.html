@@ -69,7 +69,7 @@
     <div class="row" style="margin-top:0.5rem">
       <button id="reconnect-btn" type="button" style="flex:1">↻ Kết nối lại · Reconnect</button>
     </div>
-    <p class="hint" style="margin:0.6rem 0 0">Mã phòng hiện trên màn hình TV / PC, trong mục “📱 Điều khiển từ xa”. Hoặc mở trang này bằng cách quét mã QR trên màn hình đó. / The room code is shown on the TV / PC screen, under “📱 Phone remote”. Or open this page by scanning the QR code on that screen.</p>
+    <p class="hint" style="margin:0.6rem 0 0">Mã phòng hiện trên màn hình TV / PC, trong mục “📱 Điều khiển từ xa”. Hoặc mở trang này bằng cách quét mã QR trên màn hình đó. / The room code is shown on the TV / PC screen, under “📱 Phone remote”. Or open this page by scanning the QR code on that screen. The app remembers the last connected room and reconnects by itself — only enter a code again when you switch to a different PC. / Ứng dụng nhớ mã phòng đã kết nối lần trước và tự kết nối lại — chỉ cần nhập mã khi đổi sang máy khác.</p>
   </div>
 
   <div class="card">
@@ -145,7 +145,8 @@
   ];
   var peer = null, conn = null, roomCode = '', connectTimer = null, connected = false;
   var reconnectTimer = null, reconnectAttempts = 0, heartbeatTimer = null, lastPongAt = 0, connectedAt = 0, heartbeatArmed = false, heartbeatWarned = false;
-  var BUILD = 'remote-v7-heartbeat';
+  var BUILD = 'remote-v8-remember-room';
+  var ROOM_KEY = 'myvn-karaoke-remote-room';
   var wakeLock = null;
   function requestWakeLock() {
     /* Keep the phone screen on while connected: when the screen turns
@@ -348,6 +349,7 @@
       } catch (e) {}
       conn.on('open', function () {
         connected = true;
+        rememberRoom(code);
         reconnectAttempts = 0;
         clearReconnectTimer();
         clearConnectTimer();
@@ -389,6 +391,18 @@
   function roomFromURL() {
     var m = location.search.match(/[?&]room=([A-Za-z0-9]{4,10})/);
     return m ? m[1].toUpperCase() : '';
+  }
+
+  function savedRoom() {
+    try { return String(localStorage.getItem(ROOM_KEY) || '').toUpperCase(); } catch (e) { return ''; }
+  }
+  function rememberRoom(code) {
+    /* Remember the last room that actually connected, so reopening the
+       app reconnects by itself with no code to type. Connecting to a
+       different PC — scanning its QR code or typing its room code —
+       replaces the remembered room once that link opens, so the app
+       follows whichever PC was used last. */
+    try { localStorage.setItem(ROOM_KEY, code); } catch (e) {}
   }
 
   $('connect-btn').addEventListener('click', function () { connect($('room-input').value); });
@@ -455,8 +469,9 @@
     }
   });
 
-  var initial = roomFromURL();
-  if (initial) { connect(initial); }
+  var fromQR = roomFromURL();
+  var initial = fromQR || savedRoom();
+  if (initial) { diag('auto-connecting to ' + initial + (fromQR ? ' (QR code)' : ' (remembered room)')); connect(initial); }
   else { setStatus('Nhập mã phòng trên màn hình TV / PC rồi bấm Kết nối. / Enter the room code shown on the TV / PC screen, then press Connect.'); }
   renderState();
 })();
