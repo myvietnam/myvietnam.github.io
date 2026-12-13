@@ -77806,6 +77806,43 @@ window.ARCHIVE_AUDIOPHILE = {
           "mp3": "https://archive.org/download/vn-audiophile-vietnam-1975-nguoi-mang-thuong-nho-1814f1/track-12.mp3"
         }
       ]
+    },
+    {
+      "id": "acct-vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f",
+      "title": "Love Me Tender",
+      "creator": "Love Me Tender",
+      "year": "",
+      "note": "Vietnamese CD uploaded to the phamduchai2025 archive.org account.",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-01.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-01.mp3"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-02.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-02.mp3"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-03.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-03.mp3"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-04.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-04.mp3"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-05.wav",
+          "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-05.mp3"
+        }
+      ]
     }
   ]
 };
