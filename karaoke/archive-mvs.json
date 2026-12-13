@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 270,
+  "count": 273,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2153,6 +2153,30 @@
       "singer": "Tuan Ngoc",
       "title": "Bai Khong Ten So 5 - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-so-5-tuan-ngoc/Bai%20Khong%20Ten%20So%205%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-khong-ten-so-8-tuan-ngoc",
+      "song": "Bai Khong Ten So 8",
+      "singer": "Tuan Ngoc",
+      "title": "Bai Khong Ten So 8 - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-so-8-tuan-ngoc/Bai%20Khong%20Ten%20So%208%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-doi-da-vang-khanh-ha",
+      "song": "Doi Da Vang",
+      "singer": "Khanh Ha",
+      "title": "Doi Da Vang - Khanh Ha (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-doi-da-vang-khanh-ha/Doi%20Da%20Vang%20-%20Khanh%20Ha%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-mot-lan-nao-cho-toi-gap-lai-em-tuan-ngoc",
+      "song": "Mot Lan Nao Cho Toi Gap Lai Em",
+      "singer": "Tuan Ngoc",
+      "title": "Mot Lan Nao Cho Toi Gap Lai Em - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mot-lan-nao-cho-toi-gap-lai-em-tuan-ngoc/Mot%20Lan%20Nao%20Cho%20Toi%20Gap%20Lai%20Em%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
