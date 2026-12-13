@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 287,
+  "count": 290,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2196,6 +2196,14 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-b500-chuyen-tinh-nguoi-trinh-nu-ten-thi-huong-lan",
+      "song": "Chuyen Tinh Nguoi Trinh Nu Ten Thi",
+      "singer": "Huong Lan",
+      "title": "Chuyen Tinh Nguoi Trinh Nu Ten Thi - Huong Lan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-tinh-nguoi-trinh-nu-ten-thi-huong-lan/Chuyen%20Tinh%20Nguoi%20Trinh%20Nu%20Ten%20Thi%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-b500-dau-tinh-sau-khanh-ly",
       "song": "Dau Tinh Sau",
       "singer": "Khanh Ly",
@@ -2212,6 +2220,14 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-b500-dem-dong-le-thu",
+      "song": "Dem Dong",
+      "singer": "Le Thu",
+      "title": "Dem Dong - Le Thu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dem-dong-le-thu/Dem%20Dong%20-%20Le%20Thu%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-b500-doi-da-vang-khanh-ha",
       "song": "Doi Da Vang",
       "singer": "Khanh Ha",
@@ -2225,6 +2241,14 @@
       "singer": "Tuan Ngoc",
       "title": "Em Den Tham Anh Dem 30 - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-em-den-tham-anh-dem-30-tuan-ngoc/Em%20Den%20Tham%20Anh%20Dem%2030%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-gui-gio-cho-may-ngan-bay-tuan-ngoc",
+      "song": "Gui Gio Cho May Ngan Bay",
+      "singer": "Tuan Ngoc",
+      "title": "Gui Gio Cho May Ngan Bay - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-gui-gio-cho-may-ngan-bay-tuan-ngoc/Gui%20Gio%20Cho%20May%20Ngan%20Bay%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
