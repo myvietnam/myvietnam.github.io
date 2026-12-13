@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 273,
+  "count": 276,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2172,11 +2172,35 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-b500-em-den-tham-anh-dem-30-tuan-ngoc",
+      "song": "Em Den Tham Anh Dem 30",
+      "singer": "Tuan Ngoc",
+      "title": "Em Den Tham Anh Dem 30 - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-den-tham-anh-dem-30-tuan-ngoc/Em%20Den%20Tham%20Anh%20Dem%2030%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-b500-mot-lan-nao-cho-toi-gap-lai-em-tuan-ngoc",
       "song": "Mot Lan Nao Cho Toi Gap Lai Em",
       "singer": "Tuan Ngoc",
       "title": "Mot Lan Nao Cho Toi Gap Lai Em - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-mot-lan-nao-cho-toi-gap-lai-em-tuan-ngoc/Mot%20Lan%20Nao%20Cho%20Toi%20Gap%20Lai%20Em%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-suoi-mo-thai-thanh",
+      "song": "Suoi Mo",
+      "singer": "Thai Thanh",
+      "title": "Suoi Mo - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-suoi-mo-thai-thanh/Suoi%20Mo%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-tinh-khuc-thu-nhat-tuan-ngoc",
+      "song": "Tinh Khuc Thu Nhat",
+      "singer": "Tuan Ngoc",
+      "title": "Tinh Khuc Thu Nhat - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-khuc-thu-nhat-tuan-ngoc/Tinh%20Khuc%20Thu%20Nhat%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
