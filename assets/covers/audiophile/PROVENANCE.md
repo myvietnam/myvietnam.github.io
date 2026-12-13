@@ -413,3 +413,11 @@ Attribution per the CC licences: photo page + photographer where known.
 - Photographer: Amitbalani
 - Licence: CC0
 - Note: composed Dec 12, 2026 — the archive.org cover.jpg for this item is a solid-black image, which is why the card showed a black box.
+
+## coco-s-blues
+- Album: Coco's Blues — Sunao Wada (5 tracks, 1973)
+- Photo: https://upload.wikimedia.org/wikipedia/commons/7/73/Jazz_guitarist_Robert_Kessler_at_Buetzer_Swing_Festival.jpg
+- Source page: https://commons.wikimedia.org/wiki/File:Jazz_guitarist_Robert_Kessler_at_Buetzer_Swing_Festival.jpg
+- Photographer: Stefan Barsch
+- Licence: CC BY-SA 4.0
+- Note: composed Dec 13, 2026 — the item has no cover.jpg on archive.org, so this stock-photo cover was made in the Dec 10 house style.

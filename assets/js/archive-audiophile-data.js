@@ -1,6 +1,214 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc",
+      "title": "TNCD001 — Dạ Vũ Paris 1 – Tóc Mây (1988)",
+      "creator": "Various Artists",
+      "year": "1988",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc/track-12.wav"
+        }
+      ]
+    },
+    {
+      "id": "coco-s-blues-la-phong-thu-noi-tieng-phat-hanh-nam-1973-cua-n",
+      "title": "Coco's Blues",
+      "creator": "Sunao Wada",
+      "year": "1973",
+      "note": "",
+      "category": "nhac-khong-loi",
+      "cover": "/assets/covers/audiophile/coco-s-blues.jpg",
+      "item": "https://archive.org/details/vn-audiophile-coco-s-blues-la-phong-thu-noi-tieng-phat-hanh-nam-1973-cua-n",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-coco-s-blues-la-phong-thu-noi-tieng-phat-hanh-nam-1973-cua-n/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-coco-s-blues-la-phong-thu-noi-tieng-phat-hanh-nam-1973-cua-n/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-coco-s-blues-la-phong-thu-noi-tieng-phat-hanh-nam-1973-cua-n/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-coco-s-blues-la-phong-thu-noi-tieng-phat-hanh-nam-1973-cua-n/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-coco-s-blues-la-phong-thu-noi-tieng-phat-hanh-nam-1973-cua-n/track-05.wav"
+        }
+      ]
+    },
+    {
+      "id": "whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i",
+      "title": "Whigfield — Saturday Night (CDM) (1995)",
+      "creator": "Whigfield",
+      "year": "1995",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-curb-records-d2-77080-us-1995-i/track-06.flac"
+        }
+      ]
+    },
+    {
+      "id": "whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1",
+      "title": "Whigfield — Last Christmas (CDM) (1995)",
+      "creator": "Whigfield",
+      "year": "1995",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-last-christmas-cdm-dino-music-dncms-2255-germany-1/track-06.flac"
+        }
+      ]
+    },
+    {
+      "id": "whigfield-close-to-you-last-christmas-maxi-1995",
+      "title": "Whigfield — Close To You & Last Christmas (Maxi-Single) (1995)",
+      "creator": "Whigfield",
+      "year": "1995",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-close-to-you-last-christmas-maxi-1995/track-08.wav"
+        }
+      ]
+    },
+    {
       "id": "nhac-organ-guitar-hong-kong-1",
       "title": "Album CD nhạc Organ Guitar Hồng Kông Vol.1",
       "creator": "Various Artists",
