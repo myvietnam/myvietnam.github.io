@@ -614,10 +614,10 @@
        to the site appear here with no app update. If a feed is
        missing or empty, that section falls back to discovering
        the data files of the corresponding HTML page instead.
-       Five standard podcast feeds load alongside them (see
+       Six standard podcast feeds load alongside them (see
        PODCAST_FEEDS): each episode — title, <enclosure> MP3 and
        <itunes:duration> — becomes one track of a single series
-       item per feed. The five series are shelved in the Sách nói
+       item per feed. The six series are shelved in the Sách nói
        (audiobooks) section, alongside the books. A podcast feed
        that fails to load is simply
        skipped; the rest of the library still renders.
@@ -655,6 +655,11 @@
         url: 'https://media.rss.com/the-power-of-now/feed.xml',
         name: 'The Power of Now',
         page: 'https://rss.com/podcasts/the-power-of-now/'
+      },
+      {
+        url: 'https://myvietnam.github.io/hoc-nhac-hang-ngay.xml',
+        name: 'Học Nhạc Hàng Ngày',
+        page: 'https://myvietnam.github.io/hoc-nhac-hang-ngay/'
       }
     ];
     var PAGES = [
@@ -1582,7 +1587,7 @@
         'bố cục theo kiểu Spotify — kệ theo chủ đề, tìm kiếm nhanh, nghe tiếp đúng chỗ đang dở. Thư viện được nạp từ các ' +
         'feed RSS của trang (audiobooks.xml, audiophile.xml, music.xml): mỗi lần bấm nút làm mới, ứng dụng đọc lại các feed ' +
         'nên sách, album hay đĩa nhạc mới đăng lên trang sẽ tự xuất hiện ở đây.</p>' +
-        (catalog.podcastCount ? '<p>Trong mục Sách nói còn có <b>' + catalog.podcastCount + ' series nói</b> — <b>Taichi NOW Podcast</b>, <b>Tennis Podcast (Tiếng Việt)</b>, <b>Tennis Podcast (English)</b>, sách nói <b>Hạt Giống Tâm Hồn</b> và <b>The Power of Now</b> — nạp từ feed RSS của chính các series đó, nghe từng tập ngay trong ứng dụng như mọi cuốn sách khác.</p>' : '') +
+        (catalog.podcastCount ? '<p>Trong mục Sách nói còn có <b>' + catalog.podcastCount + ' series nói</b> — <b>Taichi NOW Podcast</b>, <b>Tennis Podcast (Tiếng Việt)</b>, <b>Tennis Podcast (English)</b>, sách nói <b>Hạt Giống Tâm Hồn</b>, <b>The Power of Now</b> và <b>Học Nhạc Hàng Ngày</b> — nạp từ feed RSS của chính các series đó, nghe từng tập ngay trong ứng dụng như mọi cuốn sách khác.</p>' : '') +
         '<h2>Tính năng chính</h2><div class="feature-grid">' +
         '<div class="feature"><h3>Nghe tiếp liền mạch</h3><p>Đang nghe dở cuốn nào, ứng dụng nhớ đúng chương và đúng giây để bạn nghe tiếp.</p></div>' +
         '<div class="feature"><h3>Tìm kiếm không dấu</h3><p>Gõ “tu duong” hay “Tử Dương” đều ra cùng một kết quả, tìm theo tên sách, tác giả, ca sĩ.</p></div>' +
@@ -1635,6 +1640,7 @@
         '<a class="btn-ghost" href="https://protennis-player.github.io/podcast/index.html" target="_blank" rel="noopener">Trang Tennis Podcast (EN) ↗</a>' +
         '<a class="btn-ghost" href="https://phatphapungdung.com/sach-noi/hat-giong-tam-hon" target="_blank" rel="noopener">Trang Hạt Giống Tâm Hồn ↗</a>' +
         '<a class="btn-ghost" href="https://rss.com/podcasts/the-power-of-now/" target="_blank" rel="noopener">Trang The Power of Now ↗</a>' +
+        '<a class="btn-ghost" href="' + SITE + 'hoc-nhac-hang-ngay/" target="_blank" rel="noopener">Trang Học Nhạc Hàng Ngày ↗</a>' +
         '</div>' +
         '<div class="src-links">' +
         '<a class="btn-ghost" href="https://media.rss.com/taichi-now-podcast-series/feed.xml" target="_blank" rel="noopener">RSS Taichi NOW ↗</a>' +
@@ -1642,6 +1648,7 @@
         '<a class="btn-ghost" href="https://protennis-player.github.io/podcast/feed.xml" target="_blank" rel="noopener">RSS Tennis (EN) ↗</a>' +
         '<a class="btn-ghost" href="https://myvietnam.github.io/hat-giong-tam-hon.xml" target="_blank" rel="noopener">RSS Hạt Giống Tâm Hồn ↗</a>' +
         '<a class="btn-ghost" href="https://media.rss.com/the-power-of-now/feed.xml" target="_blank" rel="noopener">RSS The Power of Now ↗</a>' +
+        '<a class="btn-ghost" href="' + SITE + 'hoc-nhac-hang-ngay.xml" target="_blank" rel="noopener">RSS Học Nhạc Hàng Ngày ↗</a>' +
         '</div></div>';
     }
 
