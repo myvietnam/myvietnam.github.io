@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 283,
+  "count": 287,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2180,6 +2180,22 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-b500-buon-tan-thu-thai-thanh",
+      "song": "Buon Tan Thu",
+      "singer": "Thai Thanh",
+      "title": "Buon Tan Thu - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-buon-tan-thu-thai-thanh/Buon%20Tan%20Thu%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-chiec-la-cuoi-cung-tuan-ngoc",
+      "song": "Chiec La Cuoi Cung",
+      "singer": "Tuan Ngoc",
+      "title": "Chiec La Cuoi Cung - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chiec-la-cuoi-cung-tuan-ngoc/Chiec%20La%20Cuoi%20Cung%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-b500-dau-tinh-sau-khanh-ly",
       "song": "Dau Tinh Sau",
       "singer": "Khanh Ly",
@@ -2212,11 +2228,27 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-b500-lang-toi-thai-thanh",
+      "song": "Lang Toi",
+      "singer": "Thai Thanh",
+      "title": "Lang Toi - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-lang-toi-thai-thanh/Lang%20Toi%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-b500-mot-lan-nao-cho-toi-gap-lai-em-tuan-ngoc",
       "song": "Mot Lan Nao Cho Toi Gap Lai Em",
       "singer": "Tuan Ngoc",
       "title": "Mot Lan Nao Cho Toi Gap Lai Em - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-mot-lan-nao-cho-toi-gap-lai-em-tuan-ngoc/Mot%20Lan%20Nao%20Cho%20Toi%20Gap%20Lai%20Em%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-mua-xuan-dau-tien-thai-thanh",
+      "song": "Mua Xuan Dau Tien",
+      "singer": "Thai Thanh",
+      "title": "Mua Xuan Dau Tien - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mua-xuan-dau-tien-thai-thanh/Mua%20Xuan%20Dau%20Tien%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
