@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 278,
+  "count": 279,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2225,6 +2225,14 @@
       "singer": "Ngoc Lan",
       "title": "Tuoi 13 - Ngoc Lan (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tuoi-13-ngoc-lan/Tuoi%2013%20-%20Ngoc%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-xin-dung-trach-da-da-luu-chi-vi",
+      "song": "Xin Dung Trach Da Da",
+      "singer": "luu chi vi",
+      "title": "Xin Dung Trach Da Da - luu chi vi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-xin-dung-trach-da-da-luu-chi-vi/Xin%20Dung%20Trach%20Da%20Da%20-%20luu%20chi%20vi%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     }
   ]
