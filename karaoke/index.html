@@ -1517,9 +1517,18 @@ var hasMediaSession = ('mediaSession' in navigator);
    tracks were removed from this page 2026-12-11). Refreshed once the MV
    list arrives (loadArchiveMvs), because at init time the MVs have not
    loaded yet and the count would read 0. */
+function audiophileSongCount() {
+  // Songs in the CDs on the audiophile page: total tracks across all shelf releases.
+  var aud = (typeof window.ARCHIVE_AUDIOPHILE !== 'undefined') ? window.ARCHIVE_AUDIOPHILE : null;
+  if (!aud || !aud.releases) return TRACKS.length;
+  var n = 0;
+  for (var i = 0; i < aud.releases.length; i++) { var tr = aud.releases[i].tracks; if (tr) n += tr.length; }
+  return n || TRACKS.length;
+}
 function updateReadyStatus() {
   if (!hasMediaSession) return;  // the warning line stays put instead
-  setStatus(TRACKS.length.toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length + ' MV karaoke / karaoke MVs.', false);
+  // Song count from the audiophile shelf, MV count from archive.org (archive-mvs.json).
+  setStatus(audiophileSongCount().toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length + ' MV karaoke / karaoke MVs.', false);
 }
 
 function audioURL(t) { return t.mp3 || t.src || ''; }
