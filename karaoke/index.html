@@ -1519,7 +1519,7 @@ var hasMediaSession = ('mediaSession' in navigator);
    loaded yet and the count would read 0. */
 function updateReadyStatus() {
   if (!hasMediaSession) return;  // the warning line stays put instead
-  setStatus('Sẵn sàng · Ready — ' + TRACKS.length.toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length + ' bản karaoke.', false);
+  setStatus(TRACKS.length.toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length + ' MV karaoke / karaoke MVs.', false);
 }
 
 function audioURL(t) { return t.mp3 || t.src || ''; }
