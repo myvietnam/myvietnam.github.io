@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 19,
+  "count": 22,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -108,6 +108,22 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-en-can-t-help-falling-in-love",
+      "song": "Elvis Presley",
+      "singer": "Can't Help Falling in Love",
+      "title": "Elvis Presley - Can't Help Falling in Love (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-can-t-help-falling-in-love/Elvis%20Presley%20-%20Can%27t%20Help%20Falling%20in%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-crazy",
+      "song": "Patsy Cline",
+      "singer": "Crazy",
+      "title": "Patsy Cline - Crazy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-crazy/Patsy%20Cline%20-%20Crazy%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-en-i-m-sorry",
       "song": "Brenda Lee",
       "singer": "I'm Sorry",
@@ -121,6 +137,14 @@
       "singer": "It's Now or Never",
       "title": "Elvis Presley - It's Now or Never (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-it-s-now-or-never/Elvis%20Presley%20-%20It%27s%20Now%20or%20Never%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-poetry-in-motion",
+      "song": "Johnny Tillotson",
+      "singer": "Poetry in Motion",
+      "title": "Johnny Tillotson - Poetry in Motion (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-poetry-in-motion/Johnny%20Tillotson%20-%20Poetry%20in%20Motion%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
