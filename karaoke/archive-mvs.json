@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 290,
+  "count": 297,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2321,6 +2321,62 @@
       "singer": "luu chi vi",
       "title": "Xin Dung Trach Da Da - luu chi vi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-xin-dung-trach-da-da-luu-chi-vi/Xin%20Dung%20Trach%20Da%20Da%20-%20luu%20chi%20vi%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-maya-bong-hong-cai-ao",
+      "song": "Bông Hồng Cài Áo",
+      "singer": "",
+      "title": "Bông Hồng Cài Áo - Karaoke",
+      "mp4": "https://archive.org/download/vn-karaoke-maya-bong-hong-cai-ao/vn-karaoke-maya-bong-hong-cai-ao.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-maya-chan-tinh",
+      "song": "Chân Tình",
+      "singer": "",
+      "title": "Chân Tình - Karaoke",
+      "mp4": "https://archive.org/download/vn-karaoke-maya-chan-tinh/vn-karaoke-maya-chan-tinh.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-maya-cho-dong",
+      "song": "Chờ Đông",
+      "singer": "",
+      "title": "Chờ Đông - Karaoke",
+      "mp4": "https://archive.org/download/vn-karaoke-maya-cho-dong/vn-karaoke-maya-cho-dong.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-maya-con-tuoi-nao-cho-em",
+      "song": "Còn Tuổi Nào Cho Em",
+      "singer": "",
+      "title": "Còn Tuổi Nào Cho Em - Karaoke",
+      "mp4": "https://archive.org/download/vn-karaoke-maya-con-tuoi-nao-cho-em/vn-karaoke-maya-con-tuoi-nao-cho-em.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-maya-dau-tinh-sau",
+      "song": "Dấu Tình Sầu",
+      "singer": "",
+      "title": "Dấu Tình Sầu - Karaoke",
+      "mp4": "https://archive.org/download/vn-karaoke-maya-dau-tinh-sau/vn-karaoke-maya-dau-tinh-sau.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-maya-dem-cuoi",
+      "song": "Đêm Cuối",
+      "singer": "",
+      "title": "Đêm Cuối - Karaoke",
+      "mp4": "https://archive.org/download/vn-karaoke-maya-dem-cuoi/vn-karaoke-maya-dem-cuoi.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-maya-duong-tim-bang-lang",
+      "song": "Đường Tím Bằng Lăng",
+      "singer": "",
+      "title": "Đường Tím Bằng Lăng - Karaoke",
+      "mp4": "https://archive.org/download/vn-karaoke-maya-duong-tim-bang-lang/vn-karaoke-maya-duong-tim-bang-lang.mp4",
       "added": "2026-12-13"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 16,
+  "count": 19,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -124,11 +124,35 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-en-runaway",
+      "song": "Del Shannon",
+      "singer": "Runaway",
+      "title": "Del Shannon - Runaway (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-runaway/Del%20Shannon%20-%20Runaway%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-stand-by-me",
+      "song": "Ben E. King",
+      "singer": "Stand by Me",
+      "title": "Ben E. King - Stand by Me (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-stand-by-me/Ben%20E.%20King%20-%20Stand%20by%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-en-stuck-on-you",
       "song": "Elvis Presley",
       "singer": "Stuck on You",
       "title": "Elvis Presley - Stuck on You (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-stuck-on-you/Elvis%20Presley%20-%20Stuck%20on%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-the-twist",
+      "song": "Chubby Checker",
+      "singer": "The Twist",
+      "title": "Chubby Checker - The Twist (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-the-twist/Chubby%20Checker%20-%20The%20Twist%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     }
   ]
