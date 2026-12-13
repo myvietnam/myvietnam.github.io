@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 276,
+  "count": 278,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2196,11 +2196,27 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-b500-thien-thai-thai-thanh",
+      "song": "Thien Thai",
+      "singer": "Thai Thanh",
+      "title": "Thien Thai - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thien-thai-thai-thanh/Thien%20Thai%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-b500-tinh-khuc-thu-nhat-tuan-ngoc",
       "song": "Tinh Khuc Thu Nhat",
       "singer": "Tuan Ngoc",
       "title": "Tinh Khuc Thu Nhat - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-khuc-thu-nhat-tuan-ngoc/Tinh%20Khuc%20Thu%20Nhat%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-truong-chi-thai-thanh",
+      "song": "Truong Chi",
+      "singer": "Thai Thanh",
+      "title": "Truong Chi - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-truong-chi-thai-thanh/Truong%20Chi%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
