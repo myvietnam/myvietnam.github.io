@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-12",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-* and karaoke-tre-em-*",
-  "count": 266,
+  "count": 267,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2130,6 +2130,14 @@
       "title": "Yeu Nguoi Nhu The Do - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-yeu-nguoi-nhu-the-do-che-linh/Yeu%20Nguoi%20Nhu%20The%20Do%20-%20Che%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-khong-ten-cuoi-cung-tuan-ngoc",
+      "song": "Bai Khong Ten Cuoi Cung",
+      "singer": "Tuan Ngoc",
+      "title": "Bai Khong Ten Cuoi Cung - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-cuoi-cung-tuan-ngoc/Bai%20Khong%20Ten%20Cuoi%20Cung%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
     }
   ]
 }

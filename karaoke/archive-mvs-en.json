@@ -1,0 +1,39 @@
+{
+  "generated": "2026-12-12",
+  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
+  "count": 4,
+  "items": [
+    {
+      "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
+      "song": "Elvis Presley",
+      "singer": "Are You Lonesome Tonight",
+      "title": "Elvis Presley - Are You Lonesome Tonight (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elvis-presley-are-you-lonesome-tonight/Elvis%20Presley%20-%20Are%20You%20Lonesome%20Tonight%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "en-karaoke-the-everly-brothers-cathy-s-clown",
+      "song": "The Everly Brothers",
+      "singer": "Cathy's Clown",
+      "title": "The Everly Brothers - Cathy's Clown (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-everly-brothers-cathy-s-clown/The%20Everly%20Brothers%20-%20Cathy%27s%20Clown%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "en-karaoke-the-hollywood-argyles-alley-oop",
+      "song": "The Hollywood Argyles",
+      "singer": "Alley Oop",
+      "title": "The Hollywood Argyles - Alley Oop (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-hollywood-argyles-alley-oop/The%20Hollywood%20Argyles%20-%20Alley%20Oop%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-en-alley-oop",
+      "song": "The Hollywood Argyles",
+      "singer": "Alley Oop",
+      "title": "The Hollywood Argyles - Alley Oop (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-alley-oop/The%20Hollywood%20Argyles%20-%20Alley%20Oop%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    }
+  ]
+}
