@@ -22,6 +22,103 @@
   var data = window.ARCHIVE_AUDIOPHILE;
   var releases = (data && data.releases) || [];
   var FAMOUS = []; // verified entries: {e, ri, ti, via}
+  // Active shuffle pool: { current, played: {key:true}, history: [x] }.
+  // The pool is the currently filtered famous list; it stays active until
+  // a song is played from outside the famous section (the player clears
+  // its pool on any load not made through loadFromPool).
+  var pool = null;
+
+  function keyOf(x) { return x.ri + ':' + x.ti; }
+
+  function filteredFamous() {
+    var lang = langSel.value, dec = decSel.value, comp = compSel.value;
+    return FAMOUS.filter(function (x) {
+      var e = x.e;
+      return (!lang || e.language === lang) && (!dec || e.decade === dec) && (!comp || e.composer === comp);
+    });
+  }
+
+  function markCurrent(x) {
+    tracksEl.querySelectorAll('.arc-famous-track.is-current').forEach(function (n) { n.classList.remove('is-current'); });
+    if (!x) return;
+    var row = tracksEl.querySelector('.arc-famous-track[data-ri="' + x.ri + '"][data-ti="' + x.ti + '"]');
+    if (row) row.classList.add('is-current');
+  }
+
+  // Shuffle-bag advance over the CURRENTLY filtered list, so the pool
+  // follows the filters even mid-play. No song repeats until every other
+  // song in the pool has played, then the bag reshuffles; never the same
+  // song twice in a row while the pool has more than one song. A
+  // one-song pool replays that song. Returns null when it cannot advance.
+  function poolNext() {
+    if (!pool) return null;
+    var list = filteredFamous();
+    if (!list.length) return null;
+    if (list.length === 1) return list[0];
+    var cur = keyOf(pool.current);
+    var fresh = list.filter(function (x) { return keyOf(x) !== cur && !pool.played[keyOf(x)]; });
+    if (!fresh.length) {
+      pool.played = {}; // bag exhausted: reshuffle, except the song just heard
+      fresh = list.filter(function (x) { return keyOf(x) !== cur; });
+    }
+    if (!fresh.length) return null;
+    return fresh[Math.floor(Math.random() * fresh.length)];
+  }
+
+  function poolAdvanceTo(x, isBack) {
+    pool.current = x;
+    pool.played[keyOf(x)] = true;
+    if (!isBack) pool.history.push(x);
+    var p = window.ARC_PLAYER;
+    if (p && typeof p.loadFromPool === 'function') p.loadFromPool(x.ri, x.ti);
+    else if (p) p.load(x.ri, x.ti, true);
+    markCurrent(x);
+  }
+
+  // Handlers installed on the player via ARC_PLAYER.setPool. Each returns
+  // true when it loaded the next track, so the shelf's own advance is skipped.
+  var poolHandlers = {
+    onEnded: function () {
+      var next = poolNext();
+      if (!next) return false;
+      poolAdvanceTo(next, false);
+      return true;
+    },
+    onStep: function (delta) {
+      if (!pool) return false;
+      if (delta > 0) {
+        var next = poolNext();
+        if (!next) return false;
+        poolAdvanceTo(next, false);
+        return true;
+      }
+      // Prev: restart the current song if more than ~3s in; otherwise the
+      // previous pool song from the history, or restart if there is none.
+      if (audio && audio.currentTime > 3) {
+        audio.currentTime = 0;
+        if (audio.paused) { var pr = audio.play(); if (pr && pr.catch) pr.catch(function () {}); }
+        return true;
+      }
+      if (pool.history.length > 1) {
+        pool.history.pop(); // drop current
+        var prev = pool.history[pool.history.length - 1];
+        poolAdvanceTo(prev, true); // already in history; don't push twice
+        return true;
+      }
+      if (audio) {
+        audio.currentTime = 0;
+        if (audio.paused) { var pr2 = audio.play(); if (pr2 && pr2.catch) pr2.catch(function () {}); }
+      }
+      return true;
+    }
+  };
+
+  function startPool(x) {
+    pool = { current: x, played: {}, history: [x] };
+    pool.played[keyOf(x)] = true;
+    var p = window.ARC_PLAYER;
+    if (p && typeof p.setPool === 'function') p.setPool(poolHandlers);
+  }
 
   function fold(s) {
     return String(s || '').toLowerCase().normalize('NFD')
@@ -122,7 +219,12 @@
         return;
       }
     }
-    p.load(x.ri, x.ti, true);
+    // Tapping a famous song starts (or restarts) the shuffle pool from the
+    // currently filtered list, with this song as current.
+    startPool(x);
+    if (typeof p.loadFromPool === 'function') p.loadFromPool(x.ri, x.ti);
+    else p.load(x.ri, x.ti, true);
+    markCurrent(x);
   }
 
   function rowHTML(x) {
@@ -139,11 +241,7 @@
   }
 
   function renderFamous() {
-    var lang = langSel.value, dec = decSel.value, comp = compSel.value;
-    var list = FAMOUS.filter(function (x) {
-      var e = x.e;
-      return (!lang || e.language === lang) && (!dec || e.decade === dec) && (!comp || e.composer === comp);
-    });
+    var list = filteredFamous();
     var vi = FAMOUS.filter(function (x) { return x.e.language === 'VI'; }).length;
     var en = FAMOUS.length - vi;
     countEl.textContent = list.length === FAMOUS.length
@@ -152,6 +250,9 @@
       : 'Đang hiện ' + list.length + ' / ' + FAMOUS.length + ' bài · Showing ' + list.length + ' of ' + FAMOUS.length + ' songs';
     tracksEl.innerHTML = list.map(rowHTML).join('') ||
       '<p class="arc-famous-empty">Không có bài nào khớp bộ lọc. / No songs match these filters.</p>';
+    // A filter change re-renders the rows: keep the highlight on the song
+    // that is still playing, if it is still in the list.
+    markCurrent(pool ? pool.current : null);
   }
 
   tracksEl.addEventListener('click', function (ev) {
@@ -164,16 +265,32 @@
       if (FAMOUS[i].ri === ri && FAMOUS[i].ti === ti) { x = FAMOUS[i]; break; }
     }
     if (!x) return;
-    tracksEl.querySelectorAll('.arc-famous-track').forEach(function (n) { n.classList.remove('is-current'); });
-    btn.classList.add('is-current');
     playLinked(x);
   });
 
   if (audio) {
+    audio.addEventListener('play', function () {
+      // Reconcile the highlight (and the pool) with what is actually
+      // playing: a shelf track loaded outside the famous section ends the
+      // pool, so drop the local pool and the highlight then.
+      if (!pool) return;
+      var p = window.ARC_PLAYER;
+      var cur = p && p.current ? p.current() : null;
+      if (cur && (cur.release !== pool.current.ri || cur.track !== pool.current.ti)) {
+        pool = null;
+        markCurrent(null);
+        return;
+      }
+      markCurrent(pool.current);
+    });
     audio.addEventListener('pause', function () {
       tracksEl.querySelectorAll('.arc-famous-track.is-current').forEach(function (n) { n.classList.remove('is-current'); });
     });
     audio.addEventListener('ended', function () {
+      // When the pool is active the player's ended handler already
+      // advanced to the next pool song (the 'play' event re-marks the
+      // highlight); only clear it when there is no pool to advance.
+      if (pool) return;
       tracksEl.querySelectorAll('.arc-famous-track.is-current').forEach(function (n) { n.classList.remove('is-current'); });
     });
   }

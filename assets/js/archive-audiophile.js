@@ -37,6 +37,11 @@
   var state = { release: -1, track: 0, category: 'all', query: '' };
   var cardEls = [];
   var started = false;
+  // Shuffle pool for the "Most famous songs" section (archive-famous.js):
+  // { onEnded(), onStep(delta) } — either returns true when it loaded the
+  // next track, in which case the shelf's own advance is skipped.
+  var pool = null;
+  var fromPool = false; // true only while load() runs on the pool's behalf
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -102,7 +107,12 @@
   }
 
   function load(i, j, autoplay) {
+    var fp = fromPool;
+    fromPool = false;
     if (!releases[i] || !releases[i].tracks[j]) return;
+    // Any load not made on the pool's behalf ends pool play: a shelf track,
+    // a card play button, step(), or an external ARC_PLAYER.load call.
+    if (!fp) pool = null;
     state.release = i;
     state.track = j;
     var rel = releases[i];
@@ -141,7 +151,11 @@
   if (audio) {
     audio.addEventListener('play', function () { started = true; setPlayUi(true); });
     audio.addEventListener('pause', function () { setPlayUi(false); });
-    audio.addEventListener('ended', function () { setPlayUi(false); step(1); });
+    audio.addEventListener('ended', function () {
+      setPlayUi(false);
+      if (pool && typeof pool.onEnded === 'function' && pool.onEnded()) return;
+      step(1);
+    });
     audio.addEventListener('emptied', function () { setPlayUi(false); });
     audio.addEventListener('timeupdate', function () {
       if (seek && audio.duration) seek.value = Math.round(audio.currentTime / audio.duration * 100);
@@ -154,9 +168,15 @@
     else audio.pause();
   });
   var prevBtn = document.querySelector('[data-arc="prev"]');
-  if (prevBtn) prevBtn.addEventListener('click', function () { step(-1); });
+  if (prevBtn) prevBtn.addEventListener('click', function () {
+    if (pool && typeof pool.onStep === 'function' && pool.onStep(-1)) return;
+    step(-1);
+  });
   var nextBtn = document.querySelector('[data-arc="next"]');
-  if (nextBtn) nextBtn.addEventListener('click', function () { step(1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () {
+    if (pool && typeof pool.onStep === 'function' && pool.onStep(1)) return;
+    step(1);
+  });
   if (seek) seek.addEventListener('input', function () {
     if (audio.duration) audio.currentTime = audio.duration * seek.value / 100;
   });
@@ -320,6 +340,14 @@
     load: load,
     current: function () {
       return { release: state.release, track: state.track, paused: audio ? audio.paused : true };
-    }
+    },
+    // Pool hook for the "Most famous songs" section (archive-famous.js).
+    // setPool installs { onEnded(), onStep(delta) }; either returns true
+    // when it loaded the next track, and the shelf's own advance is then
+    // skipped. loadFromPool is the only load path that keeps the pool
+    // alive — every other load() clears it (see load() above).
+    setPool: function (p) { pool = p || null; },
+    clearPool: function () { pool = null; },
+    loadFromPool: function (i, j) { fromPool = true; load(i, j, true); }
   };
 })();
