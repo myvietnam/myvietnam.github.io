@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 4,
+  "count": 12,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -34,6 +34,70 @@
       "title": "The Hollywood Argyles - Alley Oop (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-alley-oop/The%20Hollywood%20Argyles%20-%20Alley%20Oop%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
+    },
+    {
+      "id": "en-karaoke-brenda-lee-i-m-sorry",
+      "song": "Brenda Lee",
+      "singer": "I'm Sorry",
+      "title": "Brenda Lee - I'm Sorry (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-brenda-lee-i-m-sorry/Brenda%20Lee%20-%20I%27m%20Sorry%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "en-karaoke-elvis-presley-it-s-now-or-never",
+      "song": "Elvis Presley",
+      "singer": "It's Now or Never",
+      "title": "Elvis Presley - It's Now or Never (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elvis-presley-it-s-now-or-never/Elvis%20Presley%20-%20It%27s%20Now%20or%20Never%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "en-karaoke-elvis-presley-stuck-on-you",
+      "song": "Elvis Presley",
+      "singer": "Stuck on You",
+      "title": "Elvis Presley - Stuck on You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elvis-presley-stuck-on-you/Elvis%20Presley%20-%20Stuck%20on%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "en-karaoke-johnny-tillotson-poetry-in-motion",
+      "song": "Johnny Tillotson",
+      "singer": "Poetry in Motion",
+      "title": "Johnny Tillotson - Poetry in Motion (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-johnny-tillotson-poetry-in-motion/Johnny%20Tillotson%20-%20Poetry%20in%20Motion%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "en-karaoke-ray-charles-georgia-on-my-mind",
+      "song": "Ray Charles",
+      "singer": "Georgia on My Mind",
+      "title": "Ray Charles - Georgia on My Mind (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ray-charles-georgia-on-my-mind/Ray%20Charles%20-%20Georgia%20on%20My%20Mind%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "en-karaoke-roy-orbison-only-the-lonely",
+      "song": "Roy Orbison",
+      "singer": "Only the Lonely",
+      "title": "Roy Orbison - Only the Lonely (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-roy-orbison-only-the-lonely/Roy%20Orbison%20-%20Only%20the%20Lonely%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "en-karaoke-the-drifters-save-the-last-dance-for-me",
+      "song": "The Drifters",
+      "singer": "Save the Last Dance for Me",
+      "title": "The Drifters - Save the Last Dance for Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-drifters-save-the-last-dance-for-me/The%20Drifters%20-%20Save%20the%20Last%20Dance%20for%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "en-karaoke-the-shirelles-will-you-love-me-tomorrow",
+      "song": "The Shirelles",
+      "singer": "Will You Love Me Tomorrow",
+      "title": "The Shirelles - Will You Love Me Tomorrow (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-shirelles-will-you-love-me-tomorrow/The%20Shirelles%20-%20Will%20You%20Love%20Me%20Tomorrow%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
     }
   ]
 }
