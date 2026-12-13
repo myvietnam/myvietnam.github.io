@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 22,
+  "count": 25,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -121,6 +121,30 @@
       "singer": "Crazy",
       "title": "Patsy Cline - Crazy (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-crazy/Patsy%20Cline%20-%20Crazy%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-georgia-on-my-mind",
+      "song": "Ray Charles",
+      "singer": "Georgia on My Mind",
+      "title": "Ray Charles - Georgia on My Mind (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-georgia-on-my-mind/Ray%20Charles%20-%20Georgia%20on%20My%20Mind%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-hit-the-road-jack",
+      "song": "Ray Charles",
+      "singer": "Hit the Road Jack",
+      "title": "Ray Charles - Hit the Road Jack (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-hit-the-road-jack/Ray%20Charles%20-%20Hit%20the%20Road%20Jack%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-i-fall-to-pieces",
+      "song": "Patsy Cline",
+      "singer": "I Fall to Pieces",
+      "title": "Patsy Cline - I Fall to Pieces (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-i-fall-to-pieces/Patsy%20Cline%20-%20I%20Fall%20to%20Pieces%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {

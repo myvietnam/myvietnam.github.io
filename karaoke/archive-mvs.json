@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-13",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 310,
+  "count": 314,
   "items": [
     {
       "id": "vn-karaoke-b500-ai-cho-toi-tinh-yeu-tuan-vu",
@@ -2268,6 +2268,14 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-b500-huong-toc-ma-non-quang-le",
+      "song": "Huong Toc Ma Non",
+      "singer": "",
+      "title": "Huong Toc Ma Non (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huong-toc-ma-non-quang-le/Huong%20Toc%20Ma%20Non%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-b500-khuc-thuy-du-thuy-duong",
       "song": "Khuc Thuy Du",
       "singer": "",
@@ -2281,6 +2289,14 @@
       "singer": "Thai Thanh",
       "title": "Lang Toi - Thai Thanh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-lang-toi-thai-thanh/Lang%20Toi%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-long-me-2-ngoc-son",
+      "song": "Long Me 2",
+      "singer": "",
+      "title": "Long Me 2 (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-long-me-2-ngoc-son/Long%20Me%202%20-%20Ngoc%20Son%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
@@ -2305,6 +2321,22 @@
       "singer": "",
       "title": "Nguoi Tinh Khong Den (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-tinh-khong-den-giang-tien/Nguoi%20Tinh%20khong%20Den%20-%20Giang%20Tien%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-nhung-loi-nay-cho-em-thuy-ha",
+      "song": "Nhung Loi Nay Cho Em",
+      "singer": "",
+      "title": "Nhung Loi Nay Cho Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhung-loi-nay-cho-em-thuy-ha/Nhung%20Loi%20Nay%20Cho%20Em%20-%20Thuy%20Ha%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-noi-buon-me-toi-sky-nguyen",
+      "song": "Noi Buon Me Toi",
+      "singer": "",
+      "title": "Noi Buon Me Toi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-noi-buon-me-toi-sky-nguyen/Noi%20Buon%20Me%20Toi%20-%20Sky%20Nguyen%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
