@@ -1,6 +1,66 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am",
+      "title": "Hoàng Oanh CD 4 — Sao Chưa Thấy Hồi Âm",
+      "creator": "Hoàng Oanh",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "/assets/covers/audiophile/hoang-oanh-4.jpg",
+      "item": "https://archive.org/details/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am/track-12.wav"
+        }
+      ]
+    },
+    {
       "id": "tncd001-da-vu-paris-1-toc-may-1988-ban-rip-chuan-tu-phoi-goc",
       "title": "TNCD001 — Dạ Vũ Paris 1 – Tóc Mây (1988)",
       "creator": "Various Artists",

@@ -421,3 +421,11 @@ Attribution per the CC licences: photo page + photographer where known.
 - Photographer: Stefan Barsch
 - Licence: CC BY-SA 4.0
 - Note: composed Dec 13, 2026 — the item has no cover.jpg on archive.org, so this stock-photo cover was made in the Dec 10 house style.
+
+## hoang-oanh-4
+- Album: Hoàng Oanh CD 4 — Sao Chưa Thấy Hồi Âm — Hoàng Oanh (12 tracks)
+- Photo: https://upload.wikimedia.org/wikipedia/commons/7/73/Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg
+- Source page: https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg
+- Photographer: Shixart1985
+- Licence: CC BY 2.0
+- Note: composed Dec 13, 2026 — the item has no cover.jpg on archive.org, so this stock-photo cover was made in the Dec 10 house style.
