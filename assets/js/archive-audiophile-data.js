@@ -69341,7 +69341,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "quoc-te",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-quoc-te-5b1535/cover.jpg",
+      "cover": "/assets/covers/audiophile/nhac-quoc-te-5b1535.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-quoc-te-5b1535",
       "tracks": [
         {

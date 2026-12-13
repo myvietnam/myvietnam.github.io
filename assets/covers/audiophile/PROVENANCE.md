@@ -405,3 +405,11 @@ Attribution per the CC licences: photo page + photographer where known.
 - Source page: https://www.flickr.com/photos/49503154413@N01/4531848988
 - Photographer: geishaboy500
 - Licence: by
+
+## nhac-quoc-te-5b1535
+- Album: Nhac Quoc Te — Various Artists (359 tracks)
+- Photo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/HMV_Record_Player.jpg/1280px-HMV_Record_Player.jpg
+- Source page: https://commons.wikimedia.org/wiki/File:HMV_Record_Player.jpg
+- Photographer: Amitbalani
+- Licence: CC0
+- Note: composed Dec 12, 2026 — the archive.org cover.jpg for this item is a solid-black image, which is why the card showed a black box.
