@@ -429,3 +429,6 @@ Attribution per the CC licences: photo page + photographer where known.
 - Photographer: Shixart1985
 - Licence: CC BY 2.0
 - Note: composed Dec 13, 2026 — the item has no cover.jpg on archive.org, so this stock-photo cover was made in the Dec 10 house style.
+
+## Update 2026-12-14
+38 composed covers regenerated with professional display titles (same photos/style; 12 from original photo, 26 from existing cover photo area after Flickr 403). Typographic reup-theo-yeu-cau cover regenerated as 'Nhạc Việt trước 1975 – Tuyển chọn'.

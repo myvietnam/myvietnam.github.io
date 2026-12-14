@@ -900,7 +900,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "assets/covers/reup-theo-yeu-cau.jpg",
+      "cover": "assets/covers/reup-theo-yeu-cau.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-reup-theo-yeu-cau",
       "tracks": [
         {
@@ -3324,7 +3324,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/nhac-organ-guitar-hong-kong-1.jpg",
+      "cover": "/assets/covers/audiophile/nhac-organ-guitar-hong-kong-1.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-organ-guitar-hong-kong-1",
       "tracks": [
         {
@@ -3385,7 +3385,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/van-han.jpg",
+      "cover": "/assets/covers/audiophile/van-han.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-van-han",
       "tracks": [
         {
@@ -3450,7 +3450,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/nhac-organ-guitar-hong-kong-2.jpg",
+      "cover": "/assets/covers/audiophile/nhac-organ-guitar-hong-kong-2.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-organ-guitar-hong-kong-2",
       "tracks": [
         {
@@ -3507,7 +3507,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/guitar-hoa-tau-hai-ngoai-5.jpg",
+      "cover": "/assets/covers/audiophile/guitar-hoa-tau-hai-ngoai-5.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-guitar-hoa-tau-hai-ngoai-5",
       "tracks": [
         {
@@ -3564,7 +3564,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/hoa-tau-guitar-nhac-linh-1975.jpg",
+      "cover": "/assets/covers/audiophile/hoa-tau-guitar-nhac-linh-1975.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-hoa-tau-guitar-nhac-linh-1975",
       "tracks": [
         {
@@ -4066,7 +4066,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/ba-nam-ve-truoc-casi-suong-suong.jpg",
+      "cover": "/assets/covers/audiophile/ba-nam-ve-truoc-casi-suong-suong.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-ba-nam-ve-truoc-casi-suong-suong",
       "tracks": [
         {
@@ -4187,7 +4187,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/nhac-tre-disco-1.jpg",
+      "cover": "/assets/covers/audiophile/nhac-tre-disco-1.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-tre-disco-1",
       "tracks": [
         {
@@ -4256,7 +4256,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/nhac-tre-disco-2.jpg",
+      "cover": "/assets/covers/audiophile/nhac-tre-disco-2.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-tre-disco-2",
       "tracks": [
         {
@@ -4617,7 +4617,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/albumcd-nhac-organ-khong-loi-thap-nien-80-5.jpg",
+      "cover": "/assets/covers/audiophile/albumcd-nhac-organ-khong-loi-thap-nien-80-5.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-albumcd-nhac-organ-khong-loi-thap-nien-80-5",
       "tracks": [
         {
@@ -4634,7 +4634,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/nhac-organ-hong-kong-thap-nien-80.jpg",
+      "cover": "/assets/covers/audiophile/nhac-organ-hong-kong-thap-nien-80.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-organ-hong-kong-thap-nien-80",
       "tracks": [
         {
@@ -4735,7 +4735,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/up-theo-yeu-cau-129.jpg",
+      "cover": "/assets/covers/audiophile/up-theo-yeu-cau-129.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-up-theo-yeu-cau-129",
       "tracks": [
         {
@@ -4796,7 +4796,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/organ-hong-kong-thap-nien-7-8x.jpg",
+      "cover": "/assets/covers/audiophile/organ-hong-kong-thap-nien-7-8x.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-organ-hong-kong-thap-nien-7-8x",
       "tracks": [
         {
@@ -4950,7 +4950,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "classical",
-      "cover": "/assets/covers/audiophile/violin-class-series-dts-5-1.jpg",
+      "cover": "/assets/covers/audiophile/violin-class-series-dts-5-1.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-violin-class-series-dts-5-1",
       "tracks": [
         {
@@ -5003,7 +5003,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/sao-truc-cuc-hay.jpg",
+      "cover": "/assets/covers/audiophile/sao-truc-cuc-hay.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-sao-truc-cuc-hay",
       "tracks": [
         {
@@ -5056,7 +5056,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/chia-se-nhac-song-khong-loi-vn-cuc-phe.jpg",
+      "cover": "/assets/covers/audiophile/chia-se-nhac-song-khong-loi-vn-cuc-phe.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-chia-se-nhac-song-khong-loi-vn-cuc-phe",
       "tracks": [
         {
@@ -5145,7 +5145,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/nhac-linh.jpg",
+      "cover": "/assets/covers/audiophile/nhac-linh.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-linh",
       "tracks": [
         {
@@ -5182,7 +5182,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/dan-tranh.jpg",
+      "cover": "/assets/covers/audiophile/dan-tranh.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-dan-tranh",
       "tracks": [
         {
@@ -5235,7 +5235,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/ailang-test-am-thanh.jpg",
+      "cover": "/assets/covers/audiophile/ailang-test-am-thanh.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-ailang-test-am-thanh",
       "tracks": [
         {
@@ -5388,7 +5388,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/tong-hop-cac-bai-hat-ve-thao-nguyen-mong-co-cuc-hay.jpg",
+      "cover": "/assets/covers/audiophile/tong-hop-cac-bai-hat-ve-thao-nguyen-mong-co-cuc-hay.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-tong-hop-cac-bai-hat-ve-thao-nguyen-mong-co-cuc-hay",
       "tracks": [
         {
@@ -5525,7 +5525,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/nhac-phim-tvb-tong-hop.jpg",
+      "cover": "/assets/covers/audiophile/nhac-phim-tvb-tong-hop.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-phim-tvb-tong-hop",
       "tracks": [
         {
@@ -5638,7 +5638,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/nghe-la-nghien.jpg",
+      "cover": "/assets/covers/audiophile/nghe-la-nghien.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nghe-la-nghien",
       "tracks": [
         {
@@ -5695,7 +5695,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/nhac-phim-truyen-hinh.jpg",
+      "cover": "/assets/covers/audiophile/nhac-phim-truyen-hinh.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-phim-truyen-hinh",
       "tracks": [
         {
@@ -5712,7 +5712,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/dts5-1.jpg",
+      "cover": "/assets/covers/audiophile/dts5-1.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-dts5-1",
       "tracks": [
         {
@@ -5785,7 +5785,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/cac-bai-hat-hay-nhat-tren-truyen-hinh-cua-nhieu-nghe-si-tien.jpg",
+      "cover": "/assets/covers/audiophile/cac-bai-hat-hay-nhat-tren-truyen-hinh-cua-nhieu-nghe-si-tien.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-cac-bai-hat-hay-nhat-tren-truyen-hinh-cua-nhieu-nghe-si-tien",
       "tracks": [
         {
@@ -5958,7 +5958,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/nay-luot-thay-bac-nao-nho-tai-nay-tu-apple-music-nhi.jpg",
+      "cover": "/assets/covers/audiophile/nay-luot-thay-bac-nao-nho-tai-nay-tu-apple-music-nhi.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nay-luot-thay-bac-nao-nho-tai-nay-tu-apple-music-nhi",
       "tracks": [
         {
@@ -5995,7 +5995,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/tong-hop-1-so-bai-dan-ca-van-nam-cuc-hay.jpg",
+      "cover": "/assets/covers/audiophile/tong-hop-1-so-bai-dan-ca-van-nam-cuc-hay.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-tong-hop-1-so-bai-dan-ca-van-nam-cuc-hay",
       "tracks": [
         {
@@ -6056,7 +6056,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/nhac-cu-dan-toc-thieu-so-trung-quoc.jpg",
+      "cover": "/assets/covers/audiophile/nhac-cu-dan-toc-thieu-so-trung-quoc.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-cu-dan-toc-thieu-so-trung-quoc",
       "tracks": [
         {
@@ -6073,7 +6073,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/nhac-song-khong-loi-ai-cho-toi-tinh-yeu.jpg",
+      "cover": "/assets/covers/audiophile/nhac-song-khong-loi-ai-cho-toi-tinh-yeu.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-nhac-song-khong-loi-ai-cho-toi-tinh-yeu",
       "tracks": [
         {
@@ -6126,7 +6126,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/chia-se-5-cho-cac-bac-tham.jpg",
+      "cover": "/assets/covers/audiophile/chia-se-5-cho-cac-bac-tham.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-chia-se-5-cho-cac-bac-tham",
       "tracks": [
         {
@@ -6567,7 +6567,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/chao-admin-va-toan-the-anh-em-trong-group.jpg",
+      "cover": "/assets/covers/audiophile/chao-admin-va-toan-the-anh-em-trong-group.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-chao-admin-va-toan-the-anh-em-trong-group",
       "tracks": [
         {
@@ -6612,7 +6612,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/hoa-tau-guitar-viet-nam-cuc-hay.jpg",
+      "cover": "/assets/covers/audiophile/hoa-tau-guitar-viet-nam-cuc-hay.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-hoa-tau-guitar-viet-nam-cuc-hay",
       "tracks": [
         {
@@ -6665,7 +6665,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/up-theo-yeu-cau-92.jpg",
+      "cover": "/assets/covers/audiophile/up-theo-yeu-cau-92.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-up-theo-yeu-cau-92",
       "tracks": [
         {
@@ -6850,7 +6850,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/up-theo-yeu-cau.jpg",
+      "cover": "/assets/covers/audiophile/up-theo-yeu-cau.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-up-theo-yeu-cau",
       "tracks": [
         {
@@ -6907,7 +6907,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/chia-se-mot-so-bai-hat-cua-thai-hoc.jpg",
+      "cover": "/assets/covers/audiophile/chia-se-mot-so-bai-hat-cua-thai-hoc.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-chia-se-mot-so-bai-hat-cua-thai-hoc",
       "tracks": [
         {
@@ -7068,7 +7068,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "/assets/covers/audiophile/them-1-the-loai-dan-ca-van-nam-cuc-hay-cho-cac-bac-thuong-th.jpg",
+      "cover": "/assets/covers/audiophile/them-1-the-loai-dan-ca-van-nam-cuc-hay-cho-cac-bac-thuong-th.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-them-1-the-loai-dan-ca-van-nam-cuc-hay-cho-cac-bac-thuong-th",
       "tracks": [
         {
@@ -7153,7 +7153,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/danh-cho-cac-bac-dam-me-hoa-tau-guitar.jpg",
+      "cover": "/assets/covers/audiophile/danh-cho-cac-bac-dam-me-hoa-tau-guitar.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-danh-cho-cac-bac-dam-me-hoa-tau-guitar",
       "tracks": [
         {
@@ -7206,7 +7206,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "/assets/covers/audiophile/xuan-ky-niem-1-16bit-441khz.jpg",
+      "cover": "/assets/covers/audiophile/xuan-ky-niem-1-16bit-441khz.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-xuan-ky-niem-1-16bit-441khz",
       "tracks": [
         {
@@ -7267,7 +7267,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "/assets/covers/audiophile/100-ban-nhac-hoa-tau-guitar-viet-nam-chao-buoi-sang.jpg",
+      "cover": "/assets/covers/audiophile/100-ban-nhac-hoa-tau-guitar-viet-nam-chao-buoi-sang.jpg?v=20261214",
       "item": "https://archive.org/details/vn-audiophile-100-ban-nhac-hoa-tau-guitar-viet-nam-chao-buoi-sang",
       "tracks": [
         {
