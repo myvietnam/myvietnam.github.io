@@ -80872,6 +80872,26 @@ window.ARCHIVE_AUDIOPHILE = {
           "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-05.mp3"
         }
       ]
+    },
+    {
+      "id": "buff-beats-chai-jaba",
+      "title": "Buff Beats - Chai Jaba",
+      "creator": "Buff Beats",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-buff-beats-chai-jaba/Buff Beats - Chai Jaba.png",
+      "item": "https://archive.org/details/vn-audiophile-buff-beats-chai-jaba",
+      "tracks": [
+        {
+          "title": "Buff Beats - Chai Jaba",
+          "src": "https://archive.org/download/vn-audiophile-buff-beats-chai-jaba/Buff Beats - Chai Jaba.flac"
+        },
+        {
+          "title": "Buff Beats - Chai Jaba",
+          "src": "https://archive.org/download/vn-audiophile-buff-beats-chai-jaba/Buff Beats - Chai Jaba.wav"
+        }
+      ]
     }
   ]
 };

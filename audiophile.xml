@@ -5,7 +5,7 @@
 <link>https://myvietnam.github.io/audiophile.html</link>
 <description>Kệ đĩa audiophile — nhạc vàng, nhạc Việt sau 1975, nhạc quốc tế và cổ điển, toàn bộ lossless từ archive.org.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 15:55:37 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 19:10:02 GMT</lastBuildDate>
 <generator>myvietnam rss generator</generator>
 <atom:link href="https://myvietnam.github.io/audiophile.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -11062,6 +11062,15 @@
 <category>nhac-khong-loi</category>
 <media:thumbnail url="https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/cover.jpg"/>
 <myvn:tracks><![CDATA[[["track-01","https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-01.mp3"],["track-02","https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-02.mp3"],["track-03","https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-03.mp3"],["track-04","https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-04.mp3"],["track-05","https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-guitar-serenade-soft-mood-love-me-tend-21756f/track-05.mp3"]]]]></myvn:tracks>
+</item>
+<item>
+<title>Buff Beats - Chai Jaba</title>
+<link>https://myvietnam.github.io/audiophile.html</link>
+<guid isPermaLink="false">buff-beats-chai-jaba</guid>
+<description><![CDATA[<p><img src="https://archive.org/download/vn-audiophile-buff-beats-chai-jaba/Buff Beats - Chai Jaba.png" alt="Buff Beats - Chai Jaba"></p><p>Buff Beats · 2 bài</p><p><a href="https://archive.org/details/vn-audiophile-buff-beats-chai-jaba">Xem trên archive.org ↗</a></p>]]></description>
+<category>Quốc Tế</category>
+<media:thumbnail url="https://archive.org/download/vn-audiophile-buff-beats-chai-jaba/Buff Beats - Chai Jaba.png"/>
+<myvn:tracks><![CDATA[[["Buff Beats - Chai Jaba","https://archive.org/download/vn-audiophile-buff-beats-chai-jaba/Buff Beats - Chai Jaba.flac"],["Buff Beats - Chai Jaba","https://archive.org/download/vn-audiophile-buff-beats-chai-jaba/Buff Beats - Chai Jaba.wav"]]]]></myvn:tracks>
 </item>
 </channel>
 </rss>
