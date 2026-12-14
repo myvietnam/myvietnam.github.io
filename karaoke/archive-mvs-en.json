@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
- "count": 29,
+ "count": 34,
  "items": [
   {
    "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -172,11 +172,27 @@
    "added": "2026-12-13"
   },
   {
+   "id": "vn-karaoke-en-big-girls-don-t-cry",
+   "song": "The Four Seasons",
+   "singer": "Big Girls Don't Cry",
+   "title": "The Four Seasons - Big Girls Don't Cry (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-big-girls-don-t-cry/The%20Four%20Seasons%20-%20Big%20Girls%20Don%27t%20Cry%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-blue-moon",
    "song": "The Marcels",
    "singer": "Blue Moon",
    "title": "The Marcels - Blue Moon (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-blue-moon/The%20Marcels%20-%20Blue%20Moon%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-breaking-up-is-hard-to-do",
+   "song": "Neil Sedaka",
+   "singer": "Breaking Up Is Hard to Do",
+   "title": "Neil Sedaka - Breaking Up Is Hard to Do (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-breaking-up-is-hard-to-do/Neil%20Sedaka%20-%20Breaking%20Up%20Is%20Hard%20to%20Do%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
@@ -196,6 +212,30 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-en-dream-baby",
+   "song": "Roy Orbison",
+   "singer": "Dream Baby",
+   "title": "Roy Orbison - Dream Baby (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-dream-baby/Roy%20Orbison%20-%20Dream%20Baby%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-i-can-t-stop-loving-you",
+   "song": "Ray Charles",
+   "singer": "I Can't Stop Loving You",
+   "title": "Ray Charles - I Can't Stop Loving You (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-i-can-t-stop-loving-you/Ray%20Charles%20-%20I%20Can%27t%20Stop%20Loving%20You%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-johnny-angel",
+   "song": "Shelley Fabares",
+   "singer": "Johnny Angel",
+   "title": "Shelley Fabares - Johnny Angel (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-johnny-angel/Shelley%20Fabares%20-%20Johnny%20Angel%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-only-the-lonely",
    "song": "Roy Orbison",
    "singer": "Only the Lonely",
@@ -212,6 +252,14 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-en-take-good-care-of-my-baby",
+   "song": "Bobby Vee",
+   "singer": "Take Good Care of My Baby",
+   "title": "Bobby Vee - Take Good Care of My Baby (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-take-good-care-of-my-baby/Bobby%20Vee%20-%20Take%20Good%20Care%20of%20My%20Baby%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-the-wanderer",
    "song": "Dion",
    "singer": "The Wanderer",
@@ -225,14 +273,6 @@
    "singer": "Tossin' and Turnin'",
    "title": "Bobby Lewis - Tossin' and Turnin' (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-tossin-and-turnin/Bobby%20Lewis%20-%20Tossin%27%20and%20Turnin%27%20%28Karaoke%29.mp4",
-   "added": "2026-12-14"
-  },
-  {
-   "id": "vn-karaoke-en-take-good-care-of-my-baby",
-   "song": "Bobby Vee",
-   "singer": "Take Good Care of My Baby",
-   "title": "Bobby Vee - Take Good Care of My Baby (Karaoke)",
-   "mp4": "https://archive.org/download/vn-karaoke-en-take-good-care-of-my-baby/Bobby%20Vee%20-%20Take%20Good%20Care%20of%20My%20Baby%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   }
  ]
