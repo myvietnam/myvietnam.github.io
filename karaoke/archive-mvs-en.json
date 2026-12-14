@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
- "count": 37,
+ "count": 39,
  "items": [
   {
    "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -180,6 +180,14 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-en-blowin-in-the-wind",
+   "song": "Peter, Paul and Mary",
+   "singer": "Blowin' in the Wind",
+   "title": "Peter, Paul and Mary - Blowin' in the Wind (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-blowin-in-the-wind/Peter%2C%20Paul%20and%20Mary%20-%20Blowin%27%20in%20the%20Wind%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-blue-moon",
    "song": "The Marcels",
    "singer": "Blue Moon",
@@ -209,6 +217,14 @@
    "singer": "Crying",
    "title": "Roy Orbison - Crying (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-crying/Roy%20Orbison%20-%20Crying%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-da-doo-ron-ron",
+   "song": "The Crystals",
+   "singer": "Da Doo Ron Ron",
+   "title": "The Crystals - Da Doo Ron Ron (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-da-doo-ron-ron/The%20Crystals%20-%20Da%20Doo%20Ron%20Ron%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {

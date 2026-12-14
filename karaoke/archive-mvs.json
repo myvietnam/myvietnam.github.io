@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 237,
+ "count": 240,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1852,6 +1852,14 @@
    "added": "2026-12-13"
   },
   {
+   "id": "vn-karaoke-b500-chieu-san-ga-giang-tien",
+   "song": "Chieu San Ga",
+   "singer": "",
+   "title": "Chieu San Ga (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-chieu-san-ga-giang-tien/Chieu%20San%20Ga%20-%20Giang%20Tien%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-b500-em-la-co-giao-vung-cao-sen-hoang-my-lam",
    "song": "Em La Co Giao Vung Cao",
    "singer": "",
@@ -1868,6 +1876,14 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-b500-hai-loi-mong-quang-le",
+   "song": "Hai Loi Mong",
+   "singer": "",
+   "title": "Hai Loi Mong (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-hai-loi-mong-quang-le/Hai%20Loi%20Mong%20-%20quang%20le%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-b500-hanh-trinh-tren-dat-phu-sa-tam-doan",
    "song": "Hanh Trinh Tren Dat Phu Sa",
    "singer": "",
@@ -1881,6 +1897,14 @@
    "singer": "Đan Nguyên",
    "title": "Nhẫn Cỏ Cho Em - Đan Nguyên (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-nhan-co-cho-em-dan-nguyen/Nhan%20Co%20Cho%20Em%20-%20Dan%20Nguyen%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-phai-long-con-gai-ben-tre-phi-nhung",
+   "song": "Phai Long Con Gai Ben Tre",
+   "singer": "",
+   "title": "Phai Long Con Gai Ben Tre (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-phai-long-con-gai-ben-tre-phi-nhung/Phai%20Long%20Con%20Gai%20Ben%20Tre%20-%20Phi%20Nhung%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
