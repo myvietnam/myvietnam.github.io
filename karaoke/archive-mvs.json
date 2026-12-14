@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 240,
+ "count": 249,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1860,6 +1860,14 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-b500-don-xuan-thai-thanh",
+   "song": "Don Xuan",
+   "singer": "Thai Thanh",
+   "title": "Don Xuan - Thai Thanh (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-don-xuan-thai-thanh/Don%20Xuan%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-b500-em-la-co-giao-vung-cao-sen-hoang-my-lam",
    "song": "Em La Co Giao Vung Cao",
    "singer": "",
@@ -1873,6 +1881,30 @@
    "singer": "",
    "title": "Gap Nhau Giua Rung Mo (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-gap-nhau-giua-rung-mo-huong-ly/Gap%20Nhau%20Giua%20Rung%20Mo%20-%20Huong%20Ly%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-gui-em-o-cuoi-song-hong-trong-tan",
+   "song": "Gui Em O Cuoi Song Hong",
+   "singer": "Trong Tan",
+   "title": "Gui Em O Cuoi Song Hong - Trong Tan (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-gui-em-o-cuoi-song-hong-trong-tan/Gui%20Em%20O%20Cuoi%20Song%20Hong%20-%20Trong%20Tan%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-ha-noi-dem-tro-gio-hong-nhung",
+   "song": "Ha Noi Dem Tro Gio",
+   "singer": "Hong Nhung",
+   "title": "Ha Noi Dem Tro Gio - Hong Nhung (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-ha-noi-dem-tro-gio-hong-nhung/Ha%20Noi%20Dem%20Tro%20Gio%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-ha-noi-mua-vang-nhung-con-mua-cam-van",
+   "song": "Ha Noi Mua Vang Nhung Con Mua",
+   "singer": "Cam Van",
+   "title": "Ha Noi Mua Vang Nhung Con Mua - Cam Van (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-ha-noi-mua-vang-nhung-con-mua-cam-van/Ha%20Noi%20Mua%20Vang%20Nhung%20Con%20Mua%20-%20Cam%20Van%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
@@ -1892,6 +1924,22 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-b500-mai-dinh-lang-bien-trong-tan",
+   "song": "Mai Dinh Lang Bien",
+   "singer": "Trong Tan",
+   "title": "Mai Dinh Lang Bien - Trong Tan (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-mai-dinh-lang-bien-trong-tan/Mai%20Dinh%20Lang%20Bien%20-%20Trong%20Tan%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-me-yeu-con-hong-nhung",
+   "song": "Me Yeu Con",
+   "singer": "Hong Nhung",
+   "title": "Me Yeu Con - Hong Nhung (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-me-yeu-con-hong-nhung/Me%20Yeu%20Con%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-b500-nhan-co-cho-em-dan-nguyen",
    "song": "Nhẫn Cỏ Cho Em",
    "singer": "Đan Nguyên",
@@ -1905,6 +1953,30 @@
    "singer": "",
    "title": "Phai Long Con Gai Ben Tre (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-phai-long-con-gai-ben-tre-phi-nhung/Phai%20Long%20Con%20Gai%20Ben%20Tre%20-%20Phi%20Nhung%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-thu-hat-cho-nguoi-huong-lan",
+   "song": "Thu Hat Cho Nguoi",
+   "singer": "Huong Lan",
+   "title": "Thu Hat Cho Nguoi - Huong Lan (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-thu-hat-cho-nguoi-huong-lan/Thu%20Hat%20Cho%20Nguoi%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-thuyen-va-bien-thu-phuong",
+   "song": "Thuyen Va Bien",
+   "singer": "Thu Phuong",
+   "title": "Thuyen Va Bien - Thu Phuong (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-thuyen-va-bien-thu-phuong/Thuyen%20Va%20Bien%20-%20Thu%20Phuong%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-tinh-yeu-den-trong-gia-tu-tuan-ngoc",
+   "song": "Tinh Yeu Den Trong Gia Tu",
+   "singer": "Tuan Ngoc",
+   "title": "Tinh Yeu Den Trong Gia Tu - Tuan Ngoc (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-yeu-den-trong-gia-tu-tuan-ngoc/Tinh%20Yeu%20Den%20Trong%20Gia%20Tu%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {

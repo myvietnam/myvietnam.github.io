@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
- "count": 39,
+ "count": 46,
  "items": [
   {
    "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -172,6 +172,22 @@
    "added": "2026-12-13"
   },
   {
+   "id": "vn-karaoke-en-be-my-baby",
+   "song": "The Ronettes",
+   "singer": "Be My Baby",
+   "title": "The Ronettes - Be My Baby (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-be-my-baby/The%20Ronettes%20-%20Be%20My%20Baby%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-be-my-baby-v2",
+   "song": "The Ronettes",
+   "singer": "Be My Baby",
+   "title": "The Ronettes - Be My Baby (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-be-my-baby-v2/The%20Ronettes%20-%20Be%20My%20Baby%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-big-girls-don-t-cry",
    "song": "The Four Seasons",
    "singer": "Big Girls Don't Cry",
@@ -244,11 +260,35 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-en-i-want-to-hold-your-hand",
+   "song": "The Beatles",
+   "singer": "I Want to Hold Your Hand",
+   "title": "The Beatles - I Want to Hold Your Hand (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-i-want-to-hold-your-hand/The%20Beatles%20-%20I%20Want%20to%20Hold%20Your%20Hand%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-it-s-my-party",
+   "song": "Lesley Gore",
+   "singer": "It's My Party",
+   "title": "Lesley Gore - It's My Party (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-it-s-my-party/Lesley%20Gore%20-%20It%27s%20My%20Party%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-johnny-angel",
    "song": "Shelley Fabares",
    "singer": "Johnny Angel",
    "title": "Shelley Fabares - Johnny Angel (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-johnny-angel/Shelley%20Fabares%20-%20Johnny%20Angel%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-louie-louie",
+   "song": "The Kingsmen",
+   "singer": "Louie Louie",
+   "title": "The Kingsmen - Louie Louie (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-louie-louie/The%20Kingsmen%20-%20Louie%20Louie%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
@@ -292,6 +332,14 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-en-soldier-boy",
+   "song": "The Shirelles",
+   "singer": "Soldier Boy",
+   "title": "The Shirelles - Soldier Boy (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-soldier-boy/The%20Shirelles%20-%20Soldier%20Boy%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-take-good-care-of-my-baby",
    "song": "Bobby Vee",
    "singer": "Take Good Care of My Baby",
@@ -313,6 +361,14 @@
    "singer": "Tossin' and Turnin'",
    "title": "Bobby Lewis - Tossin' and Turnin' (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-tossin-and-turnin/Bobby%20Lewis%20-%20Tossin%27%20and%20Turnin%27%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-twist-and-shout",
+   "song": "The Isley Brothers",
+   "singer": "Twist and Shout",
+   "title": "The Isley Brothers - Twist and Shout (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-twist-and-shout/The%20Isley%20Brothers%20-%20Twist%20and%20Shout%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   }
  ]
