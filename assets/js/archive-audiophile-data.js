@@ -7,7 +7,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "assets/covers/shi-yi-sunshine-lover.jpg",
       "item": "https://archive.org/details/vn-audiophile-dts",
       "tracks": [
         {
@@ -127,7 +127,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/chia-se-4-nhac-song.jpg",
       "item": "https://archive.org/details/vn-audiophile-chia-se-4-nhac-song-viet-nam-cuc-hay",
       "tracks": [
         {
@@ -391,7 +391,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/bao-khoi-vol11-nhat-ky-cua-me.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-bao-khoi-vol-11-nhat-ky-cua-me-bao-khoi-vol-11-a0505e",
       "tracks": [
         {
@@ -527,7 +527,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "assets/covers/dan-ca-van-nam.jpg",
       "item": "https://archive.org/details/vn-audiophile-giong-hat-nhe-nhang-dam-chat-dan-ca-van-nam",
       "tracks": [
         {
@@ -651,7 +651,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "",
+      "cover": "assets/covers/hoa-tau-nhac-xuan.jpg",
       "item": "https://archive.org/details/vn-audiophile-hoa-tau-nhac-xuan-khong-loi",
       "tracks": [
         {
@@ -763,7 +763,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/lk-nhac-bolero.jpg",
       "item": "https://archive.org/details/vn-audiophile-lknhacbolerovt",
       "tracks": [
         {
@@ -811,7 +811,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/dan-bau-pham-duc-thanh.jpg",
       "item": "https://archive.org/details/vn-audiophile-than-chao-anh-em-minh-rat-thich-nghe-cac-tac-pham-cua-nghe-s",
       "tracks": [
         {
@@ -851,7 +851,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "assets/covers/acapella-rnb-90s.jpg",
       "item": "https://archive.org/details/vn-audiophile-cua-nhom-nhac-tieu-bieu-cua-dong-nhac-acapella-va-r-b-trong",
       "tracks": [
         {
@@ -895,7 +895,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/reup-theo-yeu-cau.jpg",
       "item": "https://archive.org/details/vn-audiophile-reup-theo-yeu-cau",
       "tracks": [
         {
@@ -1128,7 +1128,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "2006",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/cam-ly-quoc-dai-vol9.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-cuoc-doi-van-d-4b3d62",
       "tracks": [
         {
@@ -1267,7 +1267,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/pnf-mua-xuan-dau-tien.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-pnf-mua-xuan-dau-tien-f405c1",
       "tracks": [
         {
@@ -1701,7 +1701,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/nscd.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-nscd-b84636",
       "tracks": [
         {
@@ -2705,7 +2705,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "nhac-khong-loi",
-      "cover": "",
+      "cover": "assets/covers/56-everlasting-love-songs-guitar.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-various-artists-56-everlasting-love-songs-on--846eb9",
       "tracks": [
         {
@@ -2899,7 +2899,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "",
       "category": "vietnam-1975",
-      "cover": "",
+      "cover": "assets/covers/anh-tuyet-trinh-cong-son-cd1.jpg",
       "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-anhtuyethattrinhcongson-cd1-cbd99e",
       "tracks": [
         {
@@ -2984,7 +2984,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "1997",
       "note": "Jazz vocal audiophile compilation",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "assets/covers/chesky-women-of-song.jpg",
       "item": "https://archive.org/details/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh",
       "tracks": [
         {
