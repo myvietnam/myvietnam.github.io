@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 235,
+ "count": 237,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1517,9 +1517,9 @@
   },
   {
    "id": "vn-karaoke-b500-vo-ngua-tren-doi-co-non-thai-chau-anh-tu",
-   "song": "Vo Ngua Tren Doi Co Non",
-   "singer": "Thai Chau - Anh Tu",
-   "title": "Vo Ngua Tren Doi Co Non - Thai Chau - Anh Tu (Karaoke)",
+   "song": "Vó Ngựa Trên Đồi Cỏ Non",
+   "singer": "Thái Châu - Anh Tú",
+   "title": "Vó Ngựa Trên Đồi Cỏ Non - Thái Châu - Anh Tú (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-vo-ngua-tren-doi-co-non-thai-chau-anh-tu/Vo%20Ngua%20Tren%20Doi%20Co%20Non%20-%20Thai%20Chau%20-%20Anh%20Tu%20%28Karaoke%29.ia.mp4",
    "added": "2026-12-12"
   },
@@ -1873,6 +1873,22 @@
    "singer": "",
    "title": "Hanh Trinh Tren Dat Phu Sa (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-hanh-trinh-tren-dat-phu-sa-tam-doan/Hanh%20Trinh%20Tren%20Dat%20Phu%20Sa%20-%20Tam%20Doan%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-nhan-co-cho-em-dan-nguyen",
+   "song": "Nhẫn Cỏ Cho Em",
+   "singer": "Đan Nguyên",
+   "title": "Nhẫn Cỏ Cho Em - Đan Nguyên (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-nhan-co-cho-em-dan-nguyen/Nhan%20Co%20Cho%20Em%20-%20Dan%20Nguyen%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-truong-cu-tinh-xua-duy-khanh",
+   "song": "Trường Cũ Tình Xưa",
+   "singer": "Duy Khánh",
+   "title": "Trường Cũ Tình Xưa - Duy Khánh (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-truong-cu-tinh-xua-duy-khanh/Truong%20Cu%20Tinh%20Xua%20-%20Duy%20Khanh%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {

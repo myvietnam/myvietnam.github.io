@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
- "count": 34,
+ "count": 37,
  "items": [
   {
    "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -244,11 +244,35 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-en-roses-are-red-my-love",
+   "song": "Bobby Vinton",
+   "singer": "Roses Are Red (My Love)",
+   "title": "Bobby Vinton - Roses Are Red (My Love) (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-roses-are-red-my-love/Bobby%20Vinton%20-%20Roses%20Are%20Red%20%28My%20Love%29%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-save-the-last-dance-for-me",
    "song": "The Drifters",
    "singer": "Save the Last Dance for Me",
    "title": "The Drifters - Save the Last Dance for Me (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-save-the-last-dance-for-me/The%20Drifters%20-%20Save%20the%20Last%20Dance%20for%20Me%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-sheila",
+   "song": "Tommy Roe",
+   "singer": "Sheila",
+   "title": "Tommy Roe - Sheila (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-sheila/Tommy%20Roe%20-%20Sheila%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-sherry",
+   "song": "The Four Seasons",
+   "singer": "Sherry",
+   "title": "The Four Seasons - Sherry (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-sherry/The%20Four%20Seasons%20-%20Sherry%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
