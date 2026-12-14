@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-14",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 27,
+  "count": 28,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -209,6 +209,14 @@
       "singer": "Crying",
       "title": "Roy Orbison - Crying (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-crying/Roy%20Orbison%20-%20Crying%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-only-the-lonely",
+      "song": "Roy Orbison",
+      "singer": "Only the Lonely",
+      "title": "Roy Orbison - Only the Lonely (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-only-the-lonely/Roy%20Orbison%20-%20Only%20the%20Lonely%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
