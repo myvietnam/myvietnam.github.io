@@ -873,7 +873,8 @@
         items.push({
           kind: kindName, id: kindName + ':' + guid, rawId: guid,
           title: title, sub: sub, shelf: shelf, cover: cover,
-          source: source, note: note, year: '', jumps: null, tracks: tracks
+          source: source, note: note, year: '', jumps: null, tracks: tracks,
+          external: guid.indexOf('ext-') === 0 || /external/i.test(shelf)
         });
       }
       return items;
@@ -1464,7 +1465,7 @@
         '<button type="button" class="play-fab" data-play="' + esc(item.id) + '" aria-label="Nghe ' + esc(item.title) + '">' + ICON_PLAY + '</button></div>' +
         '<h3>' + esc(item.title) + fav + '</h3>' +
         (item.sub ? '<p class="sub">' + esc(item.sub) + '</p>' : '') +
-        '<p class="meta">' + item.tracks.length + ' ' + trackWord(item) + '</p>' +
+        '<p class="meta">' + item.tracks.length + ' ' + trackWord(item) + (item.external ? ' · External' : '') + '</p>' +
         '<button type="button" class="expand-btn" data-expand="' + esc(item.id) + '" aria-expanded="' + expanded + '">' +
         (expanded ? '▴ Thu gọn danh sách' : '▾ Xem danh sách ' + trackWord(item)) + '</button>';
       if (expanded) html += wikiLinksHtml(item) + cardTracksHtml(item);
@@ -1701,6 +1702,10 @@
         '<li>Bấm biểu tượng cài đặt ở cuối thanh địa chỉ, hoặc menu <b>⋮</b> → <b>Lưu và chia sẻ</b> → <b>Tạo lối tắt</b> / <b>Cài đặt Audio Player</b>.</li>' +
         '<li>Đánh dấu “Mở dưới dạng cửa sổ” nếu có, rồi bấm Tạo — lối tắt xuất hiện trên desktop.</li></ol>' +
         '<p>Playlist (kể cả Collaborative, Blend và danh sách Muse DJ / Jam), mục yêu thích, lịch sử nghe và vị trí đang nghe dở được <b>lưu ngay trên điện thoại này</b>: đóng ứng dụng rồi mở lại vẫn còn nguyên, và gu nghe Muse học được cũng không bị mất. Dữ liệu này chỉ nằm trên máy của bạn — xóa dữ liệu trang web của trình duyệt là các mục đã lưu cũng mất theo.</p>' +
+        '<h2>Sở thích trên máy này (không cần đăng nhập)</h2>' +
+        '<p>Yêu thích, lịch sử nghe, Recently Played, playlist, bản trộn và cài đặt được lưu trong trình duyệt của máy này (localStorage). Xuất ra tệp để sao lưu hoặc chuyển sang máy khác, rồi nhập lại khi cần.</p>' +
+        '<div class="src-links"><button type="button" class="btn-ghost" id="pref-export">Xuất sở thích (.json)</button>' +
+        '<label class="btn-ghost" style="cursor:pointer">Nhập sở thích<input type="file" id="pref-import" accept="application/json" hidden></label></div>' +
         '<h2>Trang nguồn &amp; RSS</h2><p>Âm thanh phát trực tiếp từ archive.org và các trang gốc — ứng dụng không lưu tệp nhạc nào. ' +
         'Bạn cũng có thể theo dõi thư viện bằng trình đọc RSS qua các feed bên dưới.</p>' +
         '<div class="src-links">' +
@@ -1729,6 +1734,29 @@
         '<a class="btn-ghost" href="https://media.rss.com/the-power-of-now/feed.xml" target="_blank" rel="noopener">RSS The Power of Now ↗</a>' +
         '<a class="btn-ghost" href="' + SITE + 'hoc-nhac-hang-ngay.xml" target="_blank" rel="noopener">RSS Học Nhạc Hàng Ngày ↗</a>' +
         '</div></div>';
+      var ex = $('#pref-export');
+      if (ex) ex.addEventListener('click', function () {
+        flushUserState();
+        var raw = '';
+        try { raw = localStorage.getItem(USER_STORE_KEY) || '{}'; } catch (e) {}
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([raw], { type: 'application/json' }));
+        a.download = 'myvietnam-player-preferences.json';
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+      });
+      var im = $('#pref-import');
+      if (im) im.addEventListener('change', function () {
+        var f = im.files && im.files[0];
+        if (!f) return;
+        f.text().then(function (txt) {
+          var d = JSON.parse(txt);
+          if (!d || typeof d !== 'object') throw new Error('bad');
+          localStorage.setItem(USER_STORE_KEY, JSON.stringify(d));
+          toast('Đã nhập sở thích — đang tải lại');
+          setTimeout(function () { location.reload(); }, 600);
+        }).catch(function () { toast('Tệp sở thích không hợp lệ'); });
+      });
     }
 
     /* ---------------- detail view ---------------- */
@@ -1784,7 +1812,8 @@
         '<div class="chips"><span class="chip">' + esc(kindLabel(item)) + '</span>' +
         '<span class="chip"><b>' + item.tracks.length + '</b>&nbsp;' + trackWord(item) + '</span>' +
         '<span class="chip">' + esc(item.kind === 'album' ? albumShelfName(item.shelf) : item.shelf) + '</span>' +
-        (item.year ? '<span class="chip">' + esc(item.year) + '</span>' : '') + '</div>' +
+        (item.year ? '<span class="chip">' + esc(item.year) + '</span>' : '') +
+        (item.external ? '<span class="chip">External · archive.org</span>' : '') + '</div>' +
         '<div class="detail-actions">' +
         '<button type="button" class="btn-primary" id="detail-play">' + ICON_PLAY + '<span>' + esc(playLabel) + '</span></button>' +
         '<button type="button" class="btn-ghost" id="detail-fav" aria-pressed="' + isFav + '">' + (isFav ? ICON_HEART_FULL : ICON_HEART) + '<span>' + (isFav ? 'Đã yêu thích' : 'Yêu thích') + '</span></button>' +
