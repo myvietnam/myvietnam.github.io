@@ -225,6 +225,35 @@
         border: 1px dashed var(--line); border-radius: 14px; padding: 18px;
         color: var(--muted); font-size: 0.92rem; background: var(--bg-soft);
       }
+
+      /* ---------- AntennaPod-style UI settings: theming ---------- */
+      html[data-theme="light"] { color-scheme: light; --bg:#faf6ef; --bg-soft:#f3ecdf; --surface:#ffffff; --surface-2:#f1e9db; --text:#241c12; --muted:#6b5c42; --faint:#8a7a5c; --line:#e6dcc8; --accent-soft:#fdeeda; --danger:#b3261e; --shadow:0 10px 30px rgba(84,54,10,.14); }
+      html[data-theme="dark"] { color-scheme: dark; --bg:#14100c; --bg-soft:#1a1611; --surface:#211c16; --surface-2:#2b251d; --text:#f6efe3; --muted:#c2b498; --faint:#9a8c72; --line:#383027; --accent-soft:#3a2410; --danger:#ff8a7a; --shadow:0 10px 30px rgba(0,0,0,.45); }
+      html[data-theme="dark"][data-fullblack="1"] { --bg:#000000; --bg-soft:#000000; --surface:#0a0a0a; --surface-2:#141414; --line:#262626; --text:#ffffff; --muted:#cfcfcf; --faint:#a8a8a8; }
+      /* ---------- RSS subscriptions / AntennaPod views ---------- */
+      .rss-note{background:var(--accent-soft);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:var(--text);font-size:.92rem;margin:14px 0}
+      .rss-form{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+      .rss-form input[type="url"],.rss-form input[type="search"]{flex:1 1 260px;min-height:46px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text)}
+      .rss-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:14px 0}
+      .rss-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;color:var(--text)}
+      .rss-card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:var(--surface-2)}
+      .rss-card h3{font-size:.98rem;margin:10px 0 4px;line-height:1.3}
+      .rss-card p{color:var(--muted);font-size:.86rem;margin:0 0 8px}
+      .rss-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+      .rss-ep{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0;color:var(--text)}
+      .rss-ep img{width:56px;height:56px;object-fit:cover;border-radius:10px;background:var(--surface-2);flex:none}
+      .rss-ep .ep-body{flex:1;min-width:0}.rss-ep h3{margin:0 0 4px;font-size:1rem;line-height:1.35}
+      .rss-ep p{margin:0;color:var(--muted);font-size:.88rem}
+      .rss-badge{display:inline-block;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:1px 8px;font-size:.75rem;font-weight:700}
+      .ui-setting{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+      .ui-setting h3{margin:0 0 4px;font-size:1rem}.ui-setting p{margin:0;color:var(--muted);font-size:.9rem}
+      .ui-seg{display:flex;gap:6px;flex-wrap:wrap}.ui-seg button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-weight:600}
+      .ui-seg button.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+      .ui-switch{position:relative;width:56px;height:32px;flex:none}.ui-switch input{opacity:0;width:100%;height:100%;position:absolute;margin:0;cursor:pointer}
+      .ui-switch i{position:absolute;inset:0;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;pointer-events:none}
+      .ui-switch i:after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:var(--muted);transition:.2s}
+      .ui-switch input:checked + i{background:var(--accent)}.ui-switch input:checked + i:after{left:27px;background:var(--accent-ink)}
+      .ui-switch input:focus-visible + i{outline:2px solid var(--accent);outline-offset:2px}
     </style>
     <style>
       /* ---------- detail ---------- */
@@ -584,6 +613,7 @@
           <button type="button" class="menu-btn active" data-nav="home" aria-current="page">Home · Trang chủ</button>
           <button type="button" class="menu-btn" data-nav="library">Library · Thư viện<span class="chev" aria-hidden="true">▾</span></button>
           <button type="button" class="menu-btn" data-nav="discover">Discover · Khám phá<span class="chev" aria-hidden="true">▾</span></button>
+          <button type="button" class="menu-btn" data-nav="subscriptions">Podcasts · RSS<span class="chev" aria-hidden="true">▾</span></button>
           <button type="button" class="menu-btn" data-nav="search">Search · Tìm kiếm</button>
           <button type="button" class="menu-btn" data-nav="about">About · Giới thiệu</button>
         </div>
@@ -600,6 +630,10 @@
       <section class="view" id="view-library" aria-label="Library — Thư viện" hidden></section>
       <section class="view" id="view-discover" aria-label="Discover — Khám phá" hidden></section>
       <section class="view" id="view-history" aria-label="History — Lịch sử nghe" hidden></section>
+      <section class="view" id="view-subscriptions" aria-label="Subscriptions — Đăng ký RSS" hidden></section>
+      <section class="view" id="view-inbox" aria-label="Inbox — Tập mới" hidden></section>
+      <section class="view" id="view-queue" aria-label="Queue — Hàng đợi" hidden></section>
+      <section class="view" id="view-more" aria-label="More — Thêm" hidden></section>
       <section class="view" id="view-about" aria-label="Giới thiệu và cài đặt" hidden></section>
     </main>
 
@@ -625,26 +659,11 @@
     </div>
 
     <nav class="tabbar" aria-label="Điều hướng chính">
-      <button type="button" data-tab="home" aria-selected="true">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
-        <span>Trang chủ</span>
-      </button>
-      <button type="button" data-tab="library" aria-selected="false">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16"/><path d="M4 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2z" transform="translate(-1 0)"/><path d="m15.5 4 4.2 1.2L16 19.5l-4.2-1.2z"/></svg>
-        <span>Thư viện</span>
-      </button>
-      <button type="button" data-tab="discover" aria-selected="false">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>
-        <span>Khám phá</span>
-      </button>
-      <button type="button" data-tab="search" aria-selected="false">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-        <span>Tìm kiếm</span>
-      </button>
-      <button type="button" data-tab="about" aria-selected="false">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
-        <span>Giới thiệu</span>
-      </button>
+      <button type="button" data-tab="home" aria-selected="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>Home</span></button>
+      <button type="button" data-tab="queue" aria-selected="false"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M4 6h13M4 12h13M4 18h8"/><path d="m17 15 5 3-5 3z" fill="currentColor" stroke="none"/></svg><span>Queue</span></button>
+      <button type="button" data-tab="inbox" aria-selected="false"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h5l2 3h4l2-3h5"/><path d="M5 5h14l2 8v6H3v-6z"/></svg><span>Inbox</span></button>
+      <button type="button" data-tab="subscriptions" aria-selected="false"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg><span>Subscriptions</span></button>
+      <button type="button" data-tab="more" aria-selected="false"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg><span>More</span></button>
     </nav>
     </div>
 
@@ -1586,6 +1605,12 @@
         ['Playlists', 'library', 'lib-playlists'],
         ['History', 'history', '']
       ],
+      subscriptions: [
+        ['Subscriptions', 'subscriptions', ''],
+        ['Inbox', 'inbox', ''],
+        ['Queue', 'queue', ''],
+        ['Add podcast', 'subscriptions', 'rss-add']
+      ],
       discover: [
         ['More of what you like', 'discover', 'disc-more'],
         ['Mixed / Jam', 'discover', 'disc-mixed'],
@@ -1597,10 +1622,10 @@
       'lib-favourites': 'Favourites', 'lib-playlists': 'Playlists',
       'lib-history': 'History', 'lib-progress': 'Đang nghe dở',
       'disc-more': 'More of what you like', 'disc-mixed': 'Mixed / Jam',
-      'disc-stations': 'Singer/Composer stations'
+      'disc-stations': 'Singer/Composer stations', 'rss-add': 'Add podcast'
     };
     function updateLayeredMenu() {
-      var primary = currentTab === 'history' ? 'library' : currentTab;
+      var primary = currentTab === 'history' ? 'library' : ((currentTab === 'inbox' || currentTab === 'queue') ? 'subscriptions' : currentTab);
       $$('#layered-menu [data-nav]').forEach(function (b) {
         var on = b.getAttribute('data-nav') === primary;
         b.classList.toggle('active', on);
@@ -1624,6 +1649,10 @@
       var crumbs = [{ label: 'Home', nav: 'home', section: '' }];
       if (primary === 'library') crumbs.push({ label: 'Library', nav: 'library', section: '' });
       if (primary === 'discover') crumbs.push({ label: 'Discover', nav: 'discover', section: '' });
+      if (primary === 'subscriptions') crumbs.push({ label: 'Podcasts · RSS', nav: 'subscriptions', section: '' });
+      if (currentTab === 'inbox') crumbs.push({ label: 'Inbox', nav: 'inbox', section: '' });
+      if (currentTab === 'queue') crumbs.push({ label: 'Queue', nav: 'queue', section: '' });
+      if (currentTab === 'more') crumbs.push({ label: 'More', nav: 'more', section: '' });
       if (currentTab === 'search') crumbs.push({ label: 'Search', nav: 'search', section: '' });
       if (currentTab === 'about') crumbs.push({ label: 'About', nav: 'about', section: '' });
       if (currentTab === 'history') crumbs.push({ label: 'History', nav: 'history', section: '' });
@@ -1896,6 +1925,7 @@
         html += '</div></div>';
       }
 
+      html += homeRssHtml();
       /* Gợi ý cho bạn — YouTube-style shelf: seeded by the most recent
          or favorite item, ranked by the recommendation engine. */
       var seed = null;
@@ -2055,7 +2085,7 @@
     function renderAbout() {
       var el = $('#view-about');
       el.innerHTML =
-        '<div class="about-block"><h1>Giới thiệu Audio Player</h1>' +
+        '<div class="about-block"><h1>Settings · Cài đặt</h1>' + uiSettingsHtml() + '<h1>Giới thiệu Audio Player</h1>' +
         '<p>Audio Player là trình nghe dành cho trang <b>myvietnam.github.io</b>: toàn bộ <b>' + catalog.bookCount +
         ' sách nói</b>, <b>' + catalog.albumCount + ' album lossless</b>' + (catalog.musicCount ? ' và <b>' + catalog.musicCount + ' mục nhạc</b>' : '') +
         ' từ ba trang Sách nói, Audiophile và Âm nhạc được gom vào một nơi, ' +
@@ -2134,7 +2164,7 @@
       if (ex) ex.addEventListener('click', function () {
         flushUserState();
         var raw = '';
-        try { raw = localStorage.getItem(USER_STORE_KEY) || '{}'; } catch (e) {}
+        try { var d0 = JSON.parse(localStorage.getItem(USER_STORE_KEY) || '{}'); d0.rssSubs = JSON.parse(localStorage.getItem(RSS_STORE_KEY) || 'null'); d0.uiSettings = uiSettings; raw = JSON.stringify(d0); } catch (e) { raw = '{}'; }
         var a = document.createElement('a');
         a.href = URL.createObjectURL(new Blob([raw], { type: 'application/json' }));
         a.download = 'myvietnam-player-preferences.json';
@@ -2148,7 +2178,10 @@
         f.text().then(function (txt) {
           var d = JSON.parse(txt);
           if (!d || typeof d !== 'object') throw new Error('bad');
+          var rssImp = d.rssSubs, uiImp = d.uiSettings; delete d.rssSubs; delete d.uiSettings;
           localStorage.setItem(USER_STORE_KEY, JSON.stringify(d));
+          if (rssImp) localStorage.setItem(RSS_STORE_KEY, JSON.stringify(rssImp));
+          if (uiImp) localStorage.setItem(UI_STORE_KEY, JSON.stringify(uiImp));
           toast('Đã nhập sở thích — đang tải lại');
           setTimeout(function () { location.reload(); }, 600);
         }).catch(function () { toast('Tệp sở thích không hợp lệ'); });
@@ -3046,6 +3079,635 @@
     </script>
     <script>
     'use strict';
+    /* AntennaPod-style RSS subscriptions + Settings + About.
+       Safety: direct fetch first, public CORS proxy only as fallback
+       (proxy sees feed URL, warned in UI); feed HTML never injected
+       (plain text + escaped); https only, no credentials in URLs,
+       private/auth feeds unsupported, <=5MB, <=300 eps/feed,
+       <=50 subs; all state on-device localStorage, no login.
+       Web limits: no background refresh when closed, downloads in
+       Cache Storage may be evicted by the browser. */
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2026.12.14';
+    var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
+    var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
+    var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
+    var SUGGESTED_FEEDS=[
+      {name:'Taichi NOW Podcast',url:'https://media.rss.com/taichi-now-podcast-series/feed.xml'},
+      {name:'Tennis Podcast — English',url:'https://protennis-player.github.io/podcast/feed.xml'},
+      {name:'Tennis Podcast — Tiếng Việt',url:'https://protennis-player.github.io/podcast/feed-vi.xml'},
+      {name:'The Power of Now',url:'https://media.rss.com/the-power-of-now/feed.xml'},
+      {name:'Học Nhạc Hàng Ngày',url:SITE+'hoc-nhac-hang-ngay.xml'},
+      {name:'Hạt Giống Tâm Hồn',url:SITE+'hat-giong-tam-hon.xml'},
+      {name:'MyVietnam · Sách nói',url:SITE+'audiobooks.xml'},
+      {name:'MyVietnam · Audiophile',url:SITE+'audiophile.xml'},
+      {name:'MyVietnam · Âm nhạc',url:SITE+'music.xml'}];
+    var uiSettings={theme:'automatic',fullBlack:false,dynamicColors:false,episodeCover:true,
+      skipBack:15,skipForward:30,queueAutoplay:true,mediaControls:true,
+      updateIntervalH:12,dataSaver:false,autoDownload:false,autoDeletePlayed:false,notifications:false};
+    function loadUiSettings(){try{var d=JSON.parse(localStorage.getItem(UI_STORE_KEY)||'null');
+      if(d)Object.keys(uiSettings).forEach(function(k){if(typeof d[k]===typeof uiSettings[k])uiSettings[k]=d[k];});}catch(e){}}
+    function saveUiSettings(){try{localStorage.setItem(UI_STORE_KEY,JSON.stringify(uiSettings));}catch(e){}}
+    function systemDark(){return !!(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);}
+    function applyUiSettings(){
+      var dark=uiSettings.theme==='dark'||(uiSettings.theme==='automatic'&&systemDark());
+      document.documentElement.setAttribute('data-theme',dark?'dark':'light');
+      document.documentElement.setAttribute('data-fullblack',(dark&&uiSettings.fullBlack)?'1':'0');
+      if(!uiSettings.dynamicColors){var r=document.documentElement.style;
+        r.removeProperty('--accent');r.removeProperty('--accent-strong');r.removeProperty('--accent-ink');}
+      else applyDynamicColor();
+    }
+    if(window.matchMedia){var mq=window.matchMedia('(prefers-color-scheme: dark)');
+      if(mq.addEventListener)mq.addEventListener('change',function(){if(uiSettings.theme==='automatic')applyUiSettings();});}
+    function coverFor(item,track){
+      if(uiSettings.episodeCover&&track&&track.cover)return track.cover;
+      return (item&&item.cover)||'';
+    }
+    function applyDynamicColor(){
+      if(!uiSettings.dynamicColors)return;
+      var item=(typeof player!=='undefined'&&player.itemId)?catalog.items[player.itemId]:null;
+      var cover=item?coverFor(item,item.tracks[player.index]):'';
+      if(!cover)return;
+      var img=new Image(); img.crossOrigin='anonymous';
+      img.onload=function(){try{
+        var cv=document.createElement('canvas');cv.width=cv.height=24;
+        var ctx=cv.getContext('2d');ctx.drawImage(img,0,0,24,24);
+        var px=ctx.getImageData(0,0,24,24).data,r=0,g=0,b=0,n=0;
+        for(var i=0;i<px.length;i+=16){r+=px[i];g+=px[i+1];b+=px[i+2];n++;}
+        r/=n;g/=n;b/=n;
+        var lum=(0.299*r+0.587*g+0.114*b)/255;
+        var dark=document.documentElement.getAttribute('data-theme')==='dark';
+        var f=dark?(lum<0.45?1.6:1.15):(lum>0.55?0.55:0.8);
+        r=Math.min(255,r*f);g=Math.min(255,g*f);b=Math.min(255,b*f);
+        var lum2=(0.299*r+0.587*g+0.114*b)/255;
+        var root=document.documentElement.style;
+        root.setProperty('--accent','rgb('+Math.round(r)+','+Math.round(g)+','+Math.round(b)+')');
+        root.setProperty('--accent-strong','rgb('+Math.round(r*0.85)+','+Math.round(g*0.85)+','+Math.round(b*0.85)+')');
+        root.setProperty('--accent-ink',lum2>0.6?'#1a1206':'#ffffff');
+      }catch(e){}};
+      img.src=cover;
+    }
+    loadUiSettings();applyUiSettings();
+    function loadRssState(){
+      if(rssLoaded)return; rssLoaded=true;
+      try{var d=JSON.parse(localStorage.getItem(RSS_STORE_KEY)||'null');
+        if(d&&Array.isArray(d.subs)){
+          rssState.subs=d.subs.filter(function(x){return x&&x.url&&Array.isArray(x.episodes);}).slice(0,RSS_MAX_SUBS);
+          rssState.queue=Array.isArray(d.queue)?d.queue:[];
+          rssState.inboxSeen=d.inboxSeen||0;
+          rssState.downloaded=(d.downloaded&&typeof d.downloaded==='object')?d.downloaded:{};
+          rssState.queuePos=d.queuePos||0;
+        }}catch(e){}
+      updateInboxBadge();scheduleAutoRefresh();
+    }
+    function saveRssState(){
+      try{localStorage.setItem(RSS_STORE_KEY,JSON.stringify(rssState));}
+      catch(e){toast('Bộ nhớ máy đã đầy — hãy bớt đăng ký hoặc xóa bản tải.');}
+      updateInboxBadge();
+    }
+    function subItemId(sub){return 'usersub:'+sub.id;}
+    function registerUserSubs(){
+      rssState.subs.forEach(function(sub){
+        catalog.items[subItemId(sub)]={kind:'podcast',id:subItemId(sub),rawId:sub.url,title:sub.title,
+          sub:sub.author||'',shelf:'Subscriptions',cover:sub.cover||'',source:sub.url,
+          note:sub.note||'',year:'',jumps:null,userSub:true,
+          tracks:sub.episodes.map(function(ep){return{title:ep.title,url:ep.url,altUrl:'',
+            duration:ep.duration||0,cover:ep.cover||'',date:ep.date||0,size:ep.size||0,guid:ep.guid};})};
+      });
+    }
+    function findSub(id){for(var i=0;i<rssState.subs.length;i++)if(rssState.subs[i].id===id)return rssState.subs[i];return null;}
+    function epIndex(sub,guid){for(var i=0;i<sub.episodes.length;i++)if(sub.episodes[i].guid===guid)return i;return -1;}
+    function inboxEpisodes(){
+      var out=[];
+      rssState.subs.forEach(function(sub){sub.episodes.forEach(function(ep){out.push({sub:sub,ep:ep});});});
+      out.sort(function(a,b){return (b.ep.date||0)-(a.ep.date||0);});
+      return out.slice(0,200);
+    }
+    function newInboxCount(){var n=0;
+      rssState.subs.forEach(function(sub){sub.episodes.forEach(function(ep){if((ep.date||0)>rssState.inboxSeen)n++;});});
+      return n;}
+    function updateInboxBadge(){var n=newInboxCount();
+      $$('.tabbar [data-tab="inbox"] span').forEach(function(el){
+        el.textContent=n?'Inbox ('+(n>99?'99+':n)+')':'Inbox';});}
+    function validateFeedUrl(raw){
+      var u;try{u=new URL(String(raw||'').trim());}catch(e){throw new Error('Địa chỉ RSS không hợp lệ.');}
+      if(u.protocol!=='https:')throw new Error('Chỉ hỗ trợ feed https:// (tránh nội dung hỗn hợp).');
+      if(u.username||u.password)throw new Error('Không nhận địa chỉ chứa đăng nhập/mật khẩu — feed riêng tư không được hỗ trợ.');
+      var host=u.hostname.toLowerCase();
+      if(host==='localhost'||/^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|0\.)/.test(host)||host.indexOf('.')===-1)
+        throw new Error('Địa chỉ máy chủ không hợp lệ.');
+      return u.href;
+    }
+    function plainText(html,cap){
+      var t=String(html||'');
+      if(t.indexOf('<')!==-1){var dd=new DOMParser().parseFromString(t,'text/html');
+        t=dd.body?dd.body.textContent:'';}
+      return clean(t).slice(0,cap||500);
+    }
+    function httpsOnly(url){try{var u=new URL(url);
+      return u.protocol==='https:'&&!u.username?u.href:'';}catch(e){return '';}}
+    function fetchFeedText(url){
+      return fetchAttempt(url,20000).then(function(t){return{text:t,viaProxy:false};})
+      .catch(function(){return fetchAttempt('https://api.allorigins.win/raw?url='+encodeURIComponent(url),25000)
+        .then(function(t){return{text:t,viaProxy:true};});})
+      .catch(function(){return fetchAttempt('https://corsproxy.io/?url='+encodeURIComponent(url),25000)
+        .then(function(t){return{text:t,viaProxy:true};});})
+      .then(function(r){if(r.text.length>RSS_MAX_BYTES)throw new Error('Feed quá lớn (>5 MB).');return r;});
+    }
+    function parseUserFeed(xmlText,url){
+      var doc=new DOMParser().parseFromString(xmlText,'text/xml');
+      if(!doc||doc.querySelector('parsererror'))throw new Error('Không đọc được XML của feed.');
+      var channel=doc.getElementsByTagName('channel')[0]||doc.getElementsByTagName('feed')[0];
+      if(!channel)throw new Error('Đây không phải feed RSS/Atom.');
+      var isAtom=channel.localName==='feed',cover='';
+      for(var i=0;i<channel.childNodes.length;i++){var cn=channel.childNodes[i];
+        if(cn.nodeType!==1)continue;
+        if(cn.localName==='image'){var href=cn.getAttribute&&cn.getAttribute('href');
+          if(href)cover=httpsOnly(href);
+          else{var ue=rssChildEl(cn,'url');if(ue)cover=httpsOnly(clean(ue.textContent));}}
+        if(cn.localName==='logo'||cn.localName==='icon')cover=cover||httpsOnly(clean(cn.textContent));}
+      var title=plainText(rssChildText(channel,'title'),200)||url;
+      var author=plainText(rssChildText(channel,'author')||rssChildText(channel,'name'),120);
+      var note=plainText(rssChildText(channel,isAtom?'subtitle':'description'),500);
+      var items=doc.getElementsByTagName(isAtom?'entry':'item');
+      var episodes=[],seen={};
+      for(var j=0;j<items.length&&episodes.length<RSS_MAX_EPS;j++){
+        var node=items[j],epUrl='',size=0;
+        var encs=node.getElementsByTagName('enclosure');
+        for(var k=0;k<encs.length;k++){
+          var cand=httpsOnly(encs[k].getAttribute('url')||encs[k].getAttribute('href')||'');
+          var type=encs[k].getAttribute('type')||'';
+          if(cand&&(!type||/^audio\//.test(type))){epUrl=cand;
+            size=parseInt(encs[k].getAttribute('length')||'0',10)||0;break;}}
+        if(!epUrl&&isAtom){var links=node.getElementsByTagName('link');
+          for(var m=0;m<links.length;m++)if(links[m].getAttribute('rel')==='enclosure'){
+            epUrl=httpsOnly(links[m].getAttribute('href')||'');
+            size=parseInt(links[m].getAttribute('length')||'0',10)||0;}}
+        if(!epUrl){
+          var trs=parseRssTracks(rssChildText(node,'tracks'));
+          var itemTitle=plainText(rssChildText(node,'title'),200);
+          trs.slice(0,50).forEach(function(t){var tu=httpsOnly(t.url);
+            if(!tu||seen[tu]||episodes.length>=RSS_MAX_EPS)return;seen[tu]=1;
+            episodes.push({guid:tu,title:plainText((itemTitle?itemTitle+' · ':'')+t.title,300),
+              url:tu,duration:0,date:Date.parse(rssChildText(node,'pubDate'))||0,size:0,cover:'',desc:''});});
+          continue;}
+        var guid=plainText(rssChildText(node,isAtom?'id':'guid'),300)||epUrl;
+        if(seen[guid])continue;seen[guid]=1;
+        var epCover='',imgs=node.getElementsByTagName('image');
+        for(var q=0;q<imgs.length;q++){var ih=imgs[q].getAttribute&&imgs[q].getAttribute('href');
+          if(ih){epCover=httpsOnly(ih);break;}}
+        episodes.push({guid:guid,
+          title:plainText(rssChildText(node,'title'),300)||('Tập '+(episodes.length+1)),
+          url:epUrl,duration:parsePodcastDuration(rssChildText(node,'duration')),
+          date:Date.parse(rssChildText(node,isAtom?'published':'pubDate')||rssChildText(node,'updated'))||0,
+          size:size,cover:epCover,
+          desc:plainText(rssChildText(node,isAtom?'summary':'description'),500)});
+      }
+      if(!episodes.length)throw new Error('Feed không có tập audio https nào phát được.');
+      episodes.sort(function(a,b){return (b.date||0)-(a.date||0);});
+      var id='f'+Math.abs(Array.prototype.reduce.call(url,function(h,c){
+        return (Math.imul(h,31)+c.charCodeAt(0))|0;},7)).toString(36);
+      return{id:id,url:url,title:title,author:author,cover:cover,note:note,episodes:episodes};
+    }
+    function fetchAndParseFeed(rawUrl){
+      var url=validateFeedUrl(rawUrl);
+      return fetchFeedText(url).then(function(r){
+        var sub=parseUserFeed(r.text,url);
+        sub.viaProxy=r.viaProxy;sub.lastFetch=Date.now();return sub;});
+    }
+    function subscribeFeed(sub){
+      if(rssState.subs.some(function(x){return x.url===sub.url;})){toast('Đã đăng ký feed này rồi.');return false;}
+      if(rssState.subs.length>=RSS_MAX_SUBS){toast('Tối đa '+RSS_MAX_SUBS+' đăng ký trên máy này.');return false;}
+      sub.addedAt=Date.now();rssState.subs.unshift(sub);
+      registerUserSubs();saveRssState();
+      toast('Đã đăng ký: '+sub.title+(sub.viaProxy?' (qua proxy — proxy thấy địa chỉ feed)':''));
+      if(uiSettings.autoDownload&&!uiSettings.dataSaver)autoDownloadNew(sub);
+      return true;
+    }
+    function refreshSub(sub,quiet){
+      return fetchAndParseFeed(sub.url).then(function(fresh){
+        var known={};sub.episodes.forEach(function(e){known[e.guid]=1;});
+        var newEps=fresh.episodes.filter(function(e){return !known[e.guid];});
+        sub.title=fresh.title;sub.author=fresh.author;sub.cover=fresh.cover||sub.cover;
+        sub.note=fresh.note;sub.episodes=fresh.episodes;sub.viaProxy=fresh.viaProxy;
+        sub.lastFetch=Date.now();registerUserSubs();saveRssState();
+        if(newEps.length&&uiSettings.notifications&&'Notification' in window&&Notification.permission==='granted'){
+          try{new Notification(sub.title,{body:newEps.length+' tập mới: '+newEps[0].title});}catch(e){}}
+        if(uiSettings.autoDownload&&!uiSettings.dataSaver&&newEps.length)autoDownloadNew(sub,newEps);
+        if(!quiet)toast(sub.title+': '+(newEps.length?newEps.length+' tập mới':'không có tập mới'));
+        return newEps.length;
+      }).catch(function(err){
+        if(!quiet)toast('Không làm mới được '+sub.title+' — '+(err.message||'lỗi mạng/CORS'));
+        return -1;});
+    }
+    function refreshAllSubs(quiet){
+      if(!rssState.subs.length){if(!quiet)toast('Chưa có đăng ký nào.');return Promise.resolve(0);}
+      var seq=Promise.resolve(),total=0;
+      rssState.subs.slice().forEach(function(sub){
+        seq=seq.then(function(){return refreshSub(sub,true).then(function(n){if(n>0)total+=n;});});});
+      return seq.then(function(){
+        if(!quiet)toast(total?total+' tập mới trong Inbox':'Không có tập mới');
+        rerenderRssViews();return total;});
+    }
+    var autoRefreshTimer=null;
+    function scheduleAutoRefresh(){
+      if(autoRefreshTimer)clearInterval(autoRefreshTimer);
+      var h=uiSettings.updateIntervalH;
+      if(!h||h<=0)return;
+      autoRefreshTimer=setInterval(function(){
+        if(!document.hidden&&!uiSettings.dataSaver)refreshAllSubs(true);
+      },Math.max(1,h)*3600*1000);
+    }
+    function downloadEpisode(sub,ep){
+      if(!('caches' in window)){toast('Trình duyệt này không hỗ trợ tải offline.');return Promise.resolve(false);}
+      return caches.open('mv-episodes-v1').then(function(cache){
+        return cache.add(new Request(ep.url,{mode:'no-cors'}));
+      }).then(function(){
+        rssState.downloaded[ep.guid]={title:ep.title,sub:sub.title,ts:Date.now(),size:ep.size||0};
+        saveRssState();toast('Đã tải: '+ep.title);rerenderRssViews();return true;
+      }).catch(function(){toast('Không tải được tập này (mạng/CORS/dung lượng).');return false;});
+    }
+    function autoDownloadNew(sub,eps){
+      (eps||sub.episodes.slice(0,3)).slice(0,3).forEach(function(ep){
+        if(!rssState.downloaded[ep.guid])downloadEpisode(sub,ep);});
+    }
+    function deleteDownload(guid){
+      var done=function(){delete rssState.downloaded[guid];saveRssState();rerenderRssViews();};
+      if(!('caches' in window)){done();return;}
+      var url=null;
+      rssState.subs.forEach(function(sub){sub.episodes.forEach(function(ep){if(ep.guid===guid)url=ep.url;});});
+      if(!url){done();return;}
+      caches.open('mv-episodes-v1').then(function(c){return c.delete(url);}).then(done,done);
+    }
+    function queueEntries(){
+      return rssState.queue.map(function(q){
+        var sub=findSub(q.subId);if(!sub)return null;
+        var i=epIndex(sub,q.guid);
+        return i===-1?null:{sub:sub,ep:sub.episodes[i],index:i};
+      }).filter(Boolean);
+    }
+    function addToQueue(subId,guid,playNext){
+      if(rssState.queue.some(function(q){return q.subId===subId&&q.guid===guid;})){
+        toast('Tập này đã trong Queue.');return;}
+      if(playNext)rssState.queue.unshift({subId:subId,guid:guid});
+      else rssState.queue.push({subId:subId,guid:guid});
+      saveRssState();toast(playNext?'Sẽ phát tiếp theo':'Đã thêm vào Queue');
+      if(currentTab==='queue')renderQueue();
+    }
+    function playQueueAt(pos){
+      var entries=queueEntries();
+      if(!entries.length||pos<0||pos>=entries.length)return;
+      queuePlaying=true;rssState.queuePos=pos;saveRssState();
+      playItem(subItemId(entries[pos].sub),entries[pos].index,0);
+      applyDynamicColor();
+    }
+    setTimeout(function(){
+      var a=document.getElementById('audio');if(!a)return;
+      a.addEventListener('ended',function(){
+        var item=(typeof player!=='undefined'&&player.itemId)?catalog.items[player.itemId]:null;
+        var track=item?item.tracks[player.index]:null;
+        if(uiSettings.autoDeletePlayed&&track&&track.guid&&rssState.downloaded[track.guid])
+          deleteDownload(track.guid);
+        if(!queuePlaying||!uiSettings.queueAutoplay)return;
+        var entries=queueEntries(),pos=(rssState.queuePos||0)+1;
+        if(pos<entries.length)setTimeout(function(){playQueueAt(pos);},350);
+        else queuePlaying=false;
+      });
+      a.addEventListener('play',applyDynamicColor);
+    },0);
+    function fmtSize(bytes){
+      if(!bytes)return '';
+      return bytes>1048576?(bytes/1048576).toFixed(1)+' MB':Math.round(bytes/1024)+' KB';
+    }
+    function fmtDate(ts){return ts?new Date(ts).toLocaleDateString('vi-VN'):'';}
+    function epRowHtml(sub,ep,opts){
+      opts=opts||{};
+      var cover=(uiSettings.episodeCover&&ep.cover)||sub.cover||'';
+      var meta=[fmtDate(ep.date),fmtSize(ep.size),ep.duration?fmtTime(ep.duration):'',
+        rssState.downloaded[ep.guid]?'đã tải':''].filter(Boolean).join(' · ');
+      return '<article class="rss-ep">'+
+        (cover?'<img src="'+esc(cover)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':'')+
+        '<div class="ep-body"><h3>'+esc(ep.title)+'</h3>'+
+        '<p>'+esc(sub.title)+(meta?' · '+esc(meta):'')+'</p>'+
+        (ep.desc?'<p>'+esc(ep.desc)+'</p>':'')+
+        '<div class="rss-actions">'+
+        '<button type="button" class="btn-primary" data-rss-play="'+esc(sub.id)+'|'+esc(ep.guid)+'">Phát</button>'+
+        '<button type="button" class="btn-ghost" data-rss-queue="'+esc(sub.id)+'|'+esc(ep.guid)+'">+ Queue</button>'+
+        '<button type="button" class="btn-ghost" data-rss-next="'+esc(sub.id)+'|'+esc(ep.guid)+'">Phát tiếp</button>'+
+        (rssState.downloaded[ep.guid]
+          ?'<button type="button" class="btn-ghost" data-rss-undownload="'+esc(ep.guid)+'">Xóa bản tải</button>'
+          :'<button type="button" class="btn-ghost" data-rss-download="'+esc(sub.id)+'|'+esc(ep.guid)+'">Tải xuống</button>')+
+        (opts.queuePos!=null
+          ?'<button type="button" class="btn-ghost" data-rss-up="'+opts.queuePos+'" aria-label="Lên">↑</button>'+
+           '<button type="button" class="btn-ghost" data-rss-down="'+opts.queuePos+'" aria-label="Xuống">↓</button>'+
+           '<button type="button" class="btn-ghost" data-rss-remove="'+opts.queuePos+'">Bỏ khỏi Queue</button>':'')+
+        '</div></div></article>';
+    }
+    function privacyNoteHtml(){
+      return '<div class="rss-note"><b>Riêng tư:</b> đăng ký, Queue, lịch sử và sở thích chỉ lưu trên máy này '+
+        '(localStorage), không cần đăng nhập, không tải lên đâu cả. Feed được tải trực tiếp; nếu máy chủ feed chặn '+
+        'CORS, ứng dụng mới nhờ proxy công cộng và proxy sẽ thấy địa chỉ feed — feed riêng tư/cần mật khẩu không được hỗ trợ.</div>';
+    }
+    function previewHtml(sub){
+      return '<article class="rss-ep">'+
+        (sub.cover?'<img src="'+esc(sub.cover)+'" alt="" referrerpolicy="no-referrer">':'')+
+        '<div class="ep-body"><h3>'+esc(sub.title)+'</h3><p>'+esc(sub.author||'')+
+        ' · '+sub.episodes.length+' tập'+(sub.viaProxy?' · qua proxy':'')+'</p>'+
+        (sub.note?'<p>'+esc(sub.note)+'</p>':'')+
+        '<p>Tập mới nhất: '+esc(sub.episodes[0]?sub.episodes[0].title:'')+'</p>'+
+        '<div class="rss-actions"><button type="button" class="btn-primary" data-rss-confirm="1">Đăng ký feed này</button>'+
+        '<button type="button" class="btn-ghost" data-rss-cancel-preview="1">Hủy</button></div></div></article>';
+    }
+    function renderSubscriptions(){
+      loadRssState();
+      var q=fold(rssQuery);
+      var sugg=SUGGESTED_FEEDS.filter(function(f){
+        return !rssState.subs.some(function(x){return x.url===f.url;})&&
+          (!q||fold(f.name+' '+f.url).indexOf(q)!==-1);});
+      var html='<div class="home-head"><h1>Subscriptions · Đăng ký</h1>'+
+        '<p>'+rssState.subs.length+' feed trên máy này · tối đa '+RSS_MAX_SUBS+'</p></div>'+
+        privacyNoteHtml()+
+        '<div class="rss-actions"><button type="button" class="btn-primary" data-rss-refresh-all="1">Làm mới tất cả</button>'+
+        '<button type="button" class="btn-ghost" data-nav="inbox">Inbox'+(newInboxCount()?' ('+newInboxCount()+' mới)':'')+'</button>'+
+        '<button type="button" class="btn-ghost" data-nav="queue">Queue ('+rssState.queue.length+')</button></div>';
+      if(rssState.subs.length){
+        html+='<div class="rss-grid">'+rssState.subs.map(function(sub){
+          return '<article class="rss-card">'+
+            (sub.cover?'<img src="'+esc(sub.cover)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':'')+
+            '<h3>'+esc(sub.title)+'</h3><p>'+sub.episodes.length+' tập'+
+            (sub.lastFetch?' · cập nhật '+fmtDate(sub.lastFetch):'')+
+            (sub.viaProxy?' · qua proxy':'')+'</p>'+
+            '<div class="rss-actions">'+
+            '<button type="button" class="btn-primary" data-rss-open="'+esc(sub.id)+'">Mở</button>'+
+            '<button type="button" class="btn-ghost" data-rss-refresh="'+esc(sub.id)+'">Làm mới</button>'+
+            '<button type="button" class="btn-ghost" data-rss-unsub="'+esc(sub.id)+'">Hủy đăng ký</button>'+
+            '</div></article>';}).join('')+'</div>';
+      }else html+='<div class="empty-note">Chưa đăng ký feed nào. Thêm bằng địa chỉ RSS bên dưới hoặc chọn một gợi ý.</div>';
+      html+='<h2 class="section-title section-anchor" id="rss-add">Add podcast · Thêm podcast bằng địa chỉ RSS</h2>'+
+        '<form class="rss-form" id="rss-add-form"><input type="url" id="rss-url" placeholder="https://…/feed.xml" '+
+        'aria-label="Địa chỉ RSS" autocomplete="off"><button type="submit" class="btn-primary">Xem trước</button></form>'+
+        '<div id="rss-preview">'+(rssPreview?previewHtml(rssPreview):'')+'</div>'+
+        '<h2 class="section-title">Discover · Gợi ý của Henry</h2>'+
+        '<div class="rss-form"><input type="search" id="rss-search" placeholder="Tìm gợi ý / feed…" value="'+esc(rssQuery)+'" aria-label="Tìm gợi ý"></div>'+
+        (sugg.length?'<div class="rss-grid">'+sugg.map(function(f){
+          return '<article class="rss-card"><h3>'+esc(f.name)+'</h3><p>'+esc(f.url)+'</p>'+
+            '<div class="rss-actions"><button type="button" class="btn-primary" data-rss-suggest="'+esc(f.url)+'">Đăng ký</button></div></article>';
+        }).join('')+'</div>':'<div class="empty-note">Không còn gợi ý nào khớp.</div>');
+      $('#view-subscriptions').innerHTML=html;
+      var form=$('#rss-add-form');
+      if(form)form.addEventListener('submit',function(e){
+        e.preventDefault();toast('Đang đọc feed…');
+        fetchAndParseFeed($('#rss-url').value).then(function(sub){
+          rssPreview=sub;renderSubscriptions();
+          if(sub.viaProxy)toast('Feed nạp qua proxy — proxy thấy địa chỉ feed này.');
+        }).catch(function(err){toast(err.message||'Không đọc được feed (CORS/mạng).');});
+      });
+      var search=$('#rss-search');
+      if(search)search.addEventListener('input',function(){
+        rssQuery=this.value;var pos=this.selectionStart;renderSubscriptions();
+        var s2=$('#rss-search');if(s2){s2.focus();try{s2.setSelectionRange(pos,pos);}catch(e){}}
+      });
+    }
+    function renderInbox(){
+      loadRssState();
+      var eps=inboxEpisodes();
+      var html='<div class="home-head"><h1>Inbox · Tập mới</h1><p>'+eps.length+' tập gần nhất từ các đăng ký'+
+        (newInboxCount()?' · <span class="rss-badge">'+newInboxCount()+' mới</span>':'')+'</p></div>'+
+        '<div class="rss-actions"><button type="button" class="btn-primary" data-rss-refresh-all="1">Làm mới tất cả</button>'+
+        '<button type="button" class="btn-ghost" data-rss-mark-seen="1">Đánh dấu đã xem</button></div>';
+      html+=eps.length?eps.map(function(e){return epRowHtml(e.sub,e.ep);}).join('')
+        :'<div class="empty-note">Inbox trống — đăng ký một feed ở mục Subscriptions.</div>';
+      $('#view-inbox').innerHTML=html;
+    }
+    function renderQueue(){
+      loadRssState();
+      var entries=queueEntries();
+      var total=entries.reduce(function(s,e){return s+(e.ep.duration||0);},0);
+      var html='<div class="home-head"><h1>Queue · Hàng đợi</h1><p>'+entries.length+' tập'+
+        (total?' · còn '+fmtTime(total):'')+'</p></div>'+
+        '<div class="rss-actions">'+
+        (entries.length?'<button type="button" class="btn-primary" data-rss-play-queue="0">Phát Queue</button>'+
+          '<button type="button" class="btn-ghost" data-rss-clear-queue="1">Xóa Queue</button>':'')+
+        '<button type="button" class="btn-ghost" data-nav="inbox">Inbox'+(newInboxCount()?' ('+newInboxCount()+')':'')+'</button></div>';
+      html+=entries.length?entries.map(function(e,i){return epRowHtml(e.sub,e.ep,{queuePos:i});}).join('')
+        :'<div class="empty-note">Queue trống — thêm tập từ Inbox hoặc Subscriptions bằng nút + Queue.</div>';
+      $('#view-queue').innerHTML=html;
+    }
+    function renderMore(){
+      var links=[['Library · Thư viện','library'],['Discover · Khám phá','discover'],
+        ['Search · Tìm kiếm','search'],['History · Lịch sử','history'],
+        ['Subscriptions · Đăng ký RSS','subscriptions'],['Inbox','inbox'],['Queue','queue'],
+        ['Settings · Cài đặt','about'],['About · Giới thiệu','about']];
+      $('#view-more').innerHTML='<div class="home-head"><h1>More · Thêm</h1></div>'+
+        '<div class="rss-grid">'+links.map(function(l){
+          return '<article class="rss-card"><h3>'+esc(l[0])+'</h3>'+
+            '<div class="rss-actions"><button type="button" class="btn-primary" data-nav="'+l[1]+'">Mở</button></div></article>';
+        }).join('')+'</div>'+privacyNoteHtml();
+    }
+    function rerenderRssViews(){
+      if(currentTab==='subscriptions')renderSubscriptions();
+      else if(currentTab==='inbox')renderInbox();
+      else if(currentTab==='queue')renderQueue();
+      else if(currentTab==='home')renderHome();
+      updateInboxBadge();
+    }
+    function homeRssHtml(){
+      loadRssState();
+      var eps=inboxEpisodes().slice(0,5);
+      var html='<div class="shelf"><span class="shelf-kind">Podcasts · RSS</span>'+
+        '<div class="shelf-head"><h2>See what\'s new · Inbox</h2>'+
+        '<button type="button" class="more" data-nav="inbox">Inbox'+(newInboxCount()?' ('+newInboxCount()+' mới)':'')+' ›</button></div>';
+      html+=eps.length?eps.map(function(e){return epRowHtml(e.sub,e.ep);}).join('')
+        :'<div class="empty-note">Đăng ký feed RSS của bạn để tập mới hiện ở đây.</div>';
+      html+='<div class="rss-actions">'+
+        '<button type="button" class="btn-primary" data-rss-surprise="1">Get surprised · Nghe ngẫu nhiên</button>'+
+        '<button type="button" class="btn-ghost" data-nav="subscriptions">Check your classics · Subscriptions ('+rssState.subs.length+')</button>'+
+        '<button type="button" class="btn-ghost" data-nav="queue">Queue ('+rssState.queue.length+')</button>'+
+        '<button type="button" class="btn-ghost" data-nav="about">Manage downloads ('+Object.keys(rssState.downloaded).length+' đã tải)</button>'+
+        '</div></div>';
+      return html;
+    }
+    function switchHtml(key,label,desc){
+      return '<div class="ui-setting" data-setting="'+esc(label+' '+desc)+'"><div><h3>'+esc(label)+'</h3><p>'+esc(desc)+'</p></div>'+
+        '<label class="ui-switch"><input type="checkbox" data-ui-toggle="'+key+'"'+(uiSettings[key]?' checked':'')+
+        ' aria-label="'+esc(label)+'"><i></i></label></div>';
+    }
+    function segHtml(key,label,desc,options){
+      return '<div class="ui-setting" data-setting="'+esc(label+' '+desc)+'"><div><h3>'+esc(label)+'</h3><p>'+esc(desc)+'</p></div>'+
+        '<div class="ui-seg">'+options.map(function(o){
+          return '<button type="button" data-ui-seg="'+key+'|'+o[0]+'" class="'+
+            (String(uiSettings[key])===String(o[0])?'active':'')+'">'+esc(o[1])+'</button>';
+        }).join('')+'</div></div>';
+    }
+    function aboutHtml(){
+      return '<div class="rss-note"><b>MV Audio Player</b> · Version '+PLAYER_VERSION+'<br>'+
+        'Contributors: Henry Pham / MyVietnam (myvietnam.github.io) — thư viện, podcast và bản trộn; '+
+        'âm thanh phát trực tiếp từ archive.org và các trang/feed gốc, ứng dụng không lưu tệp nhạc nào ngoài bản tải bạn chọn.<br>'+
+        '<b>Privacy:</b> preferences, history, subscriptions và queue chỉ lưu trên máy này (localStorage), không đăng nhập, '+
+        'không tải lên máy chủ nào. Feed tải trực tiếp; nếu bị chặn CORS mới qua proxy công cộng và proxy thấy địa chỉ feed.<br>'+
+        '<b>Licenses/credits:</b> nội dung thuộc về tác giả/nguồn gốc ghi trên từng album/feed; bìa và mô tả theo nguồn. '+
+        'Giao diện học theo AntennaPod (ứng dụng podcast mã nguồn mở) và SoundCloud; không sao chép mã nguồn của họ. '+
+        'Giới hạn web/PWA: không làm mới nền khi đóng app, bản tải offline có thể bị trình duyệt xóa, feed riêng tư cần mật khẩu không hỗ trợ.</div>';
+    }
+    function uiSettingsHtml(){
+      loadRssState();
+      return '<div class="rss-form"><input type="search" id="settings-search" placeholder="Search settings · Tìm cài đặt…" value="'+
+        esc(settingsQuery)+'" aria-label="Tìm cài đặt"></div><div id="settings-body">'+
+        '<h2>User interface · Giao diện</h2>'+
+        segHtml('theme','Theming','Automatic theo hệ thống, Light hoặc Dark',[['automatic','Automatic'],['light','Light'],['dark','Dark']])+
+        switchHtml('fullBlack','Full black','Nền đen tuyền khi Dark (tiết kiệm pin OLED)')+
+        switchHtml('dynamicColors','Dynamic colors','Màu nhấn lấy từ bìa đang phát, tự chỉnh tương phản')+
+        switchHtml('episodeCover','Use episode cover','Ưu tiên bìa từng tập thay vì bìa album/show')+
+        '<h2>Playback · Phát lại</h2>'+
+        segHtml('skipBack','Skip back','Tua lùi (giây) — phím ← và tai nghe',[[10,'10s'],[15,'15s'],[30,'30s']])+
+        segHtml('skipForward','Skip forward','Tua tới (giây) — phím → và tai nghe',[[15,'15s'],[30,'30s'],[60,'60s']])+
+        switchHtml('queueAutoplay','Queue autoplay','Hết tập trong Queue tự phát tập kế')+
+        switchHtml('mediaControls','Headphone / media controls','Điều khiển màn hình khóa & tai nghe (Media Session)')+
+        '<h2>Downloads · Tải xuống</h2>'+
+        segHtml('updateIntervalH','Update interval','Tự làm mới feed khi app đang mở (web không chạy nền như app native)',[[0,'Tắt'],[6,'6h'],[12,'12h'],[24,'24h']])+
+        switchHtml('dataSaver','Mobile data saver','Không tự làm mới/tải khi bật — chỉ khi bạn bấm')+
+        switchHtml('autoDownload','Auto-download','Tự tải tối đa 3 tập mới vào bộ nhớ trình duyệt (có thể bị trình duyệt xóa)')+
+        switchHtml('autoDeletePlayed','Auto-delete played downloads','Nghe xong tập đã tải thì xóa bản tải')+
+        '<div class="ui-setting" data-setting="downloads manage"><div><h3>Manage downloads</h3><p>'+
+        Object.keys(rssState.downloaded).length+' tập đã tải trên máy này</p></div>'+
+        '<button type="button" class="btn-ghost" data-rss-clear-downloads="1">Xóa tất cả bản tải</button></div>'+
+        '<h2>Synchronization · Đồng bộ</h2>'+
+        '<p>Không đăng nhập nên không có đồng bộ đám mây: chuyển máy bằng Export/Import JSON hoặc OPML ở mục Backup &amp; restore bên dưới.</p>'+
+        '<h2>Backup &amp; restore · Sao lưu</h2>'+
+        '<div class="rss-actions">'+
+        '<button type="button" class="btn-ghost" data-rss-export-opml="1">Export OPML (subscriptions)</button>'+
+        '<label class="btn-ghost" style="cursor:pointer">Import OPML<input type="file" id="opml-import" accept=".opml,.xml,text/xml" hidden></label>'+
+        '<span>JSON đầy đủ (subscriptions + queue + preferences): dùng nút Xuất/Nhập sở thích bên dưới.</span></div>'+
+        '<h2>Notifications · Thông báo</h2>'+
+        switchHtml('notifications','New episode notifications','Chỉ khi bạn bật và cho phép trình duyệt; chỉ báo khi app đang mở/làm mới')+
+        '<h2>About · Giới thiệu</h2>'+aboutHtml()+'</div>';
+    }
+    function exportOpml(){
+      var lines=['<?xml version="1.0" encoding="UTF-8"?>',
+        '<opml version="2.0"><head><title>MV Audio Player subscriptions</title></head><body>'];
+      rssState.subs.forEach(function(sub){
+        lines.push('<outline text="'+esc(sub.title)+'" title="'+esc(sub.title)+'" type="rss" xmlUrl="'+esc(sub.url)+'"/>');});
+      lines.push('</body></opml>');
+      var a=document.createElement('a');
+      a.href=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/x-opml'}));
+      a.download='myvietnam-subscriptions.opml';a.click();
+      setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+    }
+    function importOpml(text){
+      var doc=new DOMParser().parseFromString(text,'text/xml');
+      var outlines=doc.getElementsByTagName('outline'),urls=[];
+      for(var i=0;i<outlines.length;i++){
+        var u=outlines[i].getAttribute('xmlUrl')||outlines[i].getAttribute('xmlurl');
+        if(u)urls.push(u);}
+      if(!urls.length){toast('File OPML không có feed nào.');return;}
+      toast('Đang nhập '+urls.length+' feed…');
+      var seq=Promise.resolve(),added=0;
+      urls.slice(0,RSS_MAX_SUBS).forEach(function(u){
+        seq=seq.then(function(){
+          return fetchAndParseFeed(u).then(function(sub){if(subscribeFeed(sub))added++;}).catch(function(){});});});
+      seq.then(function(){toast('Đã nhập '+added+' đăng ký từ OPML');rerenderRssViews();});
+    }
+    document.addEventListener('click',function(e){
+      var t=e.target;if(!t.closest)return;
+      function attr(name){var el=t.closest('['+name+']');return el?el.getAttribute(name):null;}
+      var v;
+      if((v=attr('data-rss-play'))!==null){
+        var p=v.split('|'),sub=findSub(p[0]);
+        if(sub){var i=epIndex(sub,p.slice(1).join('|'));
+          if(i!==-1){queuePlaying=false;playItem(subItemId(sub),i,0);applyDynamicColor();}}
+        return;}
+      if((v=attr('data-rss-queue'))!==null){var p2=v.split('|');addToQueue(p2[0],p2.slice(1).join('|'),false);return;}
+      if((v=attr('data-rss-next'))!==null){var p3=v.split('|');addToQueue(p3[0],p3.slice(1).join('|'),true);return;}
+      if((v=attr('data-rss-download'))!==null){
+        var p4=v.split('|'),s4=findSub(p4[0]);
+        if(s4){var i4=epIndex(s4,p4.slice(1).join('|'));if(i4!==-1)downloadEpisode(s4,s4.episodes[i4]);}
+        return;}
+      if((v=attr('data-rss-undownload'))!==null){deleteDownload(v);return;}
+      if((v=attr('data-rss-open'))!==null){var so=findSub(v);if(so)openDetail(subItemId(so));return;}
+      if((v=attr('data-rss-refresh'))!==null){var s5=findSub(v);if(s5)refreshSub(s5).then(rerenderRssViews);return;}
+      if(attr('data-rss-refresh-all')!==null){refreshAllSubs(false);return;}
+      if((v=attr('data-rss-unsub'))!==null){
+        var s6=findSub(v);
+        if(s6&&confirm('Hủy đăng ký “'+s6.title+'”?')){
+          rssState.subs=rssState.subs.filter(function(x){return x.id!==v;});
+          rssState.queue=rssState.queue.filter(function(q){return q.subId!==v;});
+          delete catalog.items[subItemId(s6)];
+          saveRssState();rerenderRssViews();toast('Đã hủy đăng ký');}
+        return;}
+      if((v=attr('data-rss-suggest'))!==null){
+        toast('Đang đọc feed…');
+        fetchAndParseFeed(v).then(function(sub){subscribeFeed(sub);rerenderRssViews();})
+          .catch(function(err){toast(err.message||'Không đọc được feed.');});
+        return;}
+      if(attr('data-rss-confirm')!==null&&rssPreview){
+        subscribeFeed(rssPreview);rssPreview=null;rerenderRssViews();return;}
+      if(attr('data-rss-cancel-preview')!==null){rssPreview=null;renderSubscriptions();return;}
+      if(attr('data-rss-mark-seen')!==null){
+        rssState.inboxSeen=Date.now();saveRssState();renderInbox();return;}
+      if((v=attr('data-rss-play-queue'))!==null){playQueueAt(parseInt(v,10)||0);return;}
+      if(attr('data-rss-clear-queue')!==null){
+        rssState.queue=[];queuePlaying=false;saveRssState();renderQueue();return;}
+      if((v=attr('data-rss-remove'))!==null){
+        rssState.queue.splice(parseInt(v,10),1);saveRssState();renderQueue();return;}
+      if((v=attr('data-rss-up'))!==null||(v=attr('data-rss-down'))!==null){
+        var up=t.closest('[data-rss-up]')!==null;
+        var idx=parseInt(v,10),j=up?idx-1:idx+1;
+        if(j>=0&&j<rssState.queue.length){
+          var tmp=rssState.queue[idx];rssState.queue[idx]=rssState.queue[j];rssState.queue[j]=tmp;
+          saveRssState();renderQueue();}
+        return;}
+      if(attr('data-rss-surprise')!==null){
+        var eps=inboxEpisodes();
+        if(!eps.length){toast('Đăng ký một feed trước đã.');showTab('subscriptions');return;}
+        var pick=eps[Math.floor(Math.random()*eps.length)];
+        playItem(subItemId(pick.sub),epIndex(pick.sub,pick.ep.guid),0);
+        toast('Get surprised: '+pick.ep.title);return;}
+      if(attr('data-rss-export-opml')!==null){exportOpml();return;}
+      if(attr('data-rss-clear-downloads')!==null){
+        Object.keys(rssState.downloaded).forEach(deleteDownload);
+        toast('Đã xóa bản tải');return;}
+      if((v=attr('data-ui-seg'))!==null){
+        var parts=v.split('|'),key=parts[0],val=parts[1];
+        uiSettings[key]=(key==='theme'||isNaN(Number(val)))?val:Number(val);
+        saveUiSettings();applyUiSettings();scheduleAutoRefresh();
+        if(currentTab==='about')renderAbout();
+        return;}
+    });
+    document.addEventListener('change',function(e){
+      var t=e.target;
+      if(t.getAttribute&&t.getAttribute('data-ui-toggle')){
+        var key=t.getAttribute('data-ui-toggle');
+        uiSettings[key]=!!t.checked;
+        saveUiSettings();applyUiSettings();scheduleAutoRefresh();
+        if(key==='notifications'&&t.checked&&'Notification' in window&&Notification.permission==='default'){
+          Notification.requestPermission().then(function(perm){
+            if(perm!=='granted'){uiSettings.notifications=false;saveUiSettings();
+              toast('Thông báo chưa được cho phép.');}});}
+        if(key==='episodeCover')rerenderRssViews();
+        return;}
+      if(t.id==='opml-import'&&t.files&&t.files[0]){
+        t.files[0].text().then(importOpml).catch(function(){toast('Không đọc được file OPML.');});}
+    });
+    document.addEventListener('input',function(e){
+      if(e.target.id==='settings-search'){
+        settingsQuery=e.target.value;
+        var q=fold(settingsQuery);
+        $$('#settings-body .ui-setting').forEach(function(row){
+          row.style.display=!q||fold(row.getAttribute('data-setting')||'').indexOf(q)!==-1?'':'none';});}
+    });
+    document.addEventListener('keydown',function(e){
+      var a=document.getElementById('audio');
+      if(!a||!a.src)return;
+      var t=e.target;
+      if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))return;
+      if(e.key==='ArrowRight'){e.preventDefault();
+        a.currentTime=Math.min(a.duration||0,a.currentTime+uiSettings.skipForward);}
+      else if(e.key==='ArrowLeft'){e.preventDefault();
+        a.currentTime=Math.max(0,a.currentTime-uiSettings.skipBack);}
+    },true);
+    loadRssState();
+    </script>
+    <script>
+    'use strict';
     /* ============================================================
        Navigation, global events, boot & refresh
        ============================================================ */
@@ -3185,14 +3847,14 @@
     });
 
     function showTab(name, section) {
-      var views = ['home', 'search', 'library', 'discover', 'history', 'about'];
+      var views = ['home', 'search', 'library', 'discover', 'history', 'about', 'subscriptions', 'inbox', 'queue', 'more'];
       if (views.indexOf(name) === -1) name = 'home';
       currentTab = name;
       currentSection = section || '';
       views.forEach(function (n) {
         $('#view-' + n).hidden = n !== name;
       });
-      var tabFor = name === 'history' ? 'library' : name;
+      var tabFor = (name === 'history' || name === 'library' || name === 'discover' || name === 'search' || name === 'about') ? 'more' : name;
       $$('.tabbar [data-tab]').forEach(function (b) {
         b.setAttribute('aria-selected', b.getAttribute('data-tab') === tabFor ? 'true' : 'false');
       });
@@ -3201,6 +3863,10 @@
       if (name === 'discover') renderDiscover();
       if (name === 'history') renderHistory();
       if (name === 'about') renderAbout();
+      if (name === 'subscriptions') renderSubscriptions();
+      if (name === 'inbox') renderInbox();
+      if (name === 'queue') renderQueue();
+      if (name === 'more') renderMore();
       updateLayeredMenu();
       if (name === 'search') setTimeout(function () { $('#search-input').focus(); }, 60);
       if (currentSection) {
@@ -3244,7 +3910,7 @@
       return loadCatalog(function () {}).then(function (data) {
         buildCatalog(data);
         if (!catalog.bookCount && !catalog.albumCount && !catalog.musicCount && !catalog.podcastCount) throw new Error('empty catalog');
-        reregisterPlaylists();
+        reregisterPlaylists(); registerUserSubs();
         renderHome();
         if (currentTab === 'library') renderLibrary();
         if (currentTab === 'discover') renderDiscover();
@@ -3287,6 +3953,7 @@
         clearTimeout(slowTimer);
         buildCatalog(data);
         if (!catalog.bookCount && !catalog.albumCount && !catalog.musicCount && !catalog.podcastCount) throw new Error('empty catalog');
+        loadRssState(); registerUserSubs();
         restoreUserState();
         renderHome();
         renderAbout();
