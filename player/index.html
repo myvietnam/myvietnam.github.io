@@ -208,6 +208,19 @@
       .row p { margin: 1px 0 0; color: var(--muted); font-size: 0.8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .row .r-play { flex: none; width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); display: flex; align-items: center; justify-content: center; }
       .section-title { font-size: 1.18rem; font-weight: 700; margin: 26px 0 12px; }
+      .chip-row { display:flex; gap:8px; overflow-x:auto; padding:2px 2px 8px; scrollbar-width:none; }
+      .chip-row::-webkit-scrollbar{display:none}
+      .artist-chip{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:9px 14px;font-weight:600;cursor:pointer}
+      .artist-chip b{color:var(--accent)}
+      .mix-grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+      @media(min-width:760px){.mix-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+      .mix-card{border:0;border-radius:16px;padding:16px;text-align:left;color:#fff;min-height:118px;cursor:pointer;background:linear-gradient(135deg,#7c3aed,#db2777)}
+      .mix-card:nth-child(2){background:linear-gradient(135deg,#0369a1,#0891b2)}
+      .mix-card:nth-child(3){background:linear-gradient(135deg,#b45309,#dc2626)}
+      .mix-card:nth-child(4){background:linear-gradient(135deg,#166534,#65a30d)}
+      .mix-card h3{margin:0 0 6px;font-size:1rem}.mix-card p{margin:0;opacity:.92;font-size:.83rem;line-height:1.35}
+      .wiki-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+      .wiki-links a{color:var(--accent);border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 12px;text-decoration:none;font-weight:600;font-size:.85rem}
       .empty-note {
         border: 1px dashed var(--line); border-radius: 14px; padding: 18px;
         color: var(--muted); font-size: 0.92rem; background: var(--bg-soft);
@@ -1158,6 +1171,7 @@
     var playCounts = {};         /* itemId -> times played */
     var shelfPlays = {};         /* shelf name -> times played */
     var artistPlays = {};        /* folded artist -> times played */
+    var trackHistory = [];       /* [{id,index,ts,count}] most recent first */
     var jamActive = false;
     var autoGenre = true;        /* autoplay next song in the same genre */
     var createMode = null;       /* current create-form mode */
@@ -1189,6 +1203,7 @@
           playCounts: playCounts,
           shelfPlays: shelfPlays,
           artistPlays: artistPlays,
+          trackHistory: trackHistory,
           autoGenre: autoGenre
         }));
       } catch (e) { /* storage full or blocked — keep running in memory */ }
@@ -1233,11 +1248,13 @@
       if (data.playCounts && typeof data.playCounts === 'object') playCounts = data.playCounts;
       if (data.shelfPlays && typeof data.shelfPlays === 'object') shelfPlays = data.shelfPlays;
       if (data.artistPlays && typeof data.artistPlays === 'object') artistPlays = data.artistPlays;
+      if (Array.isArray(data.trackHistory)) trackHistory = data.trackHistory.slice(0, 200);
       if (typeof data.autoGenre === 'boolean') autoGenre = data.autoGenre;
       reregisterPlaylists();
       Object.keys(favorites).forEach(function (id) { if (!catalog.items[id]) delete favorites[id]; });
       Object.keys(progress).forEach(function (id) { if (!catalog.items[id]) delete progress[id]; });
       recent = recent.filter(function (id) { return !!catalog.items[id]; });
+      trackHistory = trackHistory.filter(function (h) { return h && catalog.items[h.id] && catalog.items[h.id].tracks[h.index]; });
     }
     /* buildCatalog() wipes catalog.items, so after a refresh the
        playlist items must be registered again from the records. */
@@ -1258,14 +1275,36 @@
       jam: 'Jam'
     };
     function genreOf(item) { return item ? (item.kind === 'album' ? albumShelfName(item.shelf) : (item.shelf || '')) : ''; }
-    function notePlay(item) {
+    function notePlay(item, index) {
       if (!item) return;
       playCounts[item.id] = (playCounts[item.id] || 0) + 1;
       var g = genreOf(item);
       if (g) shelfPlays[g] = (shelfPlays[g] || 0) + 1;
       var a = fold(item.sub || '');
       if (a) artistPlays[a] = (artistPlays[a] || 0) + 1;
+      if (typeof index === 'number' && item.tracks[index]) {
+        var found = null;
+        trackHistory = trackHistory.filter(function (h) {
+          if (h.id === item.id && h.index === index) { found = h; return false; }
+          return true;
+        });
+        trackHistory.unshift({ id: item.id, index: index, ts: Date.now(), count: (found ? found.count || 1 : 0) + 1 });
+        if (trackHistory.length > 200) trackHistory.length = 200;
+      }
       saveUserState();
+    }
+    function artistNames(item) {
+      return String(item && item.sub || '').split(/\s*(?:,|&|\/|\bfeat\.?\b|\bft\.?\b)\s*/i)
+        .map(function (x) { return x.trim(); }).filter(function (x) { return x.length > 1; });
+    }
+    function wikiLinksHtml(item) {
+      var names = artistNames(item);
+      if (!names.length || (item.kind !== 'album' && item.kind !== 'music')) return '';
+      return '<div class="wiki-links">' + names.slice(0, 3).map(function (n) {
+        var q = encodeURIComponent(n);
+        return '<a href="https://vi.wikipedia.org/w/index.php?search=' + q + '" target="_blank" rel="noopener">Wikipedia: ' + esc(n) + ' ↗</a>' +
+          '<a href="https://vi.wikipedia.org/w/index.php?search=' + encodeURIComponent(n + ' discography tiểu sử') + '" target="_blank" rel="noopener">Tiểu sử &amp; discography ↗</a>';
+      }).join('') + '</div>';
     }
     /* Score how well a candidate continues a seed item. */
     function recScore(cand, seed) {
@@ -1428,7 +1467,7 @@
         '<p class="meta">' + item.tracks.length + ' ' + trackWord(item) + '</p>' +
         '<button type="button" class="expand-btn" data-expand="' + esc(item.id) + '" aria-expanded="' + expanded + '">' +
         (expanded ? '▴ Thu gọn danh sách' : '▾ Xem danh sách ' + trackWord(item)) + '</button>';
-      if (expanded) html += cardTracksHtml(item);
+      if (expanded) html += wikiLinksHtml(item) + cardTracksHtml(item);
       return html + '</div>';
     }
 
@@ -1491,9 +1530,49 @@
       var recs = recommendItems(seed, 10).filter(function (it) { return !seed || recScore(it, seed) > 12; });
       if (recs.length >= 3) {
         html += '<div class="shelf"><span class="shelf-kind">Dành cho bạn</span>' +
-          '<div class="shelf-head"><h2>Gợi ý cho bạn</h2></div>' +
+          '<div class="shelf-head"><h2>More of what you like · Gợi ý cho bạn</h2></div>' +
           (seed ? '<p class="rec-note">Dựa trên “' + esc(seed.title) + '”' + (Object.keys(favorites).length ? ' và các mục bạn đã yêu thích' : '') + ' — cùng thể loại và nghệ sĩ được ưu tiên trước.</p>' : '<p class="rec-note">Dựa trên các mục bạn đã yêu thích và nghe gần đây.</p>') +
           '<div class="grid">' + recs.map(cardHtml).join('') + '</div></div>';
+      }
+
+      /* SoundCloud-style discovery, all from real on-device history */
+      var hist = trackHistory.filter(function (h) { return catalog.items[h.id] && catalog.items[h.id].tracks[h.index]; });
+      function histRow(h, badge) {
+        var it = catalog.items[h.id], tr = it.tracks[h.index];
+        return '<div class="row" role="button" tabindex="0" data-open="' + esc(it.id) + '">' + thumbHtml(it) +
+          '<span class="r-body"><h3>' + esc(tr.title) + '</h3><p>' + esc(it.sub || it.title) + (badge ? ' · ' + badge : '') + '</p></span>' +
+          '<button type="button" class="r-play" data-htrack="' + esc(it.id) + '|' + h.index + '" aria-label="Phát ' + esc(tr.title) + '">' + ICON_PLAY + '</button></div>';
+      }
+      if (hist.length) {
+        html += '<div class="shelf"><span class="shelf-kind">Recently Played</span><div class="shelf-head"><h2>Nghe gần đây</h2></div><div class="row-list">' +
+          hist.slice(0, 8).map(function (h) { return histRow(h, new Date(h.ts).toLocaleDateString('vi-VN')); }).join('') + '</div></div>';
+        var playback = hist.slice().sort(function (a, b) { return (b.count || 1) - (a.count || 1) || b.ts - a.ts; }).slice(0, 8);
+        html += '<div class="shelf"><span class="shelf-kind">Play it back</span><div class="shelf-head"><h2>Nghe lại bài hay</h2></div><div class="row-list">' +
+          playback.map(function (h) { return histRow(h, (h.count || 1) + ' lần nghe'); }).join('') + '</div></div>';
+      }
+      var mixes = [
+        ['Mixed for Henry', 'Trộn từ yêu thích + nghe gần đây', 'mix'],
+        ['Jam', 'Phiên nghe tự nối bài cùng gu', 'jam'],
+        ['More of what you like', 'Cùng ca sĩ / nhạc sĩ / thể loại', 'more'],
+        ['Discover', 'Khám phá ca sĩ & nhạc sĩ mới', 'discover']
+      ];
+      html += '<div class="shelf"><span class="shelf-kind">Mixed for you</span><div class="shelf-head"><h2>Bản trộn cho Henry</h2></div><div class="mix-grid">' +
+        mixes.map(function (m) { return '<button type="button" class="mix-card" data-mix="' + m[2] + '"><h3>' + m[0] + '</h3><p>' + m[1] + '</p></button>'; }).join('') + '</div></div>';
+      var byArtist = {};
+      Object.keys(catalog.items).forEach(function (id) {
+        var it = catalog.items[id];
+        if (it.kind !== 'album' && it.kind !== 'music') return;
+        artistNames(it).forEach(function (n) {
+          var k = fold(n);
+          if (!byArtist[k]) byArtist[k] = { name: n, count: 0, plays: artistPlays[fold(it.sub || '')] || 0 };
+          byArtist[k].count++;
+        });
+      });
+      var artists = Object.keys(byArtist).map(function (k) { return byArtist[k]; })
+        .sort(function (a, b) { return b.plays - a.plays || b.count - a.count; }).slice(0, 24);
+      if (artists.length) {
+        html += '<div class="shelf"><span class="shelf-kind">Discover with Singer / Composer</span><div class="shelf-head"><h2>Khám phá theo ca sĩ / nhạc sĩ</h2></div><div class="chip-row">' +
+          artists.map(function (a) { return '<button type="button" class="artist-chip" data-artist="' + esc(a.name) + '">' + esc(a.name) + ' <b>' + a.count + '</b></button>'; }).join('') + '</div></div>';
       }
 
       catalog.shelves.forEach(function (sh, si) {
@@ -1680,6 +1759,7 @@
         var b = bios[fold(item.sub)];
         if (b && b.vi) bio = '<div class="bio"><h2>Về ' + esc(item.sub) + '</h2><p>' + esc(b.vi) + '</p></div>';
         else if (item.note) bio = '<div class="bio"><p>' + esc(item.note) + '</p></div>';
+        if (item.sub) bio = (bio || '<div class="bio"><h2>Về ' + esc(item.sub) + '</h2></div>').replace('</div>', wikiLinksHtml(item) + '</div>');
       } else if (item.kind === 'podcast' && item.note) {
         bio = '<div class="bio"><p>' + esc(item.note) + '</p></div>';
       }
@@ -1987,7 +2067,7 @@
     function playItem(id, index, seek) {
       var item = catalog.items[id];
       if (!item || !item.tracks.length) return;
-      notePlay(item);
+      notePlay(item, Math.max(0, Math.min(index || 0, item.tracks.length - 1)));
       player.itemId = id;
       player.index = Math.max(0, Math.min(index || 0, item.tracks.length - 1));
       player.errStreak = 0;
@@ -2067,6 +2147,7 @@
         }
       }
       player.index = j;
+      notePlay(item, j);
       loadTrack(0, true);
       if (!$('#detail').hidden && detailState.id === player.itemId) renderDetail();
     }
@@ -2558,6 +2639,37 @@
       if (cr) { openCreateSheet(); return; }
       var play = t.closest('[data-play]');
       if (play) { resumeOrPlay(play.getAttribute('data-play')); return; }
+      var ht = t.closest('[data-htrack]');
+      if (ht) { var hp = ht.getAttribute('data-htrack').split('|'); playItem(hp[0], parseInt(hp[1], 10), 0); return; }
+      var mx = t.closest('[data-mix]');
+      if (mx) {
+        var mode = mx.getAttribute('data-mix');
+        var seedM = null;
+        for (var mi = 0; mi < recent.length; mi++) if (catalog.items[recent[mi]] && catalog.items[recent[mi]].kind !== 'playlist') { seedM = catalog.items[recent[mi]]; break; }
+        if (mode === 'discover') {
+          var poolD = recommendItems(seedM, 30).filter(function (it) { return !playCounts[it.id]; });
+          var pickD = poolD[Math.floor(Math.random() * Math.min(poolD.length, 10))] || recommendItems(seedM, 1)[0];
+          if (pickD) openDetail(pickD.id);
+          return;
+        }
+        var listM = buildTrackList(seedM, '', mode === 'jam' ? 30 : 24, 2);
+        if (!listM.length) { toast('Thư viện chưa sẵn sàng'); return; }
+        var recM = makePlaylist(mode === 'jam' ? 'Jam của Henry' : (mode === 'more' ? 'More of what you like' : 'Mixed for Henry'),
+          mode === 'jam' ? 'jam' : 'mixed', listM.map(function (e) { return { itemId: e.item.id, index: e.index }; }), {});
+        if (mode === 'jam') jamActive = true;
+        playItem(playlistItemId(recM), 0, 0);
+        toast('Đang phát ' + recM.name + ' · ' + listM.length + ' bài');
+        return;
+      }
+      var ar = t.closest('[data-artist]');
+      if (ar) {
+        var an = fold(ar.getAttribute('data-artist'));
+        var hits = Object.keys(catalog.items).map(function (id) { return catalog.items[id]; })
+          .filter(function (it) { return artistNames(it).some(function (n) { return fold(n) === an; }); });
+        if (hits.length === 1) openDetail(hits[0].id);
+        else { showTab('search'); var inp = $('#search-input'); inp.value = ar.getAttribute('data-artist'); renderSearch(inp.value); }
+        return;
+      }
       var res = t.closest('[data-resume]');
       if (res) { resumeOrPlay(res.getAttribute('data-resume')); return; }
       var ct = t.closest('[data-ctrack]');
