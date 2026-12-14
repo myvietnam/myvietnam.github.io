@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 250,
+ "count": 253,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1860,6 +1860,14 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-b500-dat-phuong-nam-phi-nhung",
+   "song": "Dat Phuong Nam",
+   "singer": "",
+   "title": "Dat Phuong Nam (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-dat-phuong-nam-phi-nhung/Dat%20Phuong%20Nam%20-%20Phi%20Nhung%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-b500-don-xuan-thai-thanh",
    "song": "Don Xuan",
    "singer": "Thai Thanh",
@@ -1873,6 +1881,14 @@
    "singer": "",
    "title": "Em La Co Giao Vung Cao (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-em-la-co-giao-vung-cao-sen-hoang-my-lam/Em%20La%20Co%20Giao%20Vung%20Cao%20-%20Sen%20Hoang%20My%20Lam%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-gai-nha-ngheo-phuong-my-chi",
+   "song": "Gai Nha Ngheo",
+   "singer": "",
+   "title": "Gai Nha Ngheo (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-gai-nha-ngheo-phuong-my-chi/Gai%20Nha%20Ngheo%20-%20Phuong%20My%20Chi%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
@@ -1937,6 +1953,14 @@
    "singer": "Hong Nhung",
    "title": "Me Yeu Con - Hong Nhung (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-me-yeu-con-hong-nhung/Me%20Yeu%20Con%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-nguoi-di-ngoai-pho-le-quyen",
+   "song": "Nguoi Di Ngoai Pho",
+   "singer": "",
+   "title": "Nguoi Di Ngoai Pho (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-di-ngoai-pho-le-quyen/Nguoi%20Di%20Ngoai%20Pho%20-%20Le%20Quyen%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {

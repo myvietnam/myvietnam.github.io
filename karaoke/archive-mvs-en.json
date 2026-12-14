@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-14",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 62,
+  "count": 67,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -308,6 +308,14 @@
       "added": "2026-12-14"
     },
     {
+      "id": "vn-karaoke-en-help-me-rhonda",
+      "song": "The Beach Boys",
+      "singer": "Help Me, Rhonda",
+      "title": "The Beach Boys - Help Me, Rhonda (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-help-me-rhonda/The%20Beach%20Boys%20-%20Help%20Me%2C%20Rhonda%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-en-house-of-the-rising-sun",
       "song": "The Animals",
       "singer": "House of the Rising Sun",
@@ -340,6 +348,14 @@
       "added": "2026-12-14"
     },
     {
+      "id": "vn-karaoke-en-in-the-midnight-hour",
+      "song": "Wilson Pickett",
+      "singer": "In the Midnight Hour",
+      "title": "Wilson Pickett - In the Midnight Hour (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-in-the-midnight-hour/Wilson%20Pickett%20-%20In%20the%20Midnight%20Hour%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-en-it-s-my-party",
       "song": "Lesley Gore",
       "singer": "It's My Party",
@@ -364,6 +380,14 @@
       "added": "2026-12-14"
     },
     {
+      "id": "vn-karaoke-en-like-a-rolling-stone",
+      "song": "Bob Dylan",
+      "singer": "Like a Rolling Stone",
+      "title": "Bob Dylan - Like a Rolling Stone (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-like-a-rolling-stone/Bob%20Dylan%20-%20Like%20a%20Rolling%20Stone%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-en-louie-louie",
       "song": "The Kingsmen",
       "singer": "Louie Louie",
@@ -385,6 +409,14 @@
       "singer": "My Girl",
       "title": "The Temptations - My Girl (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-my-girl-v2/The%20Temptations%20-%20My%20Girl%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-oh-pretty-woman",
+      "song": "Roy Orbison",
+      "singer": "Oh, Pretty Woman",
+      "title": "Roy Orbison - Oh, Pretty Woman (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-oh-pretty-woman/Roy%20Orbison%20-%20Oh%2C%20Pretty%20Woman%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
@@ -465,6 +497,14 @@
       "singer": "The Wanderer",
       "title": "Dion - The Wanderer (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-the-wanderer/Dion%20-%20The%20Wanderer%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-then-he-kissed-me",
+      "song": "The Crystals",
+      "singer": "Then He Kissed Me",
+      "title": "The Crystals - Then He Kissed Me (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-then-he-kissed-me/The%20Crystals%20-%20Then%20He%20Kissed%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
