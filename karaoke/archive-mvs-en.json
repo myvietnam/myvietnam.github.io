@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-14",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 57,
+  "count": 62,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -172,6 +172,14 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-en-a-change-is-gonna-come",
+      "song": "Sam Cooke",
+      "singer": "A Change Is Gonna Come",
+      "title": "Sam Cooke - A Change Is Gonna Come (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-a-change-is-gonna-come/Sam%20Cooke%20-%20A%20Change%20Is%20Gonna%20Come%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-en-a-hard-day-s-night",
       "song": "The Beatles",
       "singer": "A Hard Day's Night",
@@ -225,6 +233,22 @@
       "singer": "Breaking Up Is Hard to Do",
       "title": "Neil Sedaka - Breaking Up Is Hard to Do (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-breaking-up-is-hard-to-do/Neil%20Sedaka%20-%20Breaking%20Up%20Is%20Hard%20to%20Do%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-california-dreamin",
+      "song": "The Mamas & the Papas",
+      "singer": "California Dreamin'",
+      "title": "The Mamas & the Papas - California Dreamin' (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-california-dreamin/The%20Mamas%20%26%20the%20Papas%20-%20California%20Dreamin%27%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-california-girls",
+      "song": "The Beach Boys",
+      "singer": "California Girls",
+      "title": "The Beach Boys - California Girls (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-california-girls/The%20Beach%20Boys%20-%20California%20Girls%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
@@ -457,6 +481,22 @@
       "singer": "Twist and Shout",
       "title": "The Isley Brothers - Twist and Shout (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-twist-and-shout/The%20Isley%20Brothers%20-%20Twist%20and%20Shout%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-under-the-boardwalk",
+      "song": "The Drifters",
+      "singer": "Under the Boardwalk",
+      "title": "The Drifters - Under the Boardwalk (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-under-the-boardwalk/The%20Drifters%20-%20Under%20the%20Boardwalk%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-you-really-got-me",
+      "song": "The Kinks",
+      "singer": "You Really Got Me",
+      "title": "The Kinks - You Really Got Me (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-you-really-got-me/The%20Kinks%20-%20You%20Really%20Got%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     }
   ]
