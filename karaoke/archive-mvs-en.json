@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 25,
+  "count": 27,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -202,6 +202,22 @@
       "title": "Chubby Checker - The Twist (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-the-twist/Chubby%20Checker%20-%20The%20Twist%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-en-crying",
+      "song": "Roy Orbison",
+      "singer": "Crying",
+      "title": "Roy Orbison - Crying (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-crying/Roy%20Orbison%20-%20Crying%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-save-the-last-dance-for-me",
+      "song": "The Drifters",
+      "singer": "Save the Last Dance for Me",
+      "title": "The Drifters - Save the Last Dance for Me (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-save-the-last-dance-for-me/The%20Drifters%20-%20Save%20the%20Last%20Dance%20for%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
     }
   ]
 }
