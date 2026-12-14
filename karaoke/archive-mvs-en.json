@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
- "count": 28,
+ "count": 29,
  "items": [
   {
    "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -225,6 +225,14 @@
    "singer": "Tossin' and Turnin'",
    "title": "Bobby Lewis - Tossin' and Turnin' (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-tossin-and-turnin/Bobby%20Lewis%20-%20Tossin%27%20and%20Turnin%27%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-take-good-care-of-my-baby",
+   "song": "Bobby Vee",
+   "singer": "Take Good Care of My Baby",
+   "title": "Bobby Vee - Take Good Care of My Baby (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-take-good-care-of-my-baby/Bobby%20Vee%20-%20Take%20Good%20Care%20of%20My%20Baby%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   }
  ]
