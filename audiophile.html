@@ -13,6 +13,8 @@
 <script src="assets/js/archive-audiophile.js" defer></script>
 <script src="assets/js/audiophile-nowbar.js" defer></script>
 <script src="assets/js/archive-famous.js" defer></script>
+<script src="assets/js/archive-external-data.js" defer></script>
+<script src="assets/js/archive-external.js" defer></script>
 <style>
   .ap-player { background: var(--paper-deep, #f7f8fa); border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 1.25rem; }
   .ap-now h3 { font-size: 1.15rem; margin: .25rem 0 .1rem; }
@@ -170,6 +172,23 @@
   @media (max-width: 640px) { .arc-player { flex-direction: column; } .arc-player > .arc-cover-wrap { width: 96px; height: 96px; flex-basis: 96px; font-size: 40px; } }
   </style>
 <!-- ARCHIVE_SECTION_END -->
+  <section class="section" id="external-links" aria-label="Liên kết ngoài archive.org / External archive.org links">
+    <div class="wrap">
+      <h2><span data-lang="vi">Liên kết ngoài · archive.org</span><span data-lang="en">External links · archive.org</span></h2>
+      <p data-lang="vi">Các đĩa này do cộng đồng archive.org đăng tải — trang chỉ liên kết tới bản gốc và phát trực tiếp từ archive.org, không sao chép hay lưu trữ lại.</p>
+      <p data-lang="en">These discs were uploaded by the archive.org community — this page only links to the originals and streams directly from archive.org; nothing is copied or re-hosted.</p>
+      <p class="arc-meta" id="ext-now" aria-live="polite"></p>
+      <audio id="ext-audio" preload="none" controls style="width:100%;max-width:560px"></audio>
+      <div class="arc-toolbar">
+        <label class="searchbar" for="ext-search"><span aria-hidden="true">⌕</span>
+          <input id="ext-search" type="search" autocomplete="off" placeholder="Tìm đĩa, nghệ sĩ / Search discs, artists…" aria-label="Search external archive.org links">
+        </label>
+        <p class="arc-count" id="ext-total"></p>
+      </div>
+      <div class="arc-chips" id="ext-chips" role="group" aria-label="Thể loại / Genre"></div>
+      <div class="disc-grid arc-grid" id="ext-grid"></div>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
