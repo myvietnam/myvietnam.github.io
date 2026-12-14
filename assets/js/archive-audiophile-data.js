@@ -1,6 +1,194 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s",
+      "title": "Sara K. - Closer Than They Appear (1992) [Audiophile Gold CD,Chesky",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s/track-01.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-vang-0caaa0",
+      "title": "Nhac Vang",
+      "creator": "",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-vang-0caaa0",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-vang-0caaa0/track-04.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18",
+      "title": "Wind",
+      "creator": "Wind",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-phong-tuyet-hoa-nguyet-wind-wind-3eed18/track-11.flac"
+        }
+      ]
+    },
+    {
+      "id": "nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553",
+      "title": "(2005) Secret Garden - Earthsongs (Limited Edition)",
+      "creator": "Secret Garden",
+      "year": "",
+      "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553",
+      "tracks": [
+        {
+          "title": "track-01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-01.flac"
+        },
+        {
+          "title": "track-02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-02.flac"
+        },
+        {
+          "title": "track-03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-03.flac"
+        },
+        {
+          "title": "track-04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-04.flac"
+        },
+        {
+          "title": "track-05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-05.flac"
+        },
+        {
+          "title": "track-06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-06.flac"
+        },
+        {
+          "title": "track-07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-07.flac"
+        },
+        {
+          "title": "track-08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-08.flac"
+        },
+        {
+          "title": "track-09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-09.flac"
+        },
+        {
+          "title": "track-10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-10.flac"
+        },
+        {
+          "title": "track-11",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-11.flac"
+        },
+        {
+          "title": "track-12",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-12.flac"
+        },
+        {
+          "title": "track-13",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-13.flac"
+        },
+        {
+          "title": "track-14",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-14.flac"
+        },
+        {
+          "title": "track-15",
+          "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-2005-secret-garden-earthsongs-l-7f8553/track-15.flac"
+        }
+      ]
+    },
+    {
+      "id": "jazz-folk-vocal-hay-audiophile-minh-up-gui-cac-ban-nghe-cuoi",
+      "title": "VA - Supreme Stereo Sound No 05",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-folk-vocal-hay-audiophile-minh-up-gui-cac-ban-nghe-cuoi/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-folk-vocal-hay-audiophile-minh-up-gui-cac-ban-nghe-cuoi",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-folk-vocal-hay-audiophile-minh-up-gui-cac-ban-nghe-cuoi/track-01.flac"
+        }
+      ]
+    },
+    {
       "id": "dts",
       "title": "施怡 – 阳光情人 (DTS)",
       "creator": "Various Artists",
