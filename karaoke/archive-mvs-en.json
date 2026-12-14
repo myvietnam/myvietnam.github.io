@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-14",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 71,
+  "count": 72,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -521,6 +521,14 @@
       "singer": "Take Good Care of My Baby",
       "title": "Bobby Vee - Take Good Care of My Baby (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-take-good-care-of-my-baby/Bobby%20Vee%20-%20Take%20Good%20Care%20of%20My%20Baby%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-the-sound-of-silence",
+      "song": "Simon & Garfunkel",
+      "singer": "The Sound of Silence",
+      "title": "Simon & Garfunkel - The Sound of Silence (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-the-sound-of-silence/Simon%20%26%20Garfunkel%20-%20The%20Sound%20of%20Silence%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
