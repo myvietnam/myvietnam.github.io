@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-14",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 67,
+  "count": 71,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -324,6 +324,14 @@
       "added": "2026-12-14"
     },
     {
+      "id": "vn-karaoke-en-i-can-t-get-no-satisfaction",
+      "song": "The Rolling Stones",
+      "singer": "(I Can't Get No) Satisfaction",
+      "title": "The Rolling Stones - (I Can't Get No) Satisfaction (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-i-can-t-get-no-satisfaction/The%20Rolling%20Stones%20-%20%28I%20Can%27t%20Get%20No%29%20Satisfaction%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-en-i-can-t-stop-loving-you",
       "song": "Ray Charles",
       "singer": "I Can't Stop Loving You",
@@ -393,6 +401,22 @@
       "singer": "Louie Louie",
       "title": "The Kingsmen - Louie Louie (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-louie-louie/The%20Kingsmen%20-%20Louie%20Louie%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-mr-tambourine-man",
+      "song": "The Byrds",
+      "singer": "Mr. Tambourine Man",
+      "title": "The Byrds - Mr. Tambourine Man (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-mr-tambourine-man/The%20Byrds%20-%20Mr.%20Tambourine%20Man%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-my-generation",
+      "song": "The Who",
+      "singer": "My Generation",
+      "title": "The Who - My Generation (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-my-generation/The%20Who%20-%20My%20Generation%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
@@ -473,6 +497,14 @@
       "singer": "Soldier Boy",
       "title": "The Shirelles - Soldier Boy (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-soldier-boy/The%20Shirelles%20-%20Soldier%20Boy%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-stop-in-the-name-of-love",
+      "song": "The Supremes",
+      "singer": "Stop! In the Name of Love",
+      "title": "The Supremes - Stop! In the Name of Love (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-stop-in-the-name-of-love/The%20Supremes%20-%20Stop%21%20In%20the%20Name%20of%20Love%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {

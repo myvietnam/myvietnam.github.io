@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 253,
+ "count": 257,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1956,6 +1956,14 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-b500-mung-tuoi-me-quang-le",
+   "song": "Mung Tuoi Me",
+   "singer": "",
+   "title": "Mung Tuoi Me (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-mung-tuoi-me-quang-le/Mung%20Tuoi%20Me%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-b500-nguoi-di-ngoai-pho-le-quyen",
    "song": "Nguoi Di Ngoai Pho",
    "singer": "",
@@ -1988,11 +1996,35 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-b500-sau-le-bong-quang-linh",
+   "song": "Sau Le Bong",
+   "singer": "",
+   "title": "Sau Le Bong (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-sau-le-bong-quang-linh/Sau%20Le%20Bong%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-ta-ao-xanh-tuan-ngoc",
+   "song": "Ta Ao Xanh",
+   "singer": "Tuan Ngoc",
+   "title": "Ta Ao Xanh - Tuan Ngoc (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-ta-ao-xanh-tuan-ngoc/Ta%20Ao%20Xanh%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-b500-thu-hat-cho-nguoi-huong-lan",
    "song": "Thu Hat Cho Nguoi",
    "singer": "Huong Lan",
    "title": "Thu Hat Cho Nguoi - Huong Lan (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-thu-hat-cho-nguoi-huong-lan/Thu%20Hat%20Cho%20Nguoi%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-thu-quyen-ru-tuan-ngoc",
+   "song": "Thu Quyen Ru",
+   "singer": "Tuan Ngoc",
+   "title": "Thu Quyen Ru - Tuan Ngoc (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-thu-quyen-ru-tuan-ngoc/Thu%20Quyen%20Ru%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
