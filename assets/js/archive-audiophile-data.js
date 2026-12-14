@@ -1,6 +1,58 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "chesky-records-women-of-song-1997",
+      "title": "Chesky Records — Women of Song (1997)",
+      "creator": "Chesky Records",
+      "year": "1997",
+      "note": "Jazz vocal audiophile compilation",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-audiophile-hay-minh-up-gui-cac-ban-nghe-em-dem-nh/track-10.flac"
+        }
+      ]
+    },
+    {
       "id": "hoang-oanh-4-hoang-oanh-sao-chua-thay-hoi-am",
       "title": "Hoàng Oanh CD 4 — Sao Chưa Thấy Hồi Âm",
       "creator": "Hoàng Oanh",
