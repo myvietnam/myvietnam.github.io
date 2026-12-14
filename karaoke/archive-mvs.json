@@ -1,16 +1,8 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 317,
+ "count": 315,
  "items": [
-  {
-   "id": "vn-karaoke-b500-bien-man-quang-le",
-   "song": "Bien Man",
-   "singer": "Quang Le",
-   "title": "Bien Man - Quang Le (Karaoke)",
-   "mp4": "https://archive.org/download/vn-karaoke-b500-bien-man-quang-le/Bien%20Man%20-%20Quang%20Le%20%28Karaoke%29.mp4",
-   "added": "2026-12-10"
-  },
   {
    "id": "vn-karaoke-b500-can-nha-di-vang-truong-vu",
    "song": "Can Nha Di Vang",
@@ -2281,14 +2273,6 @@
    "singer": "Tuan Ngoc",
    "title": "Mot Lan Nao Cho Toi Gap Lai Em - Tuan Ngoc (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-mot-lan-nao-cho-toi-gap-lai-em-tuan-ngoc/Mot%20Lan%20Nao%20Cho%20Toi%20Gap%20Lai%20Em%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
-   "added": "2026-12-13"
-  },
-  {
-   "id": "vn-karaoke-b500-mua-xuan-dau-tien-thai-thanh",
-   "song": "Mua Xuan Dau Tien",
-   "singer": "Thai Thanh",
-   "title": "Mua Xuan Dau Tien - Thai Thanh (Karaoke)",
-   "mp4": "https://archive.org/download/vn-karaoke-b500-mua-xuan-dau-tien-thai-thanh/Mua%20Xuan%20Dau%20Tien%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
    "added": "2026-12-13"
   },
   {
