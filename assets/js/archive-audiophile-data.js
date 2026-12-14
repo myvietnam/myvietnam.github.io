@@ -2,7 +2,7 @@ window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
       "id": "dts",
-      "title": "CD 施怡 《 阳光情人》WAV DTS",
+      "title": "施怡 – 阳光情人 (DTS)",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -62,11 +62,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 13",
           "src": "https://archive.org/download/vn-audiophile-dts/track-13.wav"
         }
-      ]
+      ],
+      "originalTitle": "CD 施怡 《 阳光情人》WAV DTS"
     },
     {
       "id": "theo-yeu-cau-se-up-tiep-thu-3-cua-shayne-sau-nay-shayne-chi",
-      "title": "Theo yêu cầu, sẽ up tiếp album thứ 3 của Shayne. Sau album này, Shayne chỉ phát hành các album single.",
+      "title": "Shayne – Album thứ 3",
       "creator": "Shayne",
       "year": "",
       "note": "",
@@ -118,11 +119,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-theo-yeu-cau-se-up-tiep-thu-3-cua-shayne-sau-nay-shayne-chi/track-11.wav"
         }
-      ]
+      ],
+      "originalTitle": "Theo yêu cầu, sẽ up tiếp album thứ 3 của Shayne. Sau album này, Shayne chỉ phát hành các album single."
     },
     {
       "id": "chia-se-4-nhac-song-viet-nam-cuc-hay",
-      "title": "Chia Sẻ 4 Album CD Nhạc Sống Việt Nam Cực Hay",
+      "title": "Nhạc Sống Việt Nam (4 album)",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -382,7 +384,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 63",
           "src": "https://archive.org/download/vn-audiophile-chia-se-4-nhac-song-viet-nam-cuc-hay/track-63.flac"
         }
-      ]
+      ],
+      "originalTitle": "Chia Sẻ 4 Album CD Nhạc Sống Việt Nam Cực Hay"
     },
     {
       "id": "nhac-viet-nam-bao-khoi-vol-11-nhat-ky-cua-me-bao-khoi-vol-11-a0505e",
@@ -578,7 +581,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "dts-5-1",
-      "title": "CD 远走他乡 DTS 5.1",
+      "title": "远走他乡",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -642,7 +645,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 14",
           "src": "https://archive.org/download/vn-audiophile-dts-5-1/track-14.wav"
         }
-      ]
+      ],
+      "originalTitle": "CD 远走他乡 DTS 5.1"
     },
     {
       "id": "hoa-tau-nhac-xuan-khong-loi",
@@ -846,7 +850,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "cua-nhom-nhac-tieu-bieu-cua-dong-nhac-acapella-va-r-b-trong",
-      "title": "Album của nhóm nhạc tiêu biểu của dòng nhạc Acapella và R & B trong thập niên 90",
+      "title": "Acapella & R&B thập niên 90",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -886,11 +890,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 08",
           "src": "https://archive.org/download/vn-audiophile-cua-nhom-nhac-tieu-bieu-cua-dong-nhac-acapella-va-r-b-trong/track-08.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album của nhóm nhạc tiêu biểu của dòng nhạc Acapella và R & B trong thập niên 90"
     },
     {
       "id": "reup-theo-yeu-cau",
-      "title": "Reup theo yêu cầu",
+      "title": "Nhạc Việt trước 1975 – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -934,7 +939,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 09",
           "src": "https://archive.org/download/vn-audiophile-reup-theo-yeu-cau/track-09.wav"
         }
-      ]
+      ],
+      "originalTitle": "Reup theo yêu cầu"
     },
     {
       "id": "nhac-viet-nam-conmainongnan-duongtrieuvu-81ef8c",
@@ -1047,7 +1053,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ly-dieu-linh-vol-2-to-hong-se-duyen-2011-ben-t-a63b61",
-      "title": "Ly Dieu Linh - Vol.2 - To Hong Se Duyen (2011) [Ben Thanh AV]",
+      "title": "Ly Dieu Linh - Vol.2 - To Hong Se Duyen (2011)",
       "creator": "Nhac Viet nam",
       "year": "2011",
       "note": "",
@@ -1079,7 +1085,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 06",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ly-dieu-linh-vol-2-to-hong-se-duyen-2011-ben-t-a63b61/track-06.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ly Dieu Linh - Vol.2 - To Hong Se Duyen (2011) [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-tiengchuongbinhminh-kimchung-45c485",
@@ -1123,7 +1130,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-cuoc-doi-van-d-4b3d62",
-      "title": "Cam Ly - Quoc Dai - Cuoc doi van dep sao Vol.9 {Hang phim Tre} (2006) [FLAC] {MFt}",
+      "title": "Cam Ly - Quoc Dai - Cuoc doi van dep sao Vol.9 (2006)",
       "creator": "Cam Ly - Quoc Dai",
       "year": "2006",
       "note": "",
@@ -1139,11 +1146,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 02",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-cuoc-doi-van-d-4b3d62/track-02.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly - Quoc Dai - Cuoc doi van dep sao Vol.9 {Hang phim Tre} (2006) [FLAC] {MFt}"
     },
     {
       "id": "nhac-viet-nam-trinh-thang-binh-vol-2-summer-love-2011-viet-t-48f7fe",
-      "title": "Trinh Thang Binh - Vol.2 - Summer Love (2011) [Viet Tan Studio]",
+      "title": "Trinh Thang Binh - Vol.2 - Summer Love (2011)",
       "creator": "Nhac Viet nam",
       "year": "2011",
       "note": "",
@@ -1196,7 +1204,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-thang-binh-vol-2-summer-love-2011-viet-t-48f7fe/track-09.flac",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-thang-binh-vol-2-summer-love-2011-viet-t-48f7fe/track-09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Trinh Thang Binh - Vol.2 - Summer Love (2011) [Viet Tan Studio]"
     },
     {
       "id": "nhac-viet-nam-dong-song-que-huong-tuyen-tap-10-ca-khuc-que-h-701a83",
@@ -1339,7 +1348,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-giang-sinh-chon-loc-flac-fcd971",
-      "title": "Giang Sinh Chon Loc [Flac]",
+      "title": "Giang Sinh Chon Loc",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "",
@@ -1363,7 +1372,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 04",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-giang-sinh-chon-loc-flac-fcd971/track-04.flac"
         }
-      ]
+      ],
+      "originalTitle": "Giang Sinh Chon Loc [Flac]"
     },
     {
       "id": "nhac-viet-nam-camonnhetinhyeu-artistav1-bc5b23",
@@ -1383,7 +1393,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-my-tam-collection-my-tam-vol-2-dau-chi-rieng-e-8cec3d",
-      "title": "My Tam - Vol 2 - Dau chi rieng em (2003) [FLAC]",
+      "title": "My Tam - Vol 2 - Dau chi rieng em (2003)",
       "creator": "My Tam Collection",
       "year": "2003",
       "note": "",
@@ -1399,7 +1409,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 02",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-my-tam-collection-my-tam-vol-2-dau-chi-rieng-e-8cec3d/track-02.flac"
         }
-      ]
+      ],
+      "originalTitle": "My Tam - Vol 2 - Dau chi rieng em (2003) [FLAC]"
     },
     {
       "id": "nhac-viet-nam-duthuyensonglam-huonggiang-a56f84",
@@ -1455,7 +1466,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-khuc-cheo-giao-duyen-nhung-bai-hat-cheo-tuyen--2f78a5",
-      "title": "Khuc Cheo Giao Duyen - Nhung Bai Hat Cheo Tuyen Chon Nhieu Nguoi Ua Thich",
+      "title": "Khúc Chèo Giao Duyên – Chèo Tuyển Chọn",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "",
@@ -1528,7 +1539,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-khuc-cheo-giao-duyen-nhung-bai-hat-cheo-tuyen--2f78a5/track-13.flac",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-khuc-cheo-giao-duyen-nhung-bai-hat-cheo-tuyen--2f78a5/track-13.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Khuc Cheo Giao Duyen - Nhung Bai Hat Cheo Tuyen Chon Nhieu Nguoi Ua Thich"
     },
     {
       "id": "nhac-viet-nam-ngoc-son-ngoc-son-tinh-dai-kho-10-ca-khuc-do-c-badc4c",
@@ -1835,7 +1847,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-langthangvn33-ho-trung-dung-hr24bit-cd-1-1d2d7e",
-      "title": "Ho Trung Dung - CD 1 (HR 24bit)",
+      "title": "Ho Trung Dung - CD 1",
       "creator": "Ho Trung Dung",
       "year": "",
       "note": "",
@@ -1863,7 +1875,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 05",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-langthangvn33-ho-trung-dung-hr24bit-cd-1-1d2d7e/track-05.wav"
         }
-      ]
+      ],
+      "originalTitle": "Ho Trung Dung - CD 1 (HR 24bit)"
     },
     {
       "id": "nhac-viet-nam-cotrangquenden-thientruong-ce3f29",
@@ -1988,7 +2001,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-le-quyen-le-quyen-vol-2-loi-yeu-con-mai-2006-v-517a7e",
-      "title": "Le Quyen - Vol.2 - Loi Yeu Con Mai (2006) [Viet Tan Studio]",
+      "title": "Le Quyen - Vol.2 - Loi Yeu Con Mai (2006)",
       "creator": "Le Quyen",
       "year": "2006",
       "note": "",
@@ -2000,11 +2013,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-le-quyen-vol-2-loi-yeu-con-mai-2006-v-517a7e/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Vol.2 - Loi Yeu Con Mai (2006) [Viet Tan Studio]"
     },
     {
       "id": "nhac-viet-nam-hoang-chau-con-dau-cuoi-cung-khoc-mot-giac-mo--10de3a",
-      "title": "Hoang Chau - Con Dau Cuoi Cung.. Khoc Mot Giac Mo (2011) [Dong Giao Production]",
+      "title": "Hoang Chau - Con Dau Cuoi Cung.. Khoc Mot Giac Mo (2011)",
       "creator": "Nhac Viet nam",
       "year": "2011",
       "note": "",
@@ -2048,7 +2062,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 09",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hoang-chau-con-dau-cuoi-cung-khoc-mot-giac-mo--10de3a/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoang Chau - Con Dau Cuoi Cung.. Khoc Mot Giac Mo (2011) [Dong Giao Production]"
     },
     {
       "id": "nhac-viet-nam-duongnaolenthienthai-leanhv1-d693fd",
@@ -2114,7 +2129,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-duong-trieu-vu-thien-duong-danh-mat-2007-tncd4-78c909",
-      "title": "Duong Trieu Vu – Thien Duong Danh Mat (2007) [TNCD412]",
+      "title": "Duong Trieu Vu – Thien Duong Danh Mat (2007)",
       "creator": "Nhac Viet nam",
       "year": "2007",
       "note": "",
@@ -2177,7 +2192,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-duong-trieu-vu-thien-duong-danh-mat-2007-tncd4-78c909/track-11.flac",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-duong-trieu-vu-thien-duong-danh-mat-2007-tncd4-78c909/track-11.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Duong Trieu Vu – Thien Duong Danh Mat (2007) [TNCD412]"
     },
     {
       "id": "nhac-viet-nam-kha-tu-don-bong-tinh-ngheo-254fbc",
@@ -2433,7 +2449,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-my-linh-my-linh-vat-hat-loi-tinh-yeu-1996-flac-4b4b0a",
-      "title": "My Linh - Vat Hat Loi Tinh Yeu (1996) [FLAC]",
+      "title": "My Linh - Vat Hat Loi Tinh Yeu (1996)",
       "creator": "My Linh",
       "year": "1996",
       "note": "",
@@ -2465,11 +2481,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 06",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-my-linh-my-linh-vat-hat-loi-tinh-yeu-1996-flac-4b4b0a/track-06.flac"
         }
-      ]
+      ],
+      "originalTitle": "My Linh - Vat Hat Loi Tinh Yeu (1996) [FLAC]"
     },
     {
       "id": "nhac-viet-nam-giang-sinh-hai-ngoai-chon-loc-flac-601c97",
-      "title": "Giang Sinh Hai Ngoai Chon Loc [flac]",
+      "title": "Giang Sinh Hai Ngoai Chon Loc",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "",
@@ -2553,7 +2570,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 19",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-giang-sinh-hai-ngoai-chon-loc-flac-601c97/track-19.flac"
         }
-      ]
+      ],
+      "originalTitle": "Giang Sinh Hai Ngoai Chon Loc [flac]"
     },
     {
       "id": "nhac-viet-nam-lo-thuy-toi-oi-dung-tuyet-vong-55266a",
@@ -2624,7 +2642,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ben-thanh-av-thuy-nga-dam-cuoi-tui-minh-ong-xa-f531cc",
-      "title": "Ben Thanh AV - Thuy Nga - Dam Cuoi Tui Minh...Ong Xa Em Number One (2011)",
+      "title": "Thuy Nga - Dam Cuoi Tui Minh...Ong Xa Em Number One (2011)",
       "creator": "Nhac Viet nam",
       "year": "2011",
       "note": "",
@@ -2648,7 +2666,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 04",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-av-thuy-nga-dam-cuoi-tui-minh-ong-xa-f531cc/track-04.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ben Thanh AV - Thuy Nga - Dam Cuoi Tui Minh...Ong Xa Em Number One (2011)"
     },
     {
       "id": "nhac-viet-nam-le-hieu-le-hieu-vol-3-ngay-qua-lang-tham-2005-c01ef3",
@@ -2700,7 +2719,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-various-artists-56-everlasting-love-songs-on--846eb9",
-      "title": "Various Artists - 56 Everlasting Love Songs on Guitar Vol 1 () [FLAC]",
+      "title": "Various Artists - 56 Everlasting Love Songs on Guitar Vol 1",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "",
@@ -2756,7 +2775,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-56-everlasting-love-songs-on--846eb9/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - 56 Everlasting Love Songs on Guitar Vol 1 () [FLAC]"
     },
     {
       "id": "nhac-viet-nam-conmaitimnhau-mylinh-fb5241",
@@ -3299,7 +3319,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-organ-guitar-hong-kong-1",
-      "title": "Album CD nhạc Organ Guitar Hồng Kông Vol.1",
+      "title": "CD nhạc Organ Guitar Hồng Kông Vol.1",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -3355,11 +3375,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 12",
           "src": "https://archive.org/download/vn-audiophile-nhac-organ-guitar-hong-kong-1/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album CD nhạc Organ Guitar Hồng Kông Vol.1"
     },
     {
       "id": "van-han",
-      "title": "Album 我要去云南 Vạn Hân",
+      "title": "我要去云南 Vạn Hân",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -3419,11 +3440,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 13",
           "src": "https://archive.org/download/vn-audiophile-van-han/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album 我要去云南 Vạn Hân"
     },
     {
       "id": "nhac-organ-guitar-hong-kong-2",
-      "title": "Album CD nhạc Organ Guitar Hồng Kông Vol.2",
+      "title": "CD nhạc Organ Guitar Hồng Kông Vol.2",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -3475,11 +3497,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-nhac-organ-guitar-hong-kong-2/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album CD nhạc Organ Guitar Hồng Kông Vol.2"
     },
     {
       "id": "guitar-hoa-tau-hai-ngoai-5",
-      "title": "Album Guitar Hoà Tấu Hải Ngoại (Vol.5)",
+      "title": "Guitar Hoà Tấu Hải Ngoại (Vol.5)",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -3531,11 +3554,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-guitar-hoa-tau-hai-ngoai-5/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album Guitar Hoà Tấu Hải Ngoại (Vol.5)"
     },
     {
       "id": "hoa-tau-guitar-nhac-linh-1975",
-      "title": "Album Hoà Tấu Guitar Nhạc Lính 1975",
+      "title": "Hoà Tấu Guitar Nhạc Lính 1975",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -3583,7 +3607,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-hoa-tau-guitar-nhac-linh-1975/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album Hoà Tấu Guitar Nhạc Lính 1975"
     },
     {
       "id": "phuong-pham-guitarist-tieng-hat-rong-duong-pho",
@@ -4036,7 +4061,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "ba-nam-ve-truoc-casi-suong-suong",
-      "title": "Album Ba Năm Về Trước CaSĩ Sương Sương",
+      "title": "Ba Năm Về Trước CaSĩ Sương Sương",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4096,7 +4121,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 13",
           "src": "https://archive.org/download/vn-audiophile-ba-nam-ve-truoc-casi-suong-suong/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album Ba Năm Về Trước CaSĩ Sương Sương"
     },
     {
       "id": "chia-tay-ai-khong-buon-kim-ny-ngoc",
@@ -4156,7 +4182,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-tre-disco-1",
-      "title": "Album Nhạc Trẻ Disco Vol.1",
+      "title": "Nhạc Trẻ Disco Vol.1",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4220,11 +4246,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 14",
           "src": "https://archive.org/download/vn-audiophile-nhac-tre-disco-1/track-14.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album Nhạc Trẻ Disco Vol.1"
     },
     {
       "id": "nhac-tre-disco-2",
-      "title": "Album Nhạc Trẻ Disco Vol.2",
+      "title": "Nhạc Trẻ Disco Vol.2",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4292,7 +4319,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 15",
           "src": "https://archive.org/download/vn-audiophile-nhac-tre-disco-2/track-15.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album Nhạc Trẻ Disco Vol.2"
     },
     {
       "id": "lossless-134",
@@ -4584,7 +4612,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "albumcd-nhac-organ-khong-loi-thap-nien-80-5",
-      "title": "AlbumCD Nhạc Organ Không Lời Thập Niên 80...Vol.5",
+      "title": "Nhạc Organ Không Lời Thập Niên 80 – Vol. 5",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4596,11 +4624,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-albumcd-nhac-organ-khong-loi-thap-nien-80-5/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "AlbumCD Nhạc Organ Không Lời Thập Niên 80...Vol.5"
     },
     {
       "id": "nhac-organ-hong-kong-thap-nien-80",
-      "title": "CD Nhạc Organ Hông Kông Thập niên 80",
+      "title": "Nhạc Organ Hông Kông Thập niên 80",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4696,11 +4725,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 22",
           "src": "https://archive.org/download/vn-audiophile-nhac-organ-hong-kong-thap-nien-80/track-22.flac"
         }
-      ]
+      ],
+      "originalTitle": "CD Nhạc Organ Hông Kông Thập niên 80"
     },
     {
       "id": "up-theo-yeu-cau-129",
-      "title": "Up Theo Yêu Cầu",
+      "title": "Nhạc Việt trước 1975 – Tuyển chọn 2",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4756,11 +4786,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 12",
           "src": "https://archive.org/download/vn-audiophile-up-theo-yeu-cau-129/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Up Theo Yêu Cầu"
     },
     {
       "id": "organ-hong-kong-thap-nien-7-8x",
-      "title": "CD Organ Hồng Kông Thập Niên 7 8x",
+      "title": "Organ Hồng Kông Thập Niên 7 8x",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4772,11 +4803,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-organ-hong-kong-thap-nien-7-8x/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "CD Organ Hồng Kông Thập Niên 7 8x"
     },
     {
       "id": "lossless-126",
-      "title": "CD 抖友嗨曲之王 DJ",
+      "title": "抖友嗨曲之王 DJ",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4840,7 +4872,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 14",
           "src": "https://archive.org/download/vn-audiophile-lossless-126/track-14.wav"
         }
-      ]
+      ],
+      "originalTitle": "CD 抖友嗨曲之王 DJ"
     },
     {
       "id": "cd2",
@@ -4912,7 +4945,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "violin-class-series-dts-5-1",
-      "title": "Violin Class Series DTS 5.1",
+      "title": "Violin Class Series",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -4960,11 +4993,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-violin-class-series-dts-5-1/track-10.wav"
         }
-      ]
+      ],
+      "originalTitle": "Violin Class Series DTS 5.1"
     },
     {
       "id": "sao-truc-cuc-hay",
-      "title": "Album Sáo Trúc Cực Hay",
+      "title": "Sáo Trúc – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5012,11 +5046,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-sao-truc-cuc-hay/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album Sáo Trúc Cực Hay"
     },
     {
       "id": "chia-se-nhac-song-khong-loi-vn-cuc-phe",
-      "title": "Chia Sẻ Album CD Nhạc Sống Không Lời VN Cực Phê",
+      "title": "Nhạc Sống Không Lời Việt Nam",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5028,7 +5063,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-chia-se-nhac-song-khong-loi-vn-cuc-phe/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "Chia Sẻ Album CD Nhạc Sống Không Lời VN Cực Phê"
     },
     {
       "id": "5-1-dts",
@@ -5104,7 +5140,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-linh",
-      "title": "Album Nhạc Lính",
+      "title": "Nhạc Lính",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5136,11 +5172,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 06",
           "src": "https://archive.org/download/vn-audiophile-nhac-linh/track-06.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album Nhạc Lính"
     },
     {
       "id": "dan-tranh",
-      "title": "CD Đàn Tranh",
+      "title": "Đàn Tranh",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5188,11 +5225,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-dan-tranh/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "CD Đàn Tranh"
     },
     {
       "id": "ailang-test-am-thanh",
-      "title": "CD Ailang Test Âm Thanh",
+      "title": "Ailang Test Âm Thanh",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5276,7 +5314,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 19",
           "src": "https://archive.org/download/vn-audiophile-ailang-test-am-thanh/track-19.wav"
         }
-      ]
+      ],
+      "originalTitle": "CD Ailang Test Âm Thanh"
     },
     {
       "id": "dj-china-cuc-manh",
@@ -5344,7 +5383,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "tong-hop-cac-bai-hat-ve-thao-nguyen-mong-co-cuc-hay",
-      "title": "CD Tổng Hợp Các Bài Hát Về Thảo Nguyên Mông Cổ Cực Hay",
+      "title": "Thảo Nguyên Mông Cổ – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5476,11 +5515,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 31",
           "src": "https://archive.org/download/vn-audiophile-tong-hop-cac-bai-hat-ve-thao-nguyen-mong-co-cuc-hay/track-31.flac"
         }
-      ]
+      ],
+      "originalTitle": "CD Tổng Hợp Các Bài Hát Về Thảo Nguyên Mông Cổ Cực Hay"
     },
     {
       "id": "nhac-phim-tvb-tong-hop",
-      "title": "CD Nhạc Phim TVB tổng hợp",
+      "title": "Nhạc Phim TVB tổng hợp",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5588,11 +5628,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 25",
           "src": "https://archive.org/download/vn-audiophile-nhac-phim-tvb-tong-hop/track-25.wav"
         }
-      ]
+      ],
+      "originalTitle": "CD Nhạc Phim TVB tổng hợp"
     },
     {
       "id": "nghe-la-nghien",
-      "title": "CD 吉祥如意 Nghe Là Nghiền",
+      "title": "吉祥如意 – Cát Tường Như Ý",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5644,11 +5685,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-nghe-la-nghien/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "CD 吉祥如意 Nghe Là Nghiền"
     },
     {
       "id": "nhac-phim-truyen-hinh",
-      "title": "CD 谢雨欣 Tuyển Tập Nhạc Phim Truyền Hình",
+      "title": "谢雨欣 Tuyển Tập Nhạc Phim Truyền Hình",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5660,11 +5702,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-nhac-phim-truyen-hinh/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "CD 谢雨欣 Tuyển Tập Nhạc Phim Truyền Hình"
     },
     {
       "id": "dts5-1",
-      "title": "CD Album 金色的草原 FLAC WAV.DTS5.1",
+      "title": "金色的草原 – Thảo Nguyên Vàng (DTS 5.1)",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5732,11 +5775,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 15",
           "src": "https://archive.org/download/vn-audiophile-dts5-1/track-15.wav"
         }
-      ]
+      ],
+      "originalTitle": "CD Album 金色的草原 FLAC WAV.DTS5.1"
     },
     {
       "id": "cac-bai-hat-hay-nhat-tren-truyen-hinh-cua-nhieu-nghe-si-tien",
-      "title": "CD tuyển tập các bài hát hay nhất trên truyền hình của nhiều nghệ sĩ (tiếng quảng đông)",
+      "title": "Ca Khúc Truyền Hình Quảng Đông – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5812,7 +5856,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 17",
           "src": "https://archive.org/download/vn-audiophile-cac-bai-hat-hay-nhat-tren-truyen-hinh-cua-nhieu-nghe-si-tien/track-17.wav"
         }
-      ]
+      ],
+      "originalTitle": "CD tuyển tập các bài hát hay nhất trên truyền hình của nhiều nghệ sĩ (tiếng quảng đông)"
     },
     {
       "id": "cd3-nhac-phim-tvb-tong-hop",
@@ -5908,7 +5953,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nay-luot-thay-bac-nao-nho-tai-nay-tu-apple-music-nhi",
-      "title": "Nãy lướt thấy bác nào nhờ tải Album này từ Apple Music nhỉ",
+      "title": "Nhạc Việt trước 1975 – Tuyển chọn 3",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -5940,11 +5985,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 06",
           "src": "https://archive.org/download/vn-audiophile-nay-luot-thay-bac-nao-nho-tai-nay-tu-apple-music-nhi/track-06.flac"
         }
-      ]
+      ],
+      "originalTitle": "Nãy lướt thấy bác nào nhờ tải Album này từ Apple Music nhỉ"
     },
     {
       "id": "tong-hop-1-so-bai-dan-ca-van-nam-cuc-hay",
-      "title": "Tổng hợp 1 số bài Dân Ca Vân Nam cực hay",
+      "title": "Dân Ca Vân Nam – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6000,11 +6046,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 12",
           "src": "https://archive.org/download/vn-audiophile-tong-hop-1-so-bai-dan-ca-van-nam-cuc-hay/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tổng hợp 1 số bài Dân Ca Vân Nam cực hay"
     },
     {
       "id": "nhac-cu-dan-toc-thieu-so-trung-quoc",
-      "title": "CD NHẠC CỤ DÂN TỘC THIỂU SỐ TRUNG QUỐC",
+      "title": "NHẠC CỤ DÂN TỘC THIỂU SỐ TRUNG QUỐC",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6016,11 +6063,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-nhac-cu-dan-toc-thieu-so-trung-quoc/track-01.wav"
         }
-      ]
+      ],
+      "originalTitle": "CD NHẠC CỤ DÂN TỘC THIỂU SỐ TRUNG QUỐC"
     },
     {
       "id": "nhac-song-khong-loi-ai-cho-toi-tinh-yeu",
-      "title": "Album Nhạc Sống Không Lời Ai Cho Tôi Tình Yêu",
+      "title": "Nhạc Sống Không Lời Ai Cho Tôi Tình Yêu",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6068,11 +6116,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-nhac-song-khong-loi-ai-cho-toi-tinh-yeu/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album Nhạc Sống Không Lời Ai Cho Tôi Tình Yêu"
     },
     {
       "id": "chia-se-5-cho-cac-bac-tham",
-      "title": "Chia sẻ 5 album 情調吉他演奏 cho các bác thẩm",
+      "title": "情調吉他演奏 – Guitar trữ tình (5 album)",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6360,7 +6409,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 70",
           "src": "https://archive.org/download/vn-audiophile-chia-se-5-cho-cac-bac-tham/track-70.flac"
         }
-      ]
+      ],
+      "originalTitle": "Chia sẻ 5 album 情調吉他演奏 cho các bác thẩm"
     },
     {
       "id": "cd1-2",
@@ -6512,7 +6562,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "chao-admin-va-toan-the-anh-em-trong-group",
-      "title": "Chào admin và toàn thể anh em trong group",
+      "title": "Nhạc Việt trước 1975 – Tuyển chọn 4",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6552,11 +6602,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 08",
           "src": "https://archive.org/download/vn-audiophile-chao-admin-va-toan-the-anh-em-trong-group/track-08.flac"
         }
-      ]
+      ],
+      "originalTitle": "Chào admin và toàn thể anh em trong group"
     },
     {
       "id": "hoa-tau-guitar-viet-nam-cuc-hay",
-      "title": "CD Hoà Tấu Guitar Việt Nam Cực Hay",
+      "title": "Hoà Tấu Guitar Việt Nam",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6604,11 +6655,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-hoa-tau-guitar-viet-nam-cuc-hay/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "CD Hoà Tấu Guitar Việt Nam Cực Hay"
     },
     {
       "id": "up-theo-yeu-cau-92",
-      "title": "Up theo yêu cầu",
+      "title": "Nhạc Việt trước 1975 – Tuyển chọn 5",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6640,7 +6692,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 06",
           "src": "https://archive.org/download/vn-audiophile-up-theo-yeu-cau-92/track-06.flac"
         }
-      ]
+      ],
+      "originalTitle": "Up theo yêu cầu"
     },
     {
       "id": "em-oi-anh-con-gi-quang-ha",
@@ -6792,7 +6845,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "up-theo-yeu-cau",
-      "title": "Up theo yêu cầu Album 潇洒",
+      "title": "潇洒 – Tiêu Sái",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6844,11 +6897,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-up-theo-yeu-cau/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Up theo yêu cầu Album 潇洒"
     },
     {
       "id": "chia-se-mot-so-bai-hat-cua-thai-hoc",
-      "title": "Chia sẻ một số bài hát của Thái học",
+      "title": "Thái Học – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -6968,7 +7022,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 28",
           "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-bai-hat-cua-thai-hoc/track-28.flac"
         }
-      ]
+      ],
+      "originalTitle": "Chia sẻ một số bài hát của Thái học"
     },
     {
       "id": "lossless-88",
@@ -7008,7 +7063,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "them-1-the-loai-dan-ca-van-nam-cuc-hay-cho-cac-bac-thuong-th",
-      "title": "Thêm 1 Album CD Thể Loại Dân Ca Vân Nam Cực Hay Cho Các Bác Thưởng Thức",
+      "title": "Dân Ca Vân Nam – Vol. 2",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -7056,7 +7111,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-them-1-the-loai-dan-ca-van-nam-cuc-hay-cho-cac-bac-thuong-th/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Thêm 1 Album CD Thể Loại Dân Ca Vân Nam Cực Hay Cho Các Bác Thưởng Thức"
     },
     {
       "id": "ca-si-mat-na-2026-tap2",
@@ -7092,7 +7148,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "danh-cho-cac-bac-dam-me-hoa-tau-guitar",
-      "title": "Album CD dành cho các bác đam mê Hoà Tấu Guitar",
+      "title": "Hoà Tấu Guitar – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -7140,11 +7196,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-danh-cho-cac-bac-dam-me-hoa-tau-guitar/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Album CD dành cho các bác đam mê Hoà Tấu Guitar"
     },
     {
       "id": "xuan-ky-niem-1-16bit-441khz",
-      "title": "Xuân Kỷ Niệm 1 Flac 16bit 441khz",
+      "title": "Xuân Kỷ Niệm 1",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -7200,11 +7257,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 12",
           "src": "https://archive.org/download/vn-audiophile-xuan-ky-niem-1-16bit-441khz/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Xuân Kỷ Niệm 1 Flac 16bit 441khz"
     },
     {
       "id": "100-ban-nhac-hoa-tau-guitar-viet-nam-chao-buoi-sang",
-      "title": "100 Bản Nhạc Hoà Tấu Guitar Việt Nam Chào Buổi Sáng",
+      "title": "100 Bản Hoà Tấu Guitar Việt Nam",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -7216,7 +7274,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 01",
           "src": "https://archive.org/download/vn-audiophile-100-ban-nhac-hoa-tau-guitar-viet-nam-chao-buoi-sang/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "100 Bản Nhạc Hoà Tấu Guitar Việt Nam Chào Buổi Sáng"
     },
     {
       "id": "nhac-quoc-te-bat-hu-vol2",
@@ -8088,7 +8147,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "art-of-noise-the-best-of-art-of-noise-1988-410mb",
-      "title": "Art Of Noise — The Best Of Art Of Noise [1988]",
+      "title": "Art Of Noise — The Best Of Art Of Noise (1988)",
       "creator": "Art of Noise",
       "year": "",
       "note": "1988 greatest-hits collection.",
@@ -8146,7 +8205,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-10.flac",
           "mp3": "https://archive.org/download/vn-audiophile-art-of-noise-the-best-of-art-of-noise-1988-410mb/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Art Of Noise — The Best Of Art Of Noise [1988]"
     },
     {
       "id": "bao-thy-ky-uc-cua-mua",
@@ -8284,7 +8344,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "billy-idol-cyberpunk-1993-589mb",
-      "title": "Billy Idol — Cyberpunk [1993]",
+      "title": "Billy Idol — Cyberpunk (1993)",
       "creator": "Billy Idol",
       "year": "",
       "note": "1993 studio album; 19 tracks.",
@@ -8387,11 +8447,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb/track-19.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Billy Idol — Cyberpunk [1993]"
     },
     {
       "id": "billy-idol-cyberpunk-1993-589mb-10",
-      "title": "Billy Idol — Cyberpunk [1993]",
+      "title": "Billy Idol — Cyberpunk (1993)",
       "creator": "Billy Idol",
       "year": "",
       "note": "1993 studio album; 20 tracks.",
@@ -8499,11 +8560,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-billy-idol-cyberpunk-1993-589mb-10/track-20.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Billy Idol — Cyberpunk [1993]"
     },
     {
       "id": "black-box-dreamland-1990-333mb",
-      "title": "Black Box — Dreamland [1990]",
+      "title": "Black Box — Dreamland (1990)",
       "creator": "Black Box",
       "year": "",
       "note": "1990 debut album.",
@@ -8556,7 +8618,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-black-box-dreamland-1990-333mb/track-09.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Black Box — Dreamland [1990]"
     },
     {
       "id": "blessid-union-of-souls-home",
@@ -8839,7 +8902,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "boney-m-nightflight-to-venus-1978-340mb",
-      "title": "Boney M — Nightflight To Venus [1978]",
+      "title": "Boney M — Nightflight To Venus (1978)",
       "creator": "Boney M",
       "year": "",
       "note": "1978 studio album.",
@@ -8897,11 +8960,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-boney-m-nightflight-to-venus-1978-340mb/track-10.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Boney M — Nightflight To Venus [1978]"
     },
     {
       "id": "breakfast-club-breakfast-club-1987-283mb",
-      "title": "Breakfast Club — Breakfast Club [1987]",
+      "title": "Breakfast Club — Breakfast Club (1987)",
       "creator": "Breakfast Club",
       "year": "",
       "note": "1987 self-titled album.",
@@ -8954,11 +9018,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-09.flac",
           "mp3": "https://archive.org/download/vn-audiophile-breakfast-club-breakfast-club-1987-283mb/track-09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Breakfast Club — Breakfast Club [1987]"
     },
     {
       "id": "bryan-adams-into-the-fire-1987-338mb",
-      "title": "Bryan Adams — Into The Fire [1987]",
+      "title": "Bryan Adams — Into The Fire (1987)",
       "creator": "Bryan Adams",
       "year": "",
       "note": "1987 studio album.",
@@ -9016,7 +9081,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-bryan-adams-into-the-fire-1987-338mb/track-10.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Bryan Adams — Into The Fire [1987]"
     },
     {
       "id": "bsb-1996-backstreet-boys",
@@ -10656,7 +10722,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "chia-se-dau-tay-cua-tran-hao",
-      "title": "Album Đầu Tay Của Trần Hảo 陈好",
+      "title": "Đầu Tay Của Trần Hảo 陈好",
       "creator": "Trần Hảo",
       "year": "",
       "note": "Trần Hảo debut album.",
@@ -10669,7 +10735,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-chia-se-dau-tay-cua-tran-hao/track-01.wav",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Album Đầu Tay Của Trần Hảo 陈好"
     },
     {
       "id": "cho-nguoi-tinh-lo-phuong-phuong-thao",
@@ -11310,7 +11377,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "duc-huy-dts51",
-      "title": "The Best of Đức Huy — DTS 5.1",
+      "title": "The Best of Đức Huy",
       "creator": "Đức Huy",
       "year": "",
       "note": "Eleven multichannel WAV transfers of Đức Huy songs.",
@@ -11363,11 +11430,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-09.wav",
           "mp3": "https://archive.org/download/vn-audiophile-duc-huy-dts51/track-09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "The Best of Đức Huy — DTS 5.1"
     },
     {
       "id": "duran-duran-duran-duran-1981-240mb",
-      "title": "Duran Duran — Duran Duran [1981]",
+      "title": "Duran Duran — Duran Duran (1981)",
       "creator": "Duran Duran",
       "year": "",
       "note": "1981 debut album.",
@@ -11420,7 +11488,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-duran-duran-duran-duran-1981-240mb/track-09.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Duran Duran — Duran Duran [1981]"
     },
     {
       "id": "entering-1971-michaeljackson-and-the-jackson-5ive-solidified",
@@ -12448,7 +12517,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e",
-      "title": "Jean Michel Jarre — Oxygene [1976] '50th Anniversary Remastered Edition' [2026]",
+      "title": "Jean-Michel Jarre – Oxygène (1976, 50th Anniversary Remaster)",
       "creator": "Jean Michel Jarre",
       "year": "",
       "note": "Oxygène 50th anniversary remaster (2026).",
@@ -12486,7 +12555,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-jean-michel-jarre-oxygene-1976-50th-anniversary-remastered-e/track-06.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Jean Michel Jarre — Oxygene [1976] '50th Anniversary Remastered Edition' [2026]"
     },
     {
       "id": "kh-nh-ly-b-n-d-i-h-u-qu-nh",
@@ -12711,7 +12781,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "kraftwerk-the-mix-2017-463mb",
-      "title": "Kraftwerk — The Mix [2017]",
+      "title": "Kraftwerk — The Mix (2017)",
       "creator": "Kraftwerk",
       "year": "",
       "note": "The Mix (2017).",
@@ -12794,7 +12864,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-kraftwerk-the-mix-2017-463mb/track-15.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Kraftwerk — The Mix [2017]"
     },
     {
       "id": "lan-nha-nha-2025",
@@ -14004,7 +14075,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "midge-ure-chapters-the-best-of-2026-1-61gb",
-      "title": "Midge Ure — Chapters – The Best Of [2026]",
+      "title": "Midge Ure — Chapters – The Best Of (2026)",
       "creator": "Midge Ure",
       "year": "",
       "note": "2026 best-of collection; 44 tracks.",
@@ -14232,7 +14303,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-midge-ure-chapters-the-best-of-2026-1-61gb/track-44.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Midge Ure — Chapters – The Best Of [2026]"
     },
     {
       "id": "minh-co-10-hop-100-ca-khuc-bolero-hay-nhat-minh-moi-lam-thu",
@@ -18233,7 +18305,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "ulan-chinese",
-      "title": "Ulan — Chinese lossless songs",
+      "title": "乌兰 Ulan – Tuyển chọn",
       "creator": "乌兰 Ulan",
       "year": "",
       "note": "Nine FLAC tracks from the Chinese singer Ulan.",
@@ -18286,7 +18358,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-ulan-chinese/track-09.flac",
           "mp3": "https://archive.org/download/vn-audiophile-ulan-chinese/track-09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Ulan — Chinese lossless songs"
     },
     {
       "id": "uyen-linh",
@@ -19369,7 +19442,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "pgp-cd-kiep-hoa",
-      "title": "CD KIẾP HOA",
+      "title": "KIẾP HOA",
       "creator": "Various Artists",
       "year": "1997",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19427,11 +19500,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-kiep-hoa/10.%20Cung%20Mot%20Kiep%20Hoa%20-%20Hoang%20Kim.mp3",
           "mp3": "https://archive.org/download/cd-kiep-hoa/10.%20Cung%20Mot%20Kiep%20Hoa%20-%20Hoang%20Kim.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD KIẾP HOA"
     },
     {
       "id": "pgp-cd-la-thu-thanh-lam",
-      "title": "CD LÁ THƯ: Thanh Lam",
+      "title": "LÁ THƯ: Thanh Lam",
       "creator": "Thanh Lam",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19489,11 +19563,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-la-thu-thanh-lam/10.%20La%20Do%20Muon%20Chieu.mp3",
           "mp3": "https://archive.org/download/cd-la-thu-thanh-lam/10.%20La%20Do%20Muon%20Chieu.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD LÁ THƯ: Thanh Lam"
     },
     {
       "id": "pgp-cd-mot-thuo-yeu-nguoi_202308",
-      "title": "CD MỘT THƯỞ YÊU NGƯỜI",
+      "title": "MỘT THƯỞ YÊU NGƯỜI",
       "creator": "Various Artists",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19551,11 +19626,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/10.%20Vao%20Ha%20-%20Hien%20Thuc.mp3",
           "mp3": "https://archive.org/download/cd-mot-thuo-yeu-nguoi_202308/10.%20Vao%20Ha%20-%20Hien%20Thuc.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD MỘT THƯỞ YÊU NGƯỜI"
     },
     {
       "id": "pgp-cd-tieng-da-tieng-thuong-quang-linh-van-khanh",
-      "title": "CD TIẾNG DẠ TIẾNG THƯƠNG: Quang Linh, Vân Khánh",
+      "title": "TIẾNG DẠ TIẾNG THƯƠNG: Quang Linh, Vân Khánh",
       "creator": "Quang Linh & Vân Khánh",
       "year": "2000",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19613,11 +19689,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/10.%20Mua%20Tren%20Pho%20Hue%20-%20Van%20Khanh.mp3",
           "mp3": "https://archive.org/download/cd-tieng-da-tieng-thuong-quang-linh-van-khanh/10.%20Mua%20Tren%20Pho%20Hue%20-%20Van%20Khanh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD TIẾNG DẠ TIẾNG THƯƠNG: Quang Linh, Vân Khánh"
     },
     {
       "id": "pgp-cd-xuan-ve-tren-lang-que",
-      "title": "CD XUÂN VỀ TRÊN LÀNG QUÊ",
+      "title": "XUÂN VỀ TRÊN LÀNG QUÊ",
       "creator": "Various Artists",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19675,11 +19752,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-xuan-ve-tren-lang-que/10.%20LK%20Xuan%20Ve%20Tren%20Lang%20Que%20-%20Ha%20My_Thao%20Vy_Kieu%20Loan.mp3",
           "mp3": "https://archive.org/download/cd-xuan-ve-tren-lang-que/10.%20LK%20Xuan%20Ve%20Tren%20Lang%20Que%20-%20Ha%20My_Thao%20Vy_Kieu%20Loan.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD XUÂN VỀ TRÊN LÀNG QUÊ"
     },
     {
       "id": "pgp-cd-con-yeu-nhau-phuong-thanh",
-      "title": "CD CÒN YÊU NHAU: Phương Thanh",
+      "title": "CÒN YÊU NHAU: Phương Thanh",
       "creator": "Phương Thanh",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19737,11 +19815,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/10.%20Chia%20Tay%20Tinh%20Dau.mp3",
           "mp3": "https://archive.org/download/cd-con-yeu-nhau-phuong-thanh/10.%20Chia%20Tay%20Tinh%20Dau.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD CÒN YÊU NHAU: Phương Thanh"
     },
     {
       "id": "pgp-cd-khi-mua-xuan-den",
-      "title": "CD KHI MÙA XUÂN ĐẾN",
+      "title": "KHI MÙA XUÂN ĐẾN",
       "creator": "Various Artists",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19794,11 +19873,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-khi-mua-xuan-den/09.%20LK%20Xuan%20Yeu%20Thuong%2C%20Khuc%20Ca%20Mung%20Xuan%20-%20Bang%20Kieu%2C%20Hien%20Thuc.mp3",
           "mp3": "https://archive.org/download/cd-khi-mua-xuan-den/09.%20LK%20Xuan%20Yeu%20Thuong%2C%20Khuc%20Ca%20Mung%20Xuan%20-%20Bang%20Kieu%2C%20Hien%20Thuc.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD KHI MÙA XUÂN ĐẾN"
     },
     {
       "id": "pgp-cd-ve-day-nghe-em",
-      "title": "CD VỀ ĐÂY NGHE EM",
+      "title": "VỀ ĐÂY NGHE EM",
       "creator": "Various Artists",
       "year": "1997",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19856,11 +19936,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-ve-day-nghe-em/10.%20Chuyen%20Tau%20Thoi%20Gian%20-%20My%20Le.mp3",
           "mp3": "https://archive.org/download/cd-ve-day-nghe-em/10.%20Chuyen%20Tau%20Thoi%20Gian%20-%20My%20Le.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD VỀ ĐÂY NGHE EM"
     },
     {
       "id": "pgp-cd-em-dau-yeu-bang-kieu",
-      "title": "CD EM DẤU YÊU: Bằng Kiều",
+      "title": "EM DẤU YÊU: Bằng Kiều",
       "creator": "Bằng Kiều",
       "year": "1999",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19918,11 +19999,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/10.%20Tinh%20Mai%20Quanh%20Ta.mp3",
           "mp3": "https://archive.org/download/cd-em-dau-yeu-bang-kieu/10.%20Tinh%20Mai%20Quanh%20Ta.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD EM DẤU YÊU: Bằng Kiều"
     },
     {
       "id": "pgp-cd-huong-co-nhan",
-      "title": "CD HƯƠNG CỐ NHÂN",
+      "title": "HƯƠNG CỐ NHÂN",
       "creator": "Various Artists",
       "year": "1997",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -19980,11 +20062,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-huong-co-nhan/10.%20Ngay%20Xua%20-%20Ngoc%20Quynh.mp3",
           "mp3": "https://archive.org/download/cd-huong-co-nhan/10.%20Ngay%20Xua%20-%20Ngoc%20Quynh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD HƯƠNG CỐ NHÂN"
     },
     {
       "id": "pgp-cd-hay-den-ben-doi-nhau",
-      "title": "CD HÃY ĐẾN BÊN ĐỜI NHAU",
+      "title": "HÃY ĐẾN BÊN ĐỜI NHAU",
       "creator": "Various Artists",
       "year": "1998",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -20042,11 +20125,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-hay-den-ben-doi-nhau/10.%20LK%20Voulez%2C%20Vous%20-%20Lam%20Truong%2C%20Hoang%20Kim.mp3",
           "mp3": "https://archive.org/download/cd-hay-den-ben-doi-nhau/10.%20LK%20Voulez%2C%20Vous%20-%20Lam%20Truong%2C%20Hoang%20Kim.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD HÃY ĐẾN BÊN ĐỜI NHAU"
     },
     {
       "id": "pgp-07-ngau-hung-ru-con",
-      "title": "CD KHÓC THẦM: Yến Khoa",
+      "title": "KHÓC THẦM: Yến Khoa",
       "creator": "Yến Khoa",
       "year": "1996",
       "note": "Hãng Phim Giải Phóng (PGP) CD, served from archive.org.",
@@ -20104,11 +20188,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/07-ngau-hung-ru-con/10%20Em%20Ve%20Qua%20Ben%20Bac.mp3",
           "mp3": "https://archive.org/download/07-ngau-hung-ru-con/10%20Em%20Ve%20Qua%20Ben%20Bac.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD KHÓC THẦM: Yến Khoa"
     },
     {
       "id": "viettan-cd-dem-thanh-pho-day-sao-quang-dung-320kbps",
-      "title": "CD Quang Dũng - Đêm Thành Phố Đầy Sao (NRG/FLAC)",
+      "title": "Quang Dũng - Đêm Thành Phố Đầy Sao",
       "creator": "Quang Dũng",
       "year": "2004",
       "note": "Viết Tân Studio CD, served from archive.org.",
@@ -20166,11 +20251,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track10.mp3",
           "mp3": "https://archive.org/download/cd-dem-thanh-pho-day-sao-quang-dung-320kbps/Track10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD Quang Dũng - Đêm Thành Phố Đầy Sao (NRG/FLAC)"
     },
     {
       "id": "viettan-04-tim-lai-lan-nua",
-      "title": "VietTan Audio: Lệ Quyên - Vol 4 - Để nhớ một thời ta đã yêu [FLAC]",
+      "title": "Lệ Quyên - Vol 4 - Để nhớ một thời ta đã yêu",
       "creator": "Lệ Quyên",
       "year": "",
       "note": "Viết Tân Studio CD, served from archive.org.",
@@ -20223,11 +20309,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-tim-lai-lan-nua/09%20-%20Hay%20Yeu%20That%20Long.flac",
           "mp3": "https://archive.org/download/04-tim-lai-lan-nua/09%20-%20Hay%20Yeu%20That%20Long.mp3"
         }
-      ]
+      ],
+      "originalTitle": "VietTan Audio: Lệ Quyên - Vol 4 - Để nhớ một thời ta đã yêu [FLAC]"
     },
     {
       "id": "viettan-09-neu-anh-dung-hen-lo-yeu-roi",
-      "title": "VietTan Audio: Lệ Quyên - Khúc tình xưa 2 - Trả lại thời gian [FLAC]",
+      "title": "Lệ Quyên - Khúc tình xưa 2 - Trả lại thời gian",
       "creator": "Lệ Quyên",
       "year": "",
       "note": "Viết Tân Studio CD, served from archive.org.",
@@ -20290,11 +20377,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/11%20-%20Khong%20Gio%20Roi.flac",
           "mp3": "https://archive.org/download/09-neu-anh-dung-hen-lo-yeu-roi/11%20-%20Khong%20Gio%20Roi.mp3"
         }
-      ]
+      ],
+      "originalTitle": "VietTan Audio: Lệ Quyên - Khúc tình xưa 2 - Trả lại thời gian [FLAC]"
     },
     {
       "id": "nxb-cd-album-2-mot-dai-kho-mot-toi-320kbps",
-      "title": "DIHAVINA - Album 2 - V.A - Một Dại Khờ, Một Tôi (1997) (NRG/FLAC)",
+      "title": "Album 2 - V.A - Một Dại Khờ, Một Tôi (1997)",
       "creator": "Various Artists",
       "year": "1997",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20352,11 +20440,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-album-2-mot-dai-kho-mot-toi-320kbps/10%20-%20Le%20Dung%20-%20Bang%20quo.flac",
           "mp3": "https://archive.org/download/cd-album-2-mot-dai-kho-mot-toi-320kbps/10%20-%20Le%20Dung%20-%20Bang%20quo.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Album 2 - V.A - Một Dại Khờ, Một Tôi (1997) (NRG/FLAC)"
     },
     {
       "id": "nxb-album-cd-chuyen-nguoi-con-gai-my-dung-320kbps",
-      "title": "DIHAVINA - Mỹ Dung - Chuyện người con gái (2005) [NRG/FLAC]",
+      "title": "Mỹ Dung - Chuyện người con gái (2005)",
       "creator": "Mỹ Dung",
       "year": "2005",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20429,11 +20518,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/album-cd-chuyen-nguoi-con-gai-my-dung-320kbps/Yeu%20trong%20hy%20vong%20-%20My%20Dung.mp3",
           "mp3": "https://archive.org/download/album-cd-chuyen-nguoi-con-gai-my-dung-320kbps/Yeu%20trong%20hy%20vong%20-%20My%20Dung.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Mỹ Dung - Chuyện người con gái (2005) [NRG/FLAC]"
     },
     {
       "id": "nxb-cd-album-1-cho-mot-nguoi-tinh-xa-tieng-hat-my-linh-320kbps",
-      "title": "DIHAVINA - Album 1 - Tiếng Hát Mỹ Linh - Cho Một Người Tình Xa (1996) [NRG/FLAC]",
+      "title": "Album 1 - Tiếng Hát Mỹ Linh - Cho Một Người Tình Xa (1996)",
       "creator": "Mỹ Linh",
       "year": "1996",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20491,11 +20581,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-album-1-cho-mot-nguoi-tinh-xa-tieng-hat-my-linh-320kbps/10%20-%20My%20Linh%20-%20Cho%20Mot%20Nguoi%20Tinh%20Xa.flac",
           "mp3": "https://archive.org/download/cd-album-1-cho-mot-nguoi-tinh-xa-tieng-hat-my-linh-320kbps/10%20-%20My%20Linh%20-%20Cho%20Mot%20Nguoi%20Tinh%20Xa.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Album 1 - Tiếng Hát Mỹ Linh - Cho Một Người Tình Xa (1996) [NRG/FLAC]"
     },
     {
       "id": "nxb-cd-phu-quang-gui-mot-tinh-yeu-ngoc-anh-320kbps",
-      "title": "DIHAVINA - Phú Quang - Ngọc Anh - Gửi một tình yêu (2003) (NRG/FLAC)",
+      "title": "Phú Quang - Ngọc Anh - Gửi một tình yêu (2003)",
       "creator": "Phú Quang & Ngọc Anh",
       "year": "2003",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20568,11 +20659,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-phu-quang-gui-mot-tinh-yeu-ngoc-anh-320kbps/13%20-%20Ngoc%20Anh%20-%20Toi%20Muon%20Mang%20Ho%20Guom%20Di.flac",
           "mp3": "https://archive.org/download/cd-phu-quang-gui-mot-tinh-yeu-ngoc-anh-320kbps/13%20-%20Ngoc%20Anh%20-%20Toi%20Muon%20Mang%20Ho%20Guom%20Di.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Phú Quang - Ngọc Anh - Gửi một tình yêu (2003) (NRG/FLAC)"
     },
     {
       "id": "nxb-cd-album-8-13-chuyen-binh-thuong-320kbps",
-      "title": "DIHAVINA - Album 8 - V.A - 13 chuyện bình thường (2004) (NRG/FLAC)",
+      "title": "Album 8 - V.A - 13 chuyện bình thường (2004)",
       "creator": "Various Artists",
       "year": "2004",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20650,11 +20742,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-album-8-13-chuyen-binh-thuong-320kbps/14%20-%20Quang%20Ly%20-%20Ngay%20mai.flac",
           "mp3": "https://archive.org/download/cd-album-8-13-chuyen-binh-thuong-320kbps/14%20-%20Quang%20Ly%20-%20Ngay%20mai.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Album 8 - V.A - 13 chuyện bình thường (2004) (NRG/FLAC)"
     },
     {
       "id": "nxb-cd-album-11-ngoc-anh-69-59-320kbps",
-      "title": "DIHAVINA - Album 11 - Ngọc Anh - 69'59\" (2005) [NRG/FLAC]",
+      "title": "Album 11 - Ngọc Anh - 69'59\" (2005)",
       "creator": "Ngọc Anh",
       "year": "2005",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20747,11 +20840,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-album-11-ngoc-anh-69-59-320kbps/17%20-%20Ngoc%20Anh%20-%20Quan%20Thoi%20Gian%20%28Outro%29.flac",
           "mp3": "https://archive.org/download/cd-album-11-ngoc-anh-69-59-320kbps/17%20-%20Ngoc%20Anh%20-%20Quan%20Thoi%20Gian%20%28Outro%29.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Album 11 - Ngọc Anh - 69'59\" (2005) [NRG/FLAC]"
     },
     {
       "id": "nxb-cd-album-3-trong-anh-chop-so-phan-320kbps",
-      "title": "DIHAVINA - Album 3 - V.A - Trong ánh chớp số phận (1997) (NRG/FLAC)",
+      "title": "Album 3 - V.A - Trong ánh chớp số phận (1997)",
       "creator": "Various Artists",
       "year": "1997",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20809,11 +20903,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-album-3-trong-anh-chop-so-phan-320kbps/10%20-%20My%20Linh%20-%20Quan%20thoi%20gian%20%28Loi%20Truong%20Nam%20Huong%29.flac",
           "mp3": "https://archive.org/download/cd-album-3-trong-anh-chop-so-phan-320kbps/10%20-%20My%20Linh%20-%20Quan%20thoi%20gian%20%28Loi%20Truong%20Nam%20Huong%29.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Album 3 - V.A - Trong ánh chớp số phận (1997) (NRG/FLAC)"
     },
     {
       "id": "nxb-cd-lien-khuc-chang-trai-beijing",
-      "title": "CD LIÊN KHÚC CHÀNG TRAI BEIJING",
+      "title": "LIÊN KHÚC CHÀNG TRAI BEIJING",
       "creator": "Various Artists",
       "year": "1995",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20841,11 +20936,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-lien-khuc-chang-trai-beijing/04.%20Lien%20Khuc%204%20-%20Ly%20Hai_Sy%20Ben_Tu%20Linh_Lam%20Truong_Minh%20Thuan_Nhat%20Hao.mp3",
           "mp3": "https://archive.org/download/cd-lien-khuc-chang-trai-beijing/04.%20Lien%20Khuc%204%20-%20Ly%20Hai_Sy%20Ben_Tu%20Linh_Lam%20Truong_Minh%20Thuan_Nhat%20Hao.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD LIÊN KHÚC CHÀNG TRAI BEIJING"
     },
     {
       "id": "nxb-cd-album-6-dieu-gian-di-320kbps",
-      "title": "DIHAVINA - Album 6 - V.A - Điều giản dị (2003) (NRG/FLAC)",
+      "title": "Album 6 - V.A - Điều giản dị (2003)",
       "creator": "Various Artists",
       "year": "2003",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20903,11 +20999,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-album-6-dieu-gian-di-320kbps/10%20-%20Quang%20Ly%20-%20Toi%20Muon%20Mang%20Ho%20Guom%20Di.flac",
           "mp3": "https://archive.org/download/cd-album-6-dieu-gian-di-320kbps/10%20-%20Quang%20Ly%20-%20Toi%20Muon%20Mang%20Ho%20Guom%20Di.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Album 6 - V.A - Điều giản dị (2003) (NRG/FLAC)"
     },
     {
       "id": "nxb-cd-hay-yeu-nhau-di-lan-anh-320kbps",
-      "title": "Dihavina - Lan Anh - Hãy yêu nhau đi (NRG/FLAC)",
+      "title": "Lan Anh - Hãy yêu nhau đi",
       "creator": "Lan Anh",
       "year": "2009",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -20950,11 +21047,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-hay-yeu-nhau-di-lan-anh-320kbps/7.%20Ai%20ve%20song%20Tuong.mp3",
           "mp3": "https://archive.org/download/cd-hay-yeu-nhau-di-lan-anh-320kbps/7.%20Ai%20ve%20song%20Tuong.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Dihavina - Lan Anh - Hãy yêu nhau đi (NRG/FLAC)"
     },
     {
       "id": "nxb-cd-chan-dung-thoi-gian-quang-ly-quynh-lien-320kbps",
-      "title": "NXB Âm nhạc: Quang Lý - Quỳnh Liên - Chân dung thời gian (NRG/FLAC)",
+      "title": "Quang Lý - Quỳnh Liên - Chân dung thời gian",
       "creator": "Quang Lý & Quỳnh Liên",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -21002,11 +21100,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-chan-dung-thoi-gian-quang-ly-quynh-lien-320kbps/08-Track08.mp3",
           "mp3": "https://archive.org/download/cd-chan-dung-thoi-gian-quang-ly-quynh-lien-320kbps/08-Track08.mp3"
         }
-      ]
+      ],
+      "originalTitle": "NXB Âm nhạc: Quang Lý - Quỳnh Liên - Chân dung thời gian (NRG/FLAC)"
     },
     {
       "id": "nxb-cd-album-10-pho-cu-cua-toi-320kbps",
-      "title": "DIHAVINA - Album 10 - V.A - Phố cũ của tôi (2005) (NRG/FLAC)",
+      "title": "Album 10 - V.A - Phố cũ của tôi (2005)",
       "creator": "Various Artists",
       "year": "2005",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -21079,11 +21178,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-album-10-pho-cu-cua-toi-320kbps/13%20-%20Hong%20Nhung%20-%20Em%20Oi%20Ha%20Noi%20Pho.flac",
           "mp3": "https://archive.org/download/cd-album-10-pho-cu-cua-toi-320kbps/13%20-%20Hong%20Nhung%20-%20Em%20Oi%20Ha%20Noi%20Pho.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Album 10 - V.A - Phố cũ của tôi (2005) (NRG/FLAC)"
     },
     {
       "id": "nxb-cd-album-5-ve-lai-pho-xua-320kbps",
-      "title": "DIHAVINA - Album 5 - V.A - Về lại phố xưa (2001) [NRG/FLAC]",
+      "title": "Album 5 - V.A - Về lại phố xưa (2001)",
       "creator": "Various Artists",
       "year": "2001",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -21141,11 +21241,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-album-5-ve-lai-pho-xua-320kbps/10%20-%20Quang%20Ly%20%26%20Phu%20Quang%20%26%20Nhom%20Tigon%20-%20Ngon%20Nen.flac",
           "mp3": "https://archive.org/download/cd-album-5-ve-lai-pho-xua-320kbps/10%20-%20Quang%20Ly%20%26%20Phu%20Quang%20%26%20Nhom%20Tigon%20-%20Ngon%20Nen.mp3"
         }
-      ]
+      ],
+      "originalTitle": "DIHAVINA - Album 5 - V.A - Về lại phố xưa (2001) [NRG/FLAC]"
     },
     {
       "id": "nxb-06-mua-buon-bang-kieu",
-      "title": "Bang Kieu - Vol.2 - Anh Se Nho Mai [WAV]",
+      "title": "Bang Kieu - Vol.2 - Anh Se Nho Mai",
       "creator": "Bằng Kiều",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -21213,11 +21314,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/06-mua-buon-bang-kieu/12-Dot%20Chut%20la%20Kho%20Khi%20Mua%20Dong%20Ve%20%28Melody%29-Bang%20Kieu.wav",
           "mp3": "https://archive.org/download/06-mua-buon-bang-kieu/12-Dot%20Chut%20la%20Kho%20Khi%20Mua%20Dong%20Ve%20%28Melody%29-Bang%20Kieu.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Bang Kieu - Vol.2 - Anh Se Nho Mai [WAV]"
     },
     {
       "id": "nxb-02-tren-nhip-cau-tre",
-      "title": "CD Trung Đức - Cô Láng Giềng (WAV/FLAC)",
+      "title": "Trung Đức - Cô Láng Giềng",
       "creator": "Trung Đức",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -21275,11 +21377,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/02-tren-nhip-cau-tre/10-Gap%20Nhau%20Lam%20Ngo.wav",
           "mp3": "https://archive.org/download/02-tren-nhip-cau-tre/10-Gap%20Nhau%20Lam%20Ngo.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD Trung Đức - Cô Láng Giềng (WAV/FLAC)"
     },
     {
       "id": "nxb-cd-tinh-ta-bien-bac-dong-xanh-tan-nhan-tuan-anh-320kbps",
-      "title": "CD TÌNH TA BIỂN BẠC ĐỒNG XANH: Tân Nhàn & Tuấn Anh",
+      "title": "TÌNH TA BIỂN BẠC ĐỒNG XANH: Tân Nhàn & Tuấn Anh",
       "creator": "Tân Nhàn & Tuấn Anh",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -21347,11 +21450,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/cd-tinh-ta-bien-bac-dong-xanh-tan-nhan-tuan-anh-320kbps/Track12.mp3",
           "mp3": "https://archive.org/download/cd-tinh-ta-bien-bac-dong-xanh-tan-nhan-tuan-anh-320kbps/Track12.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD TÌNH TA BIỂN BẠC ĐỒNG XANH: Tân Nhàn & Tuấn Anh"
     },
     {
       "id": "nxb-08.-hue-tinh-yeu-cua-toi-thu-hien",
-      "title": "Thu Hiền - Đất Nước Lời Ru (2001) [WAV]",
+      "title": "Thu Hiền - Đất Nước Lời Ru (2001)",
       "creator": "Thu Hiền",
       "year": "",
       "note": "Nhà Xuất Bản Âm Nhạc / Dihavina CD, served from archive.org.",
@@ -21419,11 +21523,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/08.-hue-tinh-yeu-cua-toi-thu-hien/12.%20Hoa%20Cau%20Vu%CC%9Bo%CC%9B%CC%80n%20Tra%CC%82%CC%80u%20-%20Thu%20Hie%CC%82%CC%80n.wav",
           "mp3": "https://archive.org/download/08.-hue-tinh-yeu-cua-toi-thu-hien/12.%20Hoa%20Cau%20Vu%CC%9Bo%CC%9B%CC%80n%20Tra%CC%82%CC%80u%20-%20Thu%20Hie%CC%82%CC%80n.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thu Hiền - Đất Nước Lời Ru (2001) [WAV]"
     },
     {
       "id": "user-02-quy-trang-lay-chi-lam-thu-giai-phien",
-      "title": "Various Artists - Giua Toi Hom Ram (Dan ca Quan ho Bac Ninh) (2010) [FLAC]",
+      "title": "Various Artists - Giua Toi Hom Ram (Dan ca Quan ho Bac Ninh) (2010)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -21486,11 +21591,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/02-quy-trang-lay-chi-lam-thu-giai-phien/11%20-%20Van%20Can%20-%20Nguoi%20Ngoan.flac",
           "mp3": "https://archive.org/download/02-quy-trang-lay-chi-lam-thu-giai-phien/11%20-%20Van%20Can%20-%20Nguoi%20Ngoan.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Giua Toi Hom Ram (Dan ca Quan ho Bac Ninh) (2010) [FLAC]"
     },
     {
       "id": "user-01-ru-rung",
-      "title": "Tran Manh Tuan - Ru Rung (2006) [FLAC]",
+      "title": "Tran Manh Tuan - Ru Rung (2006)",
       "creator": "Tran Manh Tuan",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -21533,11 +21639,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/01-ru-rung/07%20-%20Inh%20La%20Oi.flac",
           "mp3": "https://archive.org/download/01-ru-rung/07%20-%20Inh%20La%20Oi.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Tran Manh Tuan - Ru Rung (2006) [FLAC]"
     },
     {
       "id": "user-04-ha-noi-dem-tro-gio",
-      "title": "Toan Nguyen - Tinh Khuc Ha Noi (2009) [FLAC]",
+      "title": "Toan Nguyen - Tinh Khuc Ha Noi (2009)",
       "creator": "Toan Nguyen",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -21610,11 +21717,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-ha-noi-dem-tro-gio/13%20-%20Mot%20Dai%20Kho%20Mot%20Toi.flac",
           "mp3": "https://archive.org/download/04-ha-noi-dem-tro-gio/13%20-%20Mot%20Dai%20Kho%20Mot%20Toi.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Toan Nguyen - Tinh Khuc Ha Noi (2009) [FLAC]"
     },
     {
       "id": "user-09-tim-nguoi",
-      "title": "Thanh Hieu - Long Van Doi Cho (Dan ca Quan ho Bac Ninh) (2010) [FLAC]",
+      "title": "Thanh Hieu - Long Van Doi Cho (Dan ca Quan ho Bac Ninh) (2010)",
       "creator": "Thanh Hieu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -21677,11 +21785,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-tim-nguoi/11%20-%20Yeu%20Nhau%20Thi%20Lay%20Duoc%20Nhau.flac",
           "mp3": "https://archive.org/download/09-tim-nguoi/11%20-%20Yeu%20Nhau%20Thi%20Lay%20Duoc%20Nhau.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thanh Hieu - Long Van Doi Cho (Dan ca Quan ho Bac Ninh) (2010) [FLAC]"
     },
     {
       "id": "user-02-nho-em-ly-bong-mai-ha-phuong",
-      "title": "Kim Loi - Quang Linh _ Ha Phuong - Tieng Chim Da Da (1998) [WAV]",
+      "title": "Kim Loi - Quang Linh Ha Phuong - Tieng Chim Da Da (1998)",
       "creator": "Kim Loi",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -21739,11 +21848,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/02-nho-em-ly-bong-mai-ha-phuong/10-%20Chuyen%20Do%20Hau%20Giang%20-%20Ha%20Phuong.wav",
           "mp3": "https://archive.org/download/02-nho-em-ly-bong-mai-ha-phuong/10-%20Chuyen%20Do%20Hau%20Giang%20-%20Ha%20Phuong.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Kim Loi - Quang Linh _ Ha Phuong - Tieng Chim Da Da (1998) [WAV]"
     },
     {
       "id": "user-09-goi-gio-cho-may-ngan-bay-doan-chuan-tu-linh",
-      "title": "Hoa Tau - Giot Mua Thu - Nhung Cung Dan Bat Tu (2004) [FLAC]",
+      "title": "Hoa Tau - Giot Mua Thu - Nhung Cung Dan Bat Tu (2004)",
       "creator": "Hoa Tau",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -21801,11 +21911,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-goi-gio-cho-may-ngan-bay-doan-chuan-tu-linh/10%20-%20Ai%20Ve%20Song%20Tuong%20-%20Thong%20Dat.flac",
           "mp3": "https://archive.org/download/09-goi-gio-cho-may-ngan-bay-doan-chuan-tu-linh/10%20-%20Ai%20Ve%20Song%20Tuong%20-%20Thong%20Dat.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Hoa Tau - Giot Mua Thu - Nhung Cung Dan Bat Tu (2004) [FLAC]"
     },
     {
       "id": "user-10-goc-pho-diu-dang",
-      "title": "Nhac Hoa Tau - Trai Tim Co Don (1999) [FLAC]",
+      "title": "Nhac Hoa Tau - Trai Tim Co Don (1999)",
       "creator": "Nhac Hoa Tau",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -21863,12 +21974,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/10-goc-pho-diu-dang/10%20-%20Goc%20Pho%20Diu%20Dang.flac",
           "mp3": "https://archive.org/download/10-goc-pho-diu-dang/10%20-%20Goc%20Pho%20Diu%20Dang.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Nhac Hoa Tau - Trai Tim Co Don (1999) [FLAC]"
     },
     {
       "id": "user-10-vu-hong-khanh-em-con-nho-hay-em-da-quen",
-      "title": "Nhung Tinh Khuc Bat Tu Vol.19-Nhu Canh Vac Bay [FLAC]",
-      "creator": "Nhung Tinh Khuc Bat Tu Vol.19-Nhu Canh Vac Bay [FLAC]",
+      "title": "Nhung Tinh Khuc Bat Tu Vol.19-Nhu Canh Vac Bay",
+      "creator": "Nhung Tinh Khuc Bat Tu Vol.19-Nhu Canh Vac Bay",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
       "category": "vietnam-1975",
@@ -21925,12 +22037,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/10-vu-hong-khanh-em-con-nho-hay-em-da-quen/10%20Vu%20Hong%20Khanh%20-%20Em%20Con%20Nho%20Hay%20Em%20Da%20Quen.flac",
           "mp3": "https://archive.org/download/10-vu-hong-khanh-em-con-nho-hay-em-da-quen/10%20Vu%20Hong%20Khanh%20-%20Em%20Con%20Nho%20Hay%20Em%20Da%20Quen.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Nhung Tinh Khuc Bat Tu Vol.19-Nhu Canh Vac Bay [FLAC]"
     },
     {
       "id": "user-06-thuo-ay-co-em",
-      "title": "Phuong Nam Film-Tuyet Loan-Thuo Ay Co Jazz [WAV]",
-      "creator": "Phuong Nam Film-Tuyet Loan-Thuo Ay Co Jazz [WAV]",
+      "title": "Phuong Nam Film-Tuyet Loan-Thuo Ay Co Jazz",
+      "creator": "Phuong Nam Film-Tuyet Loan-Thuo Ay Co Jazz",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
       "category": "nhac-vang",
@@ -21977,11 +22090,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/06-thuo-ay-co-em/08-Yeu.wav",
           "mp3": "https://archive.org/download/06-thuo-ay-co-em/08-Yeu.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Phuong Nam Film-Tuyet Loan-Thuo Ay Co Jazz [WAV]"
     },
     {
       "id": "user-04-uwhat-child-is-this-tam-ca-the-he-moi",
-      "title": "Various Artists - Hat Mung Giang Sinh [WAV]",
+      "title": "Various Artists - Hat Mung Giang Sinh",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22044,11 +22158,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-uwhat-child-is-this-tam-ca-the-he-moi/11-The%20first%20nowell-Tam%20ca%20%C3%81o%20Tr%E1%BA%AFng.wav",
           "mp3": "https://archive.org/download/04-uwhat-child-is-this-tam-ca-the-he-moi/11-The%20first%20nowell-Tam%20ca%20%C3%81o%20Tr%E1%BA%AFng.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Hat Mung Giang Sinh [WAV]"
     },
     {
       "id": "user-03-tinh-dong-chi-cao-minh-tan-dat",
-      "title": "Various Artists - Tinh Dong Chi [WAV]",
+      "title": "Various Artists - Tinh Dong Chi",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22106,11 +22221,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/03-tinh-dong-chi-cao-minh-tan-dat/10-Nam%20b%E1%BB%99%20kh%C3%A1ng%20chi%E1%BA%BFn-T%E1%BB%91p%20Ca%20Nam.wav",
           "mp3": "https://archive.org/download/03-tinh-dong-chi-cao-minh-tan-dat/10-Nam%20b%E1%BB%99%20kh%C3%A1ng%20chi%E1%BA%BFn-T%E1%BB%91p%20Ca%20Nam.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Tinh Dong Chi [WAV]"
     },
     {
       "id": "user-04-tamca-the-he-moi-hai-nhi-la-ai",
-      "title": "Various Artists - Qua tang Giang Sinh (2001) [WAV]",
+      "title": "Various Artists - Qua tang Giang Sinh (2001)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22178,11 +22294,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-tamca-the-he-moi-hai-nhi-la-ai/12-NhomTigon-Khuc_nhac_xanh.wav",
           "mp3": "https://archive.org/download/04-tamca-the-he-moi-hai-nhi-la-ai/12-NhomTigon-Khuc_nhac_xanh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Qua tang Giang Sinh (2001) [WAV]"
     },
     {
       "id": "user-02.-toi-oi-dung-tuyet-vong-trinh-cong-son",
-      "title": "Khanh Ly-Trinh Cong Son - Mot Nua Doi Nhau (2001) [FLAC]",
+      "title": "Khanh Ly-Trinh Cong Son - Mot Nua Doi Nhau (2001)",
       "creator": "Khanh Ly-Trinh Cong Son",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22240,11 +22357,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/02.-toi-oi-dung-tuyet-vong-trinh-cong-son/10.%20Co%20Mot%20Ngay%20Nhu%20The%20-%20Trinh%20Cong%20Son.flac",
           "mp3": "https://archive.org/download/02.-toi-oi-dung-tuyet-vong-trinh-cong-son/10.%20Co%20Mot%20Ngay%20Nhu%20The%20-%20Trinh%20Cong%20Son.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Khanh Ly-Trinh Cong Son - Mot Nua Doi Nhau (2001) [FLAC]"
     },
     {
       "id": "user-04-tinh-nhu-may-khoi",
-      "title": "Tuan Vu - The Best Of Tuan Vu-Vang Son Mot Thuo [WAV]",
+      "title": "Tuan Vu - The Best Of Tuan Vu-Vang Son Mot Thuo",
       "creator": "Tuan Vu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22312,11 +22430,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-tinh-nhu-may-khoi/12-Con%20Duong%20Mang%20Ten%20Em.wav",
           "mp3": "https://archive.org/download/04-tinh-nhu-may-khoi/12-Con%20Duong%20Mang%20Ten%20Em.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Tuan Vu - The Best Of Tuan Vu-Vang Son Mot Thuo [WAV]"
     },
     {
       "id": "user-02-con-say-tinh-ai",
-      "title": "Thu Trang - Con Say Tinh Ai (2010) [FLAC] {T4H}",
+      "title": "Thu Trang - Con Say Tinh Ai (2010)",
       "creator": "Thu Trang",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22364,11 +22483,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/02-con-say-tinh-ai/08%20-%20Cho%20Nhau%20Mua%20Dong.flac",
           "mp3": "https://archive.org/download/02-con-say-tinh-ai/08%20-%20Cho%20Nhau%20Mua%20Dong.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thu Trang - Con Say Tinh Ai (2010) [FLAC] {T4H}"
     },
     {
       "id": "user-06.-gui-gio-cho-may-ngan-bay-thu-ha",
-      "title": "MHCD070 - Thu Ha_Loi Cuoi Cho Em [wav]",
+      "title": "MHCD070 - Thu Ha Loi Cuoi Cho Em",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22426,11 +22546,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/06.-gui-gio-cho-may-ngan-bay-thu-ha/10.%20Ngoc%20Lan%20-%20Thu%20Ha.wav",
           "mp3": "https://archive.org/download/06.-gui-gio-cho-may-ngan-bay-thu-ha/10.%20Ngoc%20Lan%20-%20Thu%20Ha.mp3"
         }
-      ]
+      ],
+      "originalTitle": "MHCD070 - Thu Ha_Loi Cuoi Cho Em [wav]"
     },
     {
       "id": "user-04-que-huong",
-      "title": "Thanh Tuyen - Duyen Tinh (2010) [FLAC] {T4H}",
+      "title": "Thanh Tuyen - Duyen Tinh (2010)",
       "creator": "Thanh Tuyen",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22488,7 +22609,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-que-huong/10%20-%20Duyen%20Tinh.flac",
           "mp3": "https://archive.org/download/04-que-huong/10%20-%20Duyen%20Tinh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thanh Tuyen - Duyen Tinh (2010) [FLAC] {T4H}"
     },
     {
       "id": "user-05-khong-ten-tiep-noi-28-tuan-ngoc",
@@ -22606,7 +22728,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "user-03-chieu-nho",
-      "title": "Thu Phuong & Huy MC - Mua Thu Khep Lai (2003) [FLAC] {PGP} (L2Bits)",
+      "title": "Thu Phuong & Huy MC - Mua Thu Khep Lai (2003)",
       "creator": "Thu Phuong & Huy MC",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22664,11 +22786,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/03-chieu-nho/10%20-%20Tieng%20Hat%20Lac%20Loai.flac",
           "mp3": "https://archive.org/download/03-chieu-nho/10%20-%20Tieng%20Hat%20Lac%20Loai.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thu Phuong & Huy MC - Mua Thu Khep Lai (2003) [FLAC] {PGP} (L2Bits)"
     },
     {
       "id": "user-04-ai-se-yeu-em-phuong-thanh",
-      "title": "Various Artists - Chong Xa (US version) [WAV]",
+      "title": "Various Artists - Chong Xa (US Version)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22726,11 +22849,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-ai-se-yeu-em-phuong-thanh/10-Ganh%20Hang%20Rong-Thanh%20Thanh.wav",
           "mp3": "https://archive.org/download/04-ai-se-yeu-em-phuong-thanh/10-Ganh%20Hang%20Rong-Thanh%20Thanh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Chong Xa (US version) [WAV]"
     },
     {
       "id": "user-04-dam-vinh-hung-ky-tuc-xa-chieu-vang-em",
-      "title": "Various Artists - Cam On Tinh Yeu (2002) [FLAC]",
+      "title": "Various Artists - Cam On Tinh Yeu (2002)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22793,11 +22917,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-dam-vinh-hung-ky-tuc-xa-chieu-vang-em/11%20-%20Doc%20Tau%20Saxo%20-%20Tu%20Gia%20Mua%20Dong.flac",
           "mp3": "https://archive.org/download/04-dam-vinh-hung-ky-tuc-xa-chieu-vang-em/11%20-%20Doc%20Tau%20Saxo%20-%20Tu%20Gia%20Mua%20Dong.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Cam On Tinh Yeu (2002) [FLAC]"
     },
     {
       "id": "user-07-my-linh-chieu-dong-matxcova",
-      "title": "Phu Quang - 30 tinh khuc Phu Quang (CD2) (2009) [FLAC]",
+      "title": "Phu Quang - 30 tinh khuc Phu Quang (CD2) (2009)",
       "creator": "Phu Quang",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22880,11 +23005,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/07-my-linh-chieu-dong-matxcova/15%20-%20Quang%20Ly-%20Pho%20cu%20cua%20toi.FLAC",
           "mp3": "https://archive.org/download/07-my-linh-chieu-dong-matxcova/15%20-%20Quang%20Ly-%20Pho%20cu%20cua%20toi.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Phu Quang - 30 tinh khuc Phu Quang (CD2) (2009) [FLAC]"
     },
     {
       "id": "user-02-tuyet-thanh-im-lang-dem-ha-noi",
-      "title": "Various Artists - CD Phu Quang (2010) [FLAC]",
+      "title": "Various Artists - CD Phu Quang (2010)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -22947,11 +23073,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/02-tuyet-thanh-im-lang-dem-ha-noi/11%20-%20Playback%20-%20Chieu%20Khong%20Em.flac",
           "mp3": "https://archive.org/download/02-tuyet-thanh-im-lang-dem-ha-noi/11%20-%20Playback%20-%20Chieu%20Khong%20Em.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - CD Phu Quang (2010) [FLAC]"
     },
     {
       "id": "user-11.-tat-nuoc-dau-dinh-top-ca",
-      "title": "Various Artists - Phố Xuân (2001) [FLAC]",
+      "title": "Various Artists - Phố Xuân (2001)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23014,11 +23141,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/11.-tat-nuoc-dau-dinh-top-ca/11.%20Tat%20Nuoc%20Dau%20Dinh%20-%20Top%20Ca.flac",
           "mp3": "https://archive.org/download/11.-tat-nuoc-dau-dinh-top-ca/11.%20Tat%20Nuoc%20Dau%20Dinh%20-%20Top%20Ca.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Phố Xuân (2001) [FLAC]"
     },
     {
       "id": "user-01.-chim-sao-ngay-xua-quang-linh",
-      "title": "Various Artists - Chieu Ha Vang - Tuyen Tap Nhung Ca Khuc Tru Tinh [WAV]",
+      "title": "Various Artists - Chieu Ha Vang - Tuyen Tap Nhung Ca Khuc Tru Tinh",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23076,11 +23204,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/01.-chim-sao-ngay-xua-quang-linh/10.%20Chieu%20Ha%20Vang%20-%20Ngoc%20Son.wav",
           "mp3": "https://archive.org/download/01.-chim-sao-ngay-xua-quang-linh/10.%20Chieu%20Ha%20Vang%20-%20Ngoc%20Son.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Chieu Ha Vang - Tuyen Tap Nhung Ca Khuc Tru Tinh [WAV]"
     },
     {
       "id": "user-09-den-khuya",
-      "title": "Vo Thuong - Tinh Khuc Tran Thien Thanh & Lam Phuong - CD2 (2011) [FLAC]",
+      "title": "Vo Thuong - Tinh Khuc Tran Thien Thanh & Lam Phuong - CD2 (2011)",
       "creator": "Vo Thuong",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23153,11 +23282,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-den-khuya/13%20-%20Giot%20Le%20Sau.flac",
           "mp3": "https://archive.org/download/09-den-khuya/13%20-%20Giot%20Le%20Sau.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Vo Thuong - Tinh Khuc Tran Thien Thanh & Lam Phuong - CD2 (2011) [FLAC]"
     },
     {
       "id": "user-12-anh-ve-voi-em",
-      "title": "Vo Thuong - Tinh Khuc Tran Thien Thanh & Lam Phuong - CD1 (2011) [FLAC]",
+      "title": "Vo Thuong - Tinh Khuc Tran Thien Thanh & Lam Phuong - CD1 (2011)",
       "creator": "Vo Thuong",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23235,11 +23365,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/12-anh-ve-voi-em/14%20-%20Don%20Vang%20Chieu%20Xuan.flac",
           "mp3": "https://archive.org/download/12-anh-ve-voi-em/14%20-%20Don%20Vang%20Chieu%20Xuan.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Vo Thuong - Tinh Khuc Tran Thien Thanh & Lam Phuong - CD1 (2011) [FLAC]"
     },
     {
       "id": "user-05.-toi-ve-voi-toi-lan-anh",
-      "title": "Lan Anh - Que Huong Tuoi Tho [WAV]",
+      "title": "Lan Anh - Que Huong Tuoi Tho",
       "creator": "Lan Anh",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23292,12 +23423,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/05.-toi-ve-voi-toi-lan-anh/09.Toi%20Van%20Hat%20-%20Lan%20Anh.wav",
           "mp3": "https://archive.org/download/05.-toi-ve-voi-toi-lan-anh/09.Toi%20Van%20Hat%20-%20Lan%20Anh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Lan Anh - Que Huong Tuoi Tho [WAV]"
     },
     {
       "id": "user-09-dieu-chua-noi-karaoke",
-      "title": "Vafaco-Nhu Y Toc Tien [WAV]",
-      "creator": "Vafaco-Nhu Y Toc Tien [WAV]",
+      "title": "Vafaco-Nhu Y Toc Tien",
+      "creator": "Vafaco-Nhu Y Toc Tien",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
       "category": "nhac-vang",
@@ -23354,11 +23486,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-dieu-chua-noi-karaoke/10-H%C3%A8%20%C4%91%E1%BA%BFn-Karaoke.wav",
           "mp3": "https://archive.org/download/09-dieu-chua-noi-karaoke/10-H%C3%A8%20%C4%91%E1%BA%BFn-Karaoke.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Vafaco-Nhu Y Toc Tien [WAV]"
     },
     {
       "id": "user-04-tieng-coi-trong-suong-dem",
-      "title": "Bang Nhac Tre: Van Khanh - Vol 2 - Dem phuong Nam nghe cau ho Hue [WAV]",
+      "title": "Bang Nhac Tre: Van Khanh - Vol 2 - Dem phuong Nam nghe cau ho Hue",
       "creator": "Bang Nhac Tre: Van Khanh",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23416,11 +23549,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-tieng-coi-trong-suong-dem/10%20-%20Goi%20Hue%20Than%20Yeu.wav",
           "mp3": "https://archive.org/download/04-tieng-coi-trong-suong-dem/10%20-%20Goi%20Hue%20Than%20Yeu.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Bang Nhac Tre: Van Khanh - Vol 2 - Dem phuong Nam nghe cau ho Hue [WAV]"
     },
     {
       "id": "user-15-ngoc-anh-romance-1",
-      "title": "Phu Quang - 30 tinh khuc Phu Quang (CD1) (2009) [FLAC]",
+      "title": "Phu Quang - 30 tinh khuc Phu Quang (CD1) (2009)",
       "creator": "Phu Quang",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23503,11 +23637,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/15-ngoc-anh-romance-1/15%20-%20Ngoc%20Anh-%20Romance%201.FLAC",
           "mp3": "https://archive.org/download/15-ngoc-anh-romance-1/15%20-%20Ngoc%20Anh-%20Romance%201.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Phu Quang - 30 tinh khuc Phu Quang (CD1) (2009) [FLAC]"
     },
     {
       "id": "user-02-goc-mit",
-      "title": "Asia 044 - AVT Hai Ngoai (1994) [WAV]",
+      "title": "Asia 044 - AVT Hai Ngoai (1994)",
       "creator": "Asia 044",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23550,12 +23685,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/02-goc-mit/07-Ba%20Nguoi%20Tho%20Kheo.wav",
           "mp3": "https://archive.org/download/02-goc-mit/07-Ba%20Nguoi%20Tho%20Kheo.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Asia 044 - AVT Hai Ngoai (1994) [WAV]"
     },
     {
       "id": "user-03.-la-thu-xuan-phu",
-      "title": "Ben Thanh-Mat Biec (2007) [WAV]",
-      "creator": "Ben Thanh-Mat Biec (2007) [WAV]",
+      "title": "Ben Thanh-Mat Biec (2007)",
+      "creator": "Ben Thanh-Mat Biec (2007)",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
       "category": "nhac-vang",
@@ -23612,11 +23748,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/03.-la-thu-xuan-phu/10.%20Tinh%20Khuc%20Cho%20Em%20-%20Nguyen%20Thao.wav",
           "mp3": "https://archive.org/download/03.-la-thu-xuan-phu/10.%20Tinh%20Khuc%20Cho%20Em%20-%20Nguyen%20Thao.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Ben Thanh-Mat Biec (2007) [WAV]"
     },
     {
       "id": "user-06-manh-quynh-phi-nhung-don-xuan-nay-nho-xuan-xua-tan-nhac-chau-ky-vong-co-manh-quynh",
-      "title": "Various Artists - Xuan Hop Mat (2005) [FLAC] {TNCD343}",
+      "title": "Various Artists - Xuan Hop Mat (2005)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23689,11 +23826,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/06-manh-quynh-phi-nhung-don-xuan-nay-nho-xuan-xua-tan-nhac-chau-ky-vong-co-manh-quynh/13%20-%20Hop%20Ca%20-%20Ly%20Ruou%20Mung%20%28Pham%20Dinh%20Chuong%29.flac",
           "mp3": "https://archive.org/download/06-manh-quynh-phi-nhung-don-xuan-nay-nho-xuan-xua-tan-nhac-chau-ky-vong-co-manh-quynh/13%20-%20Hop%20Ca%20-%20Ly%20Ruou%20Mung%20%28Pham%20Dinh%20Chuong%29.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Xuan Hop Mat (2005) [FLAC] {TNCD343}"
     },
     {
       "id": "user-11-giao-linh-cau-chuyen-dau-nam",
-      "title": "Various Artists - Xuan Di Le Chua (1988) [FLAC] {LVCD157}",
+      "title": "Various Artists - Xuan Di Le Chua (1988)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23761,11 +23899,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/11-giao-linh-cau-chuyen-dau-nam/12%20-%20Carol%20Kim%20-%20Mua%20Xuan%20Tren%20Cao.flac",
           "mp3": "https://archive.org/download/11-giao-linh-cau-chuyen-dau-nam/12%20-%20Carol%20Kim%20-%20Mua%20Xuan%20Tren%20Cao.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Xuan Di Le Chua (1988) [FLAC] {LVCD157}"
     },
     {
       "id": "user-07-nha-ca-khuc-nhac-ngay-xuan",
-      "title": "Various Artists - Xuan Ca (2004) [FLAC]",
+      "title": "Various Artists - Xuan Ca (2004)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23833,11 +23972,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/07-nha-ca-khuc-nhac-ngay-xuan/12%20-%20Hop%20Ca%20-%20Xuan%20Hop%20Mat.flac",
           "mp3": "https://archive.org/download/07-nha-ca-khuc-nhac-ngay-xuan/12%20-%20Hop%20Ca%20-%20Xuan%20Hop%20Mat.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Xuan Ca (2004) [FLAC]"
     },
     {
       "id": "user-10-quang-binh-ru-em-mua-xuan",
-      "title": "Various Artists - Uoc Nguyen Dau Xuan (1991) [FLAC] {LVCD189}",
+      "title": "Various Artists - Uoc Nguyen Dau Xuan (1991)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23895,11 +24035,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/10-quang-binh-ru-em-mua-xuan/10%20-%20Quang%20Binh%20-%20Ru%20Em%20Mua%20Xuan.flac",
           "mp3": "https://archive.org/download/10-quang-binh-ru-em-mua-xuan/10%20-%20Quang%20Binh%20-%20Ru%20Em%20Mua%20Xuan.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Uoc Nguyen Dau Xuan (1991) [FLAC] {LVCD189}"
     },
     {
       "id": "user-08-ho-hoang-yen-lam-nhat-tien-xin-thoi-gian-qua-mau-co-lang-gieng",
-      "title": "Various Artists - Nhung Kiep Hoa Xuan (2008) [FLAC] {AsiaCD261}",
+      "title": "Various Artists - Nhung Kiep Hoa Xuan (2008)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -23962,11 +24103,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/08-ho-hoang-yen-lam-nhat-tien-xin-thoi-gian-qua-mau-co-lang-gieng/11%20-%20Bich%20Van%2C%20Anh%20Minh%2C%20Thuy%20Huong%20%26%20Hop%20Ca%20-%20Lien%20Khuc%20Be%20Mac-%20Xuan%20Ca%2C%20Don%20Xuan%20%26%20Xuan%20Nghe%20Si%20Hanh%20Khuc.flac",
           "mp3": "https://archive.org/download/08-ho-hoang-yen-lam-nhat-tien-xin-thoi-gian-qua-mau-co-lang-gieng/11%20-%20Bich%20Van%2C%20Anh%20Minh%2C%20Thuy%20Huong%20%26%20Hop%20Ca%20-%20Lien%20Khuc%20Be%20Mac-%20Xuan%20Ca%2C%20Don%20Xuan%20%26%20Xuan%20Nghe%20Si%20Hanh%20Khuc.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Nhung Kiep Hoa Xuan (2008) [FLAC] {AsiaCD261}"
     },
     {
       "id": "user-02-thanh-mai-ai-len-xu-hoa-anh-dao",
-      "title": "Various Artists - Mua Xuan Do Co Em (1999) [FLAC]",
+      "title": "Various Artists - Mua Xuan Do Co Em (1999)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24049,11 +24191,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/02-thanh-mai-ai-len-xu-hoa-anh-dao/15%20-%20Ngoc%20Bich%20-%20Xuan%20Mien%20Nam.flac",
           "mp3": "https://archive.org/download/02-thanh-mai-ai-len-xu-hoa-anh-dao/15%20-%20Ngoc%20Bich%20-%20Xuan%20Mien%20Nam.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Mua Xuan Do Co Em (1999) [FLAC]"
     },
     {
       "id": "user-14-thanh-thao-tet-nguyen-dan",
-      "title": "Various Artists - Hat cho xuan tuyet voi (2007) [FLAC]",
+      "title": "Various Artists - Hat cho xuan tuyet voi (2007)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24131,11 +24274,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/14-thanh-thao-tet-nguyen-dan/14%20-%20Thanh%20Thao%20-%20Tet%20Nguyen%20dan.flac",
           "mp3": "https://archive.org/download/14-thanh-thao-tet-nguyen-dan/14%20-%20Thanh%20Thao%20-%20Tet%20Nguyen%20dan.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Hat cho xuan tuyet voi (2007) [FLAC]"
     },
     {
       "id": "user-11.-song-hien-luong",
-      "title": "TTBNTRE - Cam Tu - Ngot Ngao Khuc Hat Mien Trung [WAV]",
+      "title": "Cam Tu - Ngot Ngao Khuc Hat Mien Trung",
       "creator": "TTBNTRE",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24198,11 +24342,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/11.-song-hien-luong/11.%20Song%20Hien%20Luong.wav",
           "mp3": "https://archive.org/download/11.-song-hien-luong/11.%20Song%20Hien%20Luong.mp3"
         }
-      ]
+      ],
+      "originalTitle": "TTBNTRE - Cam Tu - Ngot Ngao Khuc Hat Mien Trung [WAV]"
     },
     {
       "id": "user-09-ban-tinh-cuoi-hat-voi-nhom-be-nu-mpu",
-      "title": "Thai Hoa - Mua Xuan Dau Tien - Vol.9 (2011) [FLAC]",
+      "title": "Thai Hoa - Mua Xuan Dau Tien - Vol.9 (2011)",
       "creator": "Thai Hoa",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24260,11 +24405,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-ban-tinh-cuoi-hat-voi-nhom-be-nu-mpu/10%20-%20Dem%20Cuoi%20Cung.flac",
           "mp3": "https://archive.org/download/09-ban-tinh-cuoi-hat-voi-nhom-be-nu-mpu/10%20-%20Dem%20Cuoi%20Cung.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thai Hoa - Mua Xuan Dau Tien - Vol.9 (2011) [FLAC]"
     },
     {
       "id": "user-08-noi-trong-len-nui-rung-oi-hoang-van",
-      "title": "Thu Hien - Cau ho ben bo Hien Luong (2008) [FLAC]",
+      "title": "Thu Hien - Cau ho ben bo Hien Luong (2008)",
       "creator": "Thu Hien",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24322,11 +24468,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/08-noi-trong-len-nui-rung-oi-hoang-van/10%20-%20Cuoc%20doi%20van%20dep%20sao%20%2C%20Phan%20Huynh%20Dieu%2C%20tho%20Duong%20Huong%20Ly.flac",
           "mp3": "https://archive.org/download/08-noi-trong-len-nui-rung-oi-hoang-van/10%20-%20Cuoc%20doi%20van%20dep%20sao%20%2C%20Phan%20Huynh%20Dieu%2C%20tho%20Duong%20Huong%20Ly.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thu Hien - Cau ho ben bo Hien Luong (2008) [FLAC]"
     },
     {
       "id": "user-thanglong-ut-mai-sao-khong-la-bai-ca-wav",
-      "title": "THANGLONG - Ut Mai - Sao Khong La Bai Ca [WAV]",
+      "title": "Ut Mai - Sao Khong La Bai Ca",
       "creator": "THANGLONG",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24379,11 +24526,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/thanglong-ut-mai-sao-khong-la-bai-ca-wav/Track09.wav",
           "mp3": "https://archive.org/download/thanglong-ut-mai-sao-khong-la-bai-ca-wav/Track09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "THANGLONG - Ut Mai - Sao Khong La Bai Ca [WAV]"
     },
     {
       "id": "user-01-top-ca-nam-hon-vong-phu-1-2-3",
-      "title": "SaiGon Audio - Various Artists - Mau thoi gian Vol.03 - Co hang ca phe (1936-1954) (1998)",
+      "title": "Various Artists - Mau thoi gian Vol.03 - Co hang ca phe (1936-1954) (1998)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24441,11 +24589,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/01-top-ca-nam-hon-vong-phu-1-2-3/10%20-%20Nhat%20Sinh%20-%20Son%20nu%20ca.wav",
           "mp3": "https://archive.org/download/01-top-ca-nam-hon-vong-phu-1-2-3/10%20-%20Nhat%20Sinh%20-%20Son%20nu%20ca.mp3"
         }
-      ]
+      ],
+      "originalTitle": "SaiGon Audio - Various Artists - Mau thoi gian Vol.03 - Co hang ca phe (1936-1954) (1998)"
     },
     {
       "id": "user-03-chau-khanh-ha-cau-chuyen-dau-nam-tran-thien-thanh",
-      "title": "Various Artists - Mua Xuan Dau Tien (2002) [FLAC]",
+      "title": "Various Artists - Mua Xuan Dau Tien (2002)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24513,7 +24662,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/03-chau-khanh-ha-cau-chuyen-dau-nam-tran-thien-thanh/12%20-%205%20Dong%20Ke%20-%20Happy%20New%20Year%20%28ABBA%29.flac",
           "mp3": "https://archive.org/download/03-chau-khanh-ha-cau-chuyen-dau-nam-tran-thien-thanh/12%20-%205%20Dong%20Ke%20-%20Happy%20New%20Year%20%28ABBA%29.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Mua Xuan Dau Tien (2002) [FLAC]"
     },
     {
       "id": "user-06.-trang-son-cuoc-canh-han-cam-ly",
@@ -24579,7 +24729,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "user-09-lk-lang-nghe-mua-xuan-ve-xuan-da-ve-ngay-tet-que-em",
-      "title": "Various Artists - Mai cho em mua xuan (2009) [FLAC] {PNPhim}",
+      "title": "Various Artists - Mai cho em mua xuan (2009)",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24632,11 +24782,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-lk-lang-nghe-mua-xuan-ve-xuan-da-ve-ngay-tet-que-em/09%20-%20LK%20Lang%20nghe%20mua%20xuan%20ve%20-%20Xuan%20da%20ve%2C%20Ngay%20Tet%20que%20em.flac",
           "mp3": "https://archive.org/download/09-lk-lang-nghe-mua-xuan-ve-xuan-da-ve-ngay-tet-que-em/09%20-%20LK%20Lang%20nghe%20mua%20xuan%20ve%20-%20Xuan%20da%20ve%2C%20Ngay%20Tet%20que%20em.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Mai cho em mua xuan (2009) [FLAC] {PNPhim}"
     },
     {
       "id": "user-11.-dau-chan-ky-niem-ho-quang-8",
-      "title": "Anh Tho & Ho Quang 8 - Suot doi tinh khac sau (2013) [FLAC]",
+      "title": "Anh Tho & Ho Quang 8 - Suot doi tinh khac sau (2013)",
       "creator": "Anh Tho & Ho Quang 8",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24704,11 +24855,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/11.-dau-chan-ky-niem-ho-quang-8/12.%20ChuyenTau%20Que%20Huong%20-%20Ho%20Quang%208%20Ft%20Anh%20Tho.flac",
           "mp3": "https://archive.org/download/11.-dau-chan-ky-niem-ho-quang-8/12.%20ChuyenTau%20Que%20Huong%20-%20Ho%20Quang%208%20Ft%20Anh%20Tho.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Anh Tho & Ho Quang 8 - Suot doi tinh khac sau (2013) [FLAC]"
     },
     {
       "id": "user-10-qua-ngo-nha-em-vinh-su-co-phuong",
-      "title": "Thu Hien - Tinh tham duyen que (1996) [FLAC]",
+      "title": "Thu Hien - Tinh tham duyen que (1996)",
       "creator": "Thu Hien",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -24771,7 +24923,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/10-qua-ngo-nha-em-vinh-su-co-phuong/11%20-%20Gia%20ban%20%2C%20Quan%20ho%20Bac%20Ninh.flac",
           "mp3": "https://archive.org/download/10-qua-ngo-nha-em-vinh-su-co-phuong/11%20-%20Gia%20ban%20%2C%20Quan%20ho%20Bac%20Ninh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thu Hien - Tinh tham duyen que (1996) [FLAC]"
     },
     {
       "id": "user-08-luu-but-ngay-xanh-bang-tam",
@@ -24904,7 +25057,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "user-saigon-audio-hoa-tau-co-nhac-cung-thuong-hoa-dieu-2-wav",
-      "title": "Saigon Audio - Hoa Tau Co Nhac Cung Thuong Hoa Dieu 2 (2000) (WAV)",
+      "title": "Hoa Tau Co Nhac Cung Thuong Hoa Dieu 2 (2000)",
       "creator": "Hoa Tau Co Nhac Cung Thuong Hoa Dieu 2",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25047,11 +25200,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/saigon-audio-hoa-tau-co-nhac-cung-thuong-hoa-dieu-2-wav/Track27.wav",
           "mp3": "https://archive.org/download/saigon-audio-hoa-tau-co-nhac-cung-thuong-hoa-dieu-2-wav/Track27.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Saigon Audio - Hoa Tau Co Nhac Cung Thuong Hoa Dieu 2 (2000) (WAV)"
     },
     {
       "id": "user-07.-tu-giong-hat-em",
-      "title": "CD Phuong Linh - Tieng Hot Tu Bui Man Gai (2013)",
+      "title": "Phuong Linh - Tieng Hot Tu Bui Man Gai (2013)",
       "creator": "CD Phuong Linh",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25109,11 +25263,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/07.-tu-giong-hat-em/10.%20Loi%20Cuoi%20Cho%20Anh.mp3",
           "mp3": "https://archive.org/download/07.-tu-giong-hat-em/10.%20Loi%20Cuoi%20Cho%20Anh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CD Phuong Linh - Tieng Hot Tu Bui Man Gai (2013)"
     },
     {
       "id": "user-06.-buon-minh-en",
-      "title": "Ben Thanh AV - Khanh Anh - Em Mo Trang Muoi Sau (2013)",
+      "title": "Khanh Anh - Em Mo Trang Muoi Sau (2013)",
       "creator": "Ben Thanh AV",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25156,11 +25311,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/06.-buon-minh-en/07.%20Noi%20Buon%20Hoa%20Phuong.mp3",
           "mp3": "https://archive.org/download/06.-buon-minh-en/07.%20Noi%20Buon%20Hoa%20Phuong.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Ben Thanh AV - Khanh Anh - Em Mo Trang Muoi Sau (2013)"
     },
     {
       "id": "user-tieng-hat-viet-cd-dam-vinh-hung-buoc-chan-mua-xuan-wav",
-      "title": "Tieng Hat Viet CD - Dam Vinh Hung - Buoc Chan Mua Xuan (2008) [WAV]",
+      "title": "Dam Vinh Hung - Buoc Chan Mua Xuan (2008)",
       "creator": "Tieng Hat Viet CD",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25228,11 +25384,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/tieng-hat-viet-cd-dam-vinh-hung-buoc-chan-mua-xuan-wav/Track12.wav",
           "mp3": "https://archive.org/download/tieng-hat-viet-cd-dam-vinh-hung-buoc-chan-mua-xuan-wav/Track12.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Tieng Hat Viet CD - Dam Vinh Hung - Buoc Chan Mua Xuan (2008) [WAV]"
     },
     {
       "id": "user-01-bai-khong-ten-so-7",
-      "title": "Bang Kieu - Vol.9 - Vu Thanh An (2011) [FLAC] {TNCD}",
+      "title": "Bang Kieu - Vol.9 - Vu Thanh An (2011)",
       "creator": "Bang Kieu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25295,11 +25452,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/01-bai-khong-ten-so-7/11%20-%20Mot%20Lan%20Nao%20Cho%20Toi%20Gap%20Lai%20Em.flac",
           "mp3": "https://archive.org/download/01-bai-khong-ten-so-7/11%20-%20Mot%20Lan%20Nao%20Cho%20Toi%20Gap%20Lai%20Em.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Bang Kieu - Vol.9 - Vu Thanh An (2011) [FLAC] {TNCD}"
     },
     {
       "id": "user-10-con-mai-tieng-hat-toi",
-      "title": "Dan Truong - Tuyet Mua He (2011) [FLAC] (L2Bits)",
+      "title": "Dan Truong - Tuyet Mua He (2011)",
       "creator": "Dan Truong",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25367,11 +25525,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/10-con-mai-tieng-hat-toi/12%20-%20Can%20Moi%20Tinh%20Con%20Dau.flac",
           "mp3": "https://archive.org/download/10-con-mai-tieng-hat-toi/12%20-%20Can%20Moi%20Tinh%20Con%20Dau.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Dan Truong - Tuyet Mua He (2011) [FLAC] (L2Bits)"
     },
     {
       "id": "user-09-bai-ngoi-ca-tinh-yeu",
-      "title": "Bang Kieu - Vol.8 - Lai Gan Hon Anh (2011) [FLAC]",
+      "title": "Bang Kieu - Vol.8 - Lai Gan Hon Anh (2011)",
       "creator": "Bang Kieu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25429,11 +25588,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-bai-ngoi-ca-tinh-yeu/10%20-%20Em%20la%20tat%20ca.FLAC",
           "mp3": "https://archive.org/download/09-bai-ngoi-ca-tinh-yeu/10%20-%20Em%20la%20tat%20ca.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Bang Kieu - Vol.8 - Lai Gan Hon Anh (2011) [FLAC]"
     },
     {
       "id": "user-vinh-tam-vol-5-hoa-tau-guitar-chuyen-tinh-buon-nhung-tinh-khuc-pham-duy-wav",
-      "title": "Vinh Tam - Vol. 5 - Hoa Tau Guitar - Chuyen Tinh Buon...Nhung Tinh Khuc Pham Duy [WAV]",
+      "title": "Vinh Tam - Vol. 5 - Hoa Tau Guitar - Chuyen Tinh Buon...Nhung Tinh Khuc Pham Duy",
       "creator": "Vinh Tam",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25491,11 +25651,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vinh-tam-vol-5-hoa-tau-guitar-chuyen-tinh-buon-nhung-tinh-khuc-pham-duy-wav/10-Track10.wav",
           "mp3": "https://archive.org/download/vinh-tam-vol-5-hoa-tau-guitar-chuyen-tinh-buon-nhung-tinh-khuc-pham-duy-wav/10-Track10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Vinh Tam - Vol. 5 - Hoa Tau Guitar - Chuyen Tinh Buon...Nhung Tinh Khuc Pham Duy [WAV]"
     },
     {
       "id": "user-13-mai-mai-ben-em",
-      "title": "Duong Trieu Vu - The Best Of Duong Trieu Vu (2011) [FLAC] (L2Bits)",
+      "title": "Duong Trieu Vu - The Best Of Duong Trieu Vu (2011)",
       "creator": "Duong Trieu Vu",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25593,11 +25754,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/13-mai-mai-ben-em/18%20-%20Ban%20Tinh%20Ca%20Mua%20Dong.flac",
           "mp3": "https://archive.org/download/13-mai-mai-ben-em/18%20-%20Ban%20Tinh%20Ca%20Mua%20Dong.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Duong Trieu Vu - The Best Of Duong Trieu Vu (2011) [FLAC] (L2Bits)"
     },
     {
       "id": "user-06-cho-vua-long-em-dam-vinh-hung",
-      "title": "Dam Vinh Hung - Da Khuc Cho Tinh Nhan 2 - Qua Con Me-CD2 [WAV]",
+      "title": "Dam Vinh Hung - Da Khuc Cho Tinh Nhan 2 - Qua Con Me-CD2",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25650,11 +25812,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/06-cho-vua-long-em-dam-vinh-hung/09-Phan%20To%20Tam-Dam%20Vinh%20Hung.wav",
           "mp3": "https://archive.org/download/06-cho-vua-long-em-dam-vinh-hung/09-Phan%20To%20Tam-Dam%20Vinh%20Hung.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Dam Vinh Hung - Da Khuc Cho Tinh Nhan 2 - Qua Con Me-CD2 [WAV]"
     },
     {
       "id": "user-09-han-mac-tu-dam-vinh-hung",
-      "title": "Dam Vinh Hung - Da Khuc Cho Tinh Nhan 2 - Qua Con Me-CD1 [WAV]",
+      "title": "Dam Vinh Hung - Da Khuc Cho Tinh Nhan 2 - Qua Con Me-CD1",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25707,11 +25870,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-han-mac-tu-dam-vinh-hung/09-Han%20Mac%20Tu-Dam%20Vinh%20Hung.wav",
           "mp3": "https://archive.org/download/09-han-mac-tu-dam-vinh-hung/09-Han%20Mac%20Tu-Dam%20Vinh%20Hung.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Dam Vinh Hung - Da Khuc Cho Tinh Nhan 2 - Qua Con Me-CD1 [WAV]"
     },
     {
       "id": "user-13-dem-dong-thai-chau",
-      "title": "Dam Vinh Hung & Hong Ngoc - Mua Noel Do [WAV]",
+      "title": "Dam Vinh Hung & Hong Ngoc - Mua Noel Do",
       "creator": "Dam Vinh Hung & Hong Ngoc",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25789,11 +25953,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/13-dem-dong-thai-chau/14%20-%20Feliznavida%20%28New%20Version%29%20-%20Dam%20Vinh%20Hung.wav",
           "mp3": "https://archive.org/download/13-dem-dong-thai-chau/14%20-%20Feliznavida%20%28New%20Version%29%20-%20Dam%20Vinh%20Hung.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Dam Vinh Hung & Hong Ngoc - Mua Noel Do [WAV]"
     },
     {
       "id": "user-09-chim-trang-mo-coi-cam-ly-dan-truong",
-      "title": "Cam Ly - Vol.6 - Nguoi Nho Khong Nguoi...Em Se La Nguoi Ra Di [WAV]",
+      "title": "Cam Ly - Vol.6 - Nguoi Nho Khong Nguoi...Em Se La Nguoi Ra Di",
       "creator": "Cam Ly",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25861,11 +26026,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-chim-trang-mo-coi-cam-ly-dan-truong/12-Chim%20Trang%20Mo%20Coi-Karaoke.wav",
           "mp3": "https://archive.org/download/09-chim-trang-mo-coi-cam-ly-dan-truong/12-Chim%20Trang%20Mo%20Coi-Karaoke.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly - Vol.6 - Nguoi Nho Khong Nguoi...Em Se La Nguoi Ra Di [WAV]"
     },
     {
       "id": "user-04-huong-ngoc-lan",
-      "title": "Various Artists - 20 Tinh Khuc Hay Nhat The Ky 20 - Collection 1 [WAV]",
+      "title": "Various Artists - 20 Tinh Khuc Hay Nhat The Ky 20 - Collection 1",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -25973,11 +26139,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/04-huong-ngoc-lan/20-%20Dung%20Noi%20Voi%20Em%20-%20My%20Hanh.wav",
           "mp3": "https://archive.org/download/04-huong-ngoc-lan/20-%20Dung%20Noi%20Voi%20Em%20-%20My%20Hanh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - 20 Tinh Khuc Hay Nhat The Ky 20 - Collection 1 [WAV]"
     },
     {
       "id": "user-phuong-thanh-vol.-2-khi-giac-mo-ve-2002-09-lk-remix",
-      "title": "Phuong Thanh Vol.02 - Khi Giac Mo Ve (2002) [FLAC] (HQM)",
+      "title": "Phuong Thanh Vol.02 - Khi Giac Mo Ve (2002)",
       "creator": "Phuong Thanh Vol.02",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -26045,11 +26212,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/phuong-thanh-vol.-2-khi-giac-mo-ve-2002-09-lk-remix/Phuong%20Thanh%20-%20Vol.2%20Khi%20Giac%20Mo%20Ve%202002%2012%20LK%20Remix%20%28Hoa%20tau%293.FLAC",
           "mp3": "https://archive.org/download/phuong-thanh-vol.-2-khi-giac-mo-ve-2002-09-lk-remix/Phuong%20Thanh%20-%20Vol.2%20Khi%20Giac%20Mo%20Ve%202002%2012%20LK%20Remix%20%28Hoa%20tau%293.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Phuong Thanh Vol.02 - Khi Giac Mo Ve (2002) [FLAC] (HQM)"
     },
     {
       "id": "user-thanglong-pham-phuong-thao-loi-ru-dat-nuoc-wav",
-      "title": "THANGLONG - Pham Phuong Thao - Loi Ru Dat Nuoc [WAV]",
+      "title": "Pham Phuong Thao - Loi Ru Dat Nuoc",
       "creator": "THANGLONG",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -26102,11 +26270,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/thanglong-pham-phuong-thao-loi-ru-dat-nuoc-wav/Track09.wav",
           "mp3": "https://archive.org/download/thanglong-pham-phuong-thao-loi-ru-dat-nuoc-wav/Track09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "THANGLONG - Pham Phuong Thao - Loi Ru Dat Nuoc [WAV]"
     },
     {
       "id": "user-03-phuong-thanh-nho-sai-gon",
-      "title": "Various Artists - Minh Khang & Nhung Nguoi Ban - Ky Uc (2012) [FLAC] {Minh Khang Communication, Inc}",
+      "title": "Various Artists - Minh Khang & Nhung Nguoi Ban - Ky Uc (2012) {Minh Khang Communication, Inc}",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -26189,11 +26358,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/03-phuong-thanh-nho-sai-gon/15%20-%20Mai%20Trang%20SMDH%20-%20Bosanova.flac",
           "mp3": "https://archive.org/download/03-phuong-thanh-nho-sai-gon/15%20-%20Mai%20Trang%20SMDH%20-%20Bosanova.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Minh Khang & Nhung Nguoi Ban - Ky Uc (2012) [FLAC] {Minh Khang Communication, Inc}"
     },
     {
       "id": "user-01-lk-khong-bao-gio-quen-anh-dung-noi-xa-nhau-thanh-thao-quang-linh",
-      "title": "Thanh Thao - Hoang Tu Trong Mo (2011) [WAV]",
+      "title": "Thanh Thao - Hoang Tu Trong Mo (2011)",
       "creator": "Thanh Thao",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -26261,11 +26431,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/01-lk-khong-bao-gio-quen-anh-dung-noi-xa-nhau-thanh-thao-quang-linh/12%20-%20Tup%20Leu%20Ly%20Tuong%20-%20Thanh%20Thao_Dan%20Truong.wav",
           "mp3": "https://archive.org/download/01-lk-khong-bao-gio-quen-anh-dung-noi-xa-nhau-thanh-thao-quang-linh/12%20-%20Tup%20Leu%20Ly%20Tuong%20-%20Thanh%20Thao_Dan%20Truong.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Thanh Thao - Hoang Tu Trong Mo (2011) [WAV]"
     },
     {
       "id": "user-07.-cat-bui-tinh-xa",
-      "title": "Tran Manh Tuan - Hoa Tau Tinh Khuc Trinh Cong Son...Nhu Canh Vac Bay (2012) [WAV]",
+      "title": "Tran Manh Tuan - Hoa Tau Tinh Khuc Trinh Cong Son...Nhu Canh Vac Bay (2012)",
       "creator": "Tran Manh Tuan",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -26318,11 +26489,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/07.-cat-bui-tinh-xa/09.%20Ru%20Tinh.wav",
           "mp3": "https://archive.org/download/07.-cat-bui-tinh-xa/09.%20Ru%20Tinh.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Tran Manh Tuan - Hoa Tau Tinh Khuc Trinh Cong Son...Nhu Canh Vac Bay (2012) [WAV]"
     },
     {
       "id": "user-09-chieu-dong-nguyen-khang",
-      "title": "Various Artists - Ban Tinh Ca Mua Dong 1 [WAV]",
+      "title": "Various Artists - Ban Tinh Ca Mua Dong 1",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -26380,11 +26552,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/09-chieu-dong-nguyen-khang/10-%20Gia%20Tu%20Mua%20Dong%20-%20Ngoc%20Lan.wav",
           "mp3": "https://archive.org/download/09-chieu-dong-nguyen-khang/10-%20Gia%20Tu%20Mua%20Dong%20-%20Ngoc%20Lan.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Ban Tinh Ca Mua Dong 1 [WAV]"
     },
     {
       "id": "user-16-ganh-tuong-tu-phuong-thanh",
-      "title": "Various Artists - 20 Tinh Khuc Hay Nhat The Ky 20 - Collection 2 [WAV]",
+      "title": "Various Artists - 20 Tinh Khuc Hay Nhat The Ky 20 - Collection 2",
       "creator": "Various Artists",
       "year": "",
       "note": "Vietnamese CD from the Việt Nam Bằng A G+C archive.org shelf.",
@@ -26492,7 +26665,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/16-ganh-tuong-tu-phuong-thanh/20-%20Mua%20Trong%20Mat%20Em%20-%20Bao%20Phuc.wav",
           "mp3": "https://archive.org/download/16-ganh-tuong-tu-phuong-thanh/20-%20Mua%20Trong%20Mat%20Em%20-%20Bao%20Phuc.mp3"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - 20 Tinh Khuc Hay Nhat The Ky 20 - Collection 2 [WAV]"
     },
     {
       "id": "acct-vn-audiophile-cincinnati-symphony-orchestra-tchaikovsky-1812-overture-op-4",
@@ -26818,7 +26992,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10",
-      "title": "CoBaoDieu-TieuChauNhuQuynh_mp3",
+      "title": "CoBaoDieu-TieuChauNhuQuynh",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -26846,7 +27020,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-05",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cobaodieu-tieuchaunhuquynh-mp3-33ef10/track-05.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CoBaoDieu-TieuChauNhuQuynh_mp3"
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-tcs-80017a",
@@ -27630,7 +27805,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe",
-      "title": "Acoustic Cafe - For Your Tears (2009) [FLAC]",
+      "title": "Acoustic Cafe - For Your Tears (2009)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -27686,7 +27861,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Boribat (보리밭)",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-acoustic-cafe-for-your-tears-2009-flac-7fb6fe/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Acoustic Cafe - For Your Tears (2009) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-aia-ghitaleminhson-e737bb",
@@ -28137,7 +28313,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa",
-      "title": "Bandari - Bandari 20th Anniversary Collection(2010) [ape]",
+      "title": "Bandari - Bandari 20th Anniversary Collection(2010)",
       "creator": "2010.20thAnniversaryCollection",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -28205,12 +28381,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-15",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-bandari-relax-cds-2010-20thanniversarycollect-bf3cfa/track-15.flac"
         }
-      ]
+      ],
+      "originalTitle": "Bandari - Bandari 20th Anniversary Collection(2010) [ape]"
     },
     {
       "id": "nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-b1c103",
       "title": "Sax Moods - Capture The Spirit",
-      "creator": "Blowing Free - Sax Moods - Capture The Spirit (1995-1996) (2CD) [FLAC]",
+      "creator": "Blowing Free - Sax Moods - Capture The Spirit (1995-1996) (2CD)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -28429,7 +28606,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e",
-      "title": "Elsa_L_essentiel_1986-1993",
+      "title": "Elsa L essentiel 1986-1993",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -28441,7 +28618,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-01",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-elsa-l-essentiel-1986-1993-2c0e9e/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "Elsa_L_essentiel_1986-1993"
     },
     {
       "id": "nhac-khong-loi-chuyentinhbuon-guitarvinhtam-00c5e5",
@@ -28891,7 +29069,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-francis-goya-francis-goya-the-sound-of-latin--7ce1a8",
-      "title": "Francis Goya - The sound of Latin Guitar (2004) [FLAC]",
+      "title": "Francis Goya - The sound of Latin Guitar (2004)",
       "creator": "Francis Goya",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -28971,7 +29149,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "O' Cangaceiro",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-francis-goya-francis-goya-the-sound-of-latin--7ce1a8/track-18.flac"
         }
-      ]
+      ],
+      "originalTitle": "Francis Goya - The sound of Latin Guitar (2004) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-francis-goya-grand-collection-66f169",
@@ -29075,7 +29254,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoa-tau-asia-golden-cha-cha-cha-1993-asiacd04-7d2465",
-      "title": "Hoa Tau - Asia Golden Cha Cha Cha (1993) [AsiaCD049]",
+      "title": "Hoa Tau - Asia Golden Cha Cha Cha (1993)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -29099,7 +29278,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "LK Cha Cha Cha 4",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-asia-golden-cha-cha-cha-1993-asiacd04-7d2465/track-04.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa Tau - Asia Golden Cha Cha Cha (1993) [AsiaCD049]"
     },
     {
       "id": "nhac-khong-loi-goitenbonmua-hoatauguitarkimtuan-7ad8b2",
@@ -29265,7 +29445,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoa-tau-golden-cha-cha-cha-2-2002-asiacd-169--2ab33a",
-      "title": "Hoa tau - Golden Cha Cha Cha 2 (2002) [AsiaCD 169 - Various Artists]",
+      "title": "Hoa tau - Golden Cha Cha Cha 2 (2002)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -29289,7 +29469,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Medley 4",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-golden-cha-cha-cha-2-2002-asiacd-169--2ab33a/track-04.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa tau - Golden Cha Cha Cha 2 (2002) [AsiaCD 169 - Various Artists]"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-lien-khuc-rumba-1995-nha-ca-22-c8e98d",
@@ -29321,7 +29502,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoa-tau-guitare-trung-nghia-2-1998-lvcd046-b859f9",
-      "title": "Hoa tau - Guitare Trung Nghia 2 (1998) [LVCD046]",
+      "title": "Hoa tau - Guitare Trung Nghia 2 (1998)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -29377,7 +29558,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitare-trung-nghia-2-1998-lvcd046-b859f9/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa tau - Guitare Trung Nghia 2 (1998) [LVCD046]"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-guitare-latin-cd-2-35d01a",
@@ -29465,7 +29647,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoa-tau-lien-khuc-disco-chachacha-1996-sai-go-c3c8fa",
-      "title": "Hoa Tau - Lien Khuc Disco Chachacha (1996) [Sai Gon Vafaco]",
+      "title": "Hoa Tau - Lien Khuc Disco Chachacha (1996)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -29489,7 +29671,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Liên khúc Disco 2",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-lien-khuc-disco-chachacha-1996-sai-go-c3c8fa/track-04.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa Tau - Lien Khuc Disco Chachacha (1996) [Sai Gon Vafaco]"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-janine-jansen-beau-soir-itamar-golan--9e0c47",
@@ -29865,7 +30048,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoa-tau-bolero-guitar-saxo-co-hang-xom-2010-f-4a1e43",
-      "title": "Hoa Tau Bolero Guitar & Saxo - Co Hang Xom (2010) [FLAC]",
+      "title": "Hoa Tau Bolero Guitar & Saxo - Co Hang Xom (2010)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -29913,11 +30096,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Duyen Kiep",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-bolero-guitar-saxo-co-hang-xom-2010-f-4a1e43/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa Tau Bolero Guitar & Saxo - Co Hang Xom (2010) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-xuan-hieu-saxophonist-vol-7-hay-ve-da-e0a8c6",
-      "title": "Hoa tau - Xuan Hieu Saxophonist - Vol.7 - Hay Ve Day Ben Anh (2007) [Ben Thanh Audio]",
+      "title": "Hoa tau - Xuan Hieu Saxophonist - Vol.7 - Hay Ve Day Ben Anh (2007)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -29961,7 +30145,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Thương nhau ngày mưa",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-xuan-hieu-saxophonist-vol-7-hay-ve-da-e0a8c6/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa tau - Xuan Hieu Saxophonist - Vol.7 - Hay Ve Day Ben Anh (2007) [Ben Thanh Audio]"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-the-concert-noel-1997-vafaco-a59303",
@@ -30125,7 +30310,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoa-tau-with-effects-sensesurround-54-cha-cha-f75e89",
-      "title": "Hoa Tau - With Effects SenseSurround - 54 Cha Cha Cha - Non-Stop  (1996)",
+      "title": "Hoa Tau - With Effects SenseSurround - 54 Cha Cha Cha - Non-Stop (1996)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -30349,7 +30534,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "The Savage",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-with-effects-sensesurround-54-cha-cha-f75e89/track-54.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa Tau - With Effects SenseSurround - 54 Cha Cha Cha - Non-Stop  (1996)"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-tranh-sao-bau-hai-phuong-vol-5-tinh-c-08f132",
@@ -30473,8 +30659,8 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-irina-kircher-classical-guitar-masterpieces-2-073801",
-      "title": "Irina Kircher - Classical Guitar Masterpieces (2003) [FLAC]",
-      "creator": "Irina Kircher - Classical Guitar Masterpieces (2003) [FLAC]",
+      "title": "Irina Kircher - Classical Guitar Masterpieces (2003)",
+      "creator": "Irina Kircher - Classical Guitar Masterpieces (2003)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -30525,7 +30711,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Isaac Albeniz - Espana OP. 165 II - Tango",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-irina-kircher-classical-guitar-masterpieces-2-073801/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Irina Kircher - Classical Guitar Masterpieces (2003) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-imlang-saxophoneletanquoc-0330a1",
@@ -30787,8 +30974,8 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-ricardo-blasco-maria-patica-classical-guitar--378f73",
-      "title": "Ricardo Blasco & Maria Patica - Classical Guitar Concert Hall Recital (2003) [FLAC]",
-      "creator": "Ricardo Blasco _ Maria Patica - Classical Guitar Concert Hall Recital (2003) [FLAC]",
+      "title": "Ricardo Blasco & Maria Patica - Classical Guitar Concert Hall Recital (2003)",
+      "creator": "Ricardo Blasco Maria Patica - Classical Guitar Concert Hall Recital (2003)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -30859,7 +31046,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "A Extremadura - Gamborena",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ricardo-blasco-maria-patica-classical-guitar--378f73/track-16.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ricardo Blasco & Maria Patica - Classical Guitar Concert Hall Recital (2003) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-richard-clayderman-zodiacal-symphony-1988-bb75fa",
@@ -31307,7 +31495,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--9c62a8",
-      "title": "A Nod Is As Good As A Wink...To A Blind Horse...",
+      "title": "A Nod Is As Good As A Wink...To A Blind Horse",
       "creator": "Faces",
       "year": "1971",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -31351,7 +31539,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "That's All You Need",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--9c62a8/track-09.m4a"
         }
-      ]
+      ],
+      "originalTitle": "A Nod Is As Good As A Wink...To A Blind Horse..."
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--60a307",
@@ -32215,7 +32404,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--2e7aa8",
-      "title": "Songs in the Key of Life [CD 1]",
+      "title": "Songs in the Key of Life (CD 1)",
       "creator": "Stevie Wonder",
       "year": "1976",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -32263,11 +32452,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ordinary Pain",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--2e7aa8/track-10.m4a"
         }
-      ]
+      ],
+      "originalTitle": "Songs in the Key of Life [CD 1]"
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--9fd27c",
-      "title": "Songs In The Key Of Life [CD 2]",
+      "title": "Songs In The Key Of Life (CD 2)",
       "creator": "Stevie Wonder",
       "year": "1976",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -32319,7 +32509,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Easy Goin' Evening (My Mama's Call)",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--9fd27c/track-11.m4a"
         }
-      ]
+      ],
+      "originalTitle": "Songs In The Key Of Life [CD 2]"
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--f0876b",
@@ -32427,7 +32618,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-secret-garden-secret-garden-fairytales-highli-6d191c",
-      "title": "Secret Garden - Fairytales - Highlights From Secret Garden [1998]",
+      "title": "Secret Garden - Fairytales - Highlights From Secret Garden (1998)",
       "creator": "Secret Garden",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -32439,7 +32630,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-01",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-secret-garden-fairytales-highli-6d191c/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "Secret Garden - Fairytales - Highlights From Secret Garden [1998]"
     },
     {
       "id": "nhac-khong-loi-sibelius-5-cds-sibelius-obras-orquestales-bar-ab9335",
@@ -32487,7 +32679,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-seri-vicente-antonio-de-lucena-armando-tatis--fefb90",
-      "title": "Seri Vicente, Antonio De Lucena, Armando Tatis - Classical Guiter Favorites (2003) [FLAC]",
+      "title": "Seri Vicente, Antonio De Lucena, Armando Tatis - Classical Guiter Favorites (2003)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -32539,11 +32731,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Spanish Ballad (Romance Anonimo)",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-seri-vicente-antonio-de-lucena-armando-tatis--fefb90/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Seri Vicente, Antonio De Lucena, Armando Tatis - Classical Guiter Favorites (2003) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-secret-garden-secret-garden-winter-poem-2011--a76bf1",
-      "title": "Secret Garden - Winter Poem (2011) [FLAC] {VTMT-HQM}",
+      "title": "Secret Garden - Winter Poem (2011)",
       "creator": "Secret Garden",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -32595,7 +32788,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Suite (Prelude, Intermezzo, Polka, Air, Interlude, Hymn)",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-secret-garden-secret-garden-winter-poem-2011--a76bf1/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Secret Garden - Winter Poem (2011) [FLAC] {VTMT-HQM}"
     },
     {
       "id": "nhac-khong-loi-sibelius-5-cds-sibelius-sinf-no-1-y-no-4-barb-7ca59a",
@@ -32699,7 +32893,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-tong-son-hoa-tau-harmonica-nhung-tinh-khuc-kh-d504f1",
-      "title": "Tong Son - Hoa Tau Harmonica - Nhung Tinh Khuc Kho Quen (2004) [FLAC] {HQM}",
+      "title": "Tong Son - Hoa Tau Harmonica - Nhung Tinh Khuc Kho Quen (2004)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -32751,7 +32945,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Sai Gon Dep Lam (Y Van)",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-tong-son-hoa-tau-harmonica-nhung-tinh-khuc-kh-d504f1/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tong Son - Hoa Tau Harmonica - Nhung Tinh Khuc Kho Quen (2004) [FLAC] {HQM}"
     },
     {
       "id": "nhac-khong-loi-sibelius-5-cds-sibelius-sinf-no-2-y-no-3-barb-a4f52b",
@@ -33012,7 +33207,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-khong-loi-various-artists-ghibli-piano-collection-2012--c8d5db",
       "title": "Ghibli Piano Collection [Disc 2]",
-      "creator": "Various Artists - Ghibli Piano Collection (2012) {3CDs - YEM Media}  [FLAC]",
+      "creator": "Various Artists - Ghibli Piano Collection (2012) {3CDs - YEM Media}",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -33083,7 +33278,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-various-artists-saxophone-golden-best-2012-fl-bc607a",
-      "title": "Various Artists - Saxophone Golden Best (2012) [FLAC]",
+      "title": "Various Artists - Saxophone Golden Best (2012)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -33155,11 +33350,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Mr. Lonely",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-saxophone-golden-best-2012-fl-bc607a/track-16.flac"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Saxophone Golden Best (2012) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-various-artists-wedding-music-1999-flac-33ffc3",
-      "title": "Various Artists - Wedding Music (1999) [FLAC]",
+      "title": "Various Artists - Wedding Music (1999)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -33259,11 +33455,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Hornpipe",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-various-artists-wedding-music-1999-flac-33ffc3/track-23.flac"
         }
-      ]
+      ],
+      "originalTitle": "Various Artists - Wedding Music (1999) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-guitar-lex-vandyke-the-hi-fi-sound-of-latin-g-23ea2c",
-      "title": "[Guitar]Lex Vandyke - The HI-FI sound of Latin Guitar",
+      "title": "Lex Vandyke - The HI-FI sound of Latin Guitar",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -33275,11 +33472,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-01",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-hi-fi-sound-of-latin-g-23ea2c/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "[Guitar]Lex Vandyke - The HI-FI sound of Latin Guitar"
     },
     {
       "id": "nhac-khong-loi-guitar-lex-vandyke-this-is-it-other-great-mic-d093d5",
-      "title": "[Guitar] Lex Vandyke - This Is It & Other Great Michael Jackson Songs [2009] [FLAC]",
+      "title": "Lex Vandyke - This Is It & Other Great Michael Jackson Songs (2009)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -33291,7 +33489,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-01",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-this-is-it-other-great-mic-d093d5/track-01.flac"
         }
-      ]
+      ],
+      "originalTitle": "[Guitar] Lex Vandyke - This Is It & Other Great Michael Jackson Songs [2009] [FLAC]"
     },
     {
       "id": "nhac-viet-nam-anh-tho-anh-tho-viet-hoan-uon-cong-giot-nang-2-05501f",
@@ -33343,7 +33542,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6",
-      "title": "[Guitar] Lex Vandyke - The Latin Sound of Lex Vandyke - Concierto de Aranjuez",
+      "title": "Lex Vandyke - The Latin Sound of Lex Vandyke - Concierto de Aranjuez",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -33441,7 +33640,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-18.wav",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-khong-loi-guitar-lex-vandyke-the-latin-sound-of-lex-van-53a8c6/track-18.mp3"
         }
-      ]
+      ],
+      "originalTitle": "[Guitar] Lex Vandyke - The Latin Sound of Lex Vandyke - Concierto de Aranjuez"
     },
     {
       "id": "nhac-viet-nam-bang-kieu-vol-2-anh-se-nho-mai-30e00c",
@@ -34156,7 +34356,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ben-thanh-av-tac-gia-tac-pham-tinh-yeu-kho-que-33b89a",
-      "title": "Ben Thanh AV - Tac gia tac pham - Tinh yeu kho quen",
+      "title": "Tac gia tac pham - Tinh yeu kho quen",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34220,11 +34420,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 14",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-av-tac-gia-tac-pham-tinh-yeu-kho-que-33b89a/track-14.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ben Thanh AV - Tac gia tac pham - Tinh yeu kho quen"
     },
     {
       "id": "nhac-viet-nam-ben-thanh-av-various-artists-vi-mot-the-gioi-n-bd548c",
-      "title": "Ben Thanh AV - Various Artists - Vi Mot The Gioi Ngay Mai (2003)",
+      "title": "Various Artists - Vi Mot The Gioi Ngay Mai (2003)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34276,11 +34477,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-av-various-artists-vi-mot-the-gioi-n-bd548c/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ben Thanh AV - Various Artists - Vi Mot The Gioi Ngay Mai (2003)"
     },
     {
       "id": "nhac-viet-nam-ben-thanh-av-various-hon-nhien-d82107",
-      "title": "Ben Thanh AV - Various - Hon Nhien",
+      "title": "Various - Hon Nhien",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34328,7 +34530,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Nguoi Yeu Oi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-av-various-hon-nhien-d82107/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ben Thanh AV - Various - Hon Nhien"
     },
     {
       "id": "nhac-viet-nam-benxuaxua-utmai-91074f",
@@ -34384,7 +34587,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-bich-hong-mua-xuan-dau-tien-2012-hang-phim-tre-7c61a1",
-      "title": "Bich Hong - Mua Xuan Dau Tien (2012) [Hang Phim Tre]",
+      "title": "Bich Hong - Mua Xuan Dau Tien (2012)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34420,7 +34623,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Về Quê",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bich-hong-mua-xuan-dau-tien-2012-hang-phim-tre-7c61a1/track-07.flac"
         }
-      ]
+      ],
+      "originalTitle": "Bich Hong - Mua Xuan Dau Tien (2012) [Hang Phim Tre]"
     },
     {
       "id": "nhac-viet-nam-benxua-honghanhv2-11e5db",
@@ -34481,7 +34685,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-anh-tho-anh-tho-vol-2-nhu-ta-co-the-thang-long-0f0ad0",
-      "title": "Anh Tho - Vol.2 - Nhu ta co the - [Thang Long Audio]",
+      "title": "Anh Tho - Vol.2 - Nhu ta co the",
       "creator": "Anh Tho",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -34525,7 +34729,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Thang Ba Tay Nguyen",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anh-tho-anh-tho-vol-2-nhu-ta-co-the-thang-long-0f0ad0/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Anh Tho - Vol.2 - Nhu ta co the - [Thang Long Audio]"
     },
     {
       "id": "nhac-viet-nam-bienmantinhanh-hoquang8-c79a36",
@@ -34994,7 +35199,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-bang-kieu-cds-bang-kieu-ngo-vang-xon-xao-2000--007d47",
-      "title": "Bang Kieu - Ngo Vang Xon Xao (2000) [Hang Phim Giai Phong]",
+      "title": "Bang Kieu - Ngo Vang Xon Xao (2000)",
       "creator": "Bằng Kiều CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35042,11 +35247,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-10",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-bang-kieu-ngo-vang-xon-xao-2000--007d47/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Bang Kieu - Ngo Vang Xon Xao (2000) [Hang Phim Giai Phong]"
     },
     {
       "id": "nhac-viet-nam-bang-kieu-cds-bang-kieu-lam-truong-co-be-mat-n-f8fe6b",
-      "title": "Bang Kieu & Lam Truong - Co Be Mat Nai (1999) [Saigon Audio]",
+      "title": "Bang Kieu & Lam Truong - Co Be Mat Nai (1999)",
       "creator": "Bằng Kiều CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35094,7 +35300,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Mua Va Nuoc Mat",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-bang-kieu-lam-truong-co-be-mat-n-f8fe6b/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Bang Kieu & Lam Truong - Co Be Mat Nai (1999) [Saigon Audio]"
     },
     {
       "id": "nhac-viet-nam-bovo-tuanhiep-e55c87",
@@ -35217,7 +35424,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-bang-kieu-cds-bang-kieu-nhung-tinh-khuc-chon-l-b36811",
-      "title": "Bang Kieu - Nhung Tinh Khuc Chon Loc - Xin Dung Quay Lai (2010) [TNCD474]",
+      "title": "Bang Kieu - Nhung Tinh Khuc Chon Loc - Xin Dung Quay Lai (2010)",
       "creator": "Bằng Kiều CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35277,7 +35484,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Tinh yeu cho em /vivo per lei",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-bang-kieu-nhung-tinh-khuc-chon-l-b36811/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Bang Kieu - Nhung Tinh Khuc Chon Loc - Xin Dung Quay Lai (2010) [TNCD474]"
     },
     {
       "id": "nhac-viet-nam-bang-kieu-cds-tncd449-bang-kieu-minh-tuyet-7be04a",
@@ -35397,7 +35605,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-bang-kieu-cds-tncd474-xin-dung-quay-lai-bang-k-5d4441",
-      "title": "TNCD474 -  XIN DUNG QUAY LAI - Bang kieu",
+      "title": "TNCD474 - XIN DUNG QUAY LAI - Bang kieu",
       "creator": "Bằng Kiều CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35457,7 +35665,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-13",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bang-kieu-cds-tncd474-xin-dung-quay-lai-bang-k-5d4441/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "TNCD474 -  XIN DUNG QUAY LAI - Bang kieu"
     },
     {
       "id": "nhac-viet-nam-bang-kieu-cds-bang-kieu-vol7-nhac-yeu-cau-7f6fe2",
@@ -35529,7 +35738,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-buon-trong-ky--f78869",
-      "title": "Cam Ly & Quoc Dai - Buon Trong Ky Niem [Ben Thanh AV]",
+      "title": "Cam Ly & Quoc Dai - Buon Trong Ky Niem",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35577,11 +35786,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Phut cuoi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-buon-trong-ky--f78869/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly & Quoc Dai - Buon Trong Ky Niem [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-nguoi-den-sau-sao-anh-r-8620d9",
-      "title": "Cam Ly - Nguoi Den Sau... Sao Anh Ra Di [Ben Thanh AV]",
+      "title": "Cam Ly - Nguoi Den Sau... Sao Anh Ra Di",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35629,7 +35839,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Đón xuân - Xuân đã về",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-nguoi-den-sau-sao-anh-r-8620d9/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly - Nguoi Den Sau... Sao Anh Ra Di [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-cali001-c580b4",
@@ -35757,7 +35968,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-tuyet-pham-hoa-cb5d14",
-      "title": "Cam Ly & Quoc Dai - Tuyet Pham Hoang Thi Tho - Thanh Son [Ben Thanh AV]",
+      "title": "Cam Ly & Quoc Dai - Tuyet Pham Hoang Thi Tho - Thanh Son",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35809,7 +36020,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Xuân đẹp làm sao",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-tuyet-pham-hoa-cb5d14/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly & Quoc Dai - Tuyet Pham Hoang Thi Tho - Thanh Son [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-dan-truong-em-la-hanh-p-1d1e53",
@@ -35869,7 +36081,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-tinh-khuc-minh-vy-chuye-7037e4",
-      "title": "Cam Ly - Tinh Khuc Minh Vy - Chuyen Chung Minh (2008) [TNCD415]",
+      "title": "Cam Ly - Tinh Khuc Minh Vy - Chuyen Chung Minh (2008)",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35921,11 +36133,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Giang Huong",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-tinh-khuc-minh-vy-chuye-7037e4/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly - Tinh Khuc Minh Vy - Chuyen Chung Minh (2008) [TNCD415]"
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-vol-10-em-se-quen-dem-c-652a96",
-      "title": "Cam Ly - Vol.10 - Em Se Quen - Dem Co Mua Roi (2007) [Kim Loi Studio]",
+      "title": "Cam Ly - Vol.10 - Em Se Quen - Dem Co Mua Roi (2007)",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -35973,11 +36186,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ngã ba tình",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-vol-10-em-se-quen-dem-c-652a96/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly - Vol.10 - Em Se Quen - Dem Co Mua Roi (2007) [Kim Loi Studio]"
     },
     {
       "id": "nhac-viet-nam-cam-van-thien-duong-mong-manh-1998-phuong-nam--36e693",
-      "title": "Cam Van - Thien Duong Mong Manh (1998) [Phuong Nam Phim]",
+      "title": "Cam Van - Thien Duong Mong Manh (1998)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -36025,7 +36239,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Đóa hoa vô thường",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-van-thien-duong-mong-manh-1998-phuong-nam--36e693/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Van - Thien Duong Mong Manh (1998) [Phuong Nam Phim]"
     },
     {
       "id": "nhac-viet-nam-cam-van-2013-tinh-khuc-80-10aa2b",
@@ -36085,7 +36300,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-noi-buon-chim-sao-xin-m-1dbf85",
-      "title": "Cam Ly -Noi buon chim sao - Xin mot lan thoi [Kim Loi Studio]",
+      "title": "Cam Ly -Noi buon chim sao - Xin mot lan thoi",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -36141,7 +36356,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Bien Tinh Yeu",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-noi-buon-chim-sao-xin-m-1dbf85/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly -Noi buon chim sao - Xin mot lan thoi [Kim Loi Studio]"
     },
     {
       "id": "nhac-viet-nam-camly-quocdai-nhonguoiyeu-3d9357",
@@ -36383,7 +36599,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cau-chuyen-cua-i-moan-giac-mo-chapi-2011-thang-39c6d2",
-      "title": "Cau chuyen cua I Moan - Giac mo Chapi (2011) [Thang Long Audio]",
+      "title": "Cau chuyen cua I Moan - Giac mo Chapi (2011)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -36439,7 +36655,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ngọn lửa Cao Nguyên",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cau-chuyen-cua-i-moan-giac-mo-chapi-2011-thang-39c6d2/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cau chuyen cua I Moan - Giac mo Chapi (2011) [Thang Long Audio]"
     },
     {
       "id": "nhac-viet-nam-canhhoayeu-thachthao-d13aaf",
@@ -37056,7 +37273,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cheo-thu-huyen-dung-dinh-yem-dao-2007-ho-guom--812754",
-      "title": "Cheo - Thu Huyen - Dung Dinh Yem Dao (2007) [Ho Guom AV]",
+      "title": "Cheo - Thu Huyen - Dung Dinh Yem Dao (2007)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -37104,7 +37321,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Đủng đỉnh yếm đào",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cheo-thu-huyen-dung-dinh-yem-dao-2007-ho-guom--812754/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cheo - Thu Huyen - Dung Dinh Yem Dao (2007) [Ho Guom AV]"
     },
     {
       "id": "nhac-viet-nam-cham-phamthuha-fd50a5",
@@ -37130,7 +37348,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cheo-phuong-may-vol-1-mot-net-cheo-que-2012-th-bf1e98",
-      "title": "Cheo - Phuong May - Vol.1 - Mot Net Cheo Que (2012) [Thang Long AV]",
+      "title": "Cheo - Phuong May - Vol.1 - Mot Net Cheo Que (2012)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -37178,7 +37396,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Đò Đưa",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cheo-phuong-may-vol-1-mot-net-cheo-que-2012-th-bf1e98/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cheo - Phuong May - Vol.1 - Mot Net Cheo Que (2012) [Thang Long AV]"
     },
     {
       "id": "nhac-viet-nam-chaydisongoi-phoducphuong-9cfe94",
@@ -37402,7 +37621,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cheo-thuy-linh-vol-2-yem-dao-2011-ho-guom-audi-431840",
-      "title": "Cheo - Thuy Linh - Vol.2 - Yem Dao (2011) [Ho Guom Audio]",
+      "title": "Cheo - Thuy Linh - Vol.2 - Yem Dao (2011)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -37450,7 +37669,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Chung Tay Xây Dựng Quê Hương",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cheo-thuy-linh-vol-2-yem-dao-2011-ho-guom-audi-431840/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cheo - Thuy Linh - Vol.2 - Yem Dao (2011) [Ho Guom Audio]"
     },
     {
       "id": "nhac-viet-nam-chaucd051-motlanlobuoc-12949a",
@@ -37900,7 +38120,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793",
-      "title": "ChoEmThoiChongChanh-PhamPhuongThao_WAV",
+      "title": "ChoEmThoiChongChanh-PhamPhuongThao",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -37958,7 +38178,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-10.wav",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-choemthoichongchanh-phamphuongthao-wav-6c3793/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "ChoEmThoiChongChanh-PhamPhuongThao_WAV"
     },
     {
       "id": "nhac-viet-nam-chonguoitinhlo-quanghaquachanan-d806d1",
@@ -38029,7 +38250,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c",
-      "title": "ChoMeChoEmVaChoToi-PhamPhuongThao WAV",
+      "title": "ChoMeChoEmVaChoToi-PhamPhuongThao",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -38087,7 +38308,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-10.wav",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chomechoemvachotoi-phamphuongthao-wav-970a6c/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "ChoMeChoEmVaChoToi-PhamPhuongThao WAV"
     },
     {
       "id": "nhac-viet-nam-chotnho-duongquochung-2a0500",
@@ -38931,7 +39153,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-3h-remix-cd1-3d1784",
-      "title": "Dam Vinh Hung - 3H Remix [CD1]",
+      "title": "Dam Vinh Hung - 3H Remix (CD1)",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -38995,7 +39217,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Dung Thuong Toi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-3h-remix-cd1-3d1784/track-14.flac"
         }
-      ]
+      ],
+      "originalTitle": "Dam Vinh Hung - 3H Remix [CD1]"
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-chuc-xuan-ben-em-m-e184a1",
@@ -40407,7 +40630,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoatau-emotionalhawaii-vol-2-e1e568",
-      "title": "HoaTau-EmotionalHawaii_Vol.2",
+      "title": "HoaTau-EmotionalHawaii Vol.2",
       "creator": "Nhac Khong Loi",
       "year": "2013",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -40471,7 +40694,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track14.",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoatau-emotionalhawaii-vol-2-e1e568/track-14.mp3"
         }
-      ]
+      ],
+      "originalTitle": "HoaTau-EmotionalHawaii_Vol.2"
     },
     {
       "id": "nhac-khong-loi-hoatau-lienkhucrumba-51147b",
@@ -40503,7 +40727,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoatau-emotionalhawaii-vol-1-d077c9",
-      "title": "HoaTau-EmotionalHawaii_Vol.1",
+      "title": "HoaTau-EmotionalHawaii Vol.1",
       "creator": "Nhac Khong Loi",
       "year": "2014",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -40567,7 +40791,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track14",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoatau-emotionalhawaii-vol-1-d077c9/track-14.mp3"
         }
-      ]
+      ],
+      "originalTitle": "HoaTau-EmotionalHawaii_Vol.1"
     },
     {
       "id": "nhac-khong-loi-hoatau-paulmauriat-bestofpaulmauriat-08b5fe",
@@ -41051,7 +41276,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cuoc-doi-van-dep-sao-hang-phim-tre-1993-84b47e",
-      "title": "Cuoc doi van dep sao {Hang phim Tre} (1993)",
+      "title": "Cuoc doi van dep sao (1993)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -41107,7 +41332,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Bai ca khong quyen {Pham Minh Tuan}",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cuoc-doi-van-dep-sao-hang-phim-tre-1993-84b47e/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cuoc doi van dep sao {Hang phim Tre} (1993)"
     },
     {
       "id": "nhac-khong-loi-secret-garden-secret-garden-inside-i-m-singin-dc66d3",
@@ -41391,7 +41617,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dan-truong-dan-truong-mua-tinh-yeu-ht-audio-60fb13",
-      "title": "Dan Truong - Mua Tinh Yeu [HT Audio]",
+      "title": "Dan Truong - Mua Tinh Yeu",
       "creator": "Dan Truong",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -41439,7 +41665,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Tâm Hồn Xao Động",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dan-truong-dan-truong-mua-tinh-yeu-ht-audio-60fb13/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Dan Truong - Mua Tinh Yeu [HT Audio]"
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-vung-troi-binh-yen-78125d",
@@ -41563,7 +41790,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dan-truong-dan-truong-vol-24-lo-duyen-roi-2011-6aa1c1",
-      "title": "Dan Truong - Vol.24 - Lo Duyen Roi (2011) [HT Production]",
+      "title": "Dan Truong - Vol.24 - Lo Duyen Roi (2011)",
       "creator": "Dan Truong",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -41623,7 +41850,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Anh Ba Khia",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dan-truong-dan-truong-vol-24-lo-duyen-roi-2011-6aa1c1/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Dan Truong - Vol.24 - Lo Duyen Roi (2011) [HT Production]"
     },
     {
       "id": "nhac-viet-nam-danhthuctamxuan-bangkieutranthuha-e4c946",
@@ -42188,7 +42416,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dihavina-xin-tra-no-nguoi-2001-90518a",
-      "title": "Dihavina-Xin Tra No Nguoi ( 2001)",
+      "title": "Xin Tra No Nguoi ( 2001)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -42240,7 +42468,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-11",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dihavina-xin-tra-no-nguoi-2001-90518a/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Dihavina-Xin Tra No Nguoi ( 2001)"
     },
     {
       "id": "nhac-viet-nam-diem-xua-noel-noel-30448d",
@@ -42321,7 +42550,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-doan-trang-am-ban-2007-phuong-nam-film-dihavin-872f6c",
-      "title": "Doan Trang - Am ban (2007) [Phuong Nam Film & Dihavina]",
+      "title": "Doan Trang - Am ban (2007)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -42385,7 +42614,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Chàng hát rong (Karaoke)",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-doan-trang-am-ban-2007-phuong-nam-film-dihavin-872f6c/track-14.flac"
         }
-      ]
+      ],
+      "originalTitle": "Doan Trang - Am ban (2007) [Phuong Nam Film & Dihavina]"
     },
     {
       "id": "nhac-viet-nam-doan-chuan-tu-linh-gui-gio-cho-may-ngan-bay-tt-557b3f",
@@ -43928,7 +44158,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-viet-nam-dam-vinh-hung-lam-sao-anh-biet-2014-flac-tad-d-68f1c8",
       "title": "Dam Vinh Hung - Lam Sao Anh Biet",
-      "creator": "Dam_Vinh_Hung_-_Lam_Sao_Anh_Biet_(2014)_[FLAC]_TAD",
+      "creator": "Dam Vinh Hung - Lam Sao Anh Biet (2014) TAD",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "vietnam-1975",
@@ -44507,7 +44737,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ho-ngoc-ha-ho-ngoc-ha-the-first-single-music-f-3dfa7e",
-      "title": "Ho Ngoc Ha - The First Single [Music Faces Entertainment]",
+      "title": "Ho Ngoc Ha - The First Single",
       "creator": "Ho Ngoc Ha",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -44531,11 +44761,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Upspin Album Version",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ho-ngoc-ha-ho-ngoc-ha-the-first-single-music-f-3dfa7e/track-04.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ho Ngoc Ha - The First Single [Music Faces Entertainment]"
     },
     {
       "id": "nhac-viet-nam-ho-ngoc-ha-ho-ngoc-ha-vol-4-khi-ta-yeu-nhau-20-e14102",
-      "title": "Ho Ngoc Ha - Vol.4 - Khi Ta Yeu Nhau (2008) [Music Faces]",
+      "title": "Ho Ngoc Ha - Vol.4 - Khi Ta Yeu Nhau (2008)",
       "creator": "Ho Ngoc Ha",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -44595,11 +44826,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Outro",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ho-ngoc-ha-ho-ngoc-ha-vol-4-khi-ta-yeu-nhau-20-e14102/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ho Ngoc Ha - Vol.4 - Khi Ta Yeu Nhau (2008) [Music Faces]"
     },
     {
       "id": "nhac-viet-nam-hay-yen-long-me-oi-hang-phim-tre-ddbe37",
-      "title": "Hay yen long me oi {Hang phim Tre}",
+      "title": "Hay yen long me oi",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -44663,11 +44895,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Bac dang cung chung chau hanh quan {Bonus}",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hay-yen-long-me-oi-hang-phim-tre-ddbe37/track-14.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hay yen long me oi {Hang phim Tre}"
     },
     {
       "id": "nhac-viet-nam-ho-trung-dung-ho-trung-dung-nho-2010-tuan-trin-229d85",
-      "title": "Ho Trung Dung - Nho... (2010) [Tuan Trinh]",
+      "title": "Ho Trung Dung - Nho... (2010)",
       "creator": "Ho Trung Dung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -44715,11 +44948,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Giấc mộng",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ho-trung-dung-ho-trung-dung-nho-2010-tuan-trin-229d85/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ho Trung Dung - Nho... (2010) [Tuan Trinh]"
     },
     {
       "id": "nhac-viet-nam-hien-thuc-email-tinh-yeu-phuong-nam-film-eb6289",
-      "title": "Hien Thuc - Email tinh yeu [Phuong Nam Film]",
+      "title": "Hien Thuc - Email tinh yeu",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -44775,7 +45009,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "E-Mail Tinh Yeu",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hien-thuc-email-tinh-yeu-phuong-nam-film-eb6289/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hien Thuc - Email tinh yeu [Phuong Nam Film]"
     },
     {
       "id": "nhac-viet-nam-hong-hanh-vol-3-que-minh-38c8ed",
@@ -44885,7 +45120,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ho-trung-dung-ho-trung-dung-hanh-phuc-2010-tua-4c1c47",
-      "title": "Ho Trung Dung - Hanh Phuc (2010) [Tuan Trinh]",
+      "title": "Ho Trung Dung - Hanh Phuc (2010)",
       "creator": "Ho Trung Dung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -44945,7 +45180,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Never Too Late",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ho-trung-dung-ho-trung-dung-hanh-phuc-2010-tua-4c1c47/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ho Trung Dung - Hanh Phuc (2010) [Tuan Trinh]"
     },
     {
       "id": "nhac-viet-nam-hong-nhung-hoang-viet-vol-1-tren-bien-que-huon-85f9e8",
@@ -45053,7 +45289,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-hong-nhung-hong-nhung-tam-ca-ao-trang-hat-mung-ec9fe0",
-      "title": "Hong Nhung & Tam Ca Ao Trang - Hat Mung Giang Sinh (1996) [Dihavina & Viettan Audio]",
+      "title": "Hong Nhung & Tam Ca Ao Trang - Hat Mung Giang Sinh (1996)",
       "creator": "Hong Nhung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -45113,7 +45349,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Born Of Mary (Instrumental)",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hong-nhung-hong-nhung-tam-ca-ao-trang-hat-mung-ec9fe0/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hong Nhung & Tam Ca Ao Trang - Hat Mung Giang Sinh (1996) [Dihavina & Viettan Audio]"
     },
     {
       "id": "nhac-viet-nam-hong-nhung-hong-nhung-vol-9-khu-vuon-yen-tinh--376654",
@@ -45169,7 +45406,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-hong-nhung-hong-nhung-vol-4-ru-tinh-viet-tan-s-13dc75",
-      "title": "Hong Nhung Vol.4 - Ru Tinh  [Viet Tan Studio ]",
+      "title": "Hong Nhung Vol.4 - Ru Tinh",
       "creator": "Hong Nhung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -45217,11 +45454,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Khuc Mua (Phu Quang)",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hong-nhung-hong-nhung-vol-4-ru-tinh-viet-tan-s-13dc75/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hong Nhung Vol.4 - Ru Tinh  [Viet Tan Studio ]"
     },
     {
       "id": "nhac-viet-nam-hong-nhung-hong-nhung-vol-6-ngay-khong-mua-200-281dd0",
-      "title": "Hong Nhung Vol.6 - Ngay khong mua [2001]  [Viet Tan Studio ]",
+      "title": "Hong Nhung Vol.6 - Ngay khong mua (2001)",
       "creator": "Hong Nhung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -45269,11 +45507,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Roi Co Luc",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-hong-nhung-hong-nhung-vol-6-ngay-khong-mua-200-281dd0/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hong Nhung Vol.6 - Ngay khong mua [2001]  [Viet Tan Studio ]"
     },
     {
       "id": "nhac-viet-nam-huynh-loi-viet-nam-que-huong-toi-2012-tuan-tri-6dcfc8",
-      "title": "Huynh Loi - Viet Nam Que Huong Toi (2012) [Tuan Trinh Productions]",
+      "title": "Huynh Loi - Viet Nam Que Huong Toi (2012)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -45321,7 +45560,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Việt Nam Quê Hương Tôi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-huynh-loi-viet-nam-que-huong-toi-2012-tuan-tri-6dcfc8/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Huynh Loi - Viet Nam Que Huong Toi (2012) [Tuan Trinh Productions]"
     },
     {
       "id": "nhac-viet-nam-ha-noi-niem-tin-va-hy-vong-cd-2-43bc13",
@@ -45751,7 +45991,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-lam-truong-lam-truong-tinh-thoi-xot-xa-1997-ha-8268c1",
-      "title": "Lam Truong - Tinh Thoi Xot Xa [1997] [Hang Phim Tre & Kim Loi Studio]",
+      "title": "Lam Truong - Tinh Thoi Xot Xa (1997)",
       "creator": "Lam truong",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -45799,7 +46039,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Vong Tay Nguoi Yeu",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lam-truong-lam-truong-tinh-thoi-xot-xa-1997-ha-8268c1/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Lam Truong - Tinh Thoi Xot Xa [1997] [Hang Phim Tre & Kim Loi Studio]"
     },
     {
       "id": "nhac-viet-nam-lang-thanhle-vol2-fc2a93",
@@ -45907,7 +46148,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-lam-truong-lam-truong-nguoi-yeu-toi-khoc-2011--8072f6",
-      "title": "Lam Truong - Nguoi Yeu Toi Khoc (2011) [Viet Tan Studio]",
+      "title": "Lam Truong - Nguoi Yeu Toi Khoc (2011)",
       "creator": "Lam truong",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -45955,7 +46196,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Tóc Mây",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-lam-truong-lam-truong-nguoi-yeu-toi-khoc-2011--8072f6/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Lam Truong - Nguoi Yeu Toi Khoc (2011) [Viet Tan Studio]"
     },
     {
       "id": "nhac-viet-nam-lan-song-xanh-vol-2-nhung-ca-khuc-duoc-yeu-thi-2bde84",
@@ -46104,7 +46346,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-le-quyen-le-quyen-acoustic-live-music-live-sou-8e47e7",
-      "title": "Le Quyen - Acoustic - Live Music Live Sound [Tuan Trinh Productions]",
+      "title": "Le Quyen - Acoustic - Live Music Live Sound",
       "creator": "Le Quyen",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46144,7 +46386,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Xa rồi tuổi thơ",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-le-quyen-acoustic-live-music-live-sou-8e47e7/track-08.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Acoustic - Live Music Live Sound [Tuan Trinh Productions]"
     },
     {
       "id": "nhac-viet-nam-le-hieu-le-hieu-vol-4-de-tron-doi-thuong-nho-2-c43847",
@@ -46208,7 +46451,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-le-hieu-le-hieu-vol-5-con-dau-cuoi-cung-2007-v-8bc057",
-      "title": "Le Hieu - Vol.5 - Con Dau Cuoi Cung (2007) [Viet Tan Studio ]",
+      "title": "Le Hieu - Vol.5 - Con Dau Cuoi Cung (2007)",
       "creator": "Le Hieu",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46256,11 +46499,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ngày mai em đi (Karaoke)",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-hieu-le-hieu-vol-5-con-dau-cuoi-cung-2007-v-8bc057/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Hieu - Vol.5 - Con Dau Cuoi Cung (2007) [Viet Tan Studio ]"
     },
     {
       "id": "nhac-viet-nam-le-quyen-le-quyen-tinh-khuc-yeu-thuong-2012-vi-acdd99",
-      "title": "Le Quyen - Tinh Khuc Yeu Thuong (2012) [Viet Tan Studio]",
+      "title": "Le Quyen - Tinh Khuc Yeu Thuong (2012)",
       "creator": "Le Quyen",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46316,11 +46560,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ánh Sáng Đời Tôi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-le-quyen-tinh-khuc-yeu-thuong-2012-vi-acdd99/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Tinh Khuc Yeu Thuong (2012) [Viet Tan Studio]"
     },
     {
       "id": "nhac-viet-nam-le-quyen-le-quyen-vol-1-giac-mo-co-that-2004-v-421daf",
-      "title": "Le Quyen - Vol.1 - Giac Mo Co That (2004) [Viet Tan Studio ]",
+      "title": "Le Quyen - Vol.1 - Giac Mo Co That (2004)",
       "creator": "Le Quyen",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46376,11 +46621,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Phut Giay Hanh Phuc- Le Quyen",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-le-quyen-vol-1-giac-mo-co-that-2004-v-421daf/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Vol.1 - Giac Mo Co That (2004) [Viet Tan Studio ]"
     },
     {
       "id": "nhac-viet-nam-le-quyen-le-quyen-khuc-tinh-xua-2-tra-lai-thoi-7bc135",
-      "title": "Le Quyen - Khuc Tinh Xua 2 - Tra Lai Thoi Gian (2011) [Viet Tan Studio]",
+      "title": "Le Quyen - Khuc Tinh Xua 2 - Tra Lai Thoi Gian (2011)",
       "creator": "Le Quyen",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46432,11 +46678,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Khong Gio Roi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-le-quyen-khuc-tinh-xua-2-tra-lai-thoi-7bc135/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Khuc Tinh Xua 2 - Tra Lai Thoi Gian (2011) [Viet Tan Studio]"
     },
     {
       "id": "nhac-viet-nam-le-quyen-cds-le-quyen-acoustic-2009-flac-l2bit-7d1e30",
-      "title": "Le Quyen - Acoustic (2009) {FLAC L2Bits}",
+      "title": "Le Quyen - Acoustic (2009)",
       "creator": "Le quyen CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46472,11 +46719,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Xa roi tuoi tho",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-cds-le-quyen-acoustic-2009-flac-l2bit-7d1e30/track-07.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Acoustic (2009) {FLAC L2Bits}"
     },
     {
       "id": "nhac-viet-nam-le-quyen-cds-le-quyen-giac-mo-co-that-2004-fla-5e2c3d",
-      "title": "Le Quyen - Giac Mo Co That (2004) [FLAC] (L2Bits)",
+      "title": "Le Quyen - Giac Mo Co That (2004)",
       "creator": "Le quyen CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46532,11 +46780,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Phut Giay Hanh Phuc",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-cds-le-quyen-giac-mo-co-that-2004-fla-5e2c3d/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Giac Mo Co That (2004) [FLAC] (L2Bits)"
     },
     {
       "id": "nhac-viet-nam-le-quyen-2011-de-nho-mot-thoi-ta-da-yeu-5ddfa9",
-      "title": "[2011] De Nho Mot Thoi Ta Da Yeu",
+      "title": "(2011) De Nho Mot Thoi Ta Da Yeu",
       "creator": "Le Quyen",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46580,11 +46829,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Hay Yeu That Long",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-2011-de-nho-mot-thoi-ta-da-yeu-5ddfa9/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "[2011] De Nho Mot Thoi Ta Da Yeu"
     },
     {
       "id": "nhac-viet-nam-le-quyen-cds-le-quyen-khuc-tinh-xua-2-tra-lai--ad700a",
-      "title": "Le Quyen - Khuc Tinh Xua 2 - Tra Lai Thoi Gian (2011) [FLAC] (L2Bits)",
+      "title": "Le Quyen - Khuc Tinh Xua 2 - Tra Lai Thoi Gian (2011)",
       "creator": "Le quyen CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46636,11 +46886,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Khong Gio Roi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-cds-le-quyen-khuc-tinh-xua-2-tra-lai--ad700a/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Khuc Tinh Xua 2 - Tra Lai Thoi Gian (2011) [FLAC] (L2Bits)"
     },
     {
       "id": "nhac-viet-nam-le-quyen-cds-le-quyen-de-nho-mot-thoi-ta-da-ye-14da4c",
-      "title": "Le Quyen - De Nho Mot Thoi Ta Da Yeu (2011) [FLAC] {Viettan} [L2Bits]",
+      "title": "Le Quyen - De Nho Mot Thoi Ta Da Yeu (2011)",
       "creator": "Le quyen CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46684,11 +46935,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Hay Yeu That Long",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-cds-le-quyen-de-nho-mot-thoi-ta-da-ye-14da4c/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - De Nho Mot Thoi Ta Da Yeu (2011) [FLAC] {Viettan} [L2Bits]"
     },
     {
       "id": "nhac-viet-nam-le-quyen-cds-le-quyen-tinh-khuc-yeu-thuong-201-2a6f22",
-      "title": "Le Quyen - Tinh Khuc Yeu Thuong (2012) [FLAC] {Viettan}",
+      "title": "Le Quyen - Tinh Khuc Yeu Thuong (2012)",
       "creator": "Le quyen CDs",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -46744,7 +46996,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Anh Sang Doi Toi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-le-quyen-cds-le-quyen-tinh-khuc-yeu-thuong-201-2a6f22/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Le Quyen - Tinh Khuc Yeu Thuong (2012) [FLAC] {Viettan}"
     },
     {
       "id": "nhac-viet-nam-mai-quoc-huy-vol7-kiep-tam-bad0f8",
@@ -47314,8 +47567,8 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-my-linh-vat-hat-loi-tinh-yeu-1996-flac-eliane--4fe173",
-      "title": "Eliane Elias - Made In Brazil (2015) [FLAC]",
-      "creator": "My Linh - Vat Hat Loi Tinh Yeu (1996) [FLAC]",
+      "title": "Eliane Elias - Made In Brazil (2015)",
+      "creator": "My Linh - Vat Hat Loi Tinh Yeu (1996)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "vietnam-1975",
@@ -47366,7 +47619,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "No Tabuleiro Da Baiana",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-my-linh-vat-hat-loi-tinh-yeu-1996-flac-eliane--4fe173/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Eliane Elias - Made In Brazil (2015) [FLAC]"
     },
     {
       "id": "nhac-viet-nam-my-linh-my-linh-toc-ngan-acoustic-mot-ngay-201-756681",
@@ -47646,7 +47900,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ngoc-khue-ngoc-khue-ben-bo-ao-nha-minh-2004-ho-b56b38",
-      "title": "Ngoc Khue - Ben Bo Ao Nha Minh (2004) [Ho Guom Audio]",
+      "title": "Ngoc Khue - Ben Bo Ao Nha Minh (2004)",
       "creator": "Ngoc Khue",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -47690,7 +47944,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Cap Ba La_Le Minh Son",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoc-khue-ngoc-khue-ben-bo-ao-nha-minh-2004-ho-b56b38/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ngoc Khue - Ben Bo Ao Nha Minh (2004) [Ho Guom Audio]"
     },
     {
       "id": "nhac-viet-nam-ngoc-quy-vol-2-hon-co-mo-xa-b61c60",
@@ -47862,7 +48117,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ngoc-son-ngoc-son-hanh-nguyen-ha-my-lien-khuc--a2626e",
-      "title": "Ngoc Son & Hanh Nguyen & Ha My - Lien Khuc Sac Mau Que Huong (2001) [Dong Hai Audio]",
+      "title": "Ngoc Son & Hanh Nguyen & Ha My - Lien Khuc Sac Mau Que Huong (2001)",
       "creator": "Ngoc Son",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -47886,7 +48141,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Untitled",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ngoc-son-ngoc-son-hanh-nguyen-ha-my-lien-khuc--a2626e/track-04.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ngoc Son & Hanh Nguyen & Ha My - Lien Khuc Sac Mau Que Huong (2001) [Dong Hai Audio]"
     },
     {
       "id": "nhac-viet-nam-ngoc-anh-phu-quang-vol-11-5f327d",
@@ -48473,7 +48729,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-nguyen-khang-nguyen-khang-vi-do-la-em-cd2-bien-50cf6e",
-      "title": "Nguyen Khang - Vi do la em - CD2 [Bien Tinh Music Collection 25]",
+      "title": "Nguyen Khang - Vi do la em - CD2",
       "creator": "Nguyen Khang",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -48521,7 +48777,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Dất Mơ",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguyen-khang-nguyen-khang-vi-do-la-em-cd2-bien-50cf6e/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Nguyen Khang - Vi do la em - CD2 [Bien Tinh Music Collection 25]"
     },
     {
       "id": "nhac-viet-nam-ngoisaobay-dantruong-ngoisaobay-dantruong-f6e6fa",
@@ -48812,7 +49069,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-nguyen-khang-nguyen-khang-vi-do-la-em-cd1-bien-f33205",
-      "title": "Nguyen Khang - Vi do la em - CD1 [Bien Tinh Music Collection 25]",
+      "title": "Nguyen Khang - Vi do la em - CD1",
       "creator": "Nguyen Khang",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -48860,7 +49117,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Phôi Pha",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nguyen-khang-nguyen-khang-vi-do-la-em-cd1-bien-f33205/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Nguyen Khang - Vi do la em - CD1 [Bien Tinh Music Collection 25]"
     },
     {
       "id": "nhac-viet-nam-nhatthuc1-tranthuha-20ed1a",
@@ -48911,7 +49169,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-nhactinhcd08-rangdongtrenquehuong-huonglanduyl-685003",
-      "title": "NhacTinhCD08-RangDongTrenQueHuong-HuongLanDuyLinh_mp3",
+      "title": "NhacTinhCD08-RangDongTrenQueHuong-HuongLanDuyLinh",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -48959,7 +49217,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-10",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhactinhcd08-rangdongtrenquehuong-huonglanduyl-685003/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "NhacTinhCD08-RangDongTrenQueHuong-HuongLanDuyLinh_mp3"
     },
     {
       "id": "nhac-viet-nam-nhac-xua-tuan-hung-vol7-221ec6",
@@ -48979,7 +49238,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-nhat-kim-anh-vol-4-nang-la-2010-ben-thanh-av-93aba0",
-      "title": "Nhat Kim Anh - Vol.4 - Nang La (2010) [Ben Thanh AV]",
+      "title": "Nhat Kim Anh - Vol.4 - Nang La (2010)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -49023,11 +49282,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Người trở lại",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhat-kim-anh-vol-4-nang-la-2010-ben-thanh-av-93aba0/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Nhat Kim Anh - Vol.4 - Nang La (2010) [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-nhu-la-tinh-yeu-ca-khuc-moi-hay-nhat-ben-thanh-6060ad",
-      "title": "Nhu la tinh yeu - Ca khuc moi hay nhat [Ben Thanh AV]",
+      "title": "Nhu la tinh yeu - Ca khuc moi hay nhat",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -49083,7 +49343,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Unknown",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhu-la-tinh-yeu-ca-khuc-moi-hay-nhat-ben-thanh-6060ad/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Nhu la tinh yeu - Ca khuc moi hay nhat [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-nhovequehuong-nguyentam-f35e48",
@@ -49419,7 +49680,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-nhung-nhac-pham-nguyen-tien-9b74dd",
-      "title": "V.A - Nhung nhac pham Nguyen Tien - Tieng que",
+      "title": "Various Artists – Nhung nhac pham Nguyen Tien - Tieng que",
       "creator": "Hong Hanh",
       "year": "2010",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -49479,7 +49740,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-13",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-nhung-nhac-pham-nguyen-tien-9b74dd/track-13.mp3"
         }
-      ]
+      ],
+      "originalTitle": "V.A - Nhung nhac pham Nguyen Tien - Tieng que"
     },
     {
       "id": "nhac-viet-nam-nhung-tinhkhuc-ns-nguyen-hong-thuan-d1c247",
@@ -52124,7 +52386,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-tinh-khuc-lam--ae4abd",
-      "title": "Cam Ly & Quoc Dai - Tinh Khuc Lam Phuong - Tinh Dep Nhu Mo (2012) [Ben Thanh AV]",
+      "title": "Cam Ly & Quoc Dai - Tinh Khuc Lam Phuong - Tinh Dep Nhu Mo (2012)",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -52172,7 +52434,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Xin Thời Gian Qua Mau",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-tinh-khuc-lam--ae4abd/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly & Quoc Dai - Tinh Khuc Lam Phuong - Tinh Dep Nhu Mo (2012) [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-chieunhoem-dinhnguyen-b741d5",
@@ -52709,7 +52972,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-sai-gon-audio-various-artists-chuong-trinh-ca--6d82d5",
-      "title": "Sai Gon Audio - Various Artists - Chuong Trinh Ca Co - Tinh Anh Ban Chieu (1999)",
+      "title": "Various Artists - Chuong Trinh Ca Co - Tinh Anh Ban Chieu (1999)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -52753,7 +53016,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Trống loạn Thăng Long Thành",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-sai-gon-audio-various-artists-chuong-trinh-ca--6d82d5/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Sai Gon Audio - Various Artists - Chuong Trinh Ca Co - Tinh Anh Ban Chieu (1999)"
     },
     {
       "id": "nhac-viet-nam-roidayanhse-leanhv2-a28bc5",
@@ -52819,7 +53083,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-saigon-audio-various-artists-top-saigon-khuc-r-af32bb",
-      "title": "Saigon Audio - Various Artists - Top Saigon - Khuc Rong Ca (1999)",
+      "title": "Various Artists - Top Saigon - Khuc Rong Ca (1999)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -52867,11 +53131,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Khuc Rong Ca",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-saigon-audio-various-artists-top-saigon-khuc-r-af32bb/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Saigon Audio - Various Artists - Top Saigon - Khuc Rong Ca (1999)"
     },
     {
       "id": "nhac-viet-nam-sa-khang-vol-1-chuyen-toi-2010-music-box-fe5675",
-      "title": "Sa Khang - Vol.1 - Chuyen Toi (2010) [Music Box]",
+      "title": "Sa Khang - Vol.1 - Chuyen Toi (2010)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -52923,7 +53188,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-sa-khang-vol-1-chuyen-toi-2010-music-box-fe5675/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Sa Khang - Vol.1 - Chuyen Toi (2010) [Music Box]"
     },
     {
       "id": "nhac-viet-nam-siu-black-production-siu-black-k-bing-oi-2011-b5a4b9",
@@ -53033,7 +53299,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-song-giang-song-giang-vol-2-nua-vang-trang-200-e7ecdb",
-      "title": "Song Giang - Vol.2 - Nua Vang Trang (2006) [Ben Thanh Audio & Video]",
+      "title": "Song Giang - Vol.2 - Nua Vang Trang (2006)",
       "creator": "Song Giang",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -53077,11 +53343,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Dang Cay",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-song-giang-song-giang-vol-2-nua-vang-trang-200-e7ecdb/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Song Giang - Vol.2 - Nua Vang Trang (2006) [Ben Thanh Audio & Video]"
     },
     {
       "id": "nhac-viet-nam-song-giang-song-giang-vol-3-ru-ta-ngam-ngui-20-456993",
-      "title": "Song Giang - Vol.3 - Ru Ta Ngam Ngui (2007) [Ben Thanh Audio & Video]",
+      "title": "Song Giang - Vol.3 - Ru Ta Ngam Ngui (2007)",
       "creator": "Song Giang",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -53125,7 +53392,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Bay đi cánh chim biển",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-song-giang-song-giang-vol-3-ru-ta-ngam-ngui-20-456993/track-09.flac"
         }
-      ]
+      ],
+      "originalTitle": "Song Giang - Vol.3 - Ru Ta Ngam Ngui (2007) [Ben Thanh Audio & Video]"
     },
     {
       "id": "nhac-viet-nam-ruby20-gianghongngoc-b0d54a",
@@ -53226,7 +53494,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-song-giang-song-giang-vol-4-uoc-mo-co-nhau-200-95f2ca",
-      "title": "Song Giang - Vol.4 - Uoc Mo Co Nhau (2009) [Phuong Nam Phim]",
+      "title": "Song Giang - Vol.4 - Uoc Mo Co Nhau (2009)",
       "creator": "Song Giang",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -53274,7 +53542,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Trở về",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-song-giang-song-giang-vol-4-uoc-mo-co-nhau-200-95f2ca/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Song Giang - Vol.4 - Uoc Mo Co Nhau (2009) [Phuong Nam Phim]"
     },
     {
       "id": "nhac-viet-nam-songoidungchay-khanhphuongvol1-3716ca",
@@ -53843,7 +54112,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-thai-tran-bay-di-tham-lang-2015-flac-hqm-5a2177",
-      "title": "Thai Tran - Bay Di Tham Lang (2015) [FLAC] {HQM}",
+      "title": "Thai Tran - Bay Di Tham Lang (2015)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -53895,7 +54164,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Toi Oi Dung Tuyet Vong",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-thai-tran-bay-di-tham-lang-2015-flac-hqm-5a2177/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Thai Tran - Bay Di Tham Lang (2015) [FLAC] {HQM}"
     },
     {
       "id": "nhac-viet-nam-thanh-le-vol-7-tinh-em-nhu-song-dai-d9bfdf",
@@ -54662,8 +54932,8 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-tieu-chau-nhu-quynh-vi-ta-can-co-nhau-2014-fla-8790a1",
-      "title": "Tieu Chau Nhu Quynh - Vi Ta Can Co Nhau (2014) [FLAC]",
-      "creator": "Tieu_Chau_Nhu_Quynh_-_Vi_Ta_Can_Co_Nhau_(2014)_[FLAC]",
+      "title": "Tieu Chau Nhu Quynh - Vi Ta Can Co Nhau (2014)",
+      "creator": "Tieu Chau Nhu Quynh - Vi Ta Can Co Nhau (2014)",
       "year": "2014",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "vietnam-1975",
@@ -54686,7 +54956,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Trái Tim Không Ngủ Yên",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tieu-chau-nhu-quynh-vi-ta-can-co-nhau-2014-fla-8790a1/track-04.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tieu Chau Nhu Quynh - Vi Ta Can Co Nhau (2014) [FLAC]"
     },
     {
       "id": "nhac-viet-nam-tienghottubuimangai-phuonglinh-tienghottubuima-0389ff",
@@ -55252,7 +55523,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-tran-thien-thanh-tinh-khuc-tran-thien-thanh-19-d7b672",
-      "title": "Tinh khuc Tran Thien Thanh (1989) [LVCD029 - Various Artists]",
+      "title": "Tinh khuc Tran Thien Thanh (1989)",
       "creator": "Tran Thien Thanh",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55300,11 +55571,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ai Noi Yeu Em Dem Nay",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tran-thien-thanh-tinh-khuc-tran-thien-thanh-19-d7b672/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tinh khuc Tran Thien Thanh (1989) [LVCD029 - Various Artists]"
     },
     {
       "id": "nhac-viet-nam-tran-thien-thanh-tinh-khuc-tran-thien-thanh-an-ea49b6",
-      "title": "Tinh khuc Tran Thien Thanh - Anh Chuong & Kieu Nga [LVCD080]",
+      "title": "Tinh khuc Tran Thien Thanh - Anh Chuong & Kieu Nga",
       "creator": "Tran Thien Thanh",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55352,11 +55624,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ta Tu Trong Dem - Anh Chuong",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tran-thien-thanh-tinh-khuc-tran-thien-thanh-an-ea49b6/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tinh khuc Tran Thien Thanh - Anh Chuong & Kieu Nga [LVCD080]"
     },
     {
       "id": "nhac-viet-nam-tran-thien-thanh-tinh-khuc-tran-thien-thanh-cd-d15fb2",
-      "title": "Tinh khuc Tran Thien Thanh [CD2]",
+      "title": "Tinh khuc Tran Thien Thanh (CD2)",
       "creator": "Tran Thien Thanh",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55420,11 +55693,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 14",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tran-thien-thanh-tinh-khuc-tran-thien-thanh-cd-d15fb2/track-14.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tinh khuc Tran Thien Thanh [CD2]"
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-bich-n-d17e64",
-      "title": "Tinh Khuc Trinh Cong Son - Bich Nga - Hanh huong tren doi cao [Phuong Nam Phim]",
+      "title": "Tinh Khuc Trinh Cong Son - Bich Nga - Hanh huong tren doi cao",
       "creator": "Trinh Cong Son",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55476,11 +55750,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 11",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-bich-n-d17e64/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tinh Khuc Trinh Cong Son - Bich Nga - Hanh huong tren doi cao [Phuong Nam Phim]"
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-thai-hoa-tcs-thai-hoa-9-tcs-mua-322ed0",
-      "title": "Thai Hoa 9 -TCS -  Mua xuan dau tien",
+      "title": "Thai Hoa 9 -TCS - Mua xuan dau tien",
       "creator": "Thai Hoa - TCS",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55528,7 +55803,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Dem Cuoi Cung",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-thai-hoa-tcs-thai-hoa-9-tcs-mua-322ed0/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Thai Hoa 9 -TCS -  Mua xuan dau tien"
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-vu-tha-e0b600",
@@ -55632,7 +55908,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-o-tro--716ead",
-      "title": "Tinh Khuc Trinh Cong Son - O tro - Xin cho toi - Nhin nhung mua thu di [Tuan Trinh Pro]",
+      "title": "Tinh Khuc Trinh Cong Son - O tro - Xin cho toi - Nhin nhung mua thu di",
       "creator": "Trinh Cong Son",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55684,11 +55960,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Nhìn những mùa thu đi (Karaoke)",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-o-tro--716ead/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tinh Khuc Trinh Cong Son - O tro - Xin cho toi - Nhin nhung mua thu di [Tuan Trinh Pro]"
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-tan-so-5daa6e",
-      "title": "Tinh Khuc Trinh Cong Son - Tan Son - Trinh Cong Son 2 - Pho [Tuan Trinh Production]",
+      "title": "Tinh Khuc Trinh Cong Son - Tan Son - Trinh Cong Son 2 - Pho",
       "creator": "Trinh Cong Son",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55740,7 +56017,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Hoa Vàng Mấy Độ",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-tan-so-5daa6e/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tinh Khuc Trinh Cong Son - Tan Son - Trinh Cong Son 2 - Pho [Tuan Trinh Production]"
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-khanh--c41dc6",
@@ -55848,7 +56126,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-va-trinh-cong-son-tinh-nho-2007-1d75d2",
-      "title": "VA - Trinh Cong Son - Tinh nho (2007) [FLAC] {PNfilm}",
+      "title": "Various Artists – Trinh Cong Son - Tinh nho (2007)",
       "creator": "Thủy Tiên",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55912,11 +56190,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Về nơi cuối trời",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-va-trinh-cong-son-tinh-nho-2007-1d75d2/track-14.flac"
         }
-      ]
+      ],
+      "originalTitle": "VA - Trinh Cong Son - Tinh nho (2007) [FLAC] {PNfilm}"
     },
     {
       "id": "nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-thuy-t-66a0bb",
-      "title": "Tinh Khuc Trinh Cong Son - Thuy Tien - Xin cho toi [Phuong Nam Film]",
+      "title": "Tinh Khuc Trinh Cong Son - Thuy Tien - Xin cho toi",
       "creator": "Trinh Cong Son",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -55968,11 +56247,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Muôn trùng biển ơi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-trinh-cong-son-tinh-khuc-trinh-cong-son-thuy-t-66a0bb/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Tinh Khuc Trinh Cong Son - Thuy Tien - Xin cho toi [Phuong Nam Film]"
     },
     {
       "id": "nhac-viet-nam-tt-bang-nhac-tre-various-artists-bai-ca-truong-675858",
-      "title": "TT Bang Nhac Tre  Various Artists - Bai Ca Truong Son (1999)",
+      "title": "TT Bang Nhac Tre Various Artists - Bai Ca Truong Son (1999)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -56028,7 +56308,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ngọn Đèn Đứng Gác",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-tt-bang-nhac-tre-various-artists-bai-ca-truong-675858/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "TT Bang Nhac Tre  Various Artists - Bai Ca Truong Son (1999)"
     },
     {
       "id": "nhac-viet-nam-tutinhvoihue-dale-630770",
@@ -56187,7 +56468,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-khong-loi-blowing-free-sax-moods-capture-the-spirit-199-7850c4",
       "title": "Sax Moods - Capture The Spirit Vol.2",
-      "creator": "Blowing Free - Sax Moods - Capture The Spirit (1995-1996) (2CD) [FLAC]",
+      "creator": "Blowing Free - Sax Moods - Capture The Spirit (1995-1996) (2CD)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -57008,7 +57289,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoa-tau-naciso-yepes-guitar-concerto-1989-gui-bf593c",
-      "title": "Hoa tau - Naciso Yepes - Guitar Concerto (1989) [Guitar Classic]",
+      "title": "Hoa tau - Naciso Yepes - Guitar Concerto (1989)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -57096,11 +57377,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Villa-Lobos: Prelude #5 In D",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-naciso-yepes-guitar-concerto-1989-gui-bf593c/track-20.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa tau - Naciso Yepes - Guitar Concerto (1989) [Guitar Classic]"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-saxophone-le-tan-quoc-tinh-khuc-buon--92649c",
-      "title": "Hoa tau - Saxophone Le Tan Quoc - Tinh Khuc Buon (2011) [Sai Gon Vafaco]",
+      "title": "Hoa tau - Saxophone Le Tan Quoc - Tinh Khuc Buon (2011)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -57148,7 +57430,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 10",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-saxophone-le-tan-quoc-tinh-khuc-buon--92649c/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa tau - Saxophone Le Tan Quoc - Tinh Khuc Buon (2011) [Sai Gon Vafaco]"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-tuyen-chon-dac-biet-loc-viet-ngan-nam-ed2c46",
@@ -57316,7 +57599,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-kenny-g-miracles-the-holiday-album-94abc0",
-      "title": "Miracles_ The Holiday Album",
+      "title": "Miracles The Holiday Album",
       "creator": "Kenny G",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -57368,12 +57651,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Brahms Lullaby",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-kenny-g-miracles-the-holiday-album-94abc0/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Miracles_ The Holiday Album"
     },
     {
       "id": "nhac-khong-loi-lathu-guitarhawaiidoandinh-mp3-lathu-guitarha-8b4c40",
-      "title": "LaThu-GuitarHawaiiDoanDinh_mp3",
-      "creator": "LaThu-GuitarHawaiiDoanDinh_mp3",
+      "title": "LaThu-GuitarHawaiiDoanDinh",
+      "creator": "LaThu-GuitarHawaiiDoanDinh",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -57420,7 +57704,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-10",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-lathu-guitarhawaiidoandinh-mp3-lathu-guitarha-8b4c40/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "LaThu-GuitarHawaiiDoanDinh_mp3"
     },
     {
       "id": "nhac-khong-loi-lori-pappajohn-celtic-harp-of-dreams-b77485",
@@ -57480,7 +57765,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-mystory-saxophonexuanhieu-mp3-c56381",
-      "title": "MyStory-SaxophoneXuanHieu_mp3",
+      "title": "MyStory-SaxophoneXuanHieu",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -57528,7 +57813,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-10",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-mystory-saxophonexuanhieu-mp3-c56381/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "MyStory-SaxophoneXuanHieu_mp3"
     },
     {
       "id": "nhac-khong-loi-nhucanhvacbay-tranmanhtuan-c2f00a",
@@ -57757,7 +58043,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-paul-mauriat-spotlight-on-05ae41",
-      "title": "Paul Mauriat -  Spotlight On",
+      "title": "Paul Mauriat - Spotlight On",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -57861,7 +58147,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-24",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-paul-mauriat-spotlight-on-05ae41/track-24.flac"
         }
-      ]
+      ],
+      "originalTitle": "Paul Mauriat -  Spotlight On"
     },
     {
       "id": "nhac-khong-loi-paul-mauriat-classic-in-the-air-paul-mauriat--5433a2",
@@ -59181,7 +59468,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--f1f26b",
-      "title": "School's Out ",
+      "title": "School's Out",
       "creator": "Alice Cooper",
       "year": "1972",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -59225,7 +59512,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Grand Finale",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--f1f26b/track-09.m4a"
         }
-      ]
+      ],
+      "originalTitle": "School's Out "
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--252b47",
@@ -60003,7 +60291,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-vol-4-hay-den-day--1938c0",
-      "title": "Dam Vinh Hung - Vol.4 - Hay Den Day Dem Nay, Bao Gio Nguoi Tro Lai (2002) [Lac Hong AV]",
+      "title": "Dam Vinh Hung - Vol.4 - Hay Den Day Dem Nay, Bao Gio Nguoi Tro Lai (2002)",
       "creator": "Dam Vinh Hung",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -60063,7 +60351,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Feliz Navidad",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-dam-vinh-hung-dam-vinh-hung-vol-4-hay-den-day--1938c0/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Dam Vinh Hung - Vol.4 - Hay Den Day Dem Nay, Bao Gio Nguoi Tro Lai (2002) [Lac Hong AV]"
     },
     {
       "id": "nhac-viet-nam-rutinhquenlang-tkquocdung-638302",
@@ -60678,7 +60967,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoatau-emotionalhawaii-vol-3-7741ad",
-      "title": "HoaTau-EmotionalHawaii_Vol.3",
+      "title": "HoaTau-EmotionalHawaii Vol.3",
       "creator": "Nhac Khong Loi",
       "year": "2013",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -60742,7 +61031,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track14.",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoatau-emotionalhawaii-vol-3-7741ad/track-14.mp3"
         }
-      ]
+      ],
+      "originalTitle": "HoaTau-EmotionalHawaii_Vol.3"
     },
     {
       "id": "nhac-khong-loi-hoatau-giotmuathu-692f8f",
@@ -61688,7 +61978,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-hoa-tau-dan-bau-1-ngoi-tua-man-thuyen-2000-tn-1742a3",
-      "title": "Hoa tau - Dan bau 1 - Ngoi Tua Man Thuyen (2000) [TNCD212]",
+      "title": "Hoa tau - Dan bau 1 - Ngoi Tua Man Thuyen (2000)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -61736,11 +62026,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Con Thuyen Khong Ben",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-dan-bau-1-ngoi-tua-man-thuyen-2000-tn-1742a3/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa tau - Dan bau 1 - Ngoi Tua Man Thuyen (2000) [TNCD212]"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-dan-bau-3-giot-mua-thu-2003-tncd289-f7a144",
-      "title": "Hoa tau - Dan bau 3 - Giot Mua Thu (2003) [TNCD289]",
+      "title": "Hoa tau - Dan bau 3 - Giot Mua Thu (2003)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -61788,7 +62079,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "LK Dân Ca Việt Nam",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-dan-bau-3-giot-mua-thu-2003-tncd289-f7a144/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa tau - Dan bau 3 - Giot Mua Thu (2003) [TNCD289]"
     },
     {
       "id": "nhac-khong-loi-francis-goya-francis-goya-mtv-music-history-2-7a9430",
@@ -63118,7 +63410,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "chia-se-mot-so-cua-chau-viet-cuong",
-      "title": "Chia Sẻ Một Số Album CD Của Châu Việt Cường",
+      "title": "Châu Việt Cường – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -63371,7 +63663,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-chia-se-mot-so-cua-chau-viet-cuong/track-49.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Chia Sẻ Một Số Album CD Của Châu Việt Cường"
     },
     {
       "id": "mot-so-cua-luu-bich",
@@ -63699,7 +63992,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "lossless-64",
-      "title": "Album 七月九日,天气晴 — 林隆璇",
+      "title": "七月九日,天气晴 — 林隆璇",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -63762,11 +64055,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-lossless-64/track-11.mp3",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Album 七月九日,天气晴 — 林隆璇"
     },
     {
       "id": "nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau",
-      "title": "Như đã hứa. Em up 6 Album của Trần Quả theo yêu cầu... Wav +cue Flac",
+      "title": "Trần Quả – 6 Album",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -63914,7 +64208,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhu-da-hua-em-up-6-cua-tran-qua-theo-yeu-cau/track-28.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Như đã hứa. Em up 6 Album của Trần Quả theo yêu cầu... Wav +cue Flac"
     },
     {
       "id": "lam-hung-vol3-de-dau-thuong-lai-chinh-minh",
@@ -63985,7 +64280,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay",
-      "title": "Chia sẻ cho các bác 1 CD Hoà Tấu Organ thập niên 90 cực hay",
+      "title": "Hoà Tấu Organ Thập Niên 90",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -64063,11 +64358,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-hoa-tau-organ-thap-nien-90-cuc-hay/track-14.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Chia sẻ cho các bác 1 CD Hoà Tấu Organ thập niên 90 cực hay"
     },
     {
       "id": "dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc",
-      "title": "Album đàn tranh cực hay cho các bác thưởng thức",
+      "title": "Đàn Tranh – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -64135,7 +64431,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-dan-tranh-cuc-hay-cho-cac-bac-thuong-thuc/track-12.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Album đàn tranh cực hay cho các bác thưởng thức"
     },
     {
       "id": "3-cua-jennifer-lopez",
@@ -64515,7 +64812,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "hat-cho-que-huong-4-han-chau-ngoc-son",
-      "title": "Album Hát Cho Quê Hương 4 — Hàn Châu - Ngọc Sơn",
+      "title": "Hát Cho Quê Hương 4 — Hàn Châu - Ngọc Sơn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -64573,7 +64870,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-hat-cho-que-huong-4-han-chau-ngoc-son/track-10.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Album Hát Cho Quê Hương 4 — Hàn Châu - Ngọc Sơn"
     },
     {
       "id": "tong-hop-mot-so-ca-khuc-dj-cua",
@@ -64654,7 +64952,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "gui-cac-bac-ve-nghe-kha-quan-hi-hi",
-      "title": "Gửi Các Bác Về nghe Khá quấn hị hị",
+      "title": "Nhạc Việt trước 1975 – Tuyển chọn 6",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -64712,11 +65010,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-gui-cac-bac-ve-nghe-kha-quan-hi-hi/track-10.wav",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Gửi Các Bác Về nghe Khá quấn hị hị"
     },
     {
       "id": "lossless-76",
-      "title": "Album DJ 深夜的酒醉了一宿",
+      "title": "DJ 深夜的酒醉了一宿",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -64864,11 +65163,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-lossless-76/track-28.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Album DJ 深夜的酒醉了一宿"
     },
     {
       "id": "hoa-tau-piano-cuc-hay",
-      "title": "Album Hoà Tấu Piano Cực Hay",
+      "title": "Hoà Tấu Piano – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -64911,11 +65211,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-hoa-tau-piano-cuc-hay/track-07.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Album Hoà Tấu Piano Cực Hay"
     },
     {
       "id": "nhac-game-kiem-hiep-tong-hop",
-      "title": "CD Nhạc Game Kiếm Hiệp Tổng Hợp",
+      "title": "Nhạc Game Kiếm Hiệp Tổng Hợp",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -64983,7 +65284,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-game-kiem-hiep-tong-hop/track-12.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "CD Nhạc Game Kiếm Hiệp Tổng Hợp"
     },
     {
       "id": "ca-si-mat-na-2026-4",
@@ -65046,7 +65348,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh",
-      "title": "Chia Sẻ Cho Các Bác 1 Album Siêu Độc Lạ Của Em Gái Đến Từ Lưu Bình Thủy - Quý Châu (TQ)",
+      "title": "Lưu Bình Thủy (Quý Châu) – Tuyển chọn",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -65089,7 +65391,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-chia-se-cho-cac-bac-1-sieu-doc-la-cua-em-gai-den-tu-luu-binh/track-11.flac",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Chia Sẻ Cho Các Bác 1 Album Siêu Độc Lạ Của Em Gái Đến Từ Lưu Bình Thủy - Quý Châu (TQ)"
     },
     {
       "id": "ca-si-mat-na-tap3",
@@ -66637,7 +66940,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "it-s-that-time-again-and-here-s-michaeljackson-the-complete",
-      "title": "It's that time again, and here's #MichaelJackson The Complete Anthology Volume 6 covering the classic #Jackson5 Christmas Album!",
+      "title": "Michael Jackson – The Complete Anthology Vol. 6 (Jackson 5 Christmas Album)",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -66770,11 +67073,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-it-s-that-time-again-and-here-s-michaeljackson-the-complete/track-25.wav",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "It's that time again, and here's #MichaelJackson The Complete Anthology Volume 6 covering the classic #Jackson5 Christmas Album!"
     },
     {
       "id": "michaeljackson-the-complete-anthology-volume-5-is-here-in-hi",
-      "title": "MichaelJackson The Complete Anthology VOLUME 5 is here!!! in Hi-Res Audio!",
+      "title": "Michael Jackson – The Complete Anthology Vol. 5",
       "creator": "Various Artists",
       "year": "",
       "note": "",
@@ -66897,11 +67201,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-michaeljackson-the-complete-anthology-volume-5-is-here-in-hi/track-23.wav",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "MichaelJackson The Complete Anthology VOLUME 5 is here!!! in Hi-Res Audio!"
     },
     {
       "id": "this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum",
-      "title": "This is it #MichaelJackson fans! Volume 4 is here, covering SUMMER 1970, featuring LIVE at the Forum and more goodies!!!",
+      "title": "Michael Jackson – The Complete Anthology Vol. 4 (Summer 1970, Live at the Forum)",
       "creator": "Michael Jackson",
       "year": "",
       "note": "",
@@ -67019,7 +67324,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-this-is-it-michaeljackson-fans-volume-4-is-here-covering-sum/track-22.wav",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "This is it #MichaelJackson fans! Volume 4 is here, covering SUMMER 1970, featuring LIVE at the Forum and more goodies!!!"
     },
     {
       "id": "various-artists-the-hunger-games-sunrise-on-the-reaping-the",
@@ -67424,7 +67730,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "here-is-volume-2-of-michaeljackson-the-complete-anthology-th",
-      "title": "Here is Volume 2 of #MichaelJackson the Complete Anthology. This one covers from 1969 to early 1970 including the album Diana Ross Presents The Jackson 5",
+      "title": "Michael Jackson – The Complete Anthology Vol. 2 (1969–1970)",
       "creator": "Michael Jackson",
       "year": "",
       "note": "",
@@ -67542,7 +67848,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-here-is-volume-2-of-michaeljackson-the-complete-anthology-th/track-22.wav",
           "mp3": null
         }
-      ]
+      ],
+      "originalTitle": "Here is Volume 2 of #MichaelJackson the Complete Anthology. This one covers from 1969 to early 1970 including the album Diana Ross Presents The Jackson 5"
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--729dac",
@@ -68070,7 +68377,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--625147",
-      "title": "Bob Dylan's Greatest Hits Volume II [CD 1]",
+      "title": "Bob Dylan's Greatest Hits Volume II (CD 1)",
       "creator": "Bob Dylan",
       "year": "1971",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -68114,11 +68421,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Tonight I'll Be Staying Here with You",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--625147/track-09.m4a"
         }
-      ]
+      ],
+      "originalTitle": "Bob Dylan's Greatest Hits Volume II [CD 1]"
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--1b2885",
-      "title": "Bob Dylan's Greatest Hits Volume II [CD 2]",
+      "title": "Bob Dylan's Greatest Hits Volume II (CD 2)",
       "creator": "Bob Dylan",
       "year": "1971",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -68174,7 +68482,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Down in the Flood",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--1b2885/track-12.m4a"
         }
-      ]
+      ],
+      "originalTitle": "Bob Dylan's Greatest Hits Volume II [CD 2]"
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--6f904f",
@@ -70033,7 +70342,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-d503f4",
       "title": "Acoustic Guitar Duet [Disc2]",
-      "creator": "Various Artists - Acoustic Guitar Duet (2012) {2CDs - TUNE} [FLAC]",
+      "creator": "Various Artists - Acoustic Guitar Duet (2012) {2CDs - TUNE}",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -70101,7 +70410,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-khong-loi-various-artists-ghibli-piano-collection-2012--ccffc4",
       "title": "Ghibli Piano Collection [Disc 1]",
-      "creator": "Various Artists - Ghibli Piano Collection (2012) {3CDs - YEM Media}  [FLAC]",
+      "creator": "Various Artists - Ghibli Piano Collection (2012) {3CDs - YEM Media}",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -70177,7 +70486,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-khong-loi-various-artists-ghibli-piano-collection-2012--d75f35",
       "title": "Ghibli Piano Collection [Disc 3]",
-      "creator": "Various Artists - Ghibli Piano Collection (2012) {3CDs - YEM Media}  [FLAC]",
+      "creator": "Various Artists - Ghibli Piano Collection (2012) {3CDs - YEM Media}",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -70308,7 +70617,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928",
-      "title": "Ve Que (Returning To The Countryside) Vol.2[FLAC]",
+      "title": "Ve Que (Returning To The Countryside) Vol.2",
       "creator": "Ve Que 4 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -70348,11 +70657,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Trinh Cong Son",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-efe928/track-08.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ve Que (Returning To The Countryside) Vol.2[FLAC]"
     },
     {
       "id": "nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611",
-      "title": "Ve Que (Returning To The Countryside) Vol.4[FLAC]",
+      "title": "Ve Que (Returning To The Countryside) Vol.4",
       "creator": "Ve Que 4 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -70392,7 +70702,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Ba Que",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-b63611/track-08.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ve Que (Returning To The Countryside) Vol.4[FLAC]"
     },
     {
       "id": "nhac-khong-loi-ve-que-cd-1-4-mp3-7ec43e",
@@ -70536,7 +70847,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d",
-      "title": "Vintage Reggae Café  2o13",
+      "title": "Vintage Reggae Café 2o13",
       "creator": "Vintage Reggae Cafe 9 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -70592,11 +70903,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c5ec9d/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café  2o13"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383",
-      "title": "Vintage Reggae Café voL.2  2o14",
+      "title": "Vintage Reggae Café voL.2 2o14",
       "creator": "Vintage Reggae Cafe 9 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -70652,11 +70964,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-825383/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.2  2o14"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84",
-      "title": "Vintage Reggae Café voL.4  2o15",
+      "title": "Vintage Reggae Café voL.4 2o15",
       "creator": "Vintage Reggae Cafe 9 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -70712,11 +71025,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-3d8d84/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.4  2o15"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b",
-      "title": "Vintage Reggae Café voL.5  2o16",
+      "title": "Vintage Reggae Café voL.5 2o16",
       "creator": "Vintage Reggae Cafe 9 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -70772,11 +71086,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-38ec2b/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.5  2o16"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d",
-      "title": "Vintage Reggae Café voL.6  2o17",
+      "title": "Vintage Reggae Café voL.6 2o17",
       "creator": "Vintage Reggae Cafe 9 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -70832,7 +71147,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-c1fa7d/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.6  2o17"
     },
     {
       "id": "nhac-viet-nam-thangbom-nguyenhoangnam-30d833",
@@ -70923,7 +71239,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7",
-      "title": "VA - You Are the Apple of My Eye O.S.T",
+      "title": "Various Artists – You Are the Apple of My Eye O.S.T",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -70987,12 +71303,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "回忆",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-va-you-are-the-apple-of-my-eye-o-s-t-d601d7/track-14.flac"
         }
-      ]
+      ],
+      "originalTitle": "VA - You Are the Apple of My Eye O.S.T"
     },
     {
       "id": "nhac-khong-loi-various-artists-acoustic-guitar-duet-2012-2cd-335e3b",
       "title": "Acoustic Guitar Duet [Disc1]",
-      "creator": "Various Artists - Acoustic Guitar Duet (2012) {2CDs - TUNE} [FLAC]",
+      "creator": "Various Artists - Acoustic Guitar Duet (2012) {2CDs - TUNE}",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -71059,7 +71376,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0",
-      "title": "Ve Que (Returning To The Countryside) Vol.3[FLAC]",
+      "title": "Ve Que (Returning To The Countryside) Vol.3",
       "creator": "Ve Que 4 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -71099,11 +71416,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Nguyen Vinh Tien",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-ve-que-4-cds-ve-que-returning-to-the-countrys-ba0be0/track-08.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ve Que (Returning To The Countryside) Vol.3[FLAC]"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150",
-      "title": "Vintage Reggae Café  2o13",
+      "title": "Vintage Reggae Café 2o13",
       "creator": "Vintage Reggae Cafe CD1-9",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -71159,7 +71477,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-073150/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café  2o13"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-7efbb0",
@@ -71323,7 +71642,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f",
-      "title": "Vintage Reggae Café voL.2  2o14",
+      "title": "Vintage Reggae Café voL.2 2o14",
       "creator": "Vintage Reggae Cafe CD1-9",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -71379,7 +71698,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-92084f/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.2  2o14"
     },
     {
       "id": "nhac-khong-loi-sacd-24k-gold-collection-audio-fidelity-24kt--813f38",
@@ -71525,7 +71845,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-88156b",
-      "title": "Vintage Reggae Café voL.8  2o19",
+      "title": "Vintage Reggae Café voL.8 2o19",
       "creator": "Vintage Reggae Cafe 9 Cds",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -71581,11 +71901,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-9-cds-vintage-reggae-cafe-88156b/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.8  2o19"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-8ebf32",
-      "title": "Vintage Reggae Café voL.4  2o15",
+      "title": "Vintage Reggae Café voL.4 2o15",
       "creator": "Vintage Reggae Cafe CD1-9",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -71641,11 +71962,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-8ebf32/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.4  2o15"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-8d84bb",
-      "title": "Vintage Reggae Café voL.5  2o16",
+      "title": "Vintage Reggae Café voL.5 2o16",
       "creator": "Vintage Reggae Cafe CD1-9",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -71701,11 +72023,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-8d84bb/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.5  2o16"
     },
     {
       "id": "nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-69b4eb",
-      "title": "Vintage Reggae Café voL.6  2o17",
+      "title": "Vintage Reggae Café voL.6 2o17",
       "creator": "Vintage Reggae Cafe CD1-9",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -71761,11 +72084,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-12",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-vintage-reggae-cafe-cd1-9-vintage-reggae-cafe-69b4eb/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Vintage Reggae Café voL.6  2o17"
     },
     {
       "id": "nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49",
-      "title": "Hoa Tau Guitar - Noi Buon Gac Tro [Trung Duong AV]",
+      "title": "Hoa Tau Guitar - Noi Buon Gac Tro",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -71817,7 +72141,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Đêm Hồng Ân",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-hoa-tau-guitar-noi-buon-gac-tro-trung-duong-a-859f49/track-11.flac"
         }
-      ]
+      ],
+      "originalTitle": "Hoa Tau Guitar - Noi Buon Gac Tro [Trung Duong AV]"
     },
     {
       "id": "nhac-khong-loi-violin-masterworks-collection-cd20-782344",
@@ -71886,7 +72211,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-3f3573",
       "title": "CD1-엄마와 아기의 Daylight",
-      "creator": "Yiruma - Prenatal Education Music (2012) {2CD-Warner Music} [FLAC] (L2Bits)",
+      "creator": "Yiruma - Prenatal Education Music (2012)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -71946,7 +72271,7 @@ window.ARCHIVE_AUDIOPHILE = {
     {
       "id": "nhac-khong-loi-yiruma-prenatal-education-music-2012-2cd-warn-656fe6",
       "title": "CD2-엄마와 아기의 Sweet Dream",
-      "creator": "Yiruma - Prenatal Education Music (2012) {2CD-Warner Music} [FLAC] (L2Bits)",
+      "creator": "Yiruma - Prenatal Education Music (2012)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -72005,7 +72330,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98",
-      "title": "Yiruma - Stay In Memory (2012) [FLAC]",
+      "title": "Yiruma - Stay In Memory (2012)",
       "creator": "Nhac Khong Loi",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -72061,12 +72386,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Painted",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-stay-in-memory-2012-flac-bf0a98/track-12.flac"
         }
-      ]
+      ],
+      "originalTitle": "Yiruma - Stay In Memory (2012) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c",
-      "title": "Yiruma - Yiruma & Piano CD1 (2011) [FLAC]",
-      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011) {3CD-Warner Music} [FLAC] (L2Bits)",
+      "title": "Yiruma - Yiruma & Piano CD1 (2011)",
+      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -72149,12 +72475,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "The Sunbeams... They Scatter",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-49930c/track-19.flac"
         }
-      ]
+      ],
+      "originalTitle": "Yiruma - Yiruma & Piano CD1 (2011) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784",
-      "title": "Yiruma - Yiruma & Piano CD2 (2011) [FLAC]",
-      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011) {3CD-Warner Music} [FLAC] (L2Bits)",
+      "title": "Yiruma - Yiruma & Piano CD2 (2011)",
+      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -72237,12 +72564,13 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "When The Love Falls (String Ver.)",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-3f9784/track-19.flac"
         }
-      ]
+      ],
+      "originalTitle": "Yiruma - Yiruma & Piano CD2 (2011) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b",
-      "title": "Yiruma - Yiruma & Piano CD3 (2011) [FLAC]",
-      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011) {3CD-Warner Music} [FLAC] (L2Bits)",
+      "title": "Yiruma - Yiruma & Piano CD3 (2011)",
+      "creator": "Yiruma - The Very Best Of Yiruma-Yiruma & Piano (2011)",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "nhac-khong-loi",
@@ -72301,7 +72629,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "??? ? ??? ???",
           "src": "https://archive.org/download/vn-audiophile-nhac-khong-loi-yiruma-the-very-best-of-yiruma-yiruma-piano-2-5b756b/track-13.flac"
         }
-      ]
+      ],
+      "originalTitle": "Yiruma - Yiruma & Piano CD3 (2011) [FLAC]"
     },
     {
       "id": "nhac-khong-loi-guitar-guitar-serenade-mild-mood-rhythm-of-th-a37268",
@@ -74385,7 +74714,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7",
-      "title": "AC&M - Khat Vong (2008) [Viet Tan Studio]",
+      "title": "AC&M - Khat Vong (2008)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -74438,7 +74767,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-09.wav",
           "mp3": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ac-m-khat-vong-2008-viet-tan-studio-130ca7/track-09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "AC&M - Khat Vong (2008) [Viet Tan Studio]"
     },
     {
       "id": "nhac-viet-nam-aichotoitinhyeu-huonggiang-c10784",
@@ -74718,7 +75048,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-anhmatquehuong-trongtan-mp3-d1edba",
-      "title": "AnhMatQueHuong-TrongTan_mp3",
+      "title": "AnhMatQueHuong-TrongTan",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -74762,7 +75092,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-09",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-anhmatquehuong-trongtan-mp3-d1edba/track-09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "AnhMatQueHuong-TrongTan_mp3"
     },
     {
       "id": "nhac-viet-nam-anhsedengiacmobuon-quangdung-e282f6",
@@ -75190,8 +75521,8 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-baicakhongquen-camvan-mp3-baicakhongquen-camva-f85da5",
-      "title": "BaiCaKhongQuen-CamVan_mp3",
-      "creator": "BaiCaKhongQuen-CamVan_mp3",
+      "title": "BaiCaKhongQuen-CamVan",
+      "creator": "BaiCaKhongQuen-CamVan",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "vietnam-1975",
@@ -75238,7 +75569,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-10",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-baicakhongquen-camvan-mp3-baicakhongquen-camva-f85da5/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "BaiCaKhongQuen-CamVan_mp3"
     },
     {
       "id": "nhac-viet-nam-baicakhongquen-camvan-mp3-batchotmottinhyeu-ph-e6eab3",
@@ -75895,7 +76227,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-bao-thy-special-album-2011-dihavina-b43fa1",
-      "title": "Bao Thy - Special Album (2011) [Dihavina]",
+      "title": "Bao Thy - Special Album (2011)",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -75943,7 +76275,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Nơi Đó",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-bao-thy-special-album-2011-dihavina-b43fa1/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Bao Thy - Special Album (2011) [Dihavina]"
     },
     {
       "id": "nhac-viet-nam-bao-yen-ca-dao-me-c0abf8",
@@ -76468,7 +76801,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725",
-      "title": "Ben Thanh Audio - Various Artists - 20th Ben Thanh Audio Video's Anniversary (2010) CD4",
+      "title": "Various Artists - 20th Ben Thanh Audio Video's Anniversary (2010) CD4",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -76536,7 +76869,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Track 15",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-ben-thanh-audio-various-artists-20th-ben-thanh-bfd725/track-15.flac"
         }
-      ]
+      ],
+      "originalTitle": "Ben Thanh Audio - Various Artists - 20th Ben Thanh Audio Video's Anniversary (2010) CD4"
     },
     {
       "id": "nhac-viet-nam-ben-thanh-mat-biec-1bef43",
@@ -77867,7 +78201,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-ngon-truc-dao--678b26",
-      "title": "Cam Ly & Quoc Dai - Ngon Truc Dao [Ben Thanh AV]",
+      "title": "Cam Ly & Quoc Dai - Ngon Truc Dao",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -77915,11 +78249,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Vo Ngua Tren Co Non",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-ngon-truc-dao--678b26/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly & Quoc Dai - Ngon Truc Dao [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-nho-nguoi-yeu--585326",
-      "title": "Cam Ly & Quoc Dai - Nho Nguoi Yeu [Ben Thanh AV]",
+      "title": "Cam Ly & Quoc Dai - Nho Nguoi Yeu",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -77967,11 +78302,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Mùa xuân đầu tiên",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-cam-ly-quoc-dai-nho-nguoi-yeu--585326/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Cam Ly & Quoc Dai - Nho Nguoi Yeu [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-quoc-dai-dung-noi-xa-nhau-ben--53c980",
-      "title": "Quoc Dai - Dung Noi Xa Nhau [Ben Thanh AV]",
+      "title": "Quoc Dai - Dung Noi Xa Nhau",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -78019,11 +78355,12 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Tinh nghia doi ta chi the thoi",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-quoc-dai-dung-noi-xa-nhau-ben--53c980/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Quoc Dai - Dung Noi Xa Nhau [Ben Thanh AV]"
     },
     {
       "id": "nhac-viet-nam-cam-ly-quoc-dai-quoc-dai-gian-em-2011-kim-loi--10a0f4",
-      "title": "Quoc Dai - Gian Em (2011) [Kim Loi Studio]",
+      "title": "Quoc Dai - Gian Em (2011)",
       "creator": "Cam Ly - Quoc Dai",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -78071,7 +78408,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "Chuyện 3 Mùa Mưa",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-cam-ly-quoc-dai-quoc-dai-gian-em-2011-kim-loi--10a0f4/track-10.flac"
         }
-      ]
+      ],
+      "originalTitle": "Quoc Dai - Gian Em (2011) [Kim Loi Studio]"
     },
     {
       "id": "nhac-viet-nam-cam-tu-vol-1-cau-hat-que-huong-697d8d",
@@ -78274,7 +78612,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8",
-      "title": "CanhDieuLacPho-NgDinhThanhTam_mp3",
+      "title": "CanhDieuLacPho-NgDinhThanhTam",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -78318,7 +78656,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-09",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-canhdieulacpho-ngdinhthanhtam-mp3-7b29d8/track-09.mp3"
         }
-      ]
+      ],
+      "originalTitle": "CanhDieuLacPho-NgDinhThanhTam_mp3"
     },
     {
       "id": "nhac-viet-nam-canhdongtinhyeu-thanhtam-52a58c",
@@ -79884,8 +80223,8 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162",
-      "title": "ChuyenChungMinh-HaNguyen_mp3",
-      "creator": "ChuyenChungMinh-HaNguyen_mp3",
+      "title": "ChuyenChungMinh-HaNguyen",
+      "creator": "ChuyenChungMinh-HaNguyen",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
       "category": "vietnam-1975",
@@ -79932,7 +80271,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-10",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenchungminh-hanguyen-mp3-chuyenchungminh-h-3c7162/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "ChuyenChungMinh-HaNguyen_mp3"
     },
     {
       "id": "nhac-viet-nam-chuyendoaquynh-hoanglevi-5e9f49",
@@ -80050,7 +80390,7 @@ window.ARCHIVE_AUDIOPHILE = {
     },
     {
       "id": "nhac-viet-nam-chuyenhoptan-hanguyen-mp3-5a937a",
-      "title": "ChuyenHopTan-HaNguyen_mp3",
+      "title": "ChuyenHopTan-HaNguyen",
       "creator": "Nhac Viet nam",
       "year": "",
       "note": "Lossless mirror from the F:/Music library (bulk pipeline).",
@@ -80098,7 +80438,8 @@ window.ARCHIVE_AUDIOPHILE = {
           "title": "track-10",
           "src": "https://archive.org/download/vn-audiophile-nhac-viet-nam-chuyenhoptan-hanguyen-mp3-5a937a/track-10.mp3"
         }
-      ]
+      ],
+      "originalTitle": "ChuyenHopTan-HaNguyen_mp3"
     },
     {
       "id": "nhac-viet-nam-chuyenla-bangkieu-4643eb",

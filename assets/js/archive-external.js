@@ -115,7 +115,7 @@
   function render() {
     var list = entries.filter(function (e) {
       if (state.category !== 'all' && e.cat !== state.category) return false;
-      if (state.query && fold(e.title + ' ' + (e.creator || '')).indexOf(state.query) < 0) return false;
+      if (state.query && fold(e.title + ' ' + (e.originalTitle || '') + ' ' + (e.creator || '')).indexOf(state.query) < 0) return false;
       return true;
     });
     if (countEl) countEl.textContent = list.length + ' / ' + entries.length +
@@ -128,7 +128,7 @@
       thumb.href = 'https://archive.org/details/' + encodeURIComponent(e.id);
       thumb.target = '_blank'; thumb.rel = 'noopener noreferrer';
       var img = document.createElement('img');
-      img.loading = 'lazy'; img.alt = '';
+      img.loading = 'lazy'; img.alt = e.originalTitle || e.title;
       img.src = 'https://archive.org/services/img/' + encodeURIComponent(e.id);
       img.addEventListener('error', function () {
         img.replaceWith(el('span', 'arc-thumb-ph', '♪'));
@@ -139,6 +139,7 @@
       var h = el('h3');
       var a = el('a', null, e.title);
       a.href = thumb.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      if (e.originalTitle) a.title = e.originalTitle;
       h.appendChild(a);
       info.appendChild(h);
       if (e.creator) info.appendChild(el('p', 'arc-meta', e.creator));

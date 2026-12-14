@@ -218,7 +218,7 @@
   function card(rel, i) {
     var a = el('article', 'card arc-card');
     a.setAttribute('data-release', String(i));
-    a.setAttribute('data-searchable', fold(rel.title + ' ' + rel.creator + ' ' + rel.category));
+    a.setAttribute('data-searchable', fold(rel.title + ' ' + (rel.originalTitle || '') + ' ' + rel.creator + ' ' + rel.category));
     var link = el('a', 'arc-thumb');
     link.href = rel.item;
     link.target = '_blank';
@@ -226,7 +226,7 @@
     if (rel.cover) {
       var img = el('img');
       img.src = rel.cover;
-      img.alt = '';
+      img.alt = rel.originalTitle || rel.title;
       img.loading = 'lazy';
       img.width = 320;
       img.height = 320;
@@ -248,6 +248,7 @@
     titleLink.href = rel.item;
     titleLink.target = '_blank';
     titleLink.rel = 'noopener noreferrer';
+    if (rel.originalTitle) titleLink.title = rel.originalTitle;
     h.appendChild(titleLink);
     info.appendChild(h);
     info.appendChild(el('p', 'card-index', rel.creator));
@@ -316,7 +317,7 @@
     var hits = 0;
     releases.forEach(function (rel, i) {
       if (state.category !== 'all' && rel.category !== state.category) return;
-      if (state.query && fold(rel.title + ' ' + rel.creator + ' ' + rel.note).indexOf(state.query) === -1) return;
+      if (state.query && fold(rel.title + ' ' + (rel.originalTitle || '') + ' ' + rel.creator + ' ' + rel.note).indexOf(state.query) === -1) return;
       var c = card(rel, i);
       grid.appendChild(c);
       cardEls.push(c);
