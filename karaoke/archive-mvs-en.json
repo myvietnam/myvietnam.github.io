@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
- "count": 46,
+ "count": 51,
  "items": [
   {
    "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -172,6 +172,14 @@
    "added": "2026-12-13"
   },
   {
+   "id": "vn-karaoke-en-a-hard-day-s-night",
+   "song": "The Beatles",
+   "singer": "A Hard Day's Night",
+   "title": "The Beatles - A Hard Day's Night (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-a-hard-day-s-night/The%20Beatles%20-%20A%20Hard%20Day%27s%20Night%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-be-my-baby",
    "song": "The Ronettes",
    "singer": "Be My Baby",
@@ -220,6 +228,14 @@
    "added": "2026-12-14"
   },
   {
+   "id": "vn-karaoke-en-can-t-buy-me-love",
+   "song": "The Beatles",
+   "singer": "Can't Buy Me Love",
+   "title": "The Beatles - Can't Buy Me Love (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-can-t-buy-me-love/The%20Beatles%20-%20Can%27t%20Buy%20Me%20Love%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-cathy-s-clown",
    "song": "The Everly Brothers",
    "singer": "Cathy's Clown",
@@ -241,6 +257,22 @@
    "singer": "Da Doo Ron Ron",
    "title": "The Crystals - Da Doo Ron Ron (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-da-doo-ron-ron/The%20Crystals%20-%20Da%20Doo%20Ron%20Ron%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-dancing-in-the-street",
+   "song": "Martha and the Vandellas",
+   "singer": "Dancing in the Street",
+   "title": "Martha and the Vandellas - Dancing in the Street (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-dancing-in-the-street/Martha%20and%20the%20Vandellas%20-%20Dancing%20in%20the%20Street%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-do-wah-diddy-diddy",
+   "song": "Manfred Mann",
+   "singer": "Do Wah Diddy Diddy",
+   "title": "Manfred Mann - Do Wah Diddy Diddy (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-do-wah-diddy-diddy/Manfred%20Mann%20-%20Do%20Wah%20Diddy%20Diddy%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
@@ -337,6 +369,14 @@
    "singer": "Soldier Boy",
    "title": "The Shirelles - Soldier Boy (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-en-soldier-boy/The%20Shirelles%20-%20Soldier%20Boy%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-surfin-u-s-a",
+   "song": "The Beach Boys",
+   "singer": "Surfin' U.S.A.",
+   "title": "The Beach Boys - Surfin' U.S.A. (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-surfin-u-s-a/The%20Beach%20Boys%20-%20Surfin%27%20U.S.A.%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {

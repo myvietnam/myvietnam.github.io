@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 249,
+ "count": 250,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1945,6 +1945,14 @@
    "singer": "Đan Nguyên",
    "title": "Nhẫn Cỏ Cho Em - Đan Nguyên (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-nhan-co-cho-em-dan-nguyen/Nhan%20Co%20Cho%20Em%20-%20Dan%20Nguyen%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-oi-que-toi-trong-tan",
+   "song": "Oi Que Toi",
+   "singer": "Trong Tan",
+   "title": "Oi Que Toi - Trong Tan (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-oi-que-toi-trong-tan/Oi%20Que%20Toi%20-%20Trong%20Tan%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
