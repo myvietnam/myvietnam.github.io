@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-14",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
- "count": 26,
+ "count": 28,
  "items": [
   {
    "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -172,6 +172,22 @@
    "added": "2026-12-13"
   },
   {
+   "id": "vn-karaoke-en-blue-moon",
+   "song": "The Marcels",
+   "singer": "Blue Moon",
+   "title": "The Marcels - Blue Moon (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-blue-moon/The%20Marcels%20-%20Blue%20Moon%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-en-cathy-s-clown",
+   "song": "The Everly Brothers",
+   "singer": "Cathy's Clown",
+   "title": "The Everly Brothers - Cathy's Clown (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-cathy-s-clown/The%20Everly%20Brothers%20-%20Cathy%27s%20Clown%20%28Karaoke%29.mp4",
+   "added": "2026-12-14"
+  },
+  {
    "id": "vn-karaoke-en-crying",
    "song": "Roy Orbison",
    "singer": "Crying",
@@ -196,19 +212,19 @@
    "added": "2026-12-14"
   },
   {
-   "id": "vn-karaoke-en-blue-moon",
-   "song": "The Marcels",
-   "singer": "Blue Moon",
-   "title": "The Marcels - Blue Moon (Karaoke)",
-   "mp4": "https://archive.org/download/vn-karaoke-en-blue-moon/The%20Marcels%20-%20Blue%20Moon%20%28Karaoke%29.mp4",
+   "id": "vn-karaoke-en-the-wanderer",
+   "song": "Dion",
+   "singer": "The Wanderer",
+   "title": "Dion - The Wanderer (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-the-wanderer/Dion%20-%20The%20Wanderer%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   },
   {
-   "id": "vn-karaoke-en-cathy-s-clown",
-   "song": "The Everly Brothers",
-   "singer": "Cathy's Clown",
-   "title": "The Everly Brothers - Cathy's Clown (Karaoke)",
-   "mp4": "https://archive.org/download/vn-karaoke-en-cathy-s-clown/The%20Everly%20Brothers%20-%20Cathy%27s%20Clown%20%28Karaoke%29.mp4",
+   "id": "vn-karaoke-en-tossin-and-turnin",
+   "song": "Bobby Lewis",
+   "singer": "Tossin' and Turnin'",
+   "title": "Bobby Lewis - Tossin' and Turnin' (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-en-tossin-and-turnin/Bobby%20Lewis%20-%20Tossin%27%20and%20Turnin%27%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
   }
  ]
