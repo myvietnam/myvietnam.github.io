@@ -499,6 +499,60 @@
       }
       .rec-note { color: var(--muted); font-size: 0.88rem; margin: -6px 0 12px; }
     </style>
+    <style>
+      /* ---------- layered menu (SoundCloud-style) + History ---------- */
+      .layered-menu{position:sticky;top:calc(64px + env(safe-area-inset-top,0px));z-index:39;margin:0 -16px;padding:10px 16px 8px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+      .menu-primary{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+      .menu-primary::-webkit-scrollbar,.submenu-row::-webkit-scrollbar{display:none}
+      .menu-btn{flex:none;border:0;background:none;color:var(--muted);font-weight:700;font-size:.95rem;min-height:42px;padding:0 14px;border-radius:999px;white-space:nowrap}
+      .menu-btn:hover{color:var(--text);background:var(--surface-2)}
+      .menu-btn.active{color:var(--accent-ink);background:var(--accent)}
+      .menu-btn .chev{font-size:.72rem;opacity:.85;margin-left:3px}
+      .submenu-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:8px 2px 2px;-webkit-overflow-scrolling:touch}
+      .submenu-row[hidden]{display:none}
+      .submenu-btn{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;min-height:38px;padding:0 15px;font-weight:600;font-size:.88rem;white-space:nowrap}
+      .submenu-btn:hover{border-color:var(--accent);color:var(--accent)}
+      .submenu-btn.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+      .breadcrumbs{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 2px 0;color:var(--faint);font-size:.84rem}
+      .breadcrumbs button{border:0;background:none;color:var(--muted);font-weight:600;padding:4px 2px;min-height:32px}
+      .breadcrumbs button:hover{color:var(--accent)}
+      .breadcrumbs .crumb-current{color:var(--text);font-weight:700}
+      .breadcrumbs .sep{opacity:.6}
+      .section-anchor{scroll-margin-top:150px}
+      .history-head{padding:22px 0 4px}
+      .history-head h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;font-weight:800}
+      .history-head p{margin:0;color:var(--muted);font-size:.95rem}
+      .history-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 6px}
+      .history-search{flex:1 1 240px;min-height:48px;border-radius:999px;border:1px solid var(--line);background:var(--surface);padding:0 18px;font-size:1rem;color:var(--text)}
+      .history-search::placeholder{color:var(--faint)}
+      .clear-history{flex:none;min-height:48px;padding:0 18px;border-radius:999px;border:1px solid var(--danger);background:none;color:var(--danger);font-weight:700}
+      .clear-history:active{transform:scale(.96)}
+      .filter-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:6px 2px 10px}
+      .filter-row::-webkit-scrollbar{display:none}
+      .filter-chip{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;min-height:38px;padding:0 15px;font-weight:600;font-size:.88rem;white-space:nowrap}
+      .filter-chip.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+      .hist-list{display:grid;gap:10px;margin-top:8px}
+      @media(min-width:900px){.hist-list{grid-template-columns:1fr 1fr}}
+      .hist-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px}
+      .hist-card.current{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+      .hist-top{display:flex;align-items:center;gap:12px}
+      .hist-top img,.hist-top .mini-fallback{width:52px;height:52px;border-radius:9px;object-fit:cover;flex:none;background:var(--accent-soft)}
+      .hist-top .mini-fallback{display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--accent)}
+      .hist-body{flex:1;min-width:0}
+      .hist-body h3{margin:0;font-size:.95rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .hist-body p{margin:1px 0 0;color:var(--muted);font-size:.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .hist-meta{margin-top:3px!important;color:var(--faint)!important;font-size:.78rem!important}
+      .hist-meta b{color:var(--accent)}
+      .hist-play{flex:none;width:46px;height:46px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+      .hist-play:active{transform:scale(.92)}
+      .wave-wrap{margin-top:10px;border-radius:10px;background:var(--bg-soft);padding:6px 8px 2px;cursor:pointer}
+      canvas.wave{display:block;width:100%;height:34px}
+      .hist-actions{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
+      .hist-actions button{border:1px solid var(--line);background:var(--bg);color:var(--muted);border-radius:999px;min-height:34px;padding:0 13px;font-size:.82rem;font-weight:600}
+      .hist-actions button:hover{color:var(--accent);border-color:var(--accent)}
+      .tabbar button{font-size:.68rem}
+      @media(max-width:420px){.menu-btn{font-size:.88rem;padding:0 11px}.tabbar button span{white-space:nowrap}}
+    </style>
   </head>
   <body>
     <div class="boot" id="boot">
@@ -525,6 +579,17 @@
     </header>
 
     <main class="wrap">
+      <nav class="layered-menu" id="layered-menu" aria-label="Menu — Home, Library, Discover, Search">
+        <div class="menu-primary" role="menubar" aria-label="Primary">
+          <button type="button" class="menu-btn active" data-nav="home" aria-current="page">Home · Trang chủ</button>
+          <button type="button" class="menu-btn" data-nav="library">Library · Thư viện<span class="chev" aria-hidden="true">▾</span></button>
+          <button type="button" class="menu-btn" data-nav="discover">Discover · Khám phá<span class="chev" aria-hidden="true">▾</span></button>
+          <button type="button" class="menu-btn" data-nav="search">Search · Tìm kiếm</button>
+          <button type="button" class="menu-btn" data-nav="about">About · Giới thiệu</button>
+        </div>
+        <div class="submenu-row" id="submenu-row" aria-label="Submenu" hidden></div>
+        <div class="breadcrumbs" id="breadcrumbs" aria-label="Breadcrumb"><span class="crumb-current">Home</span></div>
+      </nav>
       <section class="view" id="view-home" aria-label="Trang chủ"></section>
       <section class="view" id="view-search" aria-label="Tìm kiếm" hidden>
         <div class="search-box">
@@ -532,7 +597,9 @@
         </div>
         <div id="search-results"><p class="hint">Nhập tên sách, album, tác giả hoặc ca sĩ — gõ không dấu cũng được.</p></div>
       </section>
-      <section class="view" id="view-library" aria-label="Thư viện" hidden></section>
+      <section class="view" id="view-library" aria-label="Library — Thư viện" hidden></section>
+      <section class="view" id="view-discover" aria-label="Discover — Khám phá" hidden></section>
+      <section class="view" id="view-history" aria-label="History — Lịch sử nghe" hidden></section>
       <section class="view" id="view-about" aria-label="Giới thiệu và cài đặt" hidden></section>
     </main>
 
@@ -562,13 +629,17 @@
         <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
         <span>Trang chủ</span>
       </button>
-      <button type="button" data-tab="search" aria-selected="false">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-        <span>Tìm kiếm</span>
-      </button>
       <button type="button" data-tab="library" aria-selected="false">
         <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16"/><path d="M4 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2z" transform="translate(-1 0)"/><path d="m15.5 4 4.2 1.2L16 19.5l-4.2-1.2z"/></svg>
         <span>Thư viện</span>
+      </button>
+      <button type="button" data-tab="discover" aria-selected="false">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>
+        <span>Khám phá</span>
+      </button>
+      <button type="button" data-tab="search" aria-selected="false">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <span>Tìm kiếm</span>
       </button>
       <button type="button" data-tab="about" aria-selected="false">
         <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
@@ -1161,6 +1232,9 @@
     var expandedShown = {};      /* item id -> how many tracks shown in the inline list */
     var detailState = { id: null, shown: 200 };
     var currentTab = 'home';
+    var currentSection = '';      /* layered-menu subsection id, for breadcrumbs */
+    var historyQuery = '';       /* History filter/search text */
+    var historyFilter = 'all';   /* all | album | book | most */
 
     /* ---------------- playlists, DJ, taste profile ----------------
        The taste profile (play counts per shelf / artist, favorites)
@@ -1492,7 +1566,311 @@
 
     function rerenderCurrent() {
       if (currentTab === 'library') renderLibrary();
+      else if (currentTab === 'discover') renderDiscover();
+      else if (currentTab === 'history') renderHistory();
       else if (currentTab === 'home') renderHome();
+    }
+
+
+    /* ---------------- layered menu, History, Discover ----------------
+       SoundCloud-style layers: Home / Library (Recently Played,
+       Play it back, Favourites, Playlists, History) / Discover
+       (More of what you like, Mixed/Jam, Singer/Composer stations)
+       / Search. The primary row lives in static HTML; the submenu
+       row and breadcrumbs are re-rendered per view/section. */
+    var SUBMENUS = {
+      library: [
+        ['Recently Played', 'library', 'lib-recently'],
+        ['Play it back', 'library', 'lib-playback'],
+        ['Favourites', 'library', 'lib-favourites'],
+        ['Playlists', 'library', 'lib-playlists'],
+        ['History', 'history', '']
+      ],
+      discover: [
+        ['More of what you like', 'discover', 'disc-more'],
+        ['Mixed / Jam', 'discover', 'disc-mixed'],
+        ['Singer/Composer stations', 'discover', 'disc-stations']
+      ]
+    };
+    var SECTION_LABELS = {
+      'lib-recently': 'Recently Played', 'lib-playback': 'Play it back',
+      'lib-favourites': 'Favourites', 'lib-playlists': 'Playlists',
+      'lib-history': 'History', 'lib-progress': 'Đang nghe dở',
+      'disc-more': 'More of what you like', 'disc-mixed': 'Mixed / Jam',
+      'disc-stations': 'Singer/Composer stations'
+    };
+    function updateLayeredMenu() {
+      var primary = currentTab === 'history' ? 'library' : currentTab;
+      $$('#layered-menu [data-nav]').forEach(function (b) {
+        var on = b.getAttribute('data-nav') === primary;
+        b.classList.toggle('active', on);
+        if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+      });
+      var sub = SUBMENUS[primary] || null;
+      var row = $('#submenu-row');
+      if (row) {
+        if (!sub) { row.hidden = true; row.innerHTML = ''; }
+        else {
+          row.hidden = false;
+          row.innerHTML = sub.map(function (s) {
+            var on = (currentTab === s[1] && currentSection === s[2]) ||
+                     (s[1] === 'history' && currentTab === 'history');
+            return '<button type="button" class="submenu-btn' + (on ? ' active' : '') +
+              '" data-nav="' + s[1] + '"' + (s[2] ? ' data-section="' + s[2] + '"' : '') +
+              (on ? ' aria-current="page"' : '') + '>' + esc(s[0]) + '</button>';
+          }).join('');
+        }
+      }
+      var crumbs = [{ label: 'Home', nav: 'home', section: '' }];
+      if (primary === 'library') crumbs.push({ label: 'Library', nav: 'library', section: '' });
+      if (primary === 'discover') crumbs.push({ label: 'Discover', nav: 'discover', section: '' });
+      if (currentTab === 'search') crumbs.push({ label: 'Search', nav: 'search', section: '' });
+      if (currentTab === 'about') crumbs.push({ label: 'About', nav: 'about', section: '' });
+      if (currentTab === 'history') crumbs.push({ label: 'History', nav: 'history', section: '' });
+      else if (currentSection && SECTION_LABELS[currentSection]) {
+        crumbs.push({ label: SECTION_LABELS[currentSection], nav: currentTab, section: currentSection });
+      }
+      var bc = $('#breadcrumbs');
+      if (bc) {
+        bc.innerHTML = crumbs.map(function (c, i) {
+          var last = i === crumbs.length - 1;
+          var html = last
+            ? '<span class="crumb-current" aria-current="page">' + esc(c.label) + '</span>'
+            : '<button type="button" data-nav="' + c.nav + '"' +
+              (c.section ? ' data-section="' + c.section + '"' : '') + '>' + esc(c.label) + '</button>';
+          return (i ? '<span class="sep" aria-hidden="true">›</span>' : '') + html;
+        }).join('');
+      }
+    }
+    function validHistory() {
+      return trackHistory.filter(function (h) {
+        return h && catalog.items[h.id] && catalog.items[h.id].tracks[h.index];
+      });
+    }
+    function relTime(ts) {
+      var diff = Date.now() - (ts || 0);
+      if (!isFinite(diff) || diff < 0) diff = 0;
+      var min = Math.floor(diff / 60000), hr = Math.floor(min / 60), day = Math.floor(hr / 24);
+      if (min < 1) return 'vừa xong';
+      if (min < 60) return min + ' phút trước';
+      if (hr < 24) return hr + ' giờ trước';
+      if (day === 1) return 'hôm qua';
+      if (day < 30) return day + ' ngày trước';
+      return new Date(ts).toLocaleDateString('vi-VN');
+    }
+    function histRowHtml(h, badge) {
+      var it = catalog.items[h.id], tr = it.tracks[h.index];
+      return '<div class="row" role="button" tabindex="0" data-open="' + esc(it.id) + '">' + thumbHtml(it) +
+        '<span class="r-body"><h3>' + esc(tr.title) + '</h3><p>' + esc(it.sub || it.title) +
+        (badge ? ' · ' + esc(badge) : '') + '</p></span>' +
+        '<button type="button" class="r-play" data-htrack="' + esc(it.id) + '|' + h.index +
+        '" aria-label="Phát ' + esc(tr.title) + '">' + ICON_PLAY + '</button></div>';
+    }
+    function seedItem() {
+      for (var i = 0; i < recent.length; i++) {
+        if (catalog.items[recent[i]] && catalog.items[recent[i]].kind !== 'playlist') return catalog.items[recent[i]];
+      }
+      var favIds = Object.keys(favorites);
+      return (favIds.length && catalog.items[favIds[0]]) ? catalog.items[favIds[0]] : null;
+    }
+    function mixesHtml() {
+      var mixes = [
+        ['Mixed for Henry', 'Trộn từ yêu thích + nghe gần đây', 'mix'],
+        ['Jam', 'Phiên nghe tự nối bài cùng gu', 'jam'],
+        ['More of what you like', 'Cùng ca sĩ / nhạc sĩ / thể loại', 'more'],
+        ['Discover', 'Khám phá ca sĩ & nhạc sĩ mới', 'discover']
+      ];
+      return '<div class="mix-grid">' + mixes.map(function (m) {
+        return '<button type="button" class="mix-card" data-mix="' + m[2] + '"><h3>' + m[0] + '</h3><p>' + m[1] + '</p></button>';
+      }).join('') + '</div>';
+    }
+    function artistsHtml(limit) {
+      var byArtist = {};
+      Object.keys(catalog.items).forEach(function (id) {
+        var it = catalog.items[id];
+        if (it.kind !== 'album' && it.kind !== 'music') return;
+        artistNames(it).forEach(function (n) {
+          var k = fold(n);
+          if (!byArtist[k]) byArtist[k] = { name: n, count: 0, plays: artistPlays[fold(it.sub || '')] || 0 };
+          byArtist[k].count++;
+        });
+      });
+      var artists = Object.keys(byArtist).map(function (k) { return byArtist[k]; })
+        .sort(function (a, b) { return b.plays - a.plays || b.count - a.count; }).slice(0, limit || 24);
+      if (!artists.length) return '<div class="empty-note">Chưa có ca sĩ / nhạc sĩ nào trong thư viện.</div>';
+      return '<div class="chip-row">' + artists.map(function (a) {
+        return '<button type="button" class="artist-chip" data-artist="' + esc(a.name) + '">' +
+          esc(a.name) + ' <b>' + a.count + '</b></button>';
+      }).join('') + '</div>';
+    }
+    function renderDiscover() {
+      var seed = seedItem();
+      var recs = recommendItems(seed, 10).filter(function (it) { return !seed || recScore(it, seed) > 12; });
+      var html = '<div class="home-head"><h1>Discover · Khám phá</h1>' +
+        '<p>More of what you like, Mixed / Jam và Singer/Composer stations — chọn từ gu nghe trên máy này.</p></div>';
+      html += '<div class="shelf section-anchor" id="disc-more"><span class="shelf-kind">Discover</span>' +
+        '<div class="shelf-head"><h2>More of what you like · Gợi ý cho bạn</h2></div>' +
+        (seed ? '<p class="rec-note">Dựa trên “' + esc(seed.title) + '” và các mục bạn đã yêu thích / nghe gần đây.</p>' : '') +
+        (recs.length ? '<div class="grid">' + recs.map(cardHtml).join('') + '</div>'
+                     : '<div class="empty-note">Nghe vài bài hoặc bấm yêu thích một album, gợi ý sẽ hiện ở đây.</div>') + '</div>';
+      html += '<div class="shelf section-anchor" id="disc-mixed"><span class="shelf-kind">Mixed / Jam</span>' +
+        '<div class="shelf-head"><h2>Bản trộn cho Henry</h2></div>' + mixesHtml() + '</div>';
+      html += '<div class="shelf section-anchor" id="disc-stations"><span class="shelf-kind">Singer/Composer stations</span>' +
+        '<div class="shelf-head"><h2>Khám phá theo ca sĩ / nhạc sĩ</h2></div>' + artistsHtml(36) + '</div>';
+      $('#view-discover').innerHTML = html;
+    }
+    /* Fraction of this track already heard (for the waveform fill):
+       live position if it is playing now, else the saved resume point. */
+    function trackProgressFrac(h, item, track) {
+      try {
+        if (typeof player !== 'undefined' && player.itemId === h.id && player.index === h.index &&
+            typeof audio !== 'undefined' && isFinite(audio.duration) && audio.duration > 0) {
+          return Math.max(0, Math.min(1, audio.currentTime / audio.duration));
+        }
+      } catch (e) { /* player not booted yet */ }
+      var p = progress[h.id];
+      if (p && p.track === h.index) {
+        if (track.duration) return Math.max(0, Math.min(1, (p.time || 0) / track.duration));
+        return Math.max(0, Math.min(1, (p.pct || 0) * item.tracks.length - h.index));
+      }
+      return 0;
+    }
+    function historyEntries() {
+      var q = fold(historyQuery);
+      var list = validHistory().filter(function (h) {
+        var it = catalog.items[h.id], tr = it.tracks[h.index];
+        if (historyFilter === 'album' && it.kind !== 'album' && it.kind !== 'music' && it.kind !== 'playlist') return false;
+        if (historyFilter === 'book' && it.kind !== 'book' && it.kind !== 'podcast') return false;
+        if (q) {
+          var hay = fold(tr.title + ' ' + it.title + ' ' + (it.sub || '') + ' ' + (it.shelf || ''));
+          if (hay.indexOf(q) === -1) return false;
+        }
+        return true;
+      });
+      if (historyFilter === 'most') {
+        list = list.slice().sort(function (a, b) { return (b.count || 1) - (a.count || 1) || b.ts - a.ts; });
+      }
+      return list;
+    }
+    function histCardHtml(h) {
+      var it = catalog.items[h.id], tr = it.tracks[h.index];
+      var frac = trackProgressFrac(h, it, tr);
+      var isCurrent = false;
+      try { isCurrent = typeof player !== 'undefined' && player.itemId === h.id && player.index === h.index; } catch (e) {}
+      var key = esc(it.id) + '|' + h.index;
+      return '<article class="hist-card' + (isCurrent ? ' current' : '') + '">' +
+        '<div class="hist-top">' + thumbHtml(it) +
+        '<span class="hist-body"><h3>' + esc(tr.title) + '</h3>' +
+        '<p>' + esc(it.sub || it.title) + ' · ' + esc(it.title) + (it.external ? ' · External' : '') + '</p>' +
+        '<p class="hist-meta"><span title="' + esc(new Date(h.ts).toLocaleString('vi-VN')) + '">' + esc(relTime(h.ts)) + '</span>' +
+        ' · <b>' + (h.count || 1) + ' lần nghe</b>' +
+        (tr.duration ? ' · ' + fmtTime(tr.duration) : '') +
+        (frac > 0.01 && frac < 0.99 ? ' · đã nghe ' + Math.round(frac * 100) + '%' : '') + '</p></span>' +
+        '<button type="button" class="hist-play" data-history-play="' + key + '" aria-label="Nghe tiếp ' + esc(tr.title) + '">' + ICON_PLAY + '</button></div>' +
+        '<div class="wave-wrap" data-wave="' + key + '" role="button" tabindex="0" aria-label="Waveform — bấm để nghe từ vị trí này: ' + esc(tr.title) + '">' +
+        '<canvas class="wave" data-seed="' + key + '" data-progress="' + frac.toFixed(3) + '" aria-hidden="true"></canvas></div>' +
+        '<div class="hist-actions">' +
+        '<button type="button" data-open="' + esc(it.id) + '">Mở album / sách</button>' +
+        '<button type="button" data-history-play="' + key + '">Nghe tiếp</button>' +
+        '<button type="button" data-history-remove="' + key + '">Xóa khỏi lịch sử</button></div></article>';
+    }
+    /* Lightweight deterministic waveform: bar heights are seeded by the
+       track id+index (stable per track, no audio decoding needed) and
+       the heard fraction is filled with the accent colour. */
+    function drawWaveforms(root) {
+      var cs = getComputedStyle(document.documentElement);
+      var accent = (cs.getPropertyValue('--accent') || '#e05d00').trim();
+      var faint = (cs.getPropertyValue('--faint') || '#a08e6d').trim();
+      $$('canvas.wave', root || document).forEach(function (cv) {
+        var w = cv.clientWidth, hgt = cv.clientHeight;
+        if (!w || !hgt) return;
+        var dpr = Math.min(2, window.devicePixelRatio || 1);
+        cv.width = Math.round(w * dpr); cv.height = Math.round(hgt * dpr);
+        var ctx = cv.getContext('2d');
+        if (!ctx) return;
+        ctx.scale(dpr, dpr);
+        var seedStr = cv.getAttribute('data-seed') || '';
+        var seed = 2166136261;
+        for (var i = 0; i < seedStr.length; i++) { seed ^= seedStr.charCodeAt(i); seed = Math.imul(seed, 16777619); }
+        function rnd() { seed = Math.imul(seed ^ (seed >>> 15), 2246822519); seed ^= seed >>> 13; return ((seed >>> 0) % 1000) / 1000; }
+        var bars = Math.max(36, Math.min(90, Math.floor(w / 5)));
+        var bw = w / bars, prog = parseFloat(cv.getAttribute('data-progress') || '0') || 0;
+        for (var b = 0; b < bars; b++) {
+          var env = 0.35 + 0.65 * Math.sin(Math.PI * (b + 0.5) / bars);
+          var bh = Math.max(3, hgt * env * (0.3 + 0.7 * rnd()));
+          ctx.fillStyle = (b + 0.5) / bars <= prog ? accent : faint;
+          ctx.globalAlpha = (b + 0.5) / bars <= prog ? 1 : 0.55;
+          ctx.fillRect(b * bw + 0.5, (hgt - bh) / 2, Math.max(1.5, bw - 1.5), bh);
+        }
+        ctx.globalAlpha = 1;
+      });
+    }
+    function updateHistoryLists() {
+      var albumsEl = $('#history-albums'), tracksEl = $('#history-tracks'), statsEl = $('#history-stats');
+      if (!albumsEl || !tracksEl) return;
+      var entries = historyEntries();
+      var seen = {}, albumItems = [], totalPlays = 0;
+      entries.forEach(function (h) {
+        totalPlays += h.count || 1;
+        if (!seen[h.id]) { seen[h.id] = true; albumItems.push(catalog.items[h.id]); }
+      });
+      if (statsEl) {
+        statsEl.textContent = validHistory().length
+          ? entries.length + ' bài · ' + albumItems.length + ' album/sách · ' + totalPlays + ' lần nghe' +
+            (historyQuery || historyFilter !== 'all' ? ' (đã lọc)' : '')
+          : 'Chưa có lịch sử nghe trên máy này.';
+      }
+      albumsEl.innerHTML = albumItems.length
+        ? '<div class="grid">' + albumItems.slice(0, 20).map(cardHtml).join('') + '</div>'
+        : '<div class="empty-note">Không có album nào khớp bộ lọc. Hãy nghe một album, hoặc xóa chữ trong ô lọc lịch sử.</div>';
+      tracksEl.innerHTML = entries.length
+        ? '<div class="hist-list">' + entries.map(histCardHtml).join('') + '</div>'
+        : '<div class="empty-note">Chưa có bài nào trong History. Bấm phát bất kỳ bài nào — bài đó sẽ hiện ở đây kèm thời gian nghe, số lần nghe và waveform để nghe tiếp đúng chỗ.</div>';
+      drawWaveforms($('#view-history'));
+    }
+    function renderHistory() {
+      var filters = [
+        ['all', 'Tất cả'], ['album', 'Album / Nhạc'], ['book', 'Sách nói / Podcast'],
+        ['most', 'Play it back · Nghe nhiều nhất']
+      ];
+      $('#view-history').innerHTML =
+        '<div class="history-head"><h1>History · Lịch sử nghe</h1>' +
+        '<p>Recently Played trên máy này (tối đa 200 bài): bấm bài hoặc waveform để nghe tiếp, lọc theo tên bài / album / ca sĩ.</p></div>' +
+        '<div class="history-tools">' +
+        '<input type="search" class="history-search" id="history-search" placeholder="Filter / search history — lọc lịch sử (gõ không dấu cũng được)…" ' +
+        'value="' + esc(historyQuery) + '" autocomplete="off" aria-label="Lọc lịch sử nghe" />' +
+        '<button type="button" class="clear-history" id="clear-history">Clear all history · Xóa hết</button></div>' +
+        '<div class="filter-row" role="group" aria-label="Lọc lịch sử">' +
+        filters.map(function (f) {
+          return '<button type="button" class="filter-chip' + (historyFilter === f[0] ? ' active' : '') +
+            '" data-hfilter="' + f[0] + '" aria-pressed="' + (historyFilter === f[0]) + '">' + f[1] + '</button>';
+        }).join('') + '</div>' +
+        '<p class="rec-note" id="history-stats"></p>' +
+        '<h2 class="section-title">Recently Played · Album nghe gần đây</h2><div id="history-albums"></div>' +
+        '<h2 class="section-title">Tracks · Bài đã nghe</h2><div id="history-tracks"></div>';
+      var inp = $('#history-search');
+      if (inp) inp.addEventListener('input', function () { historyQuery = this.value; updateHistoryLists(); });
+      $$('#view-history [data-hfilter]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          historyFilter = b.getAttribute('data-hfilter');
+          $$('#view-history [data-hfilter]').forEach(function (x) {
+            var on = x === b;
+            x.classList.toggle('active', on);
+            x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          updateHistoryLists();
+        });
+      });
+      var clearBtn = $('#clear-history');
+      if (clearBtn) clearBtn.addEventListener('click', function () {
+        if (!validHistory().length && !recent.length) { toast('Lịch sử đã trống'); return; }
+        if (!window.confirm('Clear all history? Xóa toàn bộ lịch sử nghe và vị trí nghe dở trên máy này? Favourites và Playlists vẫn được giữ.')) return;
+        trackHistory = []; recent = []; progress = {};
+        saveUserState(); flushUserState();
+        renderHistory(); renderHome();
+        toast('Đã xóa toàn bộ lịch sử nghe');
+      });
+      updateHistoryLists();
     }
 
     function renderHome() {
@@ -1545,7 +1923,8 @@
           '<button type="button" class="r-play" data-htrack="' + esc(it.id) + '|' + h.index + '" aria-label="Phát ' + esc(tr.title) + '">' + ICON_PLAY + '</button></div>';
       }
       if (hist.length) {
-        html += '<div class="shelf"><span class="shelf-kind">Recently Played</span><div class="shelf-head"><h2>Nghe gần đây</h2></div><div class="row-list">' +
+        html += '<div class="shelf"><span class="shelf-kind">Recently Played</span><div class="shelf-head"><h2>Nghe gần đây</h2>' +
+          '<button type="button" class="more" data-nav="history">History ›</button></div><div class="row-list">' +
           hist.slice(0, 8).map(function (h) { return histRow(h, new Date(h.ts).toLocaleDateString('vi-VN')); }).join('') + '</div></div>';
         var playback = hist.slice().sort(function (a, b) { return (b.count || 1) - (a.count || 1) || b.ts - a.ts; }).slice(0, 8);
         html += '<div class="shelf"><span class="shelf-kind">Play it back</span><div class="shelf-head"><h2>Nghe lại bài hay</h2></div><div class="row-list">' +
@@ -1595,10 +1974,26 @@
       var favItems = Object.keys(favorites).map(function (id) { return catalog.items[id]; }).filter(Boolean);
       var progItems = Object.keys(progress).map(function (id) { return catalog.items[id]; }).filter(Boolean)
         .sort(function (a, b) { return progress[b.id].ts - progress[a.id].ts; });
-      var html = '<div class="lib-head"><h1>Thư viện của bạn</h1>' +
+      var hist = validHistory();
+      var playback = hist.slice().sort(function (a, b) { return (b.count || 1) - (a.count || 1) || b.ts - a.ts; }).slice(0, 8);
+      var html = '<div class="lib-head"><h1>Library · Thư viện của bạn</h1>' +
         '<button type="button" class="create-round" data-create="1" aria-label="Tạo mới — playlist, Muse DJ, Jam" title="Tạo mới">+</button></div>' +
-        '<p class="rec-note" style="margin:8px 0 0">Bấm <b>+</b> để tạo Playlist, Collaborative playlist, Mixed, Blend, Muse DJ hoặc Jam.</p>';
-      html += '<h2 class="section-title">Playlist của bạn</h2>';
+        '<p class="rec-note" style="margin:8px 0 0">Recently Played, Play it back, Favourites, Playlists và History — bấm <b>+</b> để tạo Playlist, Collaborative playlist, Mixed, Blend, Muse DJ hoặc Jam.</p>';
+      html += '<h2 class="section-title section-anchor" id="lib-recently">Recently Played · Nghe gần đây</h2>';
+      html += hist.length
+        ? '<div class="row-list">' + hist.slice(0, 8).map(function (h) { return histRowHtml(h, relTime(h.ts)); }).join('') + '</div>'
+        : '<div class="empty-note">Chưa nghe bài nào trên máy này. Bấm phát một bài, nó sẽ hiện ở đây và trong History.</div>';
+      html += '<h2 class="section-title section-anchor" id="lib-playback">Play it back · Nghe lại bài hay</h2>';
+      html += playback.length
+        ? '<div class="row-list">' + playback.map(function (h) { return histRowHtml(h, (h.count || 1) + ' lần nghe'); }).join('') + '</div>'
+        : '<div class="empty-note">Bài nghe nhiều lần nhất sẽ hiện ở đây.</div>';
+      html += '<h2 class="section-title section-anchor" id="lib-favourites">Favourites · Yêu thích</h2>';
+      if (favItems.length) {
+        html += '<div class="grid">' + favItems.map(cardHtml).join('') + '</div>';
+      } else {
+        html += '<div class="empty-note">Chưa có mục nào. Mở một cuốn sách hoặc album rồi bấm nút trái tim để lưu vào đây.</div>';
+      }
+      html += '<h2 class="section-title section-anchor" id="lib-playlists">Playlists · Playlist của bạn</h2>';
       if (playlists.length) {
         html += '<div class="grid">' + playlists.map(function (rec) {
           var it = catalog.items[playlistItemId(rec)];
@@ -1607,13 +2002,13 @@
       } else {
         html += '<div class="empty-note">Chưa có playlist nào. Bấm nút <b>+ Tạo</b> ở góc trên (hoặc dấu + bên cạnh tiêu đề Thư viện) để tạo playlist đầu tiên — hoặc nhờ <b>Muse DJ</b> chọn bài theo tâm trạng của bạn.</div>';
       }
-      html += '<h2 class="section-title">Yêu thích</h2>';
-      if (favItems.length) {
-        html += '<div class="grid">' + favItems.map(cardHtml).join('') + '</div>';
-      } else {
-        html += '<div class="empty-note">Chưa có mục nào. Mở một cuốn sách hoặc album rồi bấm nút trái tim để lưu vào đây.</div>';
-      }
-      html += '<h2 class="section-title">Đang nghe dở</h2>';
+      html += '<h2 class="section-title section-anchor" id="lib-history">History · Lịch sử nghe</h2>';
+      html += '<div class="empty-note" style="border-style:solid">' +
+        (hist.length
+          ? '<b>' + hist.length + ' bài</b> đã nghe trên máy này, gần nhất ' + esc(relTime(hist[0].ts)) + '. Mở History để lọc/tìm, xem waveform và nghe tiếp đúng chỗ, hoặc xóa hết lịch sử.'
+          : 'History đang trống. Mở History sau khi nghe vài bài để xem lại và nghe tiếp.') +
+        '<div class="pl-actions"><button type="button" class="btn-primary" data-nav="history">Mở History</button></div></div>';
+      html += '<h2 class="section-title section-anchor" id="lib-progress">Đang nghe dở</h2>';
       if (progItems.length) {
         html += '<div class="row-list">';
         progItems.forEach(function (it) {
@@ -1674,6 +2069,7 @@
         '<div class="feature"><h3>Tốc độ &amp; hẹn giờ tắt</h3><p>Chỉnh tốc độ nghe 0.75×–2× và hẹn giờ tắt sau 15–60 phút hoặc hết chương.</p></div>' +
         '<div class="feature"><h3>Điều khiển từ màn hình khóa</h3><p>Phát, dừng, chuyển chương ngay trên màn hình khóa và tai nghe Bluetooth như mọi app nghe nhạc.</p></div>' +
         '<div class="feature"><h3>+ Tạo: Playlist, Collaborative, Mixed, Blend</h3><p>Bấm nút <b>+ Tạo</b> ở góc trên hoặc dấu <b>+</b> cạnh tiêu đề Thư viện: tạo playlist thường, playlist cộng tác (ghi tên người cùng tạo), bản Mixed xen kẽ mượt mà, hoặc Blend trộn hai gu nhạc.</p></div>' +
+        '<div class="feature"><h3>History &amp; menu nhiều lớp</h3><p>Menu Home / Library / Discover / Search kiểu SoundCloud: Library có Recently Played, Play it back, Favourites, Playlists và History (lọc/tìm, waveform, nghe tiếp đúng chỗ, xóa hết lịch sử); Discover có More of what you like, Mixed / Jam và Singer/Composer stations.</p></div>' +
         '<div class="feature"><h3>Muse DJ &amp; Jam</h3><p>Viết vài chữ về tâm trạng (“nhạc vàng buồn nghe đêm khuya”), Muse DJ chọn khoảng 20 bài từ thư viện, ưu tiên mục bạn yêu thích. Jam mở một phiên nghe tự nối bài khi sắp hết danh sách.</p></div>' +
         '<div class="feature"><h3>Tự phát cùng thể loại</h3><p>Như YouTube: hết một album, ứng dụng tự phát tiếp album cùng thể loại / nghệ sĩ, dựa trên mục yêu thích và lịch sử nghe của bạn. Bật/tắt trong màn hình Đang phát. Gợi ý tương tự nằm ở kệ “Gợi ý cho bạn” trên Trang chủ.</p></div>' +
         '</div>' +
@@ -2666,10 +3062,54 @@
       if (!t.closest) return;
       var cr = t.closest('[data-create]');
       if (cr) { openCreateSheet(); return; }
+      var nav = t.closest('[data-nav]');
+      if (nav) { showTab(nav.getAttribute('data-nav'), nav.getAttribute('data-section') || ''); return; }
+      var wave = t.closest('[data-wave]');
+      if (wave) {
+        var wp = wave.getAttribute('data-wave').split('|');
+        var wItem = catalog.items[wp[0]], wIdx = parseInt(wp[1], 10);
+        if (wItem && wItem.tracks[wIdx]) {
+          var rect = wave.getBoundingClientRect();
+          var ratio = rect.width ? Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width)) : 0;
+          if (player.itemId === wp[0] && player.index === wIdx && isFinite(audio.duration) && audio.duration > 0) {
+            audio.currentTime = ratio * audio.duration;
+            if (audio.paused) togglePlay();
+          } else {
+            playItem(wp[0], wIdx, ratio * (wItem.tracks[wIdx].duration || 0));
+          }
+          if (currentTab === 'history') setTimeout(updateHistoryLists, 80);
+        }
+        return;
+      }
+      var hp2 = t.closest('[data-history-play]');
+      if (hp2) {
+        var pp = hp2.getAttribute('data-history-play').split('|');
+        var pItem = catalog.items[pp[0]], pIdx = parseInt(pp[1], 10);
+        if (pItem && pItem.tracks[pIdx]) {
+          if (player.itemId === pp[0] && player.index === pIdx) openNowPlaying();
+          else {
+            var saved = progress[pp[0]];
+            playItem(pp[0], pIdx, (saved && saved.track === pIdx) ? (saved.time || 0) : 0);
+          }
+          if (currentTab === 'history') setTimeout(updateHistoryLists, 80);
+        }
+        return;
+      }
+      var hr = t.closest('[data-history-remove]');
+      if (hr) {
+        var rp = hr.getAttribute('data-history-remove').split('|');
+        trackHistory = trackHistory.filter(function (h) {
+          return !(h.id === rp[0] && h.index === parseInt(rp[1], 10));
+        });
+        saveUserState(); flushUserState();
+        updateHistoryLists();
+        toast('Đã xóa bài khỏi lịch sử');
+        return;
+      }
       var play = t.closest('[data-play]');
       if (play) { resumeOrPlay(play.getAttribute('data-play')); return; }
       var ht = t.closest('[data-htrack]');
-      if (ht) { var hp = ht.getAttribute('data-htrack').split('|'); playItem(hp[0], parseInt(hp[1], 10), 0); return; }
+      if (ht) { var hp = ht.getAttribute('data-htrack').split('|'); playItem(hp[0], parseInt(hp[1], 10), 0); if (currentTab === 'history') setTimeout(updateHistoryLists, 80); return; }
       var mx = t.closest('[data-mix]');
       if (mx) {
         var mode = mx.getAttribute('data-mix');
@@ -2744,20 +3184,41 @@
       }
     });
 
-    function showTab(name) {
+    function showTab(name, section) {
+      var views = ['home', 'search', 'library', 'discover', 'history', 'about'];
+      if (views.indexOf(name) === -1) name = 'home';
       currentTab = name;
-      ['home', 'search', 'library', 'about'].forEach(function (n) {
+      currentSection = section || '';
+      views.forEach(function (n) {
         $('#view-' + n).hidden = n !== name;
       });
+      var tabFor = name === 'history' ? 'library' : name;
       $$('.tabbar [data-tab]').forEach(function (b) {
-        b.setAttribute('aria-selected', b.getAttribute('data-tab') === name ? 'true' : 'false');
+        b.setAttribute('aria-selected', b.getAttribute('data-tab') === tabFor ? 'true' : 'false');
       });
       if (name === 'home') renderHome();
       if (name === 'library') renderLibrary();
+      if (name === 'discover') renderDiscover();
+      if (name === 'history') renderHistory();
       if (name === 'about') renderAbout();
+      updateLayeredMenu();
       if (name === 'search') setTimeout(function () { $('#search-input').focus(); }, 60);
-      window.scrollTo(0, 0);
+      if (currentSection) {
+        setTimeout(function () {
+          var target = document.getElementById(currentSection);
+          if (target) window.scrollTo(0, Math.max(0, target.getBoundingClientRect().top + window.pageYOffset - 150));
+          else window.scrollTo(0, 0);
+        }, 30);
+      } else {
+        window.scrollTo(0, 0);
+      }
     }
+    var waveResizeTimer = null;
+    window.addEventListener('resize', function () {
+      if (currentTab !== 'history') return;
+      clearTimeout(waveResizeTimer);
+      waveResizeTimer = setTimeout(function () { drawWaveforms($('#view-history')); }, 180);
+    });
     $$('.tabbar [data-tab]').forEach(function (b) {
       b.addEventListener('click', function () { showTab(b.getAttribute('data-tab')); });
     });
@@ -2786,7 +3247,10 @@
         reregisterPlaylists();
         renderHome();
         if (currentTab === 'library') renderLibrary();
+        if (currentTab === 'discover') renderDiscover();
+        if (currentTab === 'history') renderHistory();
         if (currentTab === 'about') renderAbout();
+        updateLayeredMenu();
         if (!$('#detail').hidden && detailState.id && catalog.items[detailState.id]) renderDetail();
         if (manual) toast('Đã làm mới: ' + (catalog.bookCount + catalog.podcastCount) + ' sách nói · ' + catalog.albumCount + ' album' + (catalog.musicCount ? ' · ' + catalog.musicCount + ' mục nhạc' : ''));
         return true;
@@ -2826,6 +3290,7 @@
         restoreUserState();
         renderHome();
         renderAbout();
+        updateLayeredMenu();
         $('#boot').hidden = true;
         if (!catalog.bookCount || !catalog.albumCount || !catalog.musicCount) {
           toast('Một phần thư viện chưa tải được — bấm nút làm mới ở góc trên để thử lại.');
