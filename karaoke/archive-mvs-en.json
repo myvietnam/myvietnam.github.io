@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 103,
+  "count": 109,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -636,11 +636,43 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-all-along-the-watchtower",
+      "song": "Jimi Hendrix",
+      "singer": "All Along the Watchtower",
+      "title": "Jimi Hendrix - All Along the Watchtower (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-all-along-the-watchtower/Jimi%20Hendrix%20-%20All%20Along%20the%20Watchtower%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-born-to-be-wild",
+      "song": "Steppenwolf",
+      "singer": "Born to Be Wild",
+      "title": "Steppenwolf - Born to Be Wild (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-born-to-be-wild/Steppenwolf%20-%20Born%20to%20Be%20Wild%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-born-to-be-wild-v2",
+      "song": "Steppenwolf",
+      "singer": "Born to Be Wild",
+      "title": "Steppenwolf - Born to Be Wild (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-born-to-be-wild-v2/Steppenwolf%20-%20Born%20to%20Be%20Wild%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-brown-eyed-girl",
       "song": "Van Morrison",
       "singer": "Brown Eyed Girl",
       "title": "Van Morrison - Brown Eyed Girl (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-brown-eyed-girl/Van%20Morrison%20-%20Brown%20Eyed%20Girl%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-build-me-up-buttercup",
+      "song": "The Foundations",
+      "singer": "Build Me Up Buttercup",
+      "title": "The Foundations - Build Me Up Buttercup (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-build-me-up-buttercup/The%20Foundations%20-%20Build%20Me%20Up%20Buttercup%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -788,11 +820,27 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-to-sir-with-love",
+      "song": "Lulu",
+      "singer": "To Sir With Love",
+      "title": "Lulu - To Sir With Love (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-to-sir-with-love/Lulu%20-%20To%20Sir%20With%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-when-a-man-loves-a-woman",
       "song": "Percy Sledge",
       "singer": "When a Man Loves a Woman",
       "title": "Percy Sledge - When a Man Loves a Woman (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-when-a-man-loves-a-woman/Percy%20Sledge%20-%20When%20a%20Man%20Loves%20a%20Woman%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-white-rabbit",
+      "song": "Jefferson Airplane",
+      "singer": "White Rabbit",
+      "title": "Jefferson Airplane - White Rabbit (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-white-rabbit/Jefferson%20Airplane%20-%20White%20Rabbit%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
