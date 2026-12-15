@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 114,
+  "count": 116,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -780,6 +780,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-love-child",
+      "song": "Diana Ross & the Supremes",
+      "singer": "Love Child",
+      "title": "Diana Ross & the Supremes - Love Child (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-love-child/Diana%20Ross%20%26%20the%20Supremes%20-%20Love%20Child%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-monday-monday",
       "song": "The Mamas & the Papas",
       "singer": "Monday, Monday",
@@ -825,6 +833,14 @@
       "singer": "Respect",
       "title": "Aretha Franklin - Respect (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-respect/Aretha%20Franklin%20-%20Respect%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-sittin-on-the-dock-of-the-bay",
+      "song": "Otis Redding",
+      "singer": "(Sittin' On) The Dock of the Bay",
+      "title": "Otis Redding - (Sittin' On) The Dock of the Bay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-sittin-on-the-dock-of-the-bay/Otis%20Redding%20-%20%28Sittin%27%20On%29%20The%20Dock%20of%20the%20Bay%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
