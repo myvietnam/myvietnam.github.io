@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 78,
+  "count": 83,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -626,6 +626,46 @@
       "title": "The Kinks - You Really Got Me (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-you-really-got-me/The%20Kinks%20-%20You%20Really%20Got%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-good-vibrations",
+      "song": "The Beach Boys",
+      "singer": "Good Vibrations",
+      "title": "The Beach Boys - Good Vibrations (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-good-vibrations/The%20Beach%20Boys%20-%20Good%20Vibrations%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-homeward-bound",
+      "song": "Simon & Garfunkel",
+      "singer": "Homeward Bound",
+      "title": "Simon & Garfunkel - Homeward Bound (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-homeward-bound/Simon%20%26%20Garfunkel%20-%20Homeward%20Bound%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-i-m-a-believer",
+      "song": "The Monkees",
+      "singer": "I'm a Believer",
+      "title": "The Monkees - I'm a Believer (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-i-m-a-believer/The%20Monkees%20-%20I%27m%20a%20Believer%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-monday-monday",
+      "song": "The Mamas & the Papas",
+      "singer": "Monday, Monday",
+      "title": "The Mamas & the Papas - Monday, Monday (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-monday-monday/The%20Mamas%20%26%20the%20Papas%20-%20Monday%2C%20Monday%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-paint-it-black",
+      "song": "The Rolling Stones",
+      "singer": "Paint It Black",
+      "title": "The Rolling Stones - Paint It Black (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-paint-it-black/The%20Rolling%20Stones%20-%20Paint%20It%20Black%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
     }
   ]
 }
