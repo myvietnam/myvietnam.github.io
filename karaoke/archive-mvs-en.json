@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 135,
+  "count": 140,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -820,6 +820,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-i-ll-be-there",
+      "song": "The Jackson 5",
+      "singer": "I'll Be There",
+      "title": "The Jackson 5 - I'll Be There (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-i-ll-be-there/The%20Jackson%205%20-%20I%27ll%20Be%20There%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-i-m-a-believer",
       "song": "The Monkees",
       "singer": "I'm a Believer",
@@ -860,6 +868,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-let-it-be",
+      "song": "The Beatles",
+      "singer": "Let It Be",
+      "title": "The Beatles - Let It Be (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-let-it-be/The%20Beatles%20-%20Let%20It%20Be%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-light-my-fire",
       "song": "The Doors",
       "singer": "Light My Fire",
@@ -868,11 +884,27 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-lola",
+      "song": "The Kinks",
+      "singer": "Lola",
+      "title": "The Kinks - Lola (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-lola/The%20Kinks%20-%20Lola%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-love-child",
       "song": "Diana Ross & the Supremes",
       "singer": "Love Child",
       "title": "Diana Ross & the Supremes - Love Child (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-love-child/Diana%20Ross%20%26%20the%20Supremes%20-%20Love%20Child%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-make-it-with-you",
+      "song": "Bread",
+      "singer": "Make It with You",
+      "title": "Bread - Make It with You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-make-it-with-you/Bread%20-%20Make%20It%20with%20You%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -1001,6 +1033,14 @@
       "singer": "Sweet Caroline",
       "title": "Neil Diamond - Sweet Caroline (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-sweet-caroline/Neil%20Diamond%20-%20Sweet%20Caroline%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-the-wonder-of-you",
+      "song": "Elvis Presley",
+      "singer": "The Wonder of You",
+      "title": "Elvis Presley - The Wonder of You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-the-wonder-of-you/Elvis%20Presley%20-%20The%20Wonder%20of%20You%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
