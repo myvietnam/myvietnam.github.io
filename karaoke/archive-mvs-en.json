@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 161,
+  "count": 166,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1108,6 +1108,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-rocket-man",
+      "song": "Elton John",
+      "singer": "Rocket Man",
+      "title": "Elton John - Rocket Man (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-rocket-man/Elton%20John%20-%20Rocket%20Man%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-sittin-on-the-dock-of-the-bay",
       "song": "Otis Redding",
       "singer": "(Sittin' On) The Dock of the Bay",
@@ -1129,6 +1137,14 @@
       "singer": "Space Oddity",
       "title": "David Bowie - Space Oddity (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-space-oddity/David%20Bowie%20-%20Space%20Oddity%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-starman",
+      "song": "David Bowie",
+      "singer": "Starman",
+      "title": "David Bowie - Starman (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-starman/David%20Bowie%20-%20Starman%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -1156,6 +1172,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-superstition",
+      "song": "Stevie Wonder",
+      "singer": "Superstition",
+      "title": "Stevie Wonder - Superstition (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-superstition/Stevie%20Wonder%20-%20Superstition%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-sweet-caroline",
       "song": "Neil Diamond",
       "singer": "Sweet Caroline",
@@ -1164,11 +1188,27 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-take-it-easy",
+      "song": "Eagles",
+      "singer": "Take It Easy",
+      "title": "Eagles - Take It Easy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-take-it-easy/Eagles%20-%20Take%20It%20Easy%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-take-me-home-country-roads",
       "song": "John Denver",
       "singer": "Take Me Home, Country Roads",
       "title": "John Denver - Take Me Home, Country Roads (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-take-me-home-country-roads/John%20Denver%20-%20Take%20Me%20Home%2C%20Country%20Roads%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-the-first-time-ever-i-saw-your-face",
+      "song": "Roberta Flack",
+      "singer": "The First Time Ever I Saw Your Face",
+      "title": "Roberta Flack - The First Time Ever I Saw Your Face (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-the-first-time-ever-i-saw-your-face/Roberta%20Flack%20-%20The%20First%20Time%20Ever%20I%20Saw%20Your%20Face%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
