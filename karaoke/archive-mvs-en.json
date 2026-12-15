@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 125,
+  "count": 130,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -804,6 +804,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-i-want-you-back",
+      "song": "The Jackson 5",
+      "singer": "I Want You Back",
+      "title": "The Jackson 5 - I Want You Back (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-i-want-you-back/The%20Jackson%205%20-%20I%20Want%20You%20Back%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-jumpin-jack-flash",
       "song": "The Rolling Stones",
       "singer": "Jumpin' Jack Flash",
@@ -868,6 +876,22 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-pinball-wizard",
+      "song": "The Who",
+      "singer": "Pinball Wizard",
+      "title": "The Who - Pinball Wizard (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-pinball-wizard/The%20Who%20-%20Pinball%20Wizard%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-proud-mary",
+      "song": "Creedence Clearwater Revival",
+      "singer": "Proud Mary",
+      "title": "Creedence Clearwater Revival - Proud Mary (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-proud-mary/Creedence%20Clearwater%20Revival%20-%20Proud%20Mary%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-purple-haze",
       "song": "Jimi Hendrix",
       "singer": "Purple Haze",
@@ -908,11 +932,27 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-space-oddity",
+      "song": "David Bowie",
+      "singer": "Space Oddity",
+      "title": "David Bowie - Space Oddity (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-space-oddity/David%20Bowie%20-%20Space%20Oddity%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-strawberry-fields-forever",
       "song": "The Beatles",
       "singer": "Strawberry Fields Forever",
       "title": "The Beatles - Strawberry Fields Forever (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-strawberry-fields-forever/The%20Beatles%20-%20Strawberry%20Fields%20Forever%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-sugar-sugar",
+      "song": "The Archies",
+      "singer": "Sugar, Sugar",
+      "title": "The Archies - Sugar, Sugar (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-sugar-sugar/The%20Archies%20-%20Sugar%2C%20Sugar%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
