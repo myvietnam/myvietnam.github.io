@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 157,
+  "count": 161,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -644,6 +644,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-always-on-my-mind",
+      "song": "Elvis Presley",
+      "singer": "Always on My Mind",
+      "title": "Elvis Presley - Always on My Mind (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-always-on-my-mind/Elvis%20Presley%20-%20Always%20on%20My%20Mind%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-american-pie",
       "song": "Don McLean",
       "singer": "American Pie",
@@ -820,6 +828,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-heart-of-gold",
+      "song": "Neil Young",
+      "singer": "Heart of Gold",
+      "title": "Neil Young - Heart of Gold (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-heart-of-gold/Neil%20Young%20-%20Heart%20of%20Gold%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-hello-i-love-you",
       "song": "The Doors",
       "singer": "Hello, I Love You",
@@ -948,6 +964,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-lean-on-me",
+      "song": "Bill Withers",
+      "singer": "Lean on Me",
+      "title": "Bill Withers - Lean on Me (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-lean-on-me/Bill%20Withers%20-%20Lean%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-let-it-be",
       "song": "The Beatles",
       "singer": "Let It Be",
@@ -1033,6 +1057,14 @@
       "singer": "Paint It Black",
       "title": "The Rolling Stones - Paint It Black (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-paint-it-black/The%20Rolling%20Stones%20-%20Paint%20It%20Black%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-papa-was-a-rollin-stone",
+      "song": "The Temptations",
+      "singer": "Papa Was a Rollin' Stone",
+      "title": "The Temptations - Papa Was a Rollin' Stone (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-papa-was-a-rollin-stone/The%20Temptations%20-%20Papa%20Was%20a%20Rollin%27%20Stone%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
