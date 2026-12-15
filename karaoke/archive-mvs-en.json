@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 98,
+  "count": 103,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -716,6 +716,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-ode-to-billie-joe",
+      "song": "Bobbie Gentry",
+      "singer": "Ode to Billie Joe",
+      "title": "Bobbie Gentry - Ode to Billie Joe (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-ode-to-billie-joe/Bobbie%20Gentry%20-%20Ode%20to%20Billie%20Joe%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-paint-it-black",
       "song": "The Rolling Stones",
       "singer": "Paint It Black",
@@ -724,11 +732,43 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-purple-haze",
+      "song": "Jimi Hendrix",
+      "singer": "Purple Haze",
+      "title": "Jimi Hendrix - Purple Haze (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-purple-haze/Jimi%20Hendrix%20-%20Purple%20Haze%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-reach-out-i-ll-be-there",
       "song": "Four Tops",
       "singer": "Reach Out I'll Be There",
       "title": "Four Tops - Reach Out I'll Be There (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-reach-out-i-ll-be-there/Four%20Tops%20-%20Reach%20Out%20I%27ll%20Be%20There%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-respect",
+      "song": "Aretha Franklin",
+      "singer": "Respect",
+      "title": "Aretha Franklin - Respect (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-respect/Aretha%20Franklin%20-%20Respect%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-soul-man",
+      "song": "Sam & Dave",
+      "singer": "Soul Man",
+      "title": "Sam & Dave - Soul Man (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-soul-man/Sam%20%26%20Dave%20-%20Soul%20Man%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-strawberry-fields-forever",
+      "song": "The Beatles",
+      "singer": "Strawberry Fields Forever",
+      "title": "The Beatles - Strawberry Fields Forever (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-strawberry-fields-forever/The%20Beatles%20-%20Strawberry%20Fields%20Forever%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
