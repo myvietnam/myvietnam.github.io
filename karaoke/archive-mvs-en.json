@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 140,
+  "count": 144,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -644,6 +644,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-american-pie",
+      "song": "Don McLean",
+      "singer": "American Pie",
+      "title": "Don McLean - American Pie (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-american-pie/Don%20McLean%20-%20American%20Pie%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-american-woman",
       "song": "The Guess Who",
       "singer": "American Woman",
@@ -697,6 +705,14 @@
       "singer": "Brown Eyed Girl",
       "title": "Van Morrison - Brown Eyed Girl (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-brown-eyed-girl/Van%20Morrison%20-%20Brown%20Eyed%20Girl%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-brown-sugar",
+      "song": "The Rolling Stones",
+      "singer": "Brown Sugar",
+      "title": "The Rolling Stones - Brown Sugar (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-brown-sugar/The%20Rolling%20Stones%20-%20Brown%20Sugar%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -1076,6 +1092,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-war",
+      "song": "Edwin Starr",
+      "singer": "War",
+      "title": "Edwin Starr - War (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-war/Edwin%20Starr%20-%20War%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-when-a-man-loves-a-woman",
       "song": "Percy Sledge",
       "singer": "When a Man Loves a Woman",
@@ -1121,6 +1145,14 @@
       "singer": "(Your Love Keeps Lifting Me) Higher and Higher",
       "title": "Jackie Wilson - (Your Love Keeps Lifting Me) Higher and Higher (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-your-love-keeps-lifting-me-higher-and-higher/Jackie%20Wilson%20-%20%28Your%20Love%20Keeps%20Lifting%20Me%29%20Higher%20and%20Higher%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-your-song",
+      "song": "Elton John",
+      "singer": "Your Song",
+      "title": "Elton John - Your Song (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-your-song/Elton%20John%20-%20Your%20Song%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     }
   ]

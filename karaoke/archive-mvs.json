@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 336,
+  "count": 337,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2473,6 +2473,14 @@
       "singer": "Bao Yen",
       "title": "Duong Xua - Bao Yen (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-duong-xua-bao-yen/Duong%20Xua%20-%20Bao%20Yen%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-em-bo-miet-vuon-duong-hong-loan",
+      "song": "Em Bo Miet Vuon",
+      "singer": "",
+      "title": "Em Bo Miet Vuon (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-bo-miet-vuon-duong-hong-loan/Em%20Bo%20Miet%20Vuon%20-%20Duong%20Hong%20Loan%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
