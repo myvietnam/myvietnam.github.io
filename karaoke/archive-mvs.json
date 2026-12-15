@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 337,
+  "count": 341,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2484,11 +2484,43 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-b500-em-con-nho-hue-khong-quang-linh",
+      "song": "Em Con Nho Hue Khong",
+      "singer": "",
+      "title": "Em Con Nho Hue Khong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-con-nho-hue-khong-quang-linh/Em%20con%20nho%20Hue%20khong%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-em-con-nho-mua-xuan-khanh-ly",
+      "song": "Em Con Nho Mua Xuan",
+      "singer": "",
+      "title": "Em Con Nho Mua Xuan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-con-nho-mua-xuan-khanh-ly/Em%20Con%20Nho%20Mua%20Xuan%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-b500-em-da-thay-mua-xuan-chua-bao-yen",
       "song": "Em Da Thay Mua Xuan Chua",
       "singer": "Bao Yen",
       "title": "Em Da Thay Mua Xuan Chua - Bao Yen (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-em-da-thay-mua-xuan-chua-bao-yen/Em%20Da%20Thay%20Mua%20Xuan%20Chua%20-%20Bao%20Yen%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-em-nen-dung-lai-khang-viet",
+      "song": "Em Nen Dung Lai",
+      "singer": "",
+      "title": "Em Nen Dung Lai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-nen-dung-lai-khang-viet/Em%20Nen%20Dung%20Lai%20-%20Khang%20Viet%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-em-phai-quen-anh-chau-khai-phong",
+      "song": "Em Phai Quen Anh",
+      "singer": "",
+      "title": "Em Phai Quen Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-phai-quen-anh-chau-khai-phong/Em%20Phai%20Quen%20Anh%20-%20Chau%20Khai%20Phong%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {

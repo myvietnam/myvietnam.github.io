@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 144,
+  "count": 145,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -769,6 +769,14 @@
       "singer": "Dizzy",
       "title": "Tommy Roe - Dizzy (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-dizzy/Tommy%20Roe%20-%20Dizzy%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-family-affair",
+      "song": "Sly & the Family Stone",
+      "singer": "Family Affair",
+      "title": "Sly & the Family Stone - Family Affair (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-family-affair/Sly%20%26%20the%20Family%20Stone%20-%20Family%20Affair%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
