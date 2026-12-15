@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 328,
+  "count": 333,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2329,6 +2329,46 @@
       "singer": "",
       "title": "Anh Van Yeu Em (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-anh-van-yeu-em-nguyen-phi-hung/Anh%20Van%20Yeu%20Em%20-%20Nguyen%20Phi%20Hung%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-ca-dat-phuong-nam-phuong-my-chi",
+      "song": "Bai Ca Dat Phuong Nam",
+      "singer": "",
+      "title": "Bai Ca Dat Phuong Nam (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-ca-dat-phuong-nam-phuong-my-chi/Bai%20Ca%20Dat%20Phuong%20Nam%20-%20Phuong%20My%20Chi%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-khong-ten-so-2-kieu-nga",
+      "song": "Bai Khong Ten So 2",
+      "singer": "",
+      "title": "Bai Khong Ten So 2 (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-so-2-kieu-nga/Bai%20Khong%20Ten%20So%202%20-%20Kieu%20Nga%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-ban-toi-quang-linh-quang-linh",
+      "song": "Ban Toi",
+      "singer": "",
+      "title": "Ban Toi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ban-toi-quang-linh-quang-linh/Ban%20Toi%20%28Quang%20Linh%29%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-bang-khuang-anh-khoa",
+      "song": "Bang Khuang",
+      "singer": "",
+      "title": "Bang Khuang (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bang-khuang-anh-khoa/Bang%20Khuang%20-%20Anh%20Khoa%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-bau-oi-dung-khoc-phi-nhung",
+      "song": "Bau Oi Dung Khoc",
+      "singer": "",
+      "title": "Bau Oi Dung Khoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bau-oi-dung-khoc-phi-nhung/Bau%20Oi%20Dung%20Khoc%20-%20Phi%20Nhung%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
