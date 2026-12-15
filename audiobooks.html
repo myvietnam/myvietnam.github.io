@@ -4169,6 +4169,8 @@
   .book-card { position: relative; display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; box-shadow: var(--shadow); }
   .book-card .jb-play { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; flex: 1 1 auto; }
   .book-card .jb-no { display: none; }
+  /* Real cover art is the card image: full-width portrait, no letter tile. */
+  .book-card .jb-cover { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px; flex: 0 0 auto; align-self: stretch; }
   .book-card .jb-name { font-family: var(--serif); font-size: 16px; line-height: 1.35; margin-top: 12px; }
   .book-card .jb-writer { margin-top: 4px; }
   .book-card .jb-src { align-self: flex-end; margin-top: 10px; }
@@ -4233,7 +4235,11 @@
         if (!btn || btn.querySelector('.book-cover')) return;
         var name = li.querySelector('.jb-name[data-lang="vi"]');
         var title = name ? name.textContent : (btn.getAttribute('data-title') || '');
-        btn.insertBefore(makeCover(title, 'span'), btn.firstChild);
+        /* Books with real cover art use it as the card image — never add
+           the letter placeholder above it. */
+        if (!btn.querySelector('img.jb-cover')) {
+          btn.insertBefore(makeCover(title, 'span'), btn.firstChild);
+        }
         li.classList.add('book-card');
       });
       ul.classList.add('book-grid');
