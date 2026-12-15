@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 88,
+  "count": 93,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -628,6 +628,30 @@
       "added": "2026-12-14"
     },
     {
+      "id": "vn-karaoke-en-a-whiter-shade-of-pale",
+      "song": "Procol Harum",
+      "singer": "A Whiter Shade of Pale",
+      "title": "Procol Harum - A Whiter Shade of Pale (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-a-whiter-shade-of-pale/Procol%20Harum%20-%20A%20Whiter%20Shade%20of%20Pale%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-brown-eyed-girl",
+      "song": "Van Morrison",
+      "singer": "Brown Eyed Girl",
+      "title": "Van Morrison - Brown Eyed Girl (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-brown-eyed-girl/Van%20Morrison%20-%20Brown%20Eyed%20Girl%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-can-t-take-my-eyes-off-you",
+      "song": "Frankie Valli",
+      "singer": "Can't Take My Eyes Off You",
+      "title": "Frankie Valli - Can't Take My Eyes Off You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-can-t-take-my-eyes-off-you/Frankie%20Valli%20-%20Can%27t%20Take%20My%20Eyes%20Off%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-good-vibrations",
       "song": "The Beach Boys",
       "singer": "Good Vibrations",
@@ -705,6 +729,22 @@
       "singer": "Wild Thing",
       "title": "The Troggs - Wild Thing (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-wild-thing/The%20Troggs%20-%20Wild%20Thing%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-you-can-t-hurry-love",
+      "song": "The Supremes",
+      "singer": "You Can't Hurry Love",
+      "title": "The Supremes - You Can't Hurry Love (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-you-can-t-hurry-love/The%20Supremes%20-%20You%20Can%27t%20Hurry%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-you-can-t-hurry-love-v2",
+      "song": "The Supremes",
+      "singer": "You Can't Hurry Love",
+      "title": "The Supremes - You Can't Hurry Love (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-you-can-t-hurry-love-v2/The%20Supremes%20-%20You%20Can%27t%20Hurry%20Love%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     }
   ]

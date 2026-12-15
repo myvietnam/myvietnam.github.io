@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-15",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 311,
+ "count": 319,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2292,6 +2292,22 @@
    "added": "2026-12-15"
   },
   {
+   "id": "vn-karaoke-b500-chieu-phu-tay-ho-hong-nhung",
+   "song": "Chieu Phu Tay Ho",
+   "singer": "Hong Nhung",
+   "title": "Chieu Phu Tay Ho - Hong Nhung (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-chieu-phu-tay-ho-hong-nhung/Chieu%20Phu%20Tay%20Ho%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-co-don-tuan-ngoc",
+   "song": "Co Don",
+   "singer": "Tuan Ngoc",
+   "title": "Co Don - Tuan Ngoc (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-co-don-tuan-ngoc/Co%20Don%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
    "id": "vn-karaoke-b500-con-duong-mau-xanh-trinh-nam-son",
    "song": "Con Duong Mau Xanh",
    "singer": "Trinh Nam Son",
@@ -2332,6 +2348,14 @@
    "added": "2026-12-15"
   },
   {
+   "id": "vn-karaoke-b500-giot-le-cho-ngan-sau-tuan-ngoc",
+   "song": "Giot Le Cho Ngan Sau",
+   "singer": "Tuan Ngoc",
+   "title": "Giot Le Cho Ngan Sau - Tuan Ngoc (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-giot-le-cho-ngan-sau-tuan-ngoc/Giot%20Le%20Cho%20Ngan%20Sau%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
    "id": "vn-karaoke-b500-go-cua-trai-tim-quynh-trang",
    "song": "Go Cua Trai Tim",
    "singer": "Quynh Trang",
@@ -2364,6 +2388,22 @@
    "added": "2026-12-15"
   },
   {
+   "id": "vn-karaoke-b500-huong-xua-tuan-ngoc",
+   "song": "Huong Xua",
+   "singer": "Tuan Ngoc",
+   "title": "Huong Xua - Tuan Ngoc (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-huong-xua-tuan-ngoc/Huong%20Xua%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-kiep-cam-ca-che-linh",
+   "song": "Kiep Cam Ca",
+   "singer": "Che Linh",
+   "title": "Kiep Cam Ca - Che Linh (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-kiep-cam-ca-che-linh/Kiep%20Cam%20Ca%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
    "id": "vn-karaoke-b500-mot-mai-em-di-che-linh",
    "song": "Mot Mai Em Di",
    "singer": "Che Linh",
@@ -2377,6 +2417,14 @@
    "singer": "Duc Huy",
    "title": "Mua He Dep Nhat - Duc Huy (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-mua-he-dep-nhat-duc-huy/Mua%20He%20Dep%20Nhat%20-%20Duc%20Huy%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-mua-rung-che-linh",
+   "song": "Mua Rung",
+   "singer": "Che Linh",
+   "title": "Mua Rung - Che Linh (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-mua-rung-che-linh/Mua%20Rung%20-%20Che%20Linh%20%28Karaoke%29.mp4",
    "added": "2026-12-15"
   },
   {
@@ -2441,6 +2489,22 @@
    "singer": "Duc Huy",
    "title": "Tieng Mua Dem - Duc Huy (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-tieng-mua-dem-duc-huy/Tieng%20Mua%20Dem%20-%20Duc%20Huy%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-tinh-khuc-chieu-mua-tuan-ngoc",
+   "song": "Tinh Khuc Chieu Mua",
+   "singer": "Tuan Ngoc",
+   "title": "Tinh Khuc Chieu Mua - Tuan Ngoc (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-khuc-chieu-mua-tuan-ngoc/Tinh%20Khuc%20Chieu%20Mua%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-toi-di-giua-hoang-hon-tuan-ngoc",
+   "song": "Toi Di Giua Hoang Hon",
+   "singer": "Tuan Ngoc",
+   "title": "Toi Di Giua Hoang Hon - Tuan Ngoc (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-toi-di-giua-hoang-hon-tuan-ngoc/Toi%20Di%20Giua%20Hoang%20Hon%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
    "added": "2026-12-15"
   },
   {
