@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 151,
+  "count": 154,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -940,6 +940,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-just-my-imagination-running-away-with-me",
+      "song": "The Temptations",
+      "singer": "Just My Imagination (Running Away with Me)",
+      "title": "The Temptations - Just My Imagination (Running Away with Me) (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-just-my-imagination-running-away-with-me/The%20Temptations%20-%20Just%20My%20Imagination%20%28Running%20Away%20with%20Me%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-let-it-be",
       "song": "The Beatles",
       "singer": "Let It Be",
@@ -977,6 +985,14 @@
       "singer": "Make It with You",
       "title": "Bread - Make It with You (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-make-it-with-you/Bread%20-%20Make%20It%20with%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-me-and-bobby-mcgee",
+      "song": "Janis Joplin",
+      "singer": "Me and Bobby McGee",
+      "title": "Janis Joplin - Me and Bobby McGee (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-me-and-bobby-mcgee/Janis%20Joplin%20-%20Me%20and%20Bobby%20McGee%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -1105,6 +1121,14 @@
       "singer": "Sweet Caroline",
       "title": "Neil Diamond - Sweet Caroline (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-sweet-caroline/Neil%20Diamond%20-%20Sweet%20Caroline%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-take-me-home-country-roads",
+      "song": "John Denver",
+      "singer": "Take Me Home, Country Roads",
+      "title": "John Denver - Take Me Home, Country Roads (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-take-me-home-country-roads/John%20Denver%20-%20Take%20Me%20Home%2C%20Country%20Roads%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
