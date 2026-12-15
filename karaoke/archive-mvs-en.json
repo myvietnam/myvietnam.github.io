@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 145,
+  "count": 151,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -812,6 +812,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-have-you-ever-seen-the-rain",
+      "song": "Creedence Clearwater Revival",
+      "singer": "Have You Ever Seen the Rain",
+      "title": "Creedence Clearwater Revival - Have You Ever Seen the Rain (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-have-you-ever-seen-the-rain/Creedence%20Clearwater%20Revival%20-%20Have%20You%20Ever%20Seen%20the%20Rain%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-hello-i-love-you",
       "song": "The Doors",
       "singer": "Hello, I Love You",
@@ -833,6 +841,14 @@
       "singer": "Honky Tonk Women",
       "title": "The Rolling Stones - Honky Tonk Women (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-honky-tonk-women/The%20Rolling%20Stones%20-%20Honky%20Tonk%20Women%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-how-can-you-mend-a-broken-heart",
+      "song": "Bee Gees",
+      "singer": "How Can You Mend a Broken Heart",
+      "title": "Bee Gees - How Can You Mend a Broken Heart (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-how-can-you-mend-a-broken-heart/Bee%20Gees%20-%20How%20Can%20You%20Mend%20a%20Broken%20Heart%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -873,6 +889,38 @@
       "singer": "I Want You Back",
       "title": "The Jackson 5 - I Want You Back (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-i-want-you-back/The%20Jackson%205%20-%20I%20Want%20You%20Back%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-imagine",
+      "song": "John Lennon",
+      "singer": "Imagine",
+      "title": "John Lennon - Imagine (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-imagine/John%20Lennon%20-%20Imagine%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-it-s-too-late",
+      "song": "Carole King",
+      "singer": "It's Too Late",
+      "title": "Carole King - It's Too Late (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-it-s-too-late/Carole%20King%20-%20It%27s%20Too%20Late%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-it-s-too-late-v2",
+      "song": "Carole King",
+      "singer": "It's Too Late",
+      "title": "Carole King - It's Too Late (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-it-s-too-late-v2/Carole%20King%20-%20It%27s%20Too%20Late%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-joy-to-the-world",
+      "song": "Three Dog Night",
+      "singer": "Joy to the World",
+      "title": "Three Dog Night - Joy to the World (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-joy-to-the-world/Three%20Dog%20Night%20-%20Joy%20to%20the%20World%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
