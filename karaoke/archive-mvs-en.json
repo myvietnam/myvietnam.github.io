@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 96,
+  "count": 98,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -676,6 +676,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-happy-together",
+      "song": "The Turtles",
+      "singer": "Happy Together",
+      "title": "The Turtles - Happy Together (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-happy-together/The%20Turtles%20-%20Happy%20Together%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-homeward-bound",
       "song": "Simon & Garfunkel",
       "singer": "Homeward Bound",
@@ -689,6 +697,14 @@
       "singer": "I'm a Believer",
       "title": "The Monkees - I'm a Believer (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-i-m-a-believer/The%20Monkees%20-%20I%27m%20a%20Believer%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-light-my-fire",
+      "song": "The Doors",
+      "singer": "Light My Fire",
+      "title": "The Doors - Light My Fire (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-light-my-fire/The%20Doors%20-%20Light%20My%20Fire%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {

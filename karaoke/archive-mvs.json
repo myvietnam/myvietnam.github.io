@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-15",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 319,
+ "count": 324,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2274,6 +2274,46 @@
    "title": "Xin Em Dung Khoc Vu Quy (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-xin-em-dung-khoc-vu-quy-dat-vo-official/Xin%20Em%20Dung%20Khoc%20Vu%20Quy%20-%20Dat%20vo%20official%20%28Karaoke%29.mp4",
    "added": "2026-12-14"
+  },
+  {
+   "id": "vn-karaoke-b500-ai-giau-ba-ho-ai-kho-ba-doi-duong-ngoc-thai",
+   "song": "Ai Giau Ba Ho, Ai Kho Ba Doi",
+   "singer": "",
+   "title": "Ai Giau Ba Ho, Ai Kho Ba Doi (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-ai-giau-ba-ho-ai-kho-ba-doi-duong-ngoc-thai/Ai%20giau%20ba%20ho%2C%20ai%20kho%20ba%20doi%20-%20Duong%20Ngoc%20Thai%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-anh-chang-sao-ma-khang-viet",
+   "song": "Anh Chang Sao Ma",
+   "singer": "",
+   "title": "Anh Chang Sao Ma (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-anh-chang-sao-ma-khang-viet/Anh%20Chang%20Sao%20Ma%20-%20Khang%20Viet%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-anh-khong-ton-tai-ho-viet-trung",
+   "song": "Anh Khong Ton Tai",
+   "singer": "",
+   "title": "Anh Khong Ton Tai (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-anh-khong-ton-tai-ho-viet-trung/Anh%20Khong%20Ton%20Tai%20-%20Ho%20Viet%20Trung%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-anh-mong-em-hieu-quach-tuan-du",
+   "song": "Anh Mong Em Hieu",
+   "singer": "",
+   "title": "Anh Mong Em Hieu (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-anh-mong-em-hieu-quach-tuan-du/Anh%20Mong%20Em%20Hieu%20-%20Quach%20Tuan%20Du%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-anh-van-yeu-em-nguyen-phi-hung",
+   "song": "Anh Van Yeu Em",
+   "singer": "",
+   "title": "Anh Van Yeu Em (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-anh-van-yeu-em-nguyen-phi-hung/Anh%20Van%20Yeu%20Em%20-%20Nguyen%20Phi%20Hung%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
   },
   {
    "id": "vn-karaoke-b500-bay-di-canh-chim-bien-duc-huy",
