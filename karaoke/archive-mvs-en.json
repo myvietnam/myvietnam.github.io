@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 83,
+  "count": 88,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -665,6 +665,46 @@
       "singer": "Paint It Black",
       "title": "The Rolling Stones - Paint It Black (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-paint-it-black/The%20Rolling%20Stones%20-%20Paint%20It%20Black%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-reach-out-i-ll-be-there",
+      "song": "Four Tops",
+      "singer": "Reach Out I'll Be There",
+      "title": "Four Tops - Reach Out I'll Be There (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-reach-out-i-ll-be-there/Four%20Tops%20-%20Reach%20Out%20I%27ll%20Be%20There%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-summer-in-the-city",
+      "song": "The Lovin' Spoonful",
+      "singer": "Summer in the City",
+      "title": "The Lovin' Spoonful - Summer in the City (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-summer-in-the-city/The%20Lovin%27%20Spoonful%20-%20Summer%20in%20the%20City%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-these-boots-are-made-for-walkin",
+      "song": "Nancy Sinatra",
+      "singer": "These Boots Are Made for Walkin'",
+      "title": "Nancy Sinatra - These Boots Are Made for Walkin' (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-these-boots-are-made-for-walkin/Nancy%20Sinatra%20-%20These%20Boots%20Are%20Made%20for%20Walkin%27%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-when-a-man-loves-a-woman",
+      "song": "Percy Sledge",
+      "singer": "When a Man Loves a Woman",
+      "title": "Percy Sledge - When a Man Loves a Woman (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-when-a-man-loves-a-woman/Percy%20Sledge%20-%20When%20a%20Man%20Loves%20a%20Woman%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-wild-thing",
+      "song": "The Troggs",
+      "singer": "Wild Thing",
+      "title": "The Troggs - Wild Thing (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-wild-thing/The%20Troggs%20-%20Wild%20Thing%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     }
   ]
