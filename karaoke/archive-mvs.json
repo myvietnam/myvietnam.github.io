@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 333,
+  "count": 336,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2388,6 +2388,22 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-b500-boi-bac-duong-hong-loan",
+      "song": "Boi Bac",
+      "singer": "",
+      "title": "Boi Bac (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-boi-bac-duong-hong-loan/Boi%20Bac%20-%20Duong%20Hong%20Loan%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-bon-mau-ao-mai-le-huyen",
+      "song": "Bon Mau Ao",
+      "singer": "",
+      "title": "Bon Mau Ao (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bon-mau-ao-mai-le-huyen/Bon%20Mau%20Ao%20-%20Mai%20Le%20Huyen%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-b500-buon-khong-em-mai-thien-van",
       "song": "Buon Khong Em",
       "singer": "",
@@ -2409,6 +2425,14 @@
       "singer": "Hong Nhung",
       "title": "Chieu Phu Tay Ho - Hong Nhung (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-chieu-phu-tay-ho-hong-nhung/Chieu%20Phu%20Tay%20Ho%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-chim-sao-ngay-xua-quang-linh",
+      "song": "Chim Sao Ngay Xua",
+      "singer": "",
+      "title": "Chim Sao Ngay Xua (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chim-sao-ngay-xua-quang-linh/Chim%20Sao%20Ngay%20Xua%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
