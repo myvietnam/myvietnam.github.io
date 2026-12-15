@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 109,
+  "count": 114,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -692,11 +692,27 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-crimson-and-clover",
+      "song": "Tommy James and the Shondells",
+      "singer": "Crimson and Clover",
+      "title": "Tommy James and the Shondells - Crimson and Clover (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-crimson-and-clover/Tommy%20James%20and%20the%20Shondells%20-%20Crimson%20and%20Clover%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-daydream-believer",
       "song": "The Monkees",
       "singer": "Daydream Believer",
       "title": "The Monkees - Daydream Believer (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-daydream-believer/The%20Monkees%20-%20Daydream%20Believer%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-dizzy",
+      "song": "Tommy Roe",
+      "singer": "Dizzy",
+      "title": "Tommy Roe - Dizzy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-dizzy/Tommy%20Roe%20-%20Dizzy%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -716,6 +732,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-hello-i-love-you",
+      "song": "The Doors",
+      "singer": "Hello, I Love You",
+      "title": "The Doors - Hello, I Love You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-hello-i-love-you/The%20Doors%20-%20Hello%2C%20I%20Love%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-homeward-bound",
       "song": "Simon & Garfunkel",
       "singer": "Homeward Bound",
@@ -724,11 +748,27 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-i-heard-it-through-the-grapevine",
+      "song": "Marvin Gaye",
+      "singer": "I Heard It Through the Grapevine",
+      "title": "Marvin Gaye - I Heard It Through the Grapevine (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-i-heard-it-through-the-grapevine/Marvin%20Gaye%20-%20I%20Heard%20It%20Through%20the%20Grapevine%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-i-m-a-believer",
       "song": "The Monkees",
       "singer": "I'm a Believer",
       "title": "The Monkees - I'm a Believer (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-i-m-a-believer/The%20Monkees%20-%20I%27m%20a%20Believer%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-i-say-a-little-prayer",
+      "song": "Aretha Franklin",
+      "singer": "I Say a Little Prayer",
+      "title": "Aretha Franklin - I Say a Little Prayer (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-i-say-a-little-prayer/Aretha%20Franklin%20-%20I%20Say%20a%20Little%20Prayer%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {

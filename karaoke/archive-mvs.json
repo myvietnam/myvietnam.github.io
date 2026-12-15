@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-15",
  "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
- "count": 324,
+ "count": 325,
  "items": [
   {
    "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2289,6 +2289,14 @@
    "singer": "",
    "title": "Anh Chang Sao Ma (Karaoke)",
    "mp4": "https://archive.org/download/vn-karaoke-b500-anh-chang-sao-ma-khang-viet/Anh%20Chang%20Sao%20Ma%20-%20Khang%20Viet%20%28Karaoke%29.mp4",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vn-karaoke-b500-anh-den-tham-em-mot-chieu-mua-vu-khanh",
+   "song": "Anh Den Tham Em Mot Chieu Mua",
+   "singer": "",
+   "title": "Anh Den Tham Em Mot Chieu Mua (Karaoke)",
+   "mp4": "https://archive.org/download/vn-karaoke-b500-anh-den-tham-em-mot-chieu-mua-vu-khanh/Anh%20Den%20Tham%20Em%20Mot%20Chieu%20Mua%20-%20Vu%20Khanh%20%28Karaoke%29.mp4",
    "added": "2026-12-15"
   },
   {
