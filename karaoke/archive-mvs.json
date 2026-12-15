@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 341,
+  "count": 346,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2508,6 +2508,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-b500-em-di-tren-co-non-duong-hong-loan",
+      "song": "Em Di Tren Co Non",
+      "singer": "",
+      "title": "Em Di Tren Co Non (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-di-tren-co-non-duong-hong-loan/Em%20Di%20Tren%20Co%20Non%20-%20Duong%20Hong%20Loan%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-b500-em-nen-dung-lai-khang-viet",
       "song": "Em Nen Dung Lai",
       "singer": "",
@@ -2524,11 +2532,43 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-b500-gap-nhau-lam-chi-truong-vu",
+      "song": "Gap Nhau Lam Chi",
+      "singer": "",
+      "title": "Gap Nhau Lam Chi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-gap-nhau-lam-chi-truong-vu/Gap%20nhau%20lam%20chi%20-%20Truong%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-gia-minh-la-nguoi-la-nhat-kim-anh",
+      "song": "Gia Minh La Nguoi La",
+      "singer": "",
+      "title": "Gia Minh La Nguoi La (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-gia-minh-la-nguoi-la-nhat-kim-anh/Gia%20Minh%20La%20Nguoi%20La%20-%20Nhat%20Kim%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-giang-ngoc-ngoc-lan",
+      "song": "Giang Ngoc",
+      "singer": "",
+      "title": "Giang Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giang-ngoc-ngoc-lan/Giang%20Ngoc%20-%20Ngoc%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-b500-giot-le-cho-ngan-sau-tuan-ngoc",
       "song": "Giot Le Cho Ngan Sau",
       "singer": "Tuan Ngoc",
       "title": "Giot Le Cho Ngan Sau - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-giot-le-cho-ngan-sau-tuan-ngoc/Giot%20Le%20Cho%20Ngan%20Sau%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-giu-gin-tinh-anh-khanh-ha",
+      "song": "Giu Gin Tinh Anh",
+      "singer": "",
+      "title": "Giu Gin Tinh Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giu-gin-tinh-anh-khanh-ha/Giu%20gin%20tinh%20anh%20-%20Khanh%20Ha%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {

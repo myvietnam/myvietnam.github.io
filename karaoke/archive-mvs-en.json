@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 154,
+  "count": 157,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -980,6 +980,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-maggie-may",
+      "song": "Rod Stewart",
+      "singer": "Maggie May",
+      "title": "Rod Stewart - Maggie May (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-maggie-may/Rod%20Stewart%20-%20Maggie%20May%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-make-it-with-you",
       "song": "Bread",
       "singer": "Make It with You",
@@ -1180,6 +1188,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-what-s-going-on",
+      "song": "Marvin Gaye",
+      "singer": "What's Going On",
+      "title": "Marvin Gaye - What's Going On (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-what-s-going-on/Marvin%20Gaye%20-%20What%27s%20Going%20On%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-when-a-man-loves-a-woman",
       "song": "Percy Sledge",
       "singer": "When a Man Loves a Woman",
@@ -1201,6 +1217,14 @@
       "singer": "Wild Thing",
       "title": "The Troggs - Wild Thing (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-wild-thing/The%20Troggs%20-%20Wild%20Thing%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-without-you",
+      "song": "Harry Nilsson",
+      "singer": "Without You",
+      "title": "Harry Nilsson - Without You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-without-you/Harry%20Nilsson%20-%20Without%20You%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
