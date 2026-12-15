@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 166,
+  "count": 171,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -668,11 +668,27 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-angie",
+      "song": "The Rolling Stones",
+      "singer": "Angie",
+      "title": "The Rolling Stones - Angie (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-angie/The%20Rolling%20Stones%20-%20Angie%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-aquariuslet-the-sunshine-in",
       "song": "The 5th Dimension",
       "singer": "AquariusLet the Sunshine In",
       "title": "The 5th Dimension - AquariusLet the Sunshine In (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-aquariuslet-the-sunshine-in/The%205th%20Dimension%20-%20AquariusLet%20the%20Sunshine%20In%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-bad-bad-leroy-brown",
+      "song": "Jim Croce",
+      "singer": "Bad, Bad Leroy Brown",
+      "title": "Jim Croce - Bad, Bad Leroy Brown (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-bad-bad-leroy-brown/Jim%20Croce%20-%20Bad%2C%20Bad%20Leroy%20Brown%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -772,6 +788,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-desperado",
+      "song": "Eagles",
+      "singer": "Desperado",
+      "title": "Eagles - Desperado (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-desperado/Eagles%20-%20Desperado%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-en-dizzy",
       "song": "Tommy Roe",
       "singer": "Dizzy",
@@ -809,6 +833,14 @@
       "singer": "Good Vibrations",
       "title": "The Beach Boys - Good Vibrations (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-good-vibrations/The%20Beach%20Boys%20-%20Good%20Vibrations%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-goodbye-yellow-brick-road",
+      "song": "Elton John",
+      "singer": "Goodbye Yellow Brick Road",
+      "title": "Elton John - Goodbye Yellow Brick Road (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-goodbye-yellow-brick-road/Elton%20John%20-%20Goodbye%20Yellow%20Brick%20Road%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -1241,6 +1273,14 @@
       "singer": "Time of the Season",
       "title": "The Zombies - Time of the Season (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-time-of-the-season/The%20Zombies%20-%20Time%20of%20the%20Season%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-tiny-dancer",
+      "song": "Elton John",
+      "singer": "Tiny Dancer",
+      "title": "Elton John - Tiny Dancer (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-tiny-dancer/Elton%20John%20-%20Tiny%20Dancer%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
