@@ -4,7 +4,7 @@
    copy as an offline fallback.
    Audio streams: never cached (too large, and range requests must pass
    through untouched). Bump CACHE below whenever the shell files change. */
-var CACHE = 'myvn-player-v7';
+var CACHE = 'myvn-player-v8';
 var SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 var FEED_HOSTS = ['myvietnam.github.io', 'media.rss.com', 'protennis-player.github.io'];
 
@@ -37,12 +37,17 @@ self.addEventListener('fetch', function (e) {
   var url = new URL(e.request.url);
   if (isAudio(url)) return; // audio streams on demand, never cached
   if (isFeed(url)) {
+    /* Cache under the bare feed URL (strip ?_mv= cache-bust) so the
+       offline fallback actually hits. Only cache good responses. */
+    var key = url.origin + url.pathname;
     e.respondWith(
       fetch(e.request).then(function (res) {
-        var copy = res.clone();
-        caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
+        if (res.ok) {
+          var copy = res.clone();
+          caches.open(CACHE).then(function (c) { c.put(key, copy); });
+        }
         return res;
-      }).catch(function () { return caches.match(e.request); })
+      }).catch(function () { return caches.match(key); })
     );
     return;
   }
