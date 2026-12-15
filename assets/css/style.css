@@ -338,6 +338,8 @@ img { max-width: 100%; height: auto; }
 .jb-play:hover { color: var(--red-dark); }
 .jb-play:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; border-radius: 5px; }
 .jb-no { flex: 0 0 24px; color: var(--muted); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.jb-cover { flex: 0 0 44px; width: 44px; height: 58px; object-fit: cover; border-radius: 4px; align-self: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+.jb-play:has(.jb-cover) { align-items: center; }
 .jb-body { min-width: 0; }
 .jb-name { display: block; font-size: 13.5px; line-height: 1.4; }
 .jb-writer { display: block; color: var(--muted); font-size: 11.5px; }
