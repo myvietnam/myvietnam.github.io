@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 72,
+  "count": 78,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -172,6 +172,14 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-en-96-tears",
+      "song": "and the Mysterians",
+      "singer": "96 Tears",
+      "title": "and the Mysterians - 96 Tears (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-96-tears/and%20the%20Mysterians%20-%2096%20Tears%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-en-a-change-is-gonna-come",
       "song": "Sam Cooke",
       "singer": "A Change Is Gonna Come",
@@ -305,6 +313,22 @@
       "singer": "Dream Baby",
       "title": "Roy Orbison - Dream Baby (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-dream-baby/Roy%20Orbison%20-%20Dream%20Baby%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-for-what-it-s-worth",
+      "song": "Buffalo Springfield",
+      "singer": "For What It's Worth",
+      "title": "Buffalo Springfield - For What It's Worth (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-for-what-it-s-worth/Buffalo%20Springfield%20-%20For%20What%20It%27s%20Worth%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-god-only-knows",
+      "song": "The Beach Boys",
+      "singer": "God Only Knows",
+      "title": "The Beach Boys - God Only Knows (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-god-only-knows/The%20Beach%20Boys%20-%20God%20Only%20Knows%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
@@ -556,6 +580,14 @@
       "added": "2026-12-14"
     },
     {
+      "id": "vn-karaoke-en-turn-turn-turn",
+      "song": "The Byrds",
+      "singer": "Turn! Turn! Turn!",
+      "title": "The Byrds - Turn! Turn! Turn! (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-turn-turn-turn/The%20Byrds%20-%20Turn%21%20Turn%21%20Turn%21%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-en-twist-and-shout",
       "song": "The Isley Brothers",
       "singer": "Twist and Shout",
@@ -564,11 +596,27 @@
       "added": "2026-12-14"
     },
     {
+      "id": "vn-karaoke-en-unchained-melody",
+      "song": "The Righteous Brothers",
+      "singer": "Unchained Melody",
+      "title": "The Righteous Brothers - Unchained Melody (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-unchained-melody/The%20Righteous%20Brothers%20-%20Unchained%20Melody%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-en-under-the-boardwalk",
       "song": "The Drifters",
       "singer": "Under the Boardwalk",
       "title": "The Drifters - Under the Boardwalk (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-under-the-boardwalk/The%20Drifters%20-%20Under%20the%20Boardwalk%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-en-yesterday",
+      "song": "The Beatles",
+      "singer": "Yesterday",
+      "title": "The Beatles - Yesterday (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-yesterday/The%20Beatles%20-%20Yesterday%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
