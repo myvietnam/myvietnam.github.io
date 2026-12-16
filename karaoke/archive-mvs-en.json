@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 210,
+  "count": 213,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1452,6 +1452,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-fernando",
+      "song": "ABBA",
+      "singer": "Fernando",
+      "title": "ABBA - Fernando (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-fernando/ABBA%20-%20Fernando%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-hooked-on-a-feeling",
       "song": "Blue Swede",
       "singer": "Hooked on a Feeling",
@@ -1465,6 +1473,14 @@
       "singer": "I Shot the Sheriff",
       "title": "Eric Clapton - I Shot the Sheriff (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-i-shot-the-sheriff/Eric%20Clapton%20-%20I%20Shot%20the%20Sheriff%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-if-you-leave-me-now",
+      "song": "Chicago",
+      "singer": "If You Leave Me Now",
+      "title": "Chicago - If You Leave Me Now (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-if-you-leave-me-now/Chicago%20-%20If%20You%20Leave%20Me%20Now%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1553,6 +1569,14 @@
       "singer": "Midnight Train to Georgia",
       "title": "Gladys Knight & the Pips - Midnight Train to Georgia (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-midnight-train-to-georgia/Gladys%20Knight%20%26%20the%20Pips%20-%20Midnight%20Train%20to%20Georgia%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-more-than-a-feeling",
+      "song": "Boston",
+      "singer": "More Than a Feeling",
+      "title": "Boston - More Than a Feeling (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-more-than-a-feeling/Boston%20-%20More%20Than%20a%20Feeling%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
