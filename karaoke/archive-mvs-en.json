@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 232,
+  "count": 237,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1580,6 +1580,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-last-dance",
+      "song": "Donna Summer",
+      "singer": "Last Dance",
+      "title": "Donna Summer - Last Dance (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-last-dance/Donna%20Summer%20-%20Last%20Dance%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-let-s-get-it-on",
       "song": "Marvin Gaye",
       "singer": "Let's Get It On",
@@ -1652,6 +1660,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-my-life",
+      "song": "Billy Joel",
+      "singer": "My Life",
+      "title": "Billy Joel - My Life (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-my-life/Billy%20Joel%20-%20My%20Life%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-new-kid-in-town",
       "song": "Eagles",
       "singer": "New Kid in Town",
@@ -1665,6 +1681,14 @@
       "singer": "New Kid in Town",
       "title": "Eagles - New Kid in Town (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-new-kid-in-town-v2/Eagles%20-%20New%20Kid%20in%20Town%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-night-fever",
+      "song": "Bee Gees",
+      "singer": "Night Fever",
+      "title": "Bee Gees - Night Fever (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-night-fever/Bee%20Gees%20-%20Night%20Fever%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1700,6 +1724,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-rasputin",
+      "song": "Boney M.",
+      "singer": "Rasputin",
+      "title": "Boney M. - Rasputin (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-rasputin/Boney%20M.%20-%20Rasputin%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-rhiannon",
       "song": "Fleetwood Mac",
       "singer": "Rhiannon",
@@ -1713,6 +1745,14 @@
       "singer": "Rhinestone Cowboy",
       "title": "Glen Campbell - Rhinestone Cowboy (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-rhinestone-cowboy/Glen%20Campbell%20-%20Rhinestone%20Cowboy%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-rivers-of-babylon",
+      "song": "Boney M.",
+      "singer": "Rivers of Babylon",
+      "title": "Boney M. - Rivers of Babylon (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-rivers-of-babylon/Boney%20M.%20-%20Rivers%20of%20Babylon%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
