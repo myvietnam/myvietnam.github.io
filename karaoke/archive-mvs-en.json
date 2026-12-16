@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 239,
+  "count": 242,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1796,6 +1796,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-summer-nights",
+      "song": "John Travolta and Olivia Newton-John",
+      "singer": "Summer Nights",
+      "title": "John Travolta and Olivia Newton-John - Summer Nights (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-summer-nights/John%20Travolta%20and%20Olivia%20Newton-John%20-%20Summer%20Nights%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-sweet-home-alabama",
       "song": "Lynyrd Skynyrd",
       "singer": "Sweet Home Alabama",
@@ -1852,6 +1860,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-too-much-heaven",
+      "song": "Bee Gees",
+      "singer": "Too Much Heaven",
+      "title": "Bee Gees - Too Much Heaven (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-too-much-heaven/Bee%20Gees%20-%20Too%20Much%20Heaven%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-waterloo",
       "song": "ABBA",
       "singer": "Waterloo",
@@ -1889,6 +1905,14 @@
       "singer": "Wonderful Tonight",
       "title": "Eric Clapton - Wonderful Tonight (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-wonderful-tonight/Eric%20Clapton%20-%20Wonderful%20Tonight%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-y-m-c-a",
+      "song": "Village People",
+      "singer": "Y.M.C.A.",
+      "title": "Village People - Y.M.C.A. (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-y-m-c-a/Village%20People%20-%20Y.M.C.A.%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
