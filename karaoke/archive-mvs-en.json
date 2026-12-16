@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 195,
+  "count": 200,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1420,6 +1420,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-fame",
+      "song": "David Bowie",
+      "singer": "Fame",
+      "title": "David Bowie - Fame (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-fame/David%20Bowie%20-%20Fame%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-hooked-on-a-feeling",
       "song": "Blue Swede",
       "singer": "Hooked on a Feeling",
@@ -1433,6 +1441,14 @@
       "singer": "I Shot the Sheriff",
       "title": "Eric Clapton - I Shot the Sheriff (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-i-shot-the-sheriff/Eric%20Clapton%20-%20I%20Shot%20the%20Sheriff%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-jive-talkin",
+      "song": "Bee Gees",
+      "singer": "Jive Talkin'",
+      "title": "Bee Gees - Jive Talkin' (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-jive-talkin/Bee%20Gees%20-%20Jive%20Talkin%27%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1460,6 +1476,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-landslide",
+      "song": "Fleetwood Mac",
+      "singer": "Landslide",
+      "title": "Fleetwood Mac - Landslide (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-landslide/Fleetwood%20Mac%20-%20Landslide%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-let-s-get-it-on",
       "song": "Marvin Gaye",
       "singer": "Let's Get It On",
@@ -1473,6 +1497,22 @@
       "singer": "Live and Let Die",
       "title": "Wings - Live and Let Die (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-live-and-let-die/Wings%20-%20Live%20and%20Let%20Die%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-love-will-keep-us-together",
+      "song": "Captain & Tennille",
+      "singer": "Love Will Keep Us Together",
+      "title": "Captain & Tennille - Love Will Keep Us Together (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-love-will-keep-us-together/Captain%20%26%20Tennille%20-%20Love%20Will%20Keep%20Us%20Together%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-lovin-you",
+      "song": "Minnie Riperton",
+      "singer": "Lovin' You",
+      "title": "Minnie Riperton - Lovin' You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-lovin-you/Minnie%20Riperton%20-%20Lovin%27%20You%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
