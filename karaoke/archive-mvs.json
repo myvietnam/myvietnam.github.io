@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 386,
+  "count": 392,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1996,6 +1996,14 @@
       "added": "2026-12-14"
     },
     {
+      "id": "vn-karaoke-b500-hai-loi-mong-quang-le",
+      "song": "Hai Loi Mong",
+      "singer": "",
+      "title": "Hai Loi Mong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hai-loi-mong-quang-le/Hai%20Loi%20Mong%20-%20quang%20le%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
       "id": "vn-karaoke-b500-hai-vi-sao-lac-che-linh",
       "song": "Hai Vi Sao Lac",
       "singer": "Che Linh",
@@ -2209,6 +2217,14 @@
       "singer": "Tuan Ngoc",
       "title": "Tinh Nghe Si - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-nghe-si-tuan-ngoc/Tinh%20Nghe%20Si%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-b500-tinh-yeu-den-trong-gia-tu-tuan-ngoc",
+      "song": "Tinh Yeu Den Trong Gia Tu",
+      "singer": "Tuan Ngoc",
+      "title": "Tinh Yeu Den Trong Gia Tu - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-yeu-den-trong-gia-tu-tuan-ngoc/Tinh%20Yeu%20Den%20Trong%20Gia%20Tu%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
@@ -2796,6 +2812,22 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-b500-anh-chua-tung-biet-my-tam",
+      "song": "Anh Chua Tung Biet",
+      "singer": "",
+      "title": "Anh Chua Tung Biet (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-chua-tung-biet-my-tam/Anh%20Chua%20Tung%20Biet%20-%20My%20Tam%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-doi-em-duoc-khong-my-tam",
+      "song": "ANH DOI EM DUOC KHONG",
+      "singer": "",
+      "title": "ANH DOI EM DUOC KHONG (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-doi-em-duoc-khong-my-tam/ANH%20DOI%20EM%20DUOC%20KHONG%20-%20My%20Tam%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-b500-another-day-in-paradise-phil-collins",
       "song": "Another Day in Paradise",
       "singer": "Phil Collins",
@@ -2825,6 +2857,22 @@
       "singer": "George Michael",
       "title": "Careless Whisper - George Michael (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-careless-whisper-george-michael/Careless%20Whisper%20-%20George%20Michael%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-chuyen-kenh-ngot",
+      "song": "CHUYEN KENH",
+      "singer": "",
+      "title": "CHUYEN KENH (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-kenh-ngot/CHUYEN%20KENH%20-%20Ngot%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-chuyen-nang-mua-khoi-my",
+      "song": "Chuyen Nang Mua",
+      "singer": "",
+      "title": "Chuyen Nang Mua (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-nang-mua-khoi-my/Chuyen%20Nang%20Mua%20-%20Khoi%20My%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {

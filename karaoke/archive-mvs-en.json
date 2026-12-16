@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 205,
+  "count": 210,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1396,6 +1396,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-blinded-by-the-light",
+      "song": "Manfred Mann's Earth Band",
+      "singer": "Blinded by the Light",
+      "title": "Manfred Mann's Earth Band - Blinded by the Light (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-blinded-by-the-light/Manfred%20Mann%27s%20Earth%20Band%20-%20Blinded%20by%20the%20Light%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-bohemian-rhapsody",
       "song": "Queen",
       "singer": "Bohemian Rhapsody",
@@ -1409,6 +1417,22 @@
       "singer": "Born to Run",
       "title": "Bruce Springsteen - Born to Run (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-born-to-run/Bruce%20Springsteen%20-%20Born%20to%20Run%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-dancing-queen",
+      "song": "ABBA",
+      "singer": "Dancing Queen",
+      "title": "ABBA - Dancing Queen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-dancing-queen/ABBA%20-%20Dancing%20Queen%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-don-t-go-breaking-my-heart",
+      "song": "Elton John & Kiki Dee",
+      "singer": "Don't Go Breaking My Heart",
+      "title": "Elton John & Kiki Dee - Don't Go Breaking My Heart (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-don-t-go-breaking-my-heart/Elton%20John%20%26%20Kiki%20Dee%20-%20Don%27t%20Go%20Breaking%20My%20Heart%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1596,6 +1620,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-t-n-t",
+      "song": "ACDC",
+      "singer": "T.N.T.",
+      "title": "ACDC - T.N.T. (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-t-n-t/ACDC%20-%20T.N.T.%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-take-me-to-the-river",
       "song": "Al Green",
       "singer": "Take Me to the River",
@@ -1625,6 +1657,14 @@
       "singer": "Waterloo",
       "title": "ABBA - Waterloo (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-waterloo/ABBA%20-%20Waterloo%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-wish-you-were-here",
+      "song": "Pink Floyd",
+      "singer": "Wish You Were Here",
+      "title": "Pink Floyd - Wish You Were Here (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-wish-you-were-here/Pink%20Floyd%20-%20Wish%20You%20Were%20Here%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
