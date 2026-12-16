@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 213,
+  "count": 216,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1460,6 +1460,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-go-your-own-way",
+      "song": "Fleetwood Mac",
+      "singer": "Go Your Own Way",
+      "title": "Fleetwood Mac - Go Your Own Way (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-go-your-own-way/Fleetwood%20Mac%20-%20Go%20Your%20Own%20Way%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-hooked-on-a-feeling",
       "song": "Blue Swede",
       "singer": "Hooked on a Feeling",
@@ -1577,6 +1585,22 @@
       "singer": "More Than a Feeling",
       "title": "Boston - More Than a Feeling (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-more-than-a-feeling/Boston%20-%20More%20Than%20a%20Feeling%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-new-kid-in-town",
+      "song": "Eagles",
+      "singer": "New Kid in Town",
+      "title": "Eagles - New Kid in Town (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-new-kid-in-town/Eagles%20-%20New%20Kid%20in%20Town%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-new-kid-in-town-v2",
+      "song": "Eagles",
+      "singer": "New Kid in Town",
+      "title": "Eagles - New Kid in Town (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-new-kid-in-town-v2/Eagles%20-%20New%20Kid%20in%20Town%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
