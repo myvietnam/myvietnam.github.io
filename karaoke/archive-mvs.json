@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 353,
+  "count": 358,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2825,6 +2825,46 @@
       "singer": "",
       "title": "Het Roi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-het-roi-ho-quang-hieu/Het%20roi%20-%20Ho%20Quang%20Hieu%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-me-voi-con-do-huong-lan",
+      "song": "Me Voi Con Do",
+      "singer": "",
+      "title": "Me Voi Con Do (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-me-voi-con-do-huong-lan/Me%20Voi%20Con%20Do%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-mot-minh-quach-tuan-du",
+      "song": "Mot Minh",
+      "singer": "",
+      "title": "Mot Minh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mot-minh-quach-tuan-du/Mot%20Minh%20-%20Quach%20Tuan%20Du%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-mua-cua-ngay-xua-ho-quang-hieu",
+      "song": "Mua Cua Ngay Xua",
+      "singer": "",
+      "title": "Mua Cua Ngay Xua (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mua-cua-ngay-xua-ho-quang-hieu/Mua%20Cua%20Ngay%20Xua%20-%20Ho%20Quang%20Hieu%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-ngay-da-dom-bong-phuong-anh",
+      "song": "Ngay Da Dom Bong",
+      "singer": "",
+      "title": "Ngay Da Dom Bong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-da-dom-bong-phuong-anh/Ngay%20Da%20Dom%20Bong%20-%20Phuong%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-ngay-mai-nguoi-ta-lay-chong-hoai-lam",
+      "song": "Ngay Mai Nguoi Ta Lay Chong",
+      "singer": "",
+      "title": "Ngay Mai Nguoi Ta Lay Chong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-mai-nguoi-ta-lay-chong-hoai-lam/NGAY%20MAI%20NGUOI%20TA%20LAY%20CHONG%20-%20Hoai%20Lam%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     }
   ]
