@@ -167,8 +167,8 @@ img { max-width: 100%; height: auto; }
 }
 /* Real cover art: full portrait cover, never cropped to the landscape tile. */
 .book-cover-full {
-  height: auto; aspect-ratio: 480 / 572; padding: 0; overflow: hidden;
-  background: #f3ead9;
+  position: relative; flex: none; height: auto; aspect-ratio: 480 / 572;
+  padding: 0; overflow: hidden; background: #f3ead9;
 }
 .book-cover-full img {
   width: 100%; height: 100%; display: block; object-fit: contain;
