@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 222,
+  "count": 227,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1500,6 +1500,22 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-hotel-california",
+      "song": "Eagles",
+      "singer": "Hotel California",
+      "title": "Eagles - Hotel California (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-hotel-california/Eagles%20-%20Hotel%20California%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-how-deep-is-your-love",
+      "song": "Bee Gees",
+      "singer": "How Deep Is Your Love",
+      "title": "Bee Gees - How Deep Is Your Love (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-how-deep-is-your-love/Bee%20Gees%20-%20How%20Deep%20Is%20Your%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-i-shot-the-sheriff",
       "song": "Eric Clapton",
       "singer": "I Shot the Sheriff",
@@ -1564,6 +1580,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-life-in-the-fast-lane",
+      "song": "Eagles",
+      "singer": "Life in the Fast Lane",
+      "title": "Eagles - Life in the Fast Lane (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-life-in-the-fast-lane/Eagles%20-%20Life%20in%20the%20Fast%20Lane%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-live-and-let-die",
       "song": "Wings",
       "singer": "Live and Let Die",
@@ -1593,6 +1617,14 @@
       "singer": "Lyin' Eyes",
       "title": "Eagles - Lyin' Eyes (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-lyin-eyes/Eagles%20-%20Lyin%27%20Eyes%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-margaritaville",
+      "song": "Jimmy Buffett",
+      "singer": "Margaritaville",
+      "title": "Jimmy Buffett - Margaritaville (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-margaritaville/Jimmy%20Buffett%20-%20Margaritaville%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1697,6 +1729,14 @@
       "singer": "SOS",
       "title": "ABBA - SOS (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-sos/ABBA%20-%20SOS%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-stayin-alive",
+      "song": "Bee Gees",
+      "singer": "Stayin' Alive",
+      "title": "Bee Gees - Stayin' Alive (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-stayin-alive/Bee%20Gees%20-%20Stayin%27%20Alive%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
