@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 184,
+  "count": 185,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1393,6 +1393,14 @@
       "singer": "Bennie and the Jets",
       "title": "Elton John - Bennie and the Jets (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-bennie-and-the-jets/Elton%20John%20-%20Bennie%20and%20the%20Jets%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-don-t-let-the-sun-go-down-on-me",
+      "song": "Elton John",
+      "singer": "Don't Let the Sun Go Down on Me",
+      "title": "Elton John - Don't Let the Sun Go Down on Me (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-don-t-let-the-sun-go-down-on-me/Elton%20John%20-%20Don%27t%20Let%20the%20Sun%20Go%20Down%20on%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
