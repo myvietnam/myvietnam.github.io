@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 190,
+  "count": 195,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1396,6 +1396,22 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-bohemian-rhapsody",
+      "song": "Queen",
+      "singer": "Bohemian Rhapsody",
+      "title": "Queen - Bohemian Rhapsody (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-bohemian-rhapsody/Queen%20-%20Bohemian%20Rhapsody%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-born-to-run",
+      "song": "Bruce Springsteen",
+      "singer": "Born to Run",
+      "title": "Bruce Springsteen - Born to Run (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-born-to-run/Bruce%20Springsteen%20-%20Born%20to%20Run%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-don-t-let-the-sun-go-down-on-me",
       "song": "Elton John",
       "singer": "Don't Let the Sun Go Down on Me",
@@ -1500,6 +1516,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-take-me-to-the-river",
+      "song": "Al Green",
+      "singer": "Take Me to the River",
+      "title": "Al Green - Take Me to the River (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-take-me-to-the-river/Al%20Green%20-%20Take%20Me%20to%20the%20River%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-the-way-we-were",
       "song": "Barbra Streisand",
       "singer": "The Way We Were",
@@ -1516,11 +1540,27 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-waterloo",
+      "song": "ABBA",
+      "singer": "Waterloo",
+      "title": "ABBA - Waterloo (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-waterloo/ABBA%20-%20Waterloo%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-yesterday-once-more",
       "song": "The Carpenters",
       "singer": "Yesterday Once More",
       "title": "The Carpenters - Yesterday Once More (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-yesterday-once-more/The%20Carpenters%20-%20Yesterday%20Once%20More%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-you-ain-t-seen-nothing-yet",
+      "song": "Bachman-Turner Overdrive",
+      "singer": "You Ain't Seen Nothing Yet",
+      "title": "Bachman-Turner Overdrive - You Ain't Seen Nothing Yet (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-you-ain-t-seen-nothing-yet/Bachman-Turner%20Overdrive%20-%20You%20Ain%27t%20Seen%20Nothing%20Yet%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     }
   ]

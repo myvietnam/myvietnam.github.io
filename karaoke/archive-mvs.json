@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 361,
+  "count": 383,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2812,6 +2812,86 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-b500-brown-sugar-the-rolling-stones",
+      "song": "Brown Sugar",
+      "singer": "The Rolling Stones",
+      "title": "Brown Sugar - The Rolling Stones (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-brown-sugar-the-rolling-stones/Brown%20Sugar%20-%20The%20Rolling%20Stones%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-buc-thu-tinh-dau-tien-le-hieu",
+      "song": "Buc Thu Tinh Dau Tien",
+      "singer": "Le Hieu",
+      "title": "Buc Thu Tinh Dau Tien - Le Hieu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-buc-thu-tinh-dau-tien-le-hieu/Buc%20Thu%20Tinh%20Dau%20Tien%20-%20Le%20Hieu%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-careless-whisper-george-michael",
+      "song": "Careless Whisper",
+      "singer": "George Michael",
+      "title": "Careless Whisper - George Michael (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-careless-whisper-george-michael/Careless%20Whisper%20-%20George%20Michael%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-dem-nho-ve-sai-gon-che-linh",
+      "song": "Dem Nho Ve Sai Gon",
+      "singer": "Che Linh",
+      "title": "Dem Nho Ve Sai Gon - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dem-nho-ve-sai-gon-che-linh/Dem%20Nho%20Ve%20Sai%20Gon%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-desperado-eagles",
+      "song": "Desperado",
+      "singer": "Eagles",
+      "title": "Desperado - Eagles (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-desperado-eagles/Desperado%20-%20Eagles%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-every-breath-you-take-the-police",
+      "song": "Every Breath You Take",
+      "singer": "The Police",
+      "title": "Every Breath You Take - The Police (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-every-breath-you-take-the-police/Every%20Breath%20You%20Take%20-%20The%20Police%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-free-bird-lynyrd-skynyrd",
+      "song": "Free Bird",
+      "singer": "Lynyrd Skynyrd",
+      "title": "Free Bird - Lynyrd Skynyrd (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-free-bird-lynyrd-skynyrd/Free%20Bird%20-%20Lynyrd%20Skynyrd%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-girls-just-want-to-have-fun-cyndi-lauper",
+      "song": "Girls Just Want to Have Fun",
+      "singer": "Cyndi Lauper",
+      "title": "Girls Just Want to Have Fun - Cyndi Lauper (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-girls-just-want-to-have-fun-cyndi-lauper/Girls%20Just%20Want%20to%20Have%20Fun%20-%20Cyndi%20Lauper%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-go-your-own-way-fleetwood-mac",
+      "song": "Go Your Own Way",
+      "singer": "Fleetwood Mac",
+      "title": "Go Your Own Way - Fleetwood Mac (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-go-your-own-way-fleetwood-mac/Go%20Your%20Own%20Way%20-%20Fleetwood%20Mac%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-god-only-knows-the-beach-boys",
+      "song": "God Only Knows",
+      "singer": "The Beach Boys",
+      "title": "God Only Knows - The Beach Boys (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-god-only-knows-the-beach-boys/God%20Only%20Knows%20-%20The%20Beach%20Boys%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-b500-hay-khoc-di-em-vu-khanh",
       "song": "Hay Khoc Di Em",
       "singer": "",
@@ -2825,6 +2905,54 @@
       "singer": "",
       "title": "Het Roi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-het-roi-ho-quang-hieu/Het%20roi%20-%20Ho%20Quang%20Hieu%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-how-deep-is-your-love-bee-gees",
+      "song": "How Deep Is Your Love",
+      "singer": "Bee Gees",
+      "title": "How Deep Is Your Love - Bee Gees (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-how-deep-is-your-love-bee-gees/How%20Deep%20Is%20Your%20Love%20-%20Bee%20Gees%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-i-will-survive-gloria-gaynor",
+      "song": "I Will Survive",
+      "singer": "Gloria Gaynor",
+      "title": "I Will Survive - Gloria Gaynor (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-i-will-survive-gloria-gaynor/I%20Will%20Survive%20-%20Gloria%20Gaynor%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-imagine-john-lennon",
+      "song": "Imagine",
+      "singer": "John Lennon",
+      "title": "Imagine - John Lennon (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-imagine-john-lennon/Imagine%20-%20John%20Lennon%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-just-the-way-you-are-billy-joel",
+      "song": "Just the Way You Are",
+      "singer": "Billy Joel",
+      "title": "Just the Way You Are - Billy Joel (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-just-the-way-you-are-billy-joel/Just%20the%20Way%20You%20Are%20-%20Billy%20Joel%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-lai-nho-nguoi-yeu-phuong-anh-2",
+      "song": "Lai Nho Nguoi Yeu",
+      "singer": "",
+      "title": "Lai Nho Nguoi Yeu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-lai-nho-nguoi-yeu-phuong-anh-2/Lai%20Nho%20Nguoi%20Yeu%20-%20Phuong%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-light-my-fire-the-doors",
+      "song": "Light My Fire",
+      "singer": "The Doors",
+      "title": "Light My Fire - The Doors (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-light-my-fire-the-doors/Light%20My%20Fire%20-%20The%20Doors%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -2860,6 +2988,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-b500-neo-dau-ben-que-quang-le-2",
+      "song": "Neo Dau Ben Que",
+      "singer": "",
+      "title": "Neo Dau Ben Que (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-neo-dau-ben-que-quang-le-2/Neo%20Dau%20Ben%20Que%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-b500-ngay-da-dom-bong-phuong-anh",
       "song": "Ngay Da Dom Bong",
       "singer": "",
@@ -2884,11 +3020,51 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-b500-stayin-alive-bee-gees",
+      "song": "Stayin Alive",
+      "singer": "Bee Gees",
+      "title": "Stayin Alive - Bee Gees (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-stayin-alive-bee-gees/Stayin%20Alive%20-%20Bee%20Gees%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-sweet-home-alabama-lynyrd-skynyrd",
+      "song": "Sweet Home Alabama",
+      "singer": "Lynyrd Skynyrd",
+      "title": "Sweet Home Alabama - Lynyrd Skynyrd (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-sweet-home-alabama-lynyrd-skynyrd/Sweet%20Home%20Alabama%20-%20Lynyrd%20Skynyrd%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-thi-tham-mua-xuan-my-linh",
+      "song": "Thi Tham Mua Xuan",
+      "singer": "My Linh",
+      "title": "Thi Tham Mua Xuan - My Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thi-tham-mua-xuan-my-linh/Thi%20Tham%20Mua%20Xuan%20-%20My%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-time-after-time-cyndi-lauper",
+      "song": "Time After Time",
+      "singer": "Cyndi Lauper",
+      "title": "Time After Time - Cyndi Lauper (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-time-after-time-cyndi-lauper/Time%20After%20Time%20-%20Cyndi%20Lauper%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-b500-vet-thuong-cuoi-cung-che-linh",
       "song": "Vet Thuong Cuoi Cung",
       "singer": "Che Linh",
       "title": "Vet Thuong Cuoi Cung - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-vet-thuong-cuoi-cung-che-linh/Vet%20Thuong%20Cuoi%20Cung%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-weve-only-just-begun-the-carpenters",
+      "song": "Weve Only Just Begun",
+      "singer": "The Carpenters",
+      "title": "Weve Only Just Begun - The Carpenters (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-weve-only-just-begun-the-carpenters/Weve%20Only%20Just%20Begun%20-%20The%20Carpenters%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     }
   ]
