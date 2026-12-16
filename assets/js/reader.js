@@ -284,7 +284,7 @@
     return;
   }
 
-  window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/vendor/pdfjs/pdf.worker.min.js';
+  window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/vendor/pdfjs/pdf.worker.min.js?v=20261215c';
 
   var requested = parseInt(params.get('page'), 10);
   if (requested > 0) current = requested;
@@ -293,7 +293,7 @@
   el.loadbar.classList.add('is-indeterminate');
   el.loadbarFill.style.width = '100%';
 
-  window.pdfjsLib.getDocument({ url: book.file, rangeChunkSize: 65536 * 4 }).promise.then(function (doc) {
+  window.pdfjsLib.getDocument({ url: book.file + '?v=20261215c', rangeChunkSize: 65536 * 4 }).promise.then(function (doc) {
     pdf = doc;
     pageCount = doc.numPages;
     el.page.max = pageCount;
