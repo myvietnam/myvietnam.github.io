@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 392,
+  "count": 393,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3065,6 +3065,14 @@
       "singer": "",
       "title": "Ngay Mai Nguoi Ta Lay Chong (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-mai-nguoi-ta-lay-chong-hoai-lam/NGAY%20MAI%20NGUOI%20TA%20LAY%20CHONG%20-%20Hoai%20Lam%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-nguoi-tinh-khong-den-giang-tien-2",
+      "song": "Nguoi Tinh khong Den",
+      "singer": "",
+      "title": "Nguoi Tinh khong Den (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-tinh-khong-den-giang-tien-2/Nguoi%20Tinh%20khong%20Den%20-%20Giang%20Tien%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {

@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 227,
+  "count": 232,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1500,6 +1500,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-hopelessly-devoted-to-you",
+      "song": "Olivia Newton-John",
+      "singer": "Hopelessly Devoted to You",
+      "title": "Olivia Newton-John - Hopelessly Devoted to You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-hopelessly-devoted-to-you/Olivia%20Newton-John%20-%20Hopelessly%20Devoted%20to%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-hotel-california",
       "song": "Eagles",
       "singer": "Hotel California",
@@ -1796,11 +1804,35 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-we-are-the-champions",
+      "song": "Queen",
+      "singer": "We Are the Champions",
+      "title": "Queen - We Are the Champions (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-we-are-the-champions/Queen%20-%20We%20Are%20the%20Champions%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-we-will-rock-you",
+      "song": "Queen",
+      "singer": "We Will Rock You",
+      "title": "Queen - We Will Rock You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-we-will-rock-you/Queen%20-%20We%20Will%20Rock%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-wish-you-were-here",
       "song": "Pink Floyd",
       "singer": "Wish You Were Here",
       "title": "Pink Floyd - Wish You Were Here (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-wish-you-were-here/Pink%20Floyd%20-%20Wish%20You%20Were%20Here%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-wonderful-tonight",
+      "song": "Eric Clapton",
+      "singer": "Wonderful Tonight",
+      "title": "Eric Clapton - Wonderful Tonight (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-wonderful-tonight/Eric%20Clapton%20-%20Wonderful%20Tonight%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1817,6 +1849,14 @@
       "singer": "You Ain't Seen Nothing Yet",
       "title": "Bachman-Turner Overdrive - You Ain't Seen Nothing Yet (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-you-ain-t-seen-nothing-yet/Bachman-Turner%20Overdrive%20-%20You%20Ain%27t%20Seen%20Nothing%20Yet%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-you-light-up-my-life",
+      "song": "Debby Boone",
+      "singer": "You Light Up My Life",
+      "title": "Debby Boone - You Light Up My Life (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-you-light-up-my-life/Debby%20Boone%20-%20You%20Light%20Up%20My%20Life%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     }
   ]
