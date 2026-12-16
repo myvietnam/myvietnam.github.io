@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 237,
+  "count": 239,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1756,6 +1756,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-shadow-dancing",
+      "song": "Andy Gibb",
+      "singer": "Shadow Dancing",
+      "title": "Andy Gibb - Shadow Dancing (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-shadow-dancing/Andy%20Gibb%20-%20Shadow%20Dancing%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-smoke-on-the-water",
       "song": "Deep Purple",
       "singer": "Smoke on the Water",
@@ -1801,6 +1809,14 @@
       "singer": "T.N.T.",
       "title": "ACDC - T.N.T. (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-t-n-t/ACDC%20-%20T.N.T.%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-take-a-chance-on-me",
+      "song": "ABBA",
+      "singer": "Take a Chance on Me",
+      "title": "ABBA - Take a Chance on Me (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-take-a-chance-on-me/ABBA%20-%20Take%20a%20Chance%20on%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
