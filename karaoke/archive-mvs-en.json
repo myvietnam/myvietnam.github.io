@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 200,
+  "count": 205,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1516,6 +1516,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-lyin-eyes",
+      "song": "Eagles",
+      "singer": "Lyin' Eyes",
+      "title": "Eagles - Lyin' Eyes (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-lyin-eyes/Eagles%20-%20Lyin%27%20Eyes%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-midnight-train-to-georgia",
       "song": "Gladys Knight & the Pips",
       "singer": "Midnight Train to Georgia",
@@ -1532,6 +1540,22 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-one-of-these-nights",
+      "song": "Eagles",
+      "singer": "One of These Nights",
+      "title": "Eagles - One of These Nights (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-one-of-these-nights/Eagles%20-%20One%20of%20These%20Nights%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-philadelphia-freedom",
+      "song": "Elton John",
+      "singer": "Philadelphia Freedom",
+      "title": "Elton John - Philadelphia Freedom (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-philadelphia-freedom/Elton%20John%20-%20Philadelphia%20Freedom%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-piano-man",
       "song": "Billy Joel",
       "singer": "Piano Man",
@@ -1540,11 +1564,27 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-rhinestone-cowboy",
+      "song": "Glen Campbell",
+      "singer": "Rhinestone Cowboy",
+      "title": "Glen Campbell - Rhinestone Cowboy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-rhinestone-cowboy/Glen%20Campbell%20-%20Rhinestone%20Cowboy%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-smoke-on-the-water",
       "song": "Deep Purple",
       "singer": "Smoke on the Water",
       "title": "Deep Purple - Smoke on the Water (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-smoke-on-the-water/Deep%20Purple%20-%20Smoke%20on%20the%20Water%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-sos",
+      "song": "ABBA",
+      "singer": "SOS",
+      "title": "ABBA - SOS (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-sos/ABBA%20-%20SOS%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
