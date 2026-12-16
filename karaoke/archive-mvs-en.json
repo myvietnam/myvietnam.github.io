@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 242,
+  "count": 247,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1428,6 +1428,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-da-ya-think-i-m-sexy",
+      "song": "Rod Stewart",
+      "singer": "Da Ya Think I'm Sexy",
+      "title": "Rod Stewart - Da Ya Think I'm Sexy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-da-ya-think-i-m-sexy/Rod%20Stewart%20-%20Da%20Ya%20Think%20I%27m%20Sexy%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-dancing-queen",
       "song": "ABBA",
       "singer": "Dancing Queen",
@@ -1449,6 +1457,14 @@
       "singer": "Don't Let the Sun Go Down on Me",
       "title": "Elton John - Don't Let the Sun Go Down on Me (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-don-t-let-the-sun-go-down-on-me/Elton%20John%20-%20Don%27t%20Let%20the%20Sun%20Go%20Down%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-don-t-stop-me-now",
+      "song": "Queen",
+      "singer": "Don't Stop Me Now",
+      "title": "Queen - Don't Stop Me Now (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-don-t-stop-me-now/Queen%20-%20Don%27t%20Stop%20Me%20Now%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1484,11 +1500,27 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-gimme-gimme-gimme-a-man-after-midnight",
+      "song": "ABBA",
+      "singer": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "title": "ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-gimme-gimme-gimme-a-man-after-midnight/ABBA%20-%20Gimme%21%20Gimme%21%20Gimme%21%20%28A%20Man%20After%20Midnight%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-go-your-own-way",
       "song": "Fleetwood Mac",
       "singer": "Go Your Own Way",
       "title": "Fleetwood Mac - Go Your Own Way (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-go-your-own-way/Fleetwood%20Mac%20-%20Go%20Your%20Own%20Way%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-heartache-tonight",
+      "song": "Eagles",
+      "singer": "Heartache Tonight",
+      "title": "Eagles - Heartache Tonight (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-heartache-tonight/Eagles%20-%20Heartache%20Tonight%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1937,6 +1969,14 @@
       "singer": "You Light Up My Life",
       "title": "Debby Boone - You Light Up My Life (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-you-light-up-my-life/Debby%20Boone%20-%20You%20Light%20Up%20My%20Life%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-you-re-the-one-that-i-want",
+      "song": "John Travolta and Olivia Newton-John",
+      "singer": "You're the One That I Want",
+      "title": "John Travolta and Olivia Newton-John - You're the One That I Want (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-you-re-the-one-that-i-want/John%20Travolta%20and%20Olivia%20Newton-John%20-%20You%27re%20the%20One%20That%20I%20Want%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     }
   ]
