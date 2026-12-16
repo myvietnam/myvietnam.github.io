@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 247,
+  "count": 251,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1524,6 +1524,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-highway-to-hell",
+      "song": "ACDC",
+      "singer": "Highway to Hell",
+      "title": "ACDC - Highway to Hell (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-highway-to-hell/ACDC%20-%20Highway%20to%20Hell%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-hooked-on-a-feeling",
       "song": "Blue Swede",
       "singer": "Hooked on a Feeling",
@@ -1537,6 +1545,14 @@
       "singer": "Hopelessly Devoted to You",
       "title": "Olivia Newton-John - Hopelessly Devoted to You (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-hopelessly-devoted-to-you/Olivia%20Newton-John%20-%20Hopelessly%20Devoted%20to%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-hot-stuff",
+      "song": "Donna Summer",
+      "singer": "Hot Stuff",
+      "title": "Donna Summer - Hot Stuff (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-hot-stuff/Donna%20Summer%20-%20Hot%20Stuff%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1788,6 +1804,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-rock-with-you",
+      "song": "Michael Jackson",
+      "singer": "Rock with You",
+      "title": "Michael Jackson - Rock with You (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-rock-with-you/Michael%20Jackson%20-%20Rock%20with%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-shadow-dancing",
       "song": "Andy Gibb",
       "singer": "Shadow Dancing",
@@ -1897,6 +1921,14 @@
       "singer": "Too Much Heaven",
       "title": "Bee Gees - Too Much Heaven (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-too-much-heaven/Bee%20Gees%20-%20Too%20Much%20Heaven%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-tragedy",
+      "song": "Bee Gees",
+      "singer": "Tragedy",
+      "title": "Bee Gees - Tragedy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-tragedy/Bee%20Gees%20-%20Tragedy%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
