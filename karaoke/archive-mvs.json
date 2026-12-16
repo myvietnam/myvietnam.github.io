@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 351,
+  "count": 353,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2810,6 +2810,22 @@
       "title": "Yeu Em Dai Lau - Duc Huy (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-yeu-em-dai-lau-duc-huy/Yeu%20Em%20Dai%20Lau%20-%20Duc%20Huy%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-hay-khoc-di-em-vu-khanh",
+      "song": "Hay Khoc Di Em",
+      "singer": "",
+      "title": "Hay Khoc Di Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hay-khoc-di-em-vu-khanh/Hay%20khoc%20di%20em%20-%20Vu%20Khanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-het-roi-ho-quang-hieu",
+      "song": "Het Roi",
+      "singer": "",
+      "title": "Het Roi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-het-roi-ho-quang-hieu/Het%20roi%20-%20Ho%20Quang%20Hieu%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
     }
   ]
 }

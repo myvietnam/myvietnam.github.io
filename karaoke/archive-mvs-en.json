@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 171,
+  "count": 180,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1370,6 +1370,78 @@
       "title": "Elton John - Your Song (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-your-song/Elton%20John%20-%20Your%20Song%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-en-jolene",
+      "song": "Dolly Parton",
+      "singer": "Jolene",
+      "title": "Dolly Parton - Jolene (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-jolene/Dolly%20Parton%20-%20Jolene%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-killing-me-softly-with-his-song",
+      "song": "Roberta Flack",
+      "singer": "Killing Me Softly with His Song",
+      "title": "Roberta Flack - Killing Me Softly with His Song (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-killing-me-softly-with-his-song/Roberta%20Flack%20-%20Killing%20Me%20Softly%20with%20His%20Song%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-let-s-get-it-on",
+      "song": "Marvin Gaye",
+      "singer": "Let's Get It On",
+      "title": "Marvin Gaye - Let's Get It On (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-let-s-get-it-on/Marvin%20Gaye%20-%20Let%27s%20Get%20It%20On%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-live-and-let-die",
+      "song": "Wings",
+      "singer": "Live and Let Die",
+      "title": "Wings - Live and Let Die (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-live-and-let-die/Wings%20-%20Live%20and%20Let%20Die%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-midnight-train-to-georgia",
+      "song": "Gladys Knight & the Pips",
+      "singer": "Midnight Train to Georgia",
+      "title": "Gladys Knight & the Pips - Midnight Train to Georgia (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-midnight-train-to-georgia/Gladys%20Knight%20%26%20the%20Pips%20-%20Midnight%20Train%20to%20Georgia%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-piano-man",
+      "song": "Billy Joel",
+      "singer": "Piano Man",
+      "title": "Billy Joel - Piano Man (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-piano-man/Billy%20Joel%20-%20Piano%20Man%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-smoke-on-the-water",
+      "song": "Deep Purple",
+      "singer": "Smoke on the Water",
+      "title": "Deep Purple - Smoke on the Water (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-smoke-on-the-water/Deep%20Purple%20-%20Smoke%20on%20the%20Water%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-the-way-we-were",
+      "song": "Barbra Streisand",
+      "singer": "The Way We Were",
+      "title": "Barbra Streisand - The Way We Were (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-the-way-we-were/Barbra%20Streisand%20-%20The%20Way%20We%20Were%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-tie-a-yellow-ribbon-round-the-ole-oak-tree",
+      "song": "Tony Orlando and Dawn",
+      "singer": "Tie a Yellow Ribbon Round the Ole Oak Tree",
+      "title": "Tony Orlando and Dawn - Tie a Yellow Ribbon Round the Ole Oak Tree (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-tie-a-yellow-ribbon-round-the-ole-oak-tree/Tony%20Orlando%20and%20Dawn%20-%20Tie%20a%20Yellow%20Ribbon%20Round%20the%20Ole%20Oak%20Tree%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
     }
   ]
 }
