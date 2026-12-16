@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 251,
+  "count": 254,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1372,11 +1372,35 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-en-9-to-5",
+      "song": "Dolly Parton",
+      "singer": "9 to 5",
+      "title": "Dolly Parton - 9 to 5 (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-9-to-5/Dolly%20Parton%20-%209%20to%205%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-ace-of-spades",
+      "song": "Motörhead",
+      "singer": "Ace of Spades",
+      "title": "Motörhead - Ace of Spades (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-ace-of-spades/Mot%C3%B6rhead%20-%20Ace%20of%20Spades%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-annie-s-song",
       "song": "John Denver",
       "singer": "Annie's Song",
       "title": "John Denver - Annie's Song (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-annie-s-song/John%20Denver%20-%20Annie%27s%20Song%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-back-in-black",
+      "song": "ACDC",
+      "singer": "Back in Black",
+      "title": "ACDC - Back in Black (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-back-in-black/ACDC%20-%20Back%20in%20Black%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
