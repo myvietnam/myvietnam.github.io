@@ -1,13 +1,14 @@
 /* Book manifest for reader.html — generated from books.html and the PDF archive.
-   file: same-origin copy under pdfs/ (null when the scan is too large for Pages);
-   download: fallback URL on GitHub Releases. */
+   file: same-origin copy under pdfs/ (pdf.js cannot fetch archive.org:
+   it sends no CORS header, so cross-origin reads are blocked);
+   download: archive.org for the Rong Mo books, GitHub Releases for the rest. */
 window.BOOK_LIBRARY = {
   "rong-mo-chuyen-hoa-thanh-phuc": {
     vi: "Chuyển Họa Thành Phúc",
     en: "Chuyển Họa Thành Phúc",
     pages: 141,
     bytes: 3807209,
-    file: "https://archive.org/download/rong-mo-chuyen-hoa-thanh-phuc/rong-mo-chuyen-hoa-thanh-phuc.pdf",
+    file: "pdfs/rong-mo-chuyen-hoa-thanh-phuc.pdf",
     download: "https://archive.org/download/rong-mo-chuyen-hoa-thanh-phuc/rong-mo-chuyen-hoa-thanh-phuc.pdf"
   },
   "rong-mo-giot-mo-hoi-thanh-than": {
@@ -15,7 +16,7 @@ window.BOOK_LIBRARY = {
     en: "Giọt Mồ Hôi Thanh Thản",
     pages: 119,
     bytes: 4883302,
-    file: "https://archive.org/download/rong-mo-giot-mo-hoi-thanh-than/rong-mo-giot-mo-hoi-thanh-than.pdf",
+    file: "pdfs/rong-mo-giot-mo-hoi-thanh-than.pdf",
     download: "https://archive.org/download/rong-mo-giot-mo-hoi-thanh-than/rong-mo-giot-mo-hoi-thanh-than.pdf"
   },
   "rong-mo-vi-sao-toi-kho": {
@@ -23,7 +24,7 @@ window.BOOK_LIBRARY = {
     en: "Vì Sao Tôi Khổ",
     pages: 89,
     bytes: 6024790,
-    file: "https://archive.org/download/rong-mo-vi-sao-toi-kho/rong-mo-vi-sao-toi-kho.pdf",
+    file: "pdfs/rong-mo-vi-sao-toi-kho.pdf",
     download: "https://archive.org/download/rong-mo-vi-sao-toi-kho/rong-mo-vi-sao-toi-kho.pdf"
   },
   "rong-mo-hat-len-loi-yeu-thuong": {
@@ -31,7 +32,7 @@ window.BOOK_LIBRARY = {
     en: "Hát Lên Lời Yêu Thương",
     pages: 121,
     bytes: 5330577,
-    file: "https://archive.org/download/rong-mo-hat-len-loi-yeu-thuong/rong-mo-hat-len-loi-yeu-thuong.pdf",
+    file: "pdfs/rong-mo-hat-len-loi-yeu-thuong.pdf",
     download: "https://archive.org/download/rong-mo-hat-len-loi-yeu-thuong/rong-mo-hat-len-loi-yeu-thuong.pdf"
   },
   "rong-mo-nguon-chan-le-that": {
@@ -39,7 +40,7 @@ window.BOOK_LIBRARY = {
     en: "Nguồn Chân Lẽ Thật",
     pages: 163,
     bytes: 3373035,
-    file: "https://archive.org/download/rong-mo-nguon-chan-le-that/rong-mo-nguon-chan-le-that.pdf",
+    file: "pdfs/rong-mo-nguon-chan-le-that.pdf",
     download: "https://archive.org/download/rong-mo-nguon-chan-le-that/rong-mo-nguon-chan-le-that.pdf"
   },
   "rong-mo-hoa-nhan-nhuc": {
@@ -47,7 +48,7 @@ window.BOOK_LIBRARY = {
     en: "Hoa Nhẫn Nhục",
     pages: 125,
     bytes: 4673807,
-    file: "https://archive.org/download/rong-mo-hoa-nhan-nhuc/rong-mo-hoa-nhan-nhuc.pdf",
+    file: "pdfs/rong-mo-hoa-nhan-nhuc.pdf",
     download: "https://archive.org/download/rong-mo-hoa-nhan-nhuc/rong-mo-hoa-nhan-nhuc.pdf"
   },
   "rong-mo-dung-danh-mat-tinh-yeu": {
@@ -55,7 +56,7 @@ window.BOOK_LIBRARY = {
     en: "Đừng Đánh Mất Tình Yêu",
     pages: 143,
     bytes: 3968722,
-    file: "https://archive.org/download/rong-mo-dung-danh-mat-tinh-yeu/rong-mo-dung-danh-mat-tinh-yeu.pdf",
+    file: "pdfs/rong-mo-dung-danh-mat-tinh-yeu.pdf",
     download: "https://archive.org/download/rong-mo-dung-danh-mat-tinh-yeu/rong-mo-dung-danh-mat-tinh-yeu.pdf"
   },
   "rong-mo-ai-vao-dia-nguc": {
@@ -63,7 +64,7 @@ window.BOOK_LIBRARY = {
     en: "Ai Vào Địa Ngục",
     pages: 113,
     bytes: 3554204,
-    file: "https://archive.org/download/rong-mo-ai-vao-dia-nguc/rong-mo-ai-vao-dia-nguc.pdf",
+    file: "pdfs/rong-mo-ai-vao-dia-nguc.pdf",
     download: "https://archive.org/download/rong-mo-ai-vao-dia-nguc/rong-mo-ai-vao-dia-nguc.pdf"
   },
   "rong-mo-cho-la-nhan": {
@@ -71,7 +72,7 @@ window.BOOK_LIBRARY = {
     en: "Cho Là Nhận",
     pages: 181,
     bytes: 5208578,
-    file: "https://archive.org/download/rong-mo-cho-la-nhan/rong-mo-cho-la-nhan.pdf",
+    file: "pdfs/rong-mo-cho-la-nhan.pdf",
     download: "https://archive.org/download/rong-mo-cho-la-nhan/rong-mo-cho-la-nhan.pdf"
   },
   "rong-mo-chap-tay-lay-nguoi": {
@@ -79,7 +80,7 @@ window.BOOK_LIBRARY = {
     en: "Chắp Tay Lạy Người",
     pages: 147,
     bytes: 6057095,
-    file: "https://archive.org/download/rong-mo-chap-tay-lay-nguoi/rong-mo-chap-tay-lay-nguoi.pdf",
+    file: "pdfs/rong-mo-chap-tay-lay-nguoi.pdf",
     download: "https://archive.org/download/rong-mo-chap-tay-lay-nguoi/rong-mo-chap-tay-lay-nguoi.pdf"
   },
   "rong-mo-goi-nang-xuan-ve": {
@@ -87,7 +88,7 @@ window.BOOK_LIBRARY = {
     en: "Gọi Nắng Xuân Về",
     pages: 125,
     bytes: 3859421,
-    file: "https://archive.org/download/rong-mo-goi-nang-xuan-ve/rong-mo-goi-nang-xuan-ve.pdf",
+    file: "pdfs/rong-mo-goi-nang-xuan-ve.pdf",
     download: "https://archive.org/download/rong-mo-goi-nang-xuan-ve/rong-mo-goi-nang-xuan-ve.pdf"
   },
   "rong-mo-hanh-phuc-khap-quanh-ta": {
@@ -95,7 +96,7 @@ window.BOOK_LIBRARY = {
     en: "Hạnh Phúc Khắp Quanh Ta",
     pages: 165,
     bytes: 4062260,
-    file: "https://archive.org/download/rong-mo-hanh-phuc-khap-quanh-ta/rong-mo-hanh-phuc-khap-quanh-ta.pdf",
+    file: "pdfs/rong-mo-hanh-phuc-khap-quanh-ta.pdf",
     download: "https://archive.org/download/rong-mo-hanh-phuc-khap-quanh-ta/rong-mo-hanh-phuc-khap-quanh-ta.pdf"
   },
   "rong-mo-hanh-phuc-la-dieu-co-that-30": {
@@ -103,7 +104,7 @@ window.BOOK_LIBRARY = {
     en: "Hạnh Phúc Là Điều Có Thật (bản 30 chương)",
     pages: 155,
     bytes: 4304350,
-    file: "https://archive.org/download/rong-mo-hanh-phuc-la-dieu-co-that-30/rong-mo-hanh-phuc-la-dieu-co-that-30.pdf",
+    file: "pdfs/rong-mo-hanh-phuc-la-dieu-co-that-30.pdf",
     download: "https://archive.org/download/rong-mo-hanh-phuc-la-dieu-co-that-30/rong-mo-hanh-phuc-la-dieu-co-that-30.pdf"
   },
   "rong-mo-hanh-phuc-la-dieu-co-that-8": {
@@ -111,7 +112,7 @@ window.BOOK_LIBRARY = {
     en: "Hạnh Phúc Là Điều Có Thật (bản 8 chương)",
     pages: 155,
     bytes: 4304350,
-    file: "https://archive.org/download/rong-mo-hanh-phuc-la-dieu-co-that-8/rong-mo-hanh-phuc-la-dieu-co-that-8.pdf",
+    file: "pdfs/rong-mo-hanh-phuc-la-dieu-co-that-8.pdf",
     download: "https://archive.org/download/rong-mo-hanh-phuc-la-dieu-co-that-8/rong-mo-hanh-phuc-la-dieu-co-that-8.pdf"
   },
   "rong-mo-nhung-tam-tinh-co-don": {
@@ -119,7 +120,7 @@ window.BOOK_LIBRARY = {
     en: "Những Tâm Tình Cô Đơn",
     pages: 127,
     bytes: 4156047,
-    file: "https://archive.org/download/rong-mo-nhung-tam-tinh-co-don/rong-mo-nhung-tam-tinh-co-don.pdf",
+    file: "pdfs/rong-mo-nhung-tam-tinh-co-don.pdf",
     download: "https://archive.org/download/rong-mo-nhung-tam-tinh-co-don/rong-mo-nhung-tam-tinh-co-don.pdf"
   },
   "rong-mo-nang-moi-ben-them-xuan": {
@@ -127,7 +128,7 @@ window.BOOK_LIBRARY = {
     en: "Nắng Mới Bên Thềm Xuân",
     pages: 99,
     bytes: 4356343,
-    file: "https://archive.org/download/rong-mo-nang-moi-ben-them-xuan/rong-mo-nang-moi-ben-them-xuan.pdf",
+    file: "pdfs/rong-mo-nang-moi-ben-them-xuan.pdf",
     download: "https://archive.org/download/rong-mo-nang-moi-ben-them-xuan/rong-mo-nang-moi-ben-them-xuan.pdf"
   },
   "rong-mo-san-se-yeu-thuong": {
@@ -135,7 +136,7 @@ window.BOOK_LIBRARY = {
     en: "San Sẻ Yêu Thương",
     pages: 109,
     bytes: 3869201,
-    file: "https://archive.org/download/rong-mo-san-se-yeu-thuong/rong-mo-san-se-yeu-thuong.pdf",
+    file: "pdfs/rong-mo-san-se-yeu-thuong.pdf",
     download: "https://archive.org/download/rong-mo-san-se-yeu-thuong/rong-mo-san-se-yeu-thuong.pdf"
   },
   "rong-mo-song-thien": {
@@ -143,7 +144,7 @@ window.BOOK_LIBRARY = {
     en: "Sống Thiền",
     pages: 127,
     bytes: 7426920,
-    file: "https://archive.org/download/rong-mo-song-thien/rong-mo-song-thien.pdf",
+    file: "pdfs/rong-mo-song-thien.pdf",
     download: "https://archive.org/download/rong-mo-song-thien/rong-mo-song-thien.pdf"
   },
   "rong-mo-thap-ngon-duoc-hong": {
@@ -151,7 +152,7 @@ window.BOOK_LIBRARY = {
     en: "Thắp Ngọn Đuốc Hồng",
     pages: 157,
     bytes: 4336811,
-    file: "https://archive.org/download/rong-mo-thap-ngon-duoc-hong/rong-mo-thap-ngon-duoc-hong.pdf",
+    file: "pdfs/rong-mo-thap-ngon-duoc-hong.pdf",
     download: "https://archive.org/download/rong-mo-thap-ngon-duoc-hong/rong-mo-thap-ngon-duoc-hong.pdf"
   },
   "rong-mo-tong-quan-kinh-dai-bat-niet-ban": {
@@ -159,7 +160,7 @@ window.BOOK_LIBRARY = {
     en: "Tổng Quan Kinh Đại Bát Niết Bàn",
     pages: 263,
     bytes: 9174444,
-    file: "https://archive.org/download/rong-mo-tong-quan-kinh-dai-bat-niet-ban/rong-mo-tong-quan-kinh-dai-bat-niet-ban.pdf",
+    file: "pdfs/rong-mo-tong-quan-kinh-dai-bat-niet-ban.pdf",
     download: "https://archive.org/download/rong-mo-tong-quan-kinh-dai-bat-niet-ban/rong-mo-tong-quan-kinh-dai-bat-niet-ban.pdf"
   },
   "rong-mo-ve-mai-chua-xua": {
@@ -167,7 +168,7 @@ window.BOOK_LIBRARY = {
     en: "Về Mái Chùa Xưa",
     pages: 91,
     bytes: 7700315,
-    file: "https://archive.org/download/rong-mo-ve-mai-chua-xua/rong-mo-ve-mai-chua-xua.pdf",
+    file: "pdfs/rong-mo-ve-mai-chua-xua.pdf",
     download: "https://archive.org/download/rong-mo-ve-mai-chua-xua/rong-mo-ve-mai-chua-xua.pdf"
   },
   "van-hoa-bach-viet-linh-nam": {
