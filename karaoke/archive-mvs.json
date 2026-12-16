@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 358,
+  "count": 361,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1320,7 +1320,7 @@
       "song": "Nguoi Tinh Mua Dong",
       "singer": "",
       "title": "Nguoi Tinh Mua Dong (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-tinh-mua-dong-ha-anh-tuan/Nguoi%20Tinh%20Mua%20Dong%20-%20Ha%20Anh%20Tuan%20%28Karaoke%29.ia.mp4",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-tinh-mua-dong-ha-anh-tuan/Nguoi%20Tinh%20Mua%20Dong%20-%20Ha%20Anh%20Tuan%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
@@ -2852,6 +2852,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-b500-mua-dem-ngoai-o-che-linh",
+      "song": "Mua Dem Ngoai O",
+      "singer": "Che Linh",
+      "title": "Mua Dem Ngoai O - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mua-dem-ngoai-o-che-linh/Mua%20Dem%20Ngoai%20O%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-b500-ngay-da-dom-bong-phuong-anh",
       "song": "Ngay Da Dom Bong",
       "singer": "",
@@ -2865,6 +2873,22 @@
       "singer": "",
       "title": "Ngay Mai Nguoi Ta Lay Chong (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-mai-nguoi-ta-lay-chong-hoai-lam/NGAY%20MAI%20NGUOI%20TA%20LAY%20CHONG%20-%20Hoai%20Lam%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-sang-ngang-che-linh",
+      "song": "Sang Ngang",
+      "singer": "Che Linh",
+      "title": "Sang Ngang - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-sang-ngang-che-linh/Sang%20Ngang%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-vet-thuong-cuoi-cung-che-linh",
+      "song": "Vet Thuong Cuoi Cung",
+      "singer": "Che Linh",
+      "title": "Vet Thuong Cuoi Cung - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vet-thuong-cuoi-cung-che-linh/Vet%20Thuong%20Cuoi%20Cung%20-%20Che%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     }
   ]
