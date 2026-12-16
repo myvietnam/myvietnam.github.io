@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 346,
+  "count": 351,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2580,6 +2580,38 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-b500-guc-nga-vi-yeu-tam-doan",
+      "song": "Guc Nga Vi Yeu",
+      "singer": "",
+      "title": "Guc Nga Vi Yeu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-guc-nga-vi-yeu-tam-doan/Guc%20Nga%20Vi%20Yeu%20-%20Tam%20Doan%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-hai-vi-sao-lac-mai-thien-van",
+      "song": "Hai Vi Sao Lac",
+      "singer": "",
+      "title": "Hai Vi Sao Lac (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hai-vi-sao-lac-mai-thien-van/Hai%20Vi%20Sao%20Lac%20-%20Mai%20Thien%20Van%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-hai-vi-sao-lac-thai-chau",
+      "song": "Hai Vi Sao Lac",
+      "singer": "",
+      "title": "Hai Vi Sao Lac (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hai-vi-sao-lac-thai-chau/Hai%20Vi%20Sao%20Lac%20-%20Thai%20Chau%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-hay-cho-anh-co-hoi-sua-sai-lam-luong-gia-huy",
+      "song": "Hay Cho Anh Co Hoi Sua Sai Lam",
+      "singer": "",
+      "title": "Hay Cho Anh Co Hoi Sua Sai Lam (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hay-cho-anh-co-hoi-sua-sai-lam-luong-gia-huy/Hay%20Cho%20Anh%20Co%20Hoi%20Sua%20Sai%20Lam%20-%20Luong%20Gia%20Huy%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-b500-hinh-bong-que-nha-che-linh",
       "song": "Hinh Bong Que Nha",
       "singer": "Che Linh",
@@ -2593,6 +2625,14 @@
       "singer": "Che Linh",
       "title": "Hoa Tim Nguoi Xua - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hoa-tim-nguoi-xua-che-linh/Hoa%20Tim%20Nguoi%20Xua%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-hoa-van-no-tren-duong-que-huong-duy-khanh",
+      "song": "Hoa Van No Tren Duong Que Huong",
+      "singer": "",
+      "title": "Hoa Van No Tren Duong Que Huong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoa-van-no-tren-duong-que-huong-duy-khanh/Hoa%20van%20no%20tren%20duong%20que%20huong%20-%20Duy%20Khanh%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
