@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 269,
+  "count": 275,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2084,6 +2084,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-africa",
+      "song": "Toto",
+      "singer": "Africa",
+      "title": "Toto - Africa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-africa/Toto%20-%20Africa%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
       "id": "vn-karaoke-en-centerfold",
       "song": "The J. Geils Band",
       "singer": "Centerfold",
@@ -2092,11 +2100,27 @@
       "added": "2026-12-17"
     },
     {
+      "id": "vn-karaoke-en-come-on-eileen",
+      "song": "Dexys Midnight Runners",
+      "singer": "Come On Eileen",
+      "title": "Dexys Midnight Runners - Come On Eileen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-come-on-eileen/Dexys%20Midnight%20Runners%20-%20Come%20On%20Eileen%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
       "id": "vn-karaoke-en-don-t-stop-believin",
       "song": "Journey",
       "singer": "Don't Stop Believin'",
       "title": "Journey - Don't Stop Believin' (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-don-t-stop-believin/Journey%20-%20Don%27t%20Stop%20Believin%27%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-ebony-and-ivory",
+      "song": "Paul McCartney & Stevie Wonder",
+      "singer": "Ebony and Ivory",
+      "title": "Paul McCartney & Stevie Wonder - Ebony and Ivory (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-ebony-and-ivory/Paul%20McCartney%20%26%20Stevie%20Wonder%20-%20Ebony%20and%20Ivory%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
     },
     {
@@ -2153,6 +2177,30 @@
       "singer": "Private Eyes",
       "title": "Hall & Oates - Private Eyes (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-private-eyes/Hall%20%26%20Oates%20-%20Private%20Eyes%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-start-me-up",
+      "song": "The Rolling Stones",
+      "singer": "Start Me Up",
+      "title": "The Rolling Stones - Start Me Up (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-start-me-up/The%20Rolling%20Stones%20-%20Start%20Me%20Up%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-tainted-love",
+      "song": "Soft Cell",
+      "singer": "Tainted Love",
+      "title": "Soft Cell - Tainted Love (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-tainted-love/Soft%20Cell%20-%20Tainted%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-under-pressure",
+      "song": "Queen & David Bowie",
+      "singer": "Under Pressure",
+      "title": "Queen & David Bowie - Under Pressure (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-under-pressure/Queen%20%26%20David%20Bowie%20-%20Under%20Pressure%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
     }
   ]
