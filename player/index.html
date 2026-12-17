@@ -750,7 +750,7 @@
        CDs (Audiophile) and Music paint first from lightweight
        player/index-{albums,music}.json (~140 KB gz, no XML parse),
        then the full RSS feeds replace each section in the
-       background; Audiobooks + the six podcast feeds are deferred
+       background; Audiobooks + the seven podcast feeds are deferred
        to idle. The feeds stay the source of truth:
          https://myvietnam.github.io/audiophile.xml  (CD · Audiophile)
          https://myvietnam.github.io/music.xml       (Âm nhạc)
@@ -761,10 +761,10 @@
        to the site appear here with no app update. If a feed is
        missing or empty, that section falls back to discovering
        the data files of the corresponding HTML page instead.
-       Six standard podcast feeds load alongside them (see
+       Seven standard podcast feeds load alongside them (see
        PODCAST_FEEDS): each episode — title, <enclosure> MP3 and
        <itunes:duration> — becomes one track of a single series
-       item per feed. The six series are shelved in the Sách nói
+       item per feed. The seven series are shelved in the Sách nói
        (audiobooks) section, alongside the books. A podcast feed
        that fails to load is simply
        skipped; the rest of the library still renders.
@@ -809,6 +809,11 @@
         url: 'https://myvietnam.github.io/hoc-nhac-hang-ngay.xml',
         name: 'Học Nhạc Hàng Ngày',
         page: 'https://myvietnam.github.io/hoc-nhac-hang-ngay/'
+      },
+      {
+        url: 'https://media.rss.com/mot-doi-chuyen-ong/feed.xml',
+        name: 'Một Đời Chuyển Động',
+        page: 'https://rss.com/podcasts/mot-doi-chuyen-ong/'
       }
     ];
     var PAGES = [
@@ -1176,7 +1181,7 @@
        1. Cached index (IndexedDB) paints instantly on warm opens.
        2. Network index: CDs + Music in parallel; Books deferred.
        3. Full feeds CDs + Music in parallel behind first paint;
-          Audiobooks feed + six podcast feeds at idle.
+          Audiobooks feed + seven podcast feeds at idle.
        Each arrival re-renders progressively (coalesced by caller).
        The promise resolves when the three library sections settle;
        podcasts keep arriving after. It rejects only when nothing at
@@ -2328,7 +2333,7 @@
         'bố cục theo kiểu Spotify — kệ theo chủ đề, tìm kiếm nhanh, nghe tiếp đúng chỗ đang dở. Thư viện được nạp từ các ' +
         'feed RSS của trang (audiobooks.xml, audiophile.xml, music.xml): mỗi lần bấm nút làm mới, ứng dụng đọc lại các feed ' +
         'nên sách, album hay đĩa nhạc mới đăng lên trang sẽ tự xuất hiện ở đây.</p>' +
-        (catalog.podcastCount ? '<p>Trong mục Sách nói còn có <b>' + catalog.podcastCount + ' series nói</b> — <b>Taichi NOW Podcast</b>, <b>Tennis Podcast (Tiếng Việt)</b>, <b>Tennis Podcast (English)</b>, sách nói <b>Hạt Giống Tâm Hồn</b>, <b>The Power of Now</b> và <b>Học Nhạc Hàng Ngày</b> — nạp từ feed RSS của chính các series đó, nghe từng tập ngay trong ứng dụng như mọi cuốn sách khác.</p>' : '') +
+        (catalog.podcastCount ? '<p>Trong mục Sách nói còn có <b>' + catalog.podcastCount + ' series nói</b> — <b>Taichi NOW Podcast</b>, <b>Tennis Podcast (Tiếng Việt)</b>, <b>Tennis Podcast (English)</b>, sách nói <b>Hạt Giống Tâm Hồn</b>, <b>The Power of Now</b>, <b>Học Nhạc Hàng Ngày</b> và <b>Một Đời Chuyển Động</b> — nạp từ feed RSS của chính các series đó, nghe từng tập ngay trong ứng dụng như mọi cuốn sách khác.</p>' : '') +
         '<h2>Tính năng chính</h2><div class="feature-grid">' +
         '<div class="feature"><h3>Nghe tiếp liền mạch</h3><p>Đang nghe dở cuốn nào, ứng dụng nhớ đúng chương và đúng giây để bạn nghe tiếp.</p></div>' +
         '<div class="feature"><h3>Tìm kiếm không dấu</h3><p>Gõ “tu duong” hay “Tử Dương” đều ra cùng một kết quả, tìm theo tên sách, tác giả, ca sĩ.</p></div>' +
@@ -2387,6 +2392,7 @@
         '<a class="btn-ghost" href="https://phatphapungdung.com/sach-noi/hat-giong-tam-hon" target="_blank" rel="noopener">Trang Hạt Giống Tâm Hồn ↗</a>' +
         '<a class="btn-ghost" href="https://rss.com/podcasts/the-power-of-now/" target="_blank" rel="noopener">Trang The Power of Now ↗</a>' +
         '<a class="btn-ghost" href="' + SITE + 'hoc-nhac-hang-ngay/" target="_blank" rel="noopener">Trang Học Nhạc Hàng Ngày ↗</a>' +
+        '<a class="btn-ghost" href="https://rss.com/podcasts/mot-doi-chuyen-ong/" target="_blank" rel="noopener">Trang Một Đời Chuyển Động ↗</a>' +
         '</div>' +
         '<div class="src-links">' +
         '<a class="btn-ghost" href="https://media.rss.com/taichi-now-podcast-series/feed.xml" target="_blank" rel="noopener">RSS Taichi NOW ↗</a>' +
@@ -2395,6 +2401,7 @@
         '<a class="btn-ghost" href="https://myvietnam.github.io/hat-giong-tam-hon.xml" target="_blank" rel="noopener">RSS Hạt Giống Tâm Hồn ↗</a>' +
         '<a class="btn-ghost" href="https://media.rss.com/the-power-of-now/feed.xml" target="_blank" rel="noopener">RSS The Power of Now ↗</a>' +
         '<a class="btn-ghost" href="' + SITE + 'hoc-nhac-hang-ngay.xml" target="_blank" rel="noopener">RSS Học Nhạc Hàng Ngày ↗</a>' +
+        '<a class="btn-ghost" href="https://media.rss.com/mot-doi-chuyen-ong/feed.xml" target="_blank" rel="noopener">RSS Một Đời Chuyển Động ↗</a>' +
         '</div></div>';
       var ex = $('#pref-export');
       if (ex) ex.addEventListener('click', function () {
@@ -3330,7 +3337,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.18';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.19';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
@@ -3340,6 +3347,7 @@
       {name:'Tennis Podcast — Tiếng Việt',url:'https://protennis-player.github.io/podcast/feed-vi.xml'},
       {name:'The Power of Now',url:'https://media.rss.com/the-power-of-now/feed.xml'},
       {name:'Học Nhạc Hàng Ngày',url:SITE+'hoc-nhac-hang-ngay.xml'},
+      {name:'Một Đời Chuyển Động',url:'https://media.rss.com/mot-doi-chuyen-ong/feed.xml'},
       {name:'Hạt Giống Tâm Hồn',url:SITE+'hat-giong-tam-hon.xml'},
       {name:'MyVietnam · Sách nói',url:SITE+'audiobooks.xml'},
       {name:'MyVietnam · Audiophile',url:SITE+'audiophile.xml'},
