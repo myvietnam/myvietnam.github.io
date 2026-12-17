@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 269,
+  "count": 268,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -626,14 +626,6 @@
       "title": "The Kinks - You Really Got Me (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-you-really-got-me/The%20Kinks%20-%20You%20Really%20Got%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
-    },
-    {
-      "id": "vn-karaoke-en-a-whiter-shade-of-pale",
-      "song": "Procol Harum",
-      "singer": "A Whiter Shade of Pale",
-      "title": "Procol Harum - A Whiter Shade of Pale (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-a-whiter-shade-of-pale/Procol%20Harum%20-%20A%20Whiter%20Shade%20of%20Pale%20%28Karaoke%29.mp4",
-      "added": "2026-12-15"
     },
     {
       "id": "vn-karaoke-en-all-along-the-watchtower",
