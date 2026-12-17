@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 254,
+  "count": 259,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1380,19 +1380,19 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-ace-of-spades",
-      "song": "Motörhead",
-      "singer": "Ace of Spades",
-      "title": "Motörhead - Ace of Spades (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-ace-of-spades/Mot%C3%B6rhead%20-%20Ace%20of%20Spades%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-annie-s-song",
       "song": "John Denver",
       "singer": "Annie's Song",
       "title": "John Denver - Annie's Song (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-annie-s-song/John%20Denver%20-%20Annie%27s%20Song%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-another-one-bites-the-dust",
+      "song": "Queen",
+      "singer": "Another One Bites the Dust",
+      "title": "Queen - Another One Bites the Dust (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-another-one-bites-the-dust/Queen%20-%20Another%20One%20Bites%20the%20Dust%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1449,6 +1449,14 @@
       "singer": "Born to Run",
       "title": "Bruce Springsteen - Born to Run (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-born-to-run/Bruce%20Springsteen%20-%20Born%20to%20Run%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-call-me",
+      "song": "Blondie",
+      "singer": "Call Me",
+      "title": "Blondie - Call Me (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-call-me/Blondie%20-%20Call%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1524,6 +1532,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-funkytown",
+      "song": "Lipps Inc",
+      "singer": "Funkytown",
+      "title": "Lipps Inc - Funkytown (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-funkytown/Lipps%20Inc%20-%20Funkytown%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-gimme-gimme-gimme-a-man-after-midnight",
       "song": "ABBA",
       "singer": "Gimme! Gimme! Gimme! (A Man After Midnight)",
@@ -1553,6 +1569,14 @@
       "singer": "Highway to Hell",
       "title": "ACDC - Highway to Hell (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-highway-to-hell/ACDC%20-%20Highway%20to%20Hell%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-hit-me-with-your-best-shot",
+      "song": "Pat Benatar",
+      "singer": "Hit Me with Your Best Shot",
+      "title": "Pat Benatar - Hit Me with Your Best Shot (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-hit-me-with-your-best-shot/Pat%20Benatar%20-%20Hit%20Me%20with%20Your%20Best%20Shot%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1593,6 +1617,14 @@
       "singer": "How Deep Is Your Love",
       "title": "Bee Gees - How Deep Is Your Love (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-how-deep-is-your-love/Bee%20Gees%20-%20How%20Deep%20Is%20Your%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-hungry-heart",
+      "song": "Bruce Springsteen",
+      "singer": "Hungry Heart",
+      "title": "Bruce Springsteen - Hungry Heart (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-hungry-heart/Bruce%20Springsteen%20-%20Hungry%20Heart%20%28Karaoke%29.ia.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1641,6 +1673,14 @@
       "singer": "Killing Me Softly with His Song",
       "title": "Roberta Flack - Killing Me Softly with His Song (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-killing-me-softly-with-his-song/Roberta%20Flack%20-%20Killing%20Me%20Softly%20with%20His%20Song%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-lady",
+      "song": "Kenny Rogers",
+      "singer": "Lady",
+      "title": "Kenny Rogers - Lady (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-lady/Kenny%20Rogers%20-%20Lady%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
