@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 393,
+  "count": 386,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1772,14 +1772,6 @@
       "added": "2026-12-13"
     },
     {
-      "id": "vn-karaoke-maya-bien-tinh",
-      "song": "Biển Tình",
-      "singer": "",
-      "title": "Biển Tình - Karaoke",
-      "mp4": "https://archive.org/download/vn-karaoke-maya-bien-tinh/vn-karaoke-maya-bien-tinh.mp4",
-      "added": "2026-12-13"
-    },
-    {
       "id": "vn-karaoke-maya-bong-hong-cai-ao",
       "song": "Bông Hồng Cài Áo",
       "singer": "",
@@ -2876,27 +2868,11 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-b500-dem-nho-ve-sai-gon-che-linh",
-      "song": "Dem Nho Ve Sai Gon",
-      "singer": "Che Linh",
-      "title": "Dem Nho Ve Sai Gon - Che Linh (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-b500-dem-nho-ve-sai-gon-che-linh/Dem%20Nho%20Ve%20Sai%20Gon%20-%20Che%20Linh%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-b500-desperado-eagles",
       "song": "Desperado",
       "singer": "Eagles",
       "title": "Desperado - Eagles (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-desperado-eagles/Desperado%20-%20Eagles%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-b500-every-breath-you-take-the-police",
-      "song": "Every Breath You Take",
-      "singer": "The Police",
-      "title": "Every Breath You Take - The Police (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-b500-every-breath-you-take-the-police/Every%20Breath%20You%20Take%20-%20The%20Police%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -2924,27 +2900,11 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-b500-go-your-own-way-fleetwood-mac",
-      "song": "Go Your Own Way",
-      "singer": "Fleetwood Mac",
-      "title": "Go Your Own Way - Fleetwood Mac (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-b500-go-your-own-way-fleetwood-mac/Go%20Your%20Own%20Way%20-%20Fleetwood%20Mac%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-b500-god-only-knows-the-beach-boys",
       "song": "God Only Knows",
       "singer": "The Beach Boys",
       "title": "God Only Knows - The Beach Boys (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-god-only-knows-the-beach-boys/God%20Only%20Knows%20-%20The%20Beach%20Boys%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-b500-hay-khoc-di-em-vu-khanh",
-      "song": "Hay Khoc Di Em",
-      "singer": "",
-      "title": "Hay Khoc Di Em (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-b500-hay-khoc-di-em-vu-khanh/Hay%20khoc%20di%20em%20-%20Vu%20Khanh%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -2969,14 +2929,6 @@
       "singer": "Bee Gees",
       "title": "How Deep Is Your Love - Bee Gees (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-how-deep-is-your-love-bee-gees/How%20Deep%20Is%20Your%20Love%20-%20Bee%20Gees%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-b500-i-will-survive-gloria-gaynor",
-      "song": "I Will Survive",
-      "singer": "Gloria Gaynor",
-      "title": "I Will Survive - Gloria Gaynor (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-b500-i-will-survive-gloria-gaynor/I%20Will%20Survive%20-%20Gloria%20Gaynor%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -3137,14 +3089,6 @@
       "singer": "Che Linh",
       "title": "Vet Thuong Cuoi Cung - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-vet-thuong-cuoi-cung-che-linh/Vet%20Thuong%20Cuoi%20Cung%20-%20Che%20Linh%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-b500-weve-only-just-begun-the-carpenters",
-      "song": "Weve Only Just Begun",
-      "singer": "The Carpenters",
-      "title": "Weve Only Just Begun - The Carpenters (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-b500-weve-only-just-begun-the-carpenters/Weve%20Only%20Just%20Begun%20-%20The%20Carpenters%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     }
   ]

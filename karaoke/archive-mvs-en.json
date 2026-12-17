@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 279,
+  "count": 249,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1452,14 +1452,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-born-to-run",
-      "song": "Bruce Springsteen",
-      "singer": "Born to Run",
-      "title": "Bruce Springsteen - Born to Run (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-born-to-run/Bruce%20Springsteen%20-%20Born%20to%20Run%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-call-me",
       "song": "Blondie",
       "singer": "Call Me",
@@ -1468,27 +1460,11 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-da-ya-think-i-m-sexy",
-      "song": "Rod Stewart",
-      "singer": "Da Ya Think I'm Sexy",
-      "title": "Rod Stewart - Da Ya Think I'm Sexy (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-da-ya-think-i-m-sexy/Rod%20Stewart%20-%20Da%20Ya%20Think%20I%27m%20Sexy%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-dancing-queen",
       "song": "ABBA",
       "singer": "Dancing Queen",
       "title": "ABBA - Dancing Queen (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-dancing-queen/ABBA%20-%20Dancing%20Queen%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-don-t-go-breaking-my-heart",
-      "song": "Elton John & Kiki Dee",
-      "singer": "Don't Go Breaking My Heart",
-      "title": "Elton John & Kiki Dee - Don't Go Breaking My Heart (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-don-t-go-breaking-my-heart/Elton%20John%20%26%20Kiki%20Dee%20-%20Don%27t%20Go%20Breaking%20My%20Heart%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1508,30 +1484,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-dreams",
-      "song": "Fleetwood Mac",
-      "singer": "Dreams",
-      "title": "Fleetwood Mac - Dreams (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-dreams/Fleetwood%20Mac%20-%20Dreams%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-dreams-v2",
-      "song": "Fleetwood Mac",
-      "singer": "Dreams",
-      "title": "Fleetwood Mac - Dreams (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-dreams-v2/Fleetwood%20Mac%20-%20Dreams%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-fame",
-      "song": "David Bowie",
-      "singer": "Fame",
-      "title": "David Bowie - Fame (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-fame/David%20Bowie%20-%20Fame%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-fernando",
       "song": "ABBA",
       "singer": "Fernando",
@@ -1548,35 +1500,11 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-gimme-gimme-gimme-a-man-after-midnight",
-      "song": "ABBA",
-      "singer": "Gimme! Gimme! Gimme! (A Man After Midnight)",
-      "title": "ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-gimme-gimme-gimme-a-man-after-midnight/ABBA%20-%20Gimme%21%20Gimme%21%20Gimme%21%20%28A%20Man%20After%20Midnight%29%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-go-your-own-way",
       "song": "Fleetwood Mac",
       "singer": "Go Your Own Way",
       "title": "Fleetwood Mac - Go Your Own Way (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-go-your-own-way/Fleetwood%20Mac%20-%20Go%20Your%20Own%20Way%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-heartache-tonight",
-      "song": "Eagles",
-      "singer": "Heartache Tonight",
-      "title": "Eagles - Heartache Tonight (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-heartache-tonight/Eagles%20-%20Heartache%20Tonight%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-highway-to-hell",
-      "song": "ACDC",
-      "singer": "Highway to Hell",
-      "title": "ACDC - Highway to Hell (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-highway-to-hell/ACDC%20-%20Highway%20to%20Hell%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1644,14 +1572,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-if-you-leave-me-now",
-      "song": "Chicago",
-      "singer": "If You Leave Me Now",
-      "title": "Chicago - If You Leave Me Now (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-if-you-leave-me-now/Chicago%20-%20If%20You%20Leave%20Me%20Now%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-jive-talkin",
       "song": "Bee Gees",
       "singer": "Jive Talkin'",
@@ -1700,27 +1620,11 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-last-dance",
-      "song": "Donna Summer",
-      "singer": "Last Dance",
-      "title": "Donna Summer - Last Dance (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-last-dance/Donna%20Summer%20-%20Last%20Dance%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-let-s-get-it-on",
       "song": "Marvin Gaye",
       "singer": "Let's Get It On",
       "title": "Marvin Gaye - Let's Get It On (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-let-s-get-it-on/Marvin%20Gaye%20-%20Let%27s%20Get%20It%20On%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-life-in-the-fast-lane",
-      "song": "Eagles",
-      "singer": "Life in the Fast Lane",
-      "title": "Eagles - Life in the Fast Lane (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-life-in-the-fast-lane/Eagles%20-%20Life%20in%20the%20Fast%20Lane%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1732,14 +1636,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-love-will-keep-us-together",
-      "song": "Captain & Tennille",
-      "singer": "Love Will Keep Us Together",
-      "title": "Captain & Tennille - Love Will Keep Us Together (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-love-will-keep-us-together/Captain%20%26%20Tennille%20-%20Love%20Will%20Keep%20Us%20Together%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-lovin-you",
       "song": "Minnie Riperton",
       "singer": "Lovin' You",
@@ -1748,35 +1644,11 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-lyin-eyes",
-      "song": "Eagles",
-      "singer": "Lyin' Eyes",
-      "title": "Eagles - Lyin' Eyes (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-lyin-eyes/Eagles%20-%20Lyin%27%20Eyes%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-margaritaville",
-      "song": "Jimmy Buffett",
-      "singer": "Margaritaville",
-      "title": "Jimmy Buffett - Margaritaville (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-margaritaville/Jimmy%20Buffett%20-%20Margaritaville%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-midnight-train-to-georgia",
       "song": "Gladys Knight & the Pips",
       "singer": "Midnight Train to Georgia",
       "title": "Gladys Knight & the Pips - Midnight Train to Georgia (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-midnight-train-to-georgia/Gladys%20Knight%20%26%20the%20Pips%20-%20Midnight%20Train%20to%20Georgia%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-more-than-a-feeling",
-      "song": "Boston",
-      "singer": "More Than a Feeling",
-      "title": "Boston - More Than a Feeling (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-more-than-a-feeling/Boston%20-%20More%20Than%20a%20Feeling%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1844,14 +1716,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-piano-man",
-      "song": "Billy Joel",
-      "singer": "Piano Man",
-      "title": "Billy Joel - Piano Man (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-piano-man/Billy%20Joel%20-%20Piano%20Man%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-rasputin",
       "song": "Boney M.",
       "singer": "Rasputin",
@@ -1884,14 +1748,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-rock-with-you",
-      "song": "Michael Jackson",
-      "singer": "Rock with You",
-      "title": "Michael Jackson - Rock with You (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-rock-with-you/Michael%20Jackson%20-%20Rock%20with%20You%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-shadow-dancing",
       "song": "Andy Gibb",
       "singer": "Shadow Dancing",
@@ -1905,14 +1761,6 @@
       "singer": "Smoke on the Water",
       "title": "Deep Purple - Smoke on the Water (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-smoke-on-the-water/Deep%20Purple%20-%20Smoke%20on%20the%20Water%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-somebody-to-love",
-      "song": "Queen",
-      "singer": "Somebody to Love",
-      "title": "Queen - Somebody to Love (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-somebody-to-love/Queen%20-%20Somebody%20to%20Love%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1932,14 +1780,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-summer-nights",
-      "song": "John Travolta and Olivia Newton-John",
-      "singer": "Summer Nights",
-      "title": "John Travolta and Olivia Newton-John - Summer Nights (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-summer-nights/John%20Travolta%20and%20Olivia%20Newton-John%20-%20Summer%20Nights%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-sweet-home-alabama",
       "song": "Lynyrd Skynyrd",
       "singer": "Sweet Home Alabama",
@@ -1953,14 +1793,6 @@
       "singer": "T.N.T.",
       "title": "ACDC - T.N.T. (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-t-n-t/ACDC%20-%20T.N.T.%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-take-a-chance-on-me",
-      "song": "ABBA",
-      "singer": "Take a Chance on Me",
-      "title": "ABBA - Take a Chance on Me (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-take-a-chance-on-me/ABBA%20-%20Take%20a%20Chance%20on%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -1988,22 +1820,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-tonight-s-the-night-gonna-be-alright",
-      "song": "Rod Stewart",
-      "singer": "Tonight's the Night (Gonna Be Alright)",
-      "title": "Rod Stewart - Tonight's the Night (Gonna Be Alright) (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-tonight-s-the-night-gonna-be-alright/Rod%20Stewart%20-%20Tonight%27s%20the%20Night%20%28Gonna%20Be%20Alright%29%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-too-much-heaven",
-      "song": "Bee Gees",
-      "singer": "Too Much Heaven",
-      "title": "Bee Gees - Too Much Heaven (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-too-much-heaven/Bee%20Gees%20-%20Too%20Much%20Heaven%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-tragedy",
       "song": "Bee Gees",
       "singer": "Tragedy",
@@ -2012,27 +1828,11 @@
       "added": "2026-12-16"
     },
     {
-      "id": "vn-karaoke-en-waterloo",
-      "song": "ABBA",
-      "singer": "Waterloo",
-      "title": "ABBA - Waterloo (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-waterloo/ABBA%20-%20Waterloo%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
       "id": "vn-karaoke-en-we-are-the-champions",
       "song": "Queen",
       "singer": "We Are the Champions",
       "title": "Queen - We Are the Champions (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-we-are-the-champions/Queen%20-%20We%20Are%20the%20Champions%20%28Karaoke%29.mp4",
-      "added": "2026-12-16"
-    },
-    {
-      "id": "vn-karaoke-en-we-will-rock-you",
-      "song": "Queen",
-      "singer": "We Will Rock You",
-      "title": "Queen - We Will Rock You (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-we-will-rock-you/Queen%20-%20We%20Will%20Rock%20You%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
@@ -2116,27 +1916,11 @@
       "added": "2026-12-17"
     },
     {
-      "id": "vn-karaoke-en-don-t-stop-believin",
-      "song": "Journey",
-      "singer": "Don't Stop Believin'",
-      "title": "Journey - Don't Stop Believin' (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-don-t-stop-believin/Journey%20-%20Don%27t%20Stop%20Believin%27%20%28Karaoke%29.mp4",
-      "added": "2026-12-17"
-    },
-    {
       "id": "vn-karaoke-en-ebony-and-ivory",
       "song": "Paul McCartney & Stevie Wonder",
       "singer": "Ebony and Ivory",
       "title": "Paul McCartney & Stevie Wonder - Ebony and Ivory (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-ebony-and-ivory/Paul%20McCartney%20%26%20Stevie%20Wonder%20-%20Ebony%20and%20Ivory%20%28Karaoke%29.mp4",
-      "added": "2026-12-17"
-    },
-    {
-      "id": "vn-karaoke-en-endless-love",
-      "song": "Diana Ross & Lionel Richie",
-      "singer": "Endless Love",
-      "title": "Diana Ross & Lionel Richie - Endless Love (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-endless-love/Diana%20Ross%20%26%20Lionel%20Richie%20-%20Endless%20Love%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
     },
     {
@@ -2172,14 +1956,6 @@
       "added": "2026-12-17"
     },
     {
-      "id": "vn-karaoke-en-in-the-air-tonight",
-      "song": "Phil Collins",
-      "singer": "In the Air Tonight",
-      "title": "Phil Collins - In the Air Tonight (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-in-the-air-tonight/Phil%20Collins%20-%20In%20the%20Air%20Tonight%20%28Karaoke%29.mp4",
-      "added": "2026-12-17"
-    },
-    {
       "id": "vn-karaoke-en-jessie-s-girl",
       "song": "Rick Springfield",
       "singer": "Jessie's Girl",
@@ -2201,22 +1977,6 @@
       "singer": "Physical",
       "title": "Olivia Newton-John - Physical (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-physical/Olivia%20Newton-John%20-%20Physical%20%28Karaoke%29.mp4",
-      "added": "2026-12-17"
-    },
-    {
-      "id": "vn-karaoke-en-private-eyes",
-      "song": "Hall & Oates",
-      "singer": "Private Eyes",
-      "title": "Hall & Oates - Private Eyes (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-private-eyes/Hall%20%26%20Oates%20-%20Private%20Eyes%20%28Karaoke%29.mp4",
-      "added": "2026-12-17"
-    },
-    {
-      "id": "vn-karaoke-en-start-me-up",
-      "song": "The Rolling Stones",
-      "singer": "Start Me Up",
-      "title": "The Rolling Stones - Start Me Up (Karaoke)",
-      "mp4": "https://archive.org/download/vn-karaoke-en-start-me-up/The%20Rolling%20Stones%20-%20Start%20Me%20Up%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
     },
     {
