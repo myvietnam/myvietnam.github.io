@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 249,
+  "count": 251,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1900,6 +1900,14 @@
       "added": "2026-12-17"
     },
     {
+      "id": "vn-karaoke-en-beat-it",
+      "song": "Michael Jackson",
+      "singer": "Beat It",
+      "title": "Michael Jackson - Beat It (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-beat-it/Michael%20Jackson%20-%20Beat%20It%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
       "id": "vn-karaoke-en-centerfold",
       "song": "The J. Geils Band",
       "singer": "Centerfold",
@@ -1993,6 +2001,14 @@
       "singer": "Under Pressure",
       "title": "Queen & David Bowie - Under Pressure (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-under-pressure/Queen%20%26%20David%20Bowie%20-%20Under%20Pressure%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-up-where-we-belong",
+      "song": "Joe Cocker & Jennifer Warnes",
+      "singer": "Up Where We Belong",
+      "title": "Joe Cocker & Jennifer Warnes - Up Where We Belong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-up-where-we-belong/Joe%20Cocker%20%26%20Jennifer%20Warnes%20-%20Up%20Where%20We%20Belong%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
     }
   ]
