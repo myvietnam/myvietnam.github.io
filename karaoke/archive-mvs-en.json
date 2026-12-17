@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 259,
+  "count": 262,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1380,6 +1380,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-ace-of-spades",
+      "song": "Motörhead",
+      "singer": "Ace of Spades",
+      "title": "Motörhead - Ace of Spades (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-ace-of-spades/Mot%C3%B6rhead%20-%20Ace%20of%20Spades%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-en-annie-s-song",
       "song": "John Denver",
       "singer": "Annie's Song",
@@ -2074,6 +2082,22 @@
       "title": "John Travolta and Olivia Newton-John - You're the One That I Want (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-you-re-the-one-that-i-want/John%20Travolta%20and%20Olivia%20Newton-John%20-%20You%27re%20the%20One%20That%20I%20Want%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-endless-love",
+      "song": "Diana Ross & Lionel Richie",
+      "singer": "Endless Love",
+      "title": "Diana Ross & Lionel Richie - Endless Love (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-endless-love/Diana%20Ross%20%26%20Lionel%20Richie%20-%20Endless%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-i-love-rock-n-roll",
+      "song": "Joan Jett & the Blackhearts",
+      "singer": "I Love Rock 'n' Roll",
+      "title": "Joan Jett & the Blackhearts - I Love Rock 'n' Roll (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-i-love-rock-n-roll/Joan%20Jett%20%26%20the%20Blackhearts%20-%20I%20Love%20Rock%20%27n%27%20Roll%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
     }
   ]
 }
