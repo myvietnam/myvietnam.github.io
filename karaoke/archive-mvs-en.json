@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 265,
+  "count": 269,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2121,6 +2121,38 @@
       "singer": "In the Air Tonight",
       "title": "Phil Collins - In the Air Tonight (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-in-the-air-tonight/Phil%20Collins%20-%20In%20the%20Air%20Tonight%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-jessie-s-girl",
+      "song": "Rick Springfield",
+      "singer": "Jessie's Girl",
+      "title": "Rick Springfield - Jessie's Girl (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-jessie-s-girl/Rick%20Springfield%20-%20Jessie%27s%20Girl%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-kiss-on-my-list",
+      "song": "Hall & Oates",
+      "singer": "Kiss on My List",
+      "title": "Hall & Oates - Kiss on My List (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-kiss-on-my-list/Hall%20%26%20Oates%20-%20Kiss%20on%20My%20List%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-physical",
+      "song": "Olivia Newton-John",
+      "singer": "Physical",
+      "title": "Olivia Newton-John - Physical (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-physical/Olivia%20Newton-John%20-%20Physical%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-private-eyes",
+      "song": "Hall & Oates",
+      "singer": "Private Eyes",
+      "title": "Hall & Oates - Private Eyes (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-private-eyes/Hall%20%26%20Oates%20-%20Private%20Eyes%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
     }
   ]
