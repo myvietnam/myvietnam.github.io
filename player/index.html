@@ -438,7 +438,7 @@
       .src-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
 
       /* ---------- boot + toast ---------- */
-      /* v2.0.17: no full-screen boot spinner. The shell + skeleton home
+      /* v2.0.18: no full-screen boot spinner. The shell + skeleton home
          paint immediately; this card only appears if every route fails
          with no cache (all-fail-no-cache), as a dismissible-by-retry
          banner above the tab bar. */
@@ -746,7 +746,7 @@
     <script>
     'use strict';
     /* ============================================================
-       Audio Player (public) — boot is index-first (v2.0.17):
+       Audio Player (public) — boot is index-first (v2.0.18):
        CDs (Audiophile) and Music paint first from lightweight
        player/index-{albums,music}.json (~140 KB gz, no XML parse),
        then the full RSS feeds replace each section in the
@@ -770,7 +770,7 @@
        skipped; the rest of the library still renders.
        ============================================================ */
     var SITE = 'https://myvietnam.github.io/';
-    /* Priority order (Henry, v2.0.17): CDs first, Music second,
+    /* Priority order (Henry, v2.0.18): CDs first, Music second,
        Audiobooks after; podcast feeds deferred to idle. */
     var FEEDS = [
       { url: SITE + 'audiophile.xml', kind: 'albums', index: SITE + 'player/index-albums.json' },
@@ -932,7 +932,7 @@
         });
       }).catch(function () { return null; });
     }
-    /* Feed loading, hardened (v2.0.16, kept in v2.0.17): the old public CORS relays
+    /* Feed loading, hardened (v2.0.16, kept in v2.0.18): the old public CORS relays
        (allorigins/corsproxy) are dead — 502/401 — so a blocked direct
        fetch had no working fallback. Now: direct, direct cache-bust,
        then two live mirrors of the same repo (raw.githubusercontent
@@ -1428,7 +1428,7 @@
         for (var i = 0; i < ALBUM_SHELVES.length; i++) if (ALBUM_SHELVES[i][0] === cat) return ALBUM_SHELVES[i][1];
         return cat;
       }
-      /* Home order (Henry, v2.0.17): CDs first, Music second,
+      /* Home order (Henry, v2.0.18): CDs first, Music second,
          Audiobooks after, podcast series inside Audiobooks. */
       var albumOrder = ['nhac-vang', 'Nhạc Vàng', 'vietnam-1975', 'Việt Nam sau 1975', 'VN sau 1975 · Trữ Tình & Bolero', 'quoc-te', 'Quốc Tế', 'Nhạc Quốc Tế', 'classical', 'Cổ Điển', 'Cổ Điển & Giao Hưởng'];
       var albumRank = {};
@@ -2163,7 +2163,7 @@
 
       /* Library sections first: CDs, Music, then Audiobooks — with
          the Podcast RSS (Inbox/Subscriptions) section inside
-         Audiobooks, not at the top of Home (Henry, v2.0.17). */
+         Audiobooks, not at the top of Home (Henry, v2.0.18). */
       var rssInserted = false;
       catalog.shelves.forEach(function (sh, si) {
         var key = shelfKey(sh);
@@ -3330,7 +3330,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.17';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.18';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
@@ -4286,7 +4286,7 @@
         });
       }
     </script>
-<!-- MV i18n EN/VI v2.0.17 -->
+<!-- MV i18n EN/VI v2.0.18 -->
 <style>
 .lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface);flex:none}
 .lang-toggle button{border:0;background:transparent;padding:7px 10px;font-weight:700;font-size:13px;color:var(--muted)}
@@ -4383,7 +4383,7 @@ function apply(roots){
  if(applying)return;applying=true;
  try{
   document.documentElement.lang=lang;
-  /* v2.0.17: translate only what was just added. Walking the whole
+  /* v2.0.18: translate only what was just added. Walking the whole
      body on every mutation (each progressive render, each broken
      cover) with a 640-phrase scan per text node froze boot on phones. */
   if(roots&&roots.length)roots.forEach(function(r){walk(r);});
