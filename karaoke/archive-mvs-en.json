@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 262,
+  "count": 265,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2084,6 +2084,22 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-en-centerfold",
+      "song": "The J. Geils Band",
+      "singer": "Centerfold",
+      "title": "The J. Geils Band - Centerfold (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-centerfold/The%20J.%20Geils%20Band%20-%20Centerfold%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-don-t-stop-believin",
+      "song": "Journey",
+      "singer": "Don't Stop Believin'",
+      "title": "Journey - Don't Stop Believin' (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-don-t-stop-believin/Journey%20-%20Don%27t%20Stop%20Believin%27%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
       "id": "vn-karaoke-en-endless-love",
       "song": "Diana Ross & Lionel Richie",
       "singer": "Endless Love",
@@ -2097,6 +2113,14 @@
       "singer": "I Love Rock 'n' Roll",
       "title": "Joan Jett & the Blackhearts - I Love Rock 'n' Roll (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-i-love-rock-n-roll/Joan%20Jett%20%26%20the%20Blackhearts%20-%20I%20Love%20Rock%20%27n%27%20Roll%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-in-the-air-tonight",
+      "song": "Phil Collins",
+      "singer": "In the Air Tonight",
+      "title": "Phil Collins - In the Air Tonight (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-in-the-air-tonight/Phil%20Collins%20-%20In%20the%20Air%20Tonight%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
     }
   ]
