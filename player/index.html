@@ -773,7 +773,7 @@
     /* Priority order (Henry, v2.0.18): CDs first, Music second,
        Audiobooks after; podcast feeds deferred to idle. */
     var FEEDS = [
-      { url: SITE + 'audiophile.xml', kind: 'albums', index: SITE + 'player/index-albums.json' },
+      { url: SITE + 'audiophile.xml', kind: 'albums', index: SITE + 'player/index-albums.json', parts: SITE + 'player/audiophile-parts.json' },
       { url: SITE + 'music.xml', kind: 'music', index: SITE + 'player/index-music.json' },
       { url: SITE + 'audiobooks.xml', kind: 'books', index: SITE + 'player/index-books.json', defer: true }
     ];
@@ -1226,9 +1226,39 @@
         var feedStart = Promise.race([indexJob,
           new Promise(function (r) { setTimeout(r, feed.defer ? 4000 : 1200); })]);
         var feedJob = feedStart.then(function () {
-          return fetchText(feed.url, { force: opts.force }).then(function (xml) {
-            setSection(feed.kind, parseRssFeed(xml, feed.kind), true);
-          }).catch(function () { /* keep index/cached copy */ });
+          function fullFeed() {
+            return fetchText(feed.url, { force: opts.force }).then(function (xml) {
+              setSection(feed.kind, parseRssFeed(xml, feed.kind), true);
+            });
+          }
+          /* Chunked feed (Audiophile, v2.0.20): the full feed is
+             >6 MB / >2,400 items — over the 5 MB subscription cap and
+             heavy to fetch + DOM-parse in one go on a phone. Ingest
+             the <=250-item parts listed in the manifest instead,
+             merging over the index items so nothing disappears while
+             parts arrive; fall back to the full feed if the manifest
+             or any part fails. */
+          if (!feed.parts) return fullFeed().catch(function () { /* keep index/cached copy */ });
+          return fetchText(feed.parts, { json: true, force: opts.force }).then(function (text) {
+            var manifest = JSON.parse(text);
+            if (!manifest || !Array.isArray(manifest.parts) || !manifest.parts.length) throw new Error('empty parts manifest');
+            return Promise.all(manifest.parts.map(function (part) {
+              return fetchText(SITE + part.file, { force: opts.force })
+                .then(function (xml) { return parseRssFeed(xml, feed.kind); });
+            })).then(function (partItems) {
+              var byId = {}, order = [];
+              data.rss[feed.kind].forEach(function (it) { byId[it.id] = it; order.push(it.id); });
+              partItems.forEach(function (items) {
+                items.forEach(function (it) {
+                  if (!byId[it.id]) order.push(it.id);
+                  byId[it.id] = it;
+                });
+              });
+              setSection(feed.kind, order.map(function (id) { return byId[id]; }), true);
+            });
+          }).catch(function () {
+            return fullFeed().catch(function () { /* keep index/cached copy */ });
+          });
         });
         return Promise.all([indexJob, feedJob]);
       }
@@ -2331,7 +2361,7 @@
         ' sách nói</b>, <b>' + catalog.albumCount + ' album lossless</b>' + (catalog.musicCount ? ' và <b>' + catalog.musicCount + ' mục nhạc</b>' : '') +
         ' từ ba trang Sách nói, Audiophile và Âm nhạc được gom vào một nơi, ' +
         'bố cục theo kiểu Spotify — kệ theo chủ đề, tìm kiếm nhanh, nghe tiếp đúng chỗ đang dở. Thư viện được nạp từ các ' +
-        'feed RSS của trang (audiobooks.xml, audiophile.xml, music.xml): mỗi lần bấm nút làm mới, ứng dụng đọc lại các feed ' +
+        'feed RSS của trang (audiobooks.xml, audiophile-part1.xml đến audiophile-part10.xml, music.xml): mỗi lần bấm nút làm mới, ứng dụng đọc lại các feed ' +
         'nên sách, album hay đĩa nhạc mới đăng lên trang sẽ tự xuất hiện ở đây.</p>' +
         (catalog.podcastCount ? '<p>Trong mục Sách nói còn có <b>' + catalog.podcastCount + ' series nói</b> — <b>Taichi NOW Podcast</b>, <b>Tennis Podcast (Tiếng Việt)</b>, <b>Tennis Podcast (English)</b>, sách nói <b>Hạt Giống Tâm Hồn</b>, <b>The Power of Now</b>, <b>Học Nhạc Hàng Ngày</b> và <b>Một Đời Chuyển Động</b> — nạp từ feed RSS của chính các series đó, nghe từng tập ngay trong ứng dụng như mọi cuốn sách khác.</p>' : '') +
         '<h2>Tính năng chính</h2><div class="feature-grid">' +
@@ -3337,7 +3367,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.19';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.20';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
@@ -3350,7 +3380,16 @@
       {name:'Một Đời Chuyển Động',url:'https://media.rss.com/mot-doi-chuyen-ong/feed.xml'},
       {name:'Hạt Giống Tâm Hồn',url:SITE+'hat-giong-tam-hon.xml'},
       {name:'MyVietnam · Sách nói',url:SITE+'audiobooks.xml'},
-      {name:'MyVietnam · Audiophile',url:SITE+'audiophile.xml'},
+      {name:'MyVietnam · Audiophile 1/10',url:SITE+'audiophile-part1.xml'},
+      {name:'MyVietnam · Audiophile 2/10',url:SITE+'audiophile-part2.xml'},
+      {name:'MyVietnam · Audiophile 3/10',url:SITE+'audiophile-part3.xml'},
+      {name:'MyVietnam · Audiophile 4/10',url:SITE+'audiophile-part4.xml'},
+      {name:'MyVietnam · Audiophile 5/10',url:SITE+'audiophile-part5.xml'},
+      {name:'MyVietnam · Audiophile 6/10',url:SITE+'audiophile-part6.xml'},
+      {name:'MyVietnam · Audiophile 7/10',url:SITE+'audiophile-part7.xml'},
+      {name:'MyVietnam · Audiophile 8/10',url:SITE+'audiophile-part8.xml'},
+      {name:'MyVietnam · Audiophile 9/10',url:SITE+'audiophile-part9.xml'},
+      {name:'MyVietnam · Audiophile 10/10',url:SITE+'audiophile-part10.xml'},
       {name:'MyVietnam · Âm nhạc',url:SITE+'music.xml'}];
     var uiSettings={theme:'automatic',fullBlack:false,dynamicColors:false,episodeCover:true,
       skipBack:15,skipForward:30,queueAutoplay:true,mediaControls:true,
