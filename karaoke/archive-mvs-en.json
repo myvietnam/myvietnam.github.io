@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 275,
+  "count": 278,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2129,6 +2129,30 @@
       "singer": "Endless Love",
       "title": "Diana Ross & Lionel Richie - Endless Love (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-endless-love/Diana%20Ross%20%26%20Lionel%20Richie%20-%20Endless%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-eye-of-the-tiger",
+      "song": "Survivor",
+      "singer": "Eye of the Tiger",
+      "title": "Survivor - Eye of the Tiger (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-eye-of-the-tiger/Survivor%20-%20Eye%20of%20the%20Tiger%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-gloria",
+      "song": "Laura Branigan",
+      "singer": "Gloria",
+      "title": "Laura Branigan - Gloria (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-gloria/Laura%20Branigan%20-%20Gloria%20%28Karaoke%29.mp4",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "vn-karaoke-en-hungry-like-the-wolf",
+      "song": "Duran Duran",
+      "singer": "Hungry Like the Wolf",
+      "title": "Duran Duran - Hungry Like the Wolf (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-hungry-like-the-wolf/Duran%20Duran%20-%20Hungry%20Like%20the%20Wolf%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
     },
     {
