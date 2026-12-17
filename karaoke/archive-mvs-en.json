@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 278,
+  "count": 279,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -1785,6 +1785,14 @@
       "singer": "My Life",
       "title": "Billy Joel - My Life (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-my-life/Billy%20Joel%20-%20My%20Life%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-en-my-sharona",
+      "song": "The Knack",
+      "singer": "My Sharona",
+      "title": "The Knack - My Sharona (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-en-my-sharona/The%20Knack%20-%20My%20Sharona%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
     },
     {
