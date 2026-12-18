@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 386,
+  "count": 391,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3090,6 +3090,46 @@
       "title": "Vet Thuong Cuoi Cung - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-vet-thuong-cuoi-cung-che-linh/Vet%20Thuong%20Cuoi%20Cung%20-%20Che%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-16"
+    },
+    {
+      "id": "vn-karaoke-b500-ai-kho-vi-ai-huong-lan",
+      "song": "Ai Kho Vi Ai",
+      "singer": "",
+      "title": "Ai Kho Vi Ai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ai-kho-vi-ai-huong-lan/Ai%20Kho%20Vi%20Ai%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "vn-karaoke-b500-bien-man-quang-le-2",
+      "song": "Bien Man",
+      "singer": "",
+      "title": "Bien Man (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bien-man-quang-le-2/Bien%20Man%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "vn-karaoke-b500-con-duong-mang-ten-em-tuan-vu",
+      "song": "Con Duong Mang Ten Em",
+      "singer": "",
+      "title": "Con Duong Mang Ten Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-con-duong-mang-ten-em-tuan-vu/Con%20Duong%20Mang%20Ten%20Em%20-%20Tuan%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "vn-karaoke-b500-duong-tinh-doi-nga-lam-hung",
+      "song": "Duong Tinh Doi Nga",
+      "singer": "",
+      "title": "Duong Tinh Doi Nga (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-duong-tinh-doi-nga-lam-hung/Duong%20Tinh%20Doi%20Nga%20-%20Lam%20Hung%20%28Karaoke%29.mp4",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "vn-karaoke-b500-yeu-min-2",
+      "song": "Yeu",
+      "singer": "",
+      "title": "Yeu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-yeu-min-2/Yeu%20-%20MIN%20%28Karaoke%29.mp4",
+      "added": "2026-12-18"
     }
   ]
 }
