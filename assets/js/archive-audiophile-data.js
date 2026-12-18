@@ -1,6 +1,31 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "afrika-bambaataa-and-the-soulsonic-force-planet-rock-cdm-tom",
+      "title": "Afrika Bambaataa And The Soulsonic Force — Planet Rock (CDM) (Tommy Boy - TBCD 823). US (1993)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-afrika-bambaataa-and-the-soulsonic-force-planet-rock-cdm-tom/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-afrika-bambaataa-and-the-soulsonic-force-planet-rock-cdm-tom",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-afrika-bambaataa-and-the-soulsonic-force-planet-rock-cdm-tom/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-afrika-bambaataa-and-the-soulsonic-force-planet-rock-cdm-tom/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-afrika-bambaataa-and-the-soulsonic-force-planet-rock-cdm-tom/track-03.flac"
+        }
+      ],
+      "originalTitle": "Afrika Bambaataa And The Soulsonic Force — Planet Rock (CDM) (Tommy Boy - TBCD 823). US (1993)"
+    },
+    {
       "id": "afrika-bambaataa-presents-khayan-the-new-world-power-feel-th",
       "title": "Afrika Bambaataa Presents: Khayan & The New World Power — Feel The Vibe (CDM) (ZYX Music - ZYX 7573-8). Germany (1995)",
       "creator": "Various Artists",
