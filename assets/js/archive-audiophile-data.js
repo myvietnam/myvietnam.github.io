@@ -1,6 +1,35 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "major-t-i-can-only-give-you-my-heart-cdm-hansa-74321-22395-2",
+      "title": "Major T. — I Can Only Give You My Heart (CDM) (Hansa - 74321 22395 2). Germany (1994)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-major-t-i-can-only-give-you-my-heart-cdm-hansa-74321-22395-2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-major-t-i-can-only-give-you-my-heart-cdm-hansa-74321-22395-2",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-major-t-i-can-only-give-you-my-heart-cdm-hansa-74321-22395-2/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-major-t-i-can-only-give-you-my-heart-cdm-hansa-74321-22395-2/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-major-t-i-can-only-give-you-my-heart-cdm-hansa-74321-22395-2/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-major-t-i-can-only-give-you-my-heart-cdm-hansa-74321-22395-2/track-04.flac"
+        }
+      ],
+      "originalTitle": "Major T. — I Can Only Give You My Heart (CDM) (Hansa - 74321 22395 2). Germany (1994)"
+    },
+    {
       "id": "afrika-bambaataa-and-the-soulsonic-force-planet-rock-cdm-tom",
       "title": "Afrika Bambaataa And The Soulsonic Force — Planet Rock (CDM) (Tommy Boy - TBCD 823). US (1993)",
       "creator": "Various Artists",
