@@ -1,6 +1,292 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s",
+      "title": "Sara K. – Closer Than They Appear (1992)",
+      "creator": "Sara K.",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s/track-01.flac"
+        }
+      ],
+      "originalTitle": "Album Jazz, Folk, Blues...HAY, Audiophile**, mình Up gửi các bạn **nghe...mê say...: Sara K. - Closer Than They Appear (1992) [Audiophile Gold CD,Chesky"
+    },
+    {
+      "id": "sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro",
+      "title": "Nhạc Việt – Tuyển chọn",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-12.wav"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-13.wav"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-14.wav"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-15.wav"
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-16.wav"
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-17.wav"
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-18.wav"
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-19.wav"
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-sorry-da-de-cac-anh-chi-cho-hom-qua-xin-qua-nghe-bai-nhac-ro/track-20.wav"
+        }
+      ],
+      "originalTitle": "Sorry đã để các Anh Chị chờ, hôm qua xỉn quá, nghe bài nhạc rồi ngủ luôn. Hôm nay gửi link sớm để a e tải. Ngày mới dui dẻ. Thân"
+    },
+    {
+      "id": "jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n",
+      "title": "Various Artists – Chesky Hi-Fi Experience (2024)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-jazz-rock-blues-folk-world-country-hay-minh-up-gui-cac-ban-n/track-10.flac"
+        }
+      ],
+      "originalTitle": "Album Jazz, Rock, Blues, Folk, World, Country...HAY**, mình Up gửi các bạn **nghe...vui vẻ thôi...: VA - Chesky Hi-Fi Experience (2024). File Zip và Extract"
+    },
+    {
+      "id": "cac-ep-va-single-cua-amee",
+      "title": "Các Album,EP và Single của Amee",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-cac-ep-va-single-cua-amee",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-01.m4a"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-02.m4a"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-03.m4a"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-04.m4a"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-05.m4a"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-06.m4a"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-07.m4a"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-08.m4a"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-09.m4a"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-cac-ep-va-single-cua-amee/track-10.m4a"
+        }
+      ],
+      "originalTitle": "Các Album,EP và Single của Amee"
+    },
+    {
+      "id": "alac-24b-48khz",
+      "title": "ALAC – Tuyển chọn",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-alac-24b-48khz",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-alac-24b-48khz/track-01.m4a"
+        }
+      ],
+      "originalTitle": "ALAC [24B-48kHz]"
+    },
+    {
+      "id": "lk-balladvl-2",
+      "title": "lk balladVL",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lk-balladvl-2",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-lk-balladvl-2/track-10.flac"
+        }
+      ],
+      "originalTitle": "lk balladVL"
+    },
+    {
       "id": "sai-gon-thi-nang-va-mua-noel-thi-da-den-goi-cac-bac-3-nguoi",
       "title": "Người Tình Mùa Đông – Vol. 3 (Noel)",
       "creator": "Various Artists",
@@ -24,7 +310,7 @@ window.ARCHIVE_AUDIOPHILE = {
       "year": "",
       "note": "Truant Fu — Fu",
       "category": "quoc-te",
-      "cover": "",
+      "cover": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/cover.jpg",
       "item": "https://archive.org/details/vn-audiophile-truant-fu-fu-8392",
       "tracks": [
         {
