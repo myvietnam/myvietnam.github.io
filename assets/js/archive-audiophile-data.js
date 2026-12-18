@@ -1,6 +1,39 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "afrika-bambaataa-presents-khayan-the-new-world-power-feel-th",
+      "title": "Afrika Bambaataa Presents: Khayan & The New World Power — Feel The Vibe (CDM) (ZYX Music - ZYX 7573-8). Germany (1995)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-afrika-bambaataa-presents-khayan-the-new-world-power-feel-th/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-afrika-bambaataa-presents-khayan-the-new-world-power-feel-th",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-afrika-bambaataa-presents-khayan-the-new-world-power-feel-th/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-afrika-bambaataa-presents-khayan-the-new-world-power-feel-th/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-afrika-bambaataa-presents-khayan-the-new-world-power-feel-th/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-afrika-bambaataa-presents-khayan-the-new-world-power-feel-th/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-afrika-bambaataa-presents-khayan-the-new-world-power-feel-th/track-05.flac"
+        }
+      ],
+      "originalTitle": "Afrika Bambaataa Presents: Khayan & The New World Power — Feel The Vibe (CDM) (ZYX Music - ZYX 7573-8). Germany (1995)"
+    },
+    {
       "id": "jazz-folk-blues-hay-audiophile-minh-up-gui-cac-ban-nghe-me-s",
       "title": "Sara K. – Closer Than They Appear (1992)",
       "creator": "Sara K.",
