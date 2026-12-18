@@ -1,6 +1,1605 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "sai-gon-thi-nang-va-mua-noel-thi-da-den-goi-cac-bac-3-nguoi",
+      "title": "Người Tình Mùa Đông – Vol. 3 (Noel)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Sài Gòn thì nắng và mưa. Noel thì đã đến, gởi các Bác Vol 3 Người tình mùa Đông để nhớ về Giáng Sinh năm nào.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-sai-gon-thi-nang-va-mua-noel-thi-da-den-goi-cac-bac-3-nguoi",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-sai-gon-thi-nang-va-mua-noel-thi-da-den-goi-cac-bac-3-nguoi/track-01.wav"
+        }
+      ],
+      "originalTitle": "Sài Gòn thì nắng và mưa. Noel thì đã đến, gởi các Bác Vol 3 Người tình mùa Đông để nhớ về Giáng Sinh năm nào."
+    },
+    {
+      "id": "truant-fu-fu-8392",
+      "title": "Truant Fu – Fu",
+      "creator": "Truant Fu",
+      "year": "",
+      "note": "Truant Fu — Fu",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-truant-fu-fu-8392",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-01.m4a"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-02.m4a"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-03.m4a"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-04.m4a"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-05.m4a"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-06.m4a"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-07.m4a"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-08.m4a"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-09.m4a"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-truant-fu-fu-8392/track-10.m4a"
+        }
+      ],
+      "originalTitle": "Truant Fu — Fu"
+    },
+    {
+      "id": "jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng",
+      "title": "Chesky Records – The Ultimate Demonstration Disc",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Album Jazz, Classical, Sampler...Audiophile...HAY**, mình Up gửi các bạn **nghe...phần nhạc...DỊU ÊM**, *phần tiếng, dụng cụ...mình để lại vì...chắc các bạn",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-audiophile-hay-minh-up-gui-cac-ban-ng/track-13.flac"
+        }
+      ],
+      "originalTitle": "Album Jazz, Classical, Sampler...Audiophile...HAY**, mình Up gửi các bạn **nghe...phần nhạc...DỊU ÊM**, *phần tiếng, dụng cụ...mình để lại vì...chắc các bạn"
+    },
+    {
+      "id": "jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub",
+      "title": "Michael Bublé – The Essential Michael Bublé (2022)",
+      "creator": "Michael Bublé",
+      "year": "2022",
+      "note": "Album Jazz, Pop, Vocal...HAY**..., mình Up gửi các bạ **nghe...ấm êm...: Michael Buble - The Essential Michael Buble (2022) [24-44.1]. File Zip và Extract",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-jazz-pop-vocal-hay-minh-up-gui-cac-ba-nghe-am-em-michael-bub/track-14.flac"
+        }
+      ],
+      "originalTitle": "Album Jazz, Pop, Vocal...HAY**..., mình Up gửi các bạ **nghe...ấm êm...: Michael Buble - The Essential Michael Buble (2022) [24-44.1]. File Zip và Extract"
+    },
+    {
+      "id": "chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao",
+      "title": "Hoà Tấu Đàn Tranh Trung Hoa – Tuyển chọn",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Chào ACE ăn nằm ở group mình nhiều 01 tháng nay toàn đàm đạo đêm khuya về nhạc và update kiến thức mới download của ae nhiều mà chưa share cái j cả này em xin",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-12.wav"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-13.wav"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-14.wav"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-15.wav"
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-chao-ace-an-nam-o-group-minh-nhieu-01-thang-nay-toan-dam-dao/track-16.wav"
+        }
+      ],
+      "originalTitle": "Chào ACE ăn nằm ở group mình nhiều 01 tháng nay toàn đàm đạo đêm khuya về nhạc và update kiến thức mới download của ae nhiều mà chưa share cái j cả này em xin"
+    },
+    {
+      "id": "mastermix-rock-party",
+      "title": "Mastermix – Rock Party",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Mastermix Rock Party",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-mastermix-rock-party",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-mastermix-rock-party/track-01.wav"
+        }
+      ],
+      "originalTitle": "Mastermix Rock Party"
+    },
+    {
+      "id": "m-people-one-night-in-heaven-deconstruction-74321-15297-2-19",
+      "title": "M People – One Night in Heaven (1993)",
+      "creator": "M People",
+      "year": "1993",
+      "note": "M People — One Night In Heaven [Deconstruction – 74321 15297 2] (1993)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-m-people-one-night-in-heaven-deconstruction-74321-15297-2-19/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-m-people-one-night-in-heaven-deconstruction-74321-15297-2-19",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-m-people-one-night-in-heaven-deconstruction-74321-15297-2-19/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-m-people-one-night-in-heaven-deconstruction-74321-15297-2-19/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-m-people-one-night-in-heaven-deconstruction-74321-15297-2-19/track-03.flac"
+        }
+      ],
+      "originalTitle": "M People — One Night In Heaven [Deconstruction – 74321 15297 2] (1993)"
+    },
+    {
+      "id": "tac-pham-dau-tay-cua-em-nghe-bang-cai-loa-300k-va-tai-trau-n",
+      "title": "Tác Phẩm Đầu Tay",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Tác phẩm đầu tay của em. Nghe bằng cái loa 300k và tai trâu như em thì cũng không biết thế nào, mong các bác siêu tai góp ý.",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-tac-pham-dau-tay-cua-em-nghe-bang-cai-loa-300k-va-tai-trau-n",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-tac-pham-dau-tay-cua-em-nghe-bang-cai-loa-300k-va-tai-trau-n/track-01.flac"
+        }
+      ],
+      "originalTitle": "Tác phẩm đầu tay của em. Nghe bằng cái loa 300k và tai trâu như em thì cũng không biết thế nào, mong các bác siêu tai góp ý."
+    },
+    {
+      "id": "pop-soft-rock-ballad-hay-diva-minh-up-gui-cac-ban-nghe-yeu-t",
+      "title": "Céline Dion – My Love: Ultimate Essential Collection (2CD)",
+      "creator": "Céline Dion",
+      "year": "",
+      "note": "Album Pop, Soft Rock, Ballad...HAY...DIVA**, mình Up gửi các bạn **nghe...yêu thương...da diết...: Celine Dion - My Love Ultimate Essential Collection 2CD",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-pop-soft-rock-ballad-hay-diva-minh-up-gui-cac-ban-nghe-yeu-t/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-pop-soft-rock-ballad-hay-diva-minh-up-gui-cac-ban-nghe-yeu-t",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-pop-soft-rock-ballad-hay-diva-minh-up-gui-cac-ban-nghe-yeu-t/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-pop-soft-rock-ballad-hay-diva-minh-up-gui-cac-ban-nghe-yeu-t/track-02.flac"
+        }
+      ],
+      "originalTitle": "Album Pop, Soft Rock, Ballad...HAY...DIVA**, mình Up gửi các bạn **nghe...yêu thương...da diết...: Celine Dion - My Love Ultimate Essential Collection 2CD"
+    },
+    {
+      "id": "nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470",
+      "title": "Nhạc Đám Ma Miền Bắc – Việt-Nam (Arion)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "NHẠC ĐÁM MA -Hàng sưu tầm từ 2021 tặng anh em nghe cho đỡ buồn.",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-08.flac"
+        }
+      ],
+      "originalTitle": "NHẠC ĐÁM MA -Hàng sưu tầm từ 2021 tặng anh em nghe cho đỡ buồn."
+    },
+    {
+      "id": "jazz-classical-sampler-hay-linn-records-minh-up-gui-cac-ban",
+      "title": "Linn Selektions – The Super Audio Surround Volume",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Album Jazz, Classical..., Sampler....HAY..., Linn Records**, mình Up gửi các bạn **nghe....sâu lắng, du dương.....nhé...: Linn Records - The Super Audio",
+      "category": "nhac-khong-loi",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-hay-linn-records-minh-up-gui-cac-ban/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-classical-sampler-hay-linn-records-minh-up-gui-cac-ban",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-sampler-hay-linn-records-minh-up-gui-cac-ban/track-01.flac"
+        }
+      ],
+      "originalTitle": "Album Jazz, Classical..., Sampler....HAY..., Linn Records**, mình Up gửi các bạn **nghe....sâu lắng, du dương.....nhé...: Linn Records - The Super Audio"
+    },
+    {
+      "id": "asia-59-chuyen-gian-thien-ly-manh-dinh-1993",
+      "title": "Asia 59 – Chuyện Giàn Thiên Lý (Mạnh Đình, 1993)",
+      "creator": "Mạnh Đình",
+      "year": "1993",
+      "note": "CD Asia 59 — Chuyện Giàn Thiên Lý Mạnh Đình 1993.",
+      "category": "nhac-vang",
+      "cover": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-asia-59-chuyen-gian-thien-ly-manh-dinh-1993/track-10.wav"
+        }
+      ],
+      "originalTitle": "CD Asia 59 — Chuyện Giàn Thiên Lý Mạnh Đình 1993."
+    },
+    {
+      "id": "various-artists-indie-christmas-1829",
+      "title": "Various Artists – Indie Christmas",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Various Artists — Indie Christmas",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-various-artists-indie-christmas-1829",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-14.flac"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-15.flac"
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-16.flac"
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-17.flac"
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-18.flac"
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-various-artists-indie-christmas-1829/track-19.flac"
+        }
+      ],
+      "originalTitle": "Various Artists — Indie Christmas"
+    },
+    {
+      "id": "s-i-d-a-testimonial-mix",
+      "title": "S.I.D.A – Testimonial Mix",
+      "creator": "S.I.D.A",
+      "year": "",
+      "note": "S.I.D.A — Testimonial Mix",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-s-i-d-a-testimonial-mix/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-s-i-d-a-testimonial-mix",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-s-i-d-a-testimonial-mix/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-s-i-d-a-testimonial-mix/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-s-i-d-a-testimonial-mix/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-s-i-d-a-testimonial-mix/track-04.flac"
+        }
+      ],
+      "originalTitle": "S.I.D.A — Testimonial Mix"
+    },
+    {
+      "id": "nhac-tre-8x-9x-lofi-ver",
+      "title": "Nhạc Trẻ 8x 9x (Lofi)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Nhạc Trẻ 8x 9x (lofi ver)",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-nhac-tre-8x-9x-lofi-ver",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-tre-8x-9x-lofi-ver/track-10.flac"
+        }
+      ],
+      "originalTitle": "Nhạc Trẻ 8x 9x (lofi ver)"
+    },
+    {
+      "id": "nhac-hai-ngoai-ha-hong-10-mung-giang-sinh",
+      "title": "Hạ Hồng 10 – Mừng Giáng Sinh",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "nhạc hải ngoại **Hạ Hồng 10 — Mừng Giáng Sinh**",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-nhac-hai-ngoai-ha-hong-10-mung-giang-sinh/track-10.flac"
+        }
+      ],
+      "originalTitle": "nhạc hải ngoại **Hạ Hồng 10 — Mừng Giáng Sinh**"
+    },
+    {
+      "id": "enjoy-this-classic-trance-energy-anthem",
+      "title": "Classic Trance Energy Anthem",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "Enjoy this classic trance energy anthem",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-enjoy-this-classic-trance-energy-anthem/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-enjoy-this-classic-trance-energy-anthem",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-enjoy-this-classic-trance-energy-anthem/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-enjoy-this-classic-trance-energy-anthem/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-enjoy-this-classic-trance-energy-anthem/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-enjoy-this-classic-trance-energy-anthem/track-04.flac"
+        }
+      ],
+      "originalTitle": "Enjoy this classic trance energy anthem"
+    },
+    {
+      "id": "ken-laszlo-dr-ken-mr-laszlo-1998",
+      "title": "Ken Laszlo – Dr. Ken & Mr. Laszlo (1998)",
+      "creator": "Ken Laszlo",
+      "year": "1998",
+      "note": "Ken Laszlo — Dr. Ken & Mr. Laszlo (1998) -FLAC",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-ken-laszlo-dr-ken-mr-laszlo-1998/track-14.flac"
+        }
+      ],
+      "originalTitle": "Ken Laszlo — Dr. Ken & Mr. Laszlo (1998) -FLAC"
+    },
+    {
+      "id": "pandera-joy-and-fun-mini-1997",
+      "title": "Pandera – Joy and Fun (Mini-Album, 1997)",
+      "creator": "Pandera",
+      "year": "1997",
+      "note": "Pandera — Joy And Fun (Mini-Album) (1997) -FLAC",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-pandera-joy-and-fun-mini-1997",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-pandera-joy-and-fun-mini-1997/track-10.flac"
+        }
+      ],
+      "originalTitle": "Pandera — Joy And Fun (Mini-Album) (1997) -FLAC"
+    },
+    {
+      "id": "tiggy-fairytales-1997",
+      "title": "Tiggy – Fairytales (1997)",
+      "creator": "Tiggy",
+      "year": "1997",
+      "note": "Tiggy — Fairytales (1997) -FLAC",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-tiggy-fairytales-1997",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-tiggy-fairytales-1997/track-14.flac"
+        }
+      ],
+      "originalTitle": "Tiggy — Fairytales (1997) -FLAC"
+    },
+    {
+      "id": "toni-braxton-un-break-my-heart-the-mixes-cdm-1996",
+      "title": "Toni Braxton – Un-Break My Heart (The Mixes, CDM 1996)",
+      "creator": "Toni Braxton",
+      "year": "1996",
+      "note": "Toni Braxton — Un-Break My Heart (The Mixes) CDM 1996 -FLAC",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-toni-braxton-un-break-my-heart-the-mixes-cdm-1996",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-toni-braxton-un-break-my-heart-the-mixes-cdm-1996/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-toni-braxton-un-break-my-heart-the-mixes-cdm-1996/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-toni-braxton-un-break-my-heart-the-mixes-cdm-1996/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-toni-braxton-un-break-my-heart-the-mixes-cdm-1996/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-toni-braxton-un-break-my-heart-the-mixes-cdm-1996/track-05.flac"
+        }
+      ],
+      "originalTitle": "Toni Braxton — Un-Break My Heart (The Mixes) CDM 1996 -FLAC"
+    },
+    {
+      "id": "fortuna-2-featuring-jeny-o-keep-on-loving-me",
+      "title": "Fortuna feat. Jeny-O – Keep On Loving Me",
+      "creator": "Fortuna feat. Jeny-O",
+      "year": "",
+      "note": "Fortuna (2) Featuring Jeny-O — Keep On Loving Me",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-fortuna-2-featuring-jeny-o-keep-on-loving-me/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-fortuna-2-featuring-jeny-o-keep-on-loving-me",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-fortuna-2-featuring-jeny-o-keep-on-loving-me/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-fortuna-2-featuring-jeny-o-keep-on-loving-me/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-fortuna-2-featuring-jeny-o-keep-on-loving-me/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-fortuna-2-featuring-jeny-o-keep-on-loving-me/track-04.wav"
+        }
+      ],
+      "originalTitle": "Fortuna (2) Featuring Jeny-O — Keep On Loving Me"
+    },
+    {
+      "id": "the-free-crazy-worlds-1996",
+      "title": "The Free – Crazy Worlds (1996)",
+      "creator": "The Free",
+      "year": "1996",
+      "note": "The Free — Crazy Worlds (1996) -FLAC",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-the-free-crazy-worlds-1996",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-the-free-crazy-worlds-1996/track-13.flac"
+        }
+      ],
+      "originalTitle": "The Free — Crazy Worlds (1996) -FLAC"
+    },
+    {
+      "id": "la-cream-sound-vision-1999",
+      "title": "La Cream – Sound & Vision (1999)",
+      "creator": "La Cream",
+      "year": "1999",
+      "note": "La Cream — Sound & Vision (1999) -FLAC",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-la-cream-sound-vision-1999",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-la-cream-sound-vision-1999/track-12.flac"
+        }
+      ],
+      "originalTitle": "La Cream — Sound & Vision (1999) -FLAC"
+    },
+    {
+      "id": "c-block-eternal-grace-1997",
+      "title": "C-Block – Eternal Grace (1997)",
+      "creator": "C-Block",
+      "year": "1997",
+      "note": "C-Block — Eternal Grace (1997)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-c-block-eternal-grace-1997/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-c-block-eternal-grace-1997",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-c-block-eternal-grace-1997/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-c-block-eternal-grace-1997/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-c-block-eternal-grace-1997/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-c-block-eternal-grace-1997/track-04.flac"
+        }
+      ],
+      "originalTitle": "C-Block — Eternal Grace (1997)"
+    },
+    {
+      "id": "yothu-yindi-djapana-sunset-dreaming-1992",
+      "title": "Yothu Yindi – Djäpana (Sunset Dreaming, 1992)",
+      "creator": "Yothu Yindi",
+      "year": "1992",
+      "note": "Yothu Yindi — Djäpana (Sunset Dreaming) (1992)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-yothu-yindi-djapana-sunset-dreaming-1992/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-yothu-yindi-djapana-sunset-dreaming-1992",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-yothu-yindi-djapana-sunset-dreaming-1992/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-yothu-yindi-djapana-sunset-dreaming-1992/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-yothu-yindi-djapana-sunset-dreaming-1992/track-03.flac"
+        }
+      ],
+      "originalTitle": "Yothu Yindi — Djäpana (Sunset Dreaming) (1992)"
+    },
+    {
+      "id": "digital-emotion-endless-galaxy-2026",
+      "title": "Digital Emotion – Endless Galaxy (2026)",
+      "creator": "Digital Emotion",
+      "year": "2026",
+      "note": "Digital Emotion — Endless Galaxy (2026)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-digital-emotion-endless-galaxy-2026",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-endless-galaxy-2026/track-08.flac"
+        }
+      ],
+      "originalTitle": "Digital Emotion — Endless Galaxy (2026)"
+    },
+    {
+      "id": "orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002",
+      "title": "Orion Too – You & Me (CDM, Germany 2002)",
+      "creator": "Orion Too",
+      "year": "2002",
+      "note": "Orion Too — You & Me (CDM) (ZYX Music - ZYX 9518-8). Germany (2002)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-you-me-cdm-zyx-music-zyx-9518-8-germany-2002/track-08.flac"
+        }
+      ],
+      "originalTitle": "Orion Too — You & Me (CDM) (ZYX Music - ZYX 9518-8). Germany (2002)"
+    },
+    {
+      "id": "motiv-8-featuring-summer-d-and-cappa-mission-1992",
+      "title": "Motiv 8 feat. Summer D & Cappa – Mission (1992)",
+      "creator": "Motiv 8",
+      "year": "1992",
+      "note": "Motiv 8 Featuring Summer D And Cappa — Mission 1992",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-motiv-8-featuring-summer-d-and-cappa-mission-1992/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-motiv-8-featuring-summer-d-and-cappa-mission-1992",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-motiv-8-featuring-summer-d-and-cappa-mission-1992/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-motiv-8-featuring-summer-d-and-cappa-mission-1992/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-motiv-8-featuring-summer-d-and-cappa-mission-1992/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-motiv-8-featuring-summer-d-and-cappa-mission-1992/track-04.flac"
+        }
+      ],
+      "originalTitle": "Motiv 8 Featuring Summer D And Cappa — Mission 1992"
+    },
+    {
+      "id": "steinberg-formula-1-1995",
+      "title": "Steinberg – Formula 1 (1995)",
+      "creator": "Steinberg",
+      "year": "1995",
+      "note": "Steinberg — Formula 1 (1995)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-steinberg-formula-1-1995/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-steinberg-formula-1-1995",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-steinberg-formula-1-1995/track-01.flac"
+        }
+      ],
+      "originalTitle": "Steinberg — Formula 1 (1995)"
+    },
+    {
+      "id": "digital-emotion-x-wing-fighter-2026",
+      "title": "Digital Emotion – X-Wing Fighter (2026)",
+      "creator": "Digital Emotion",
+      "year": "2026",
+      "note": "Digital Emotion — X-Wing Fighter (2026)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-digital-emotion-x-wing-fighter-2026/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-digital-emotion-x-wing-fighter-2026",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-x-wing-fighter-2026/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-digital-emotion-x-wing-fighter-2026/track-02.flac"
+        }
+      ],
+      "originalTitle": "Digital Emotion — X-Wing Fighter (2026)"
+    },
+    {
+      "id": "lisa-m-https-www-discogs-com-artist-4971-lisa-m-every-body-d",
+      "title": "Lisa M – Every Body Dancing Now",
+      "creator": "Lisa M",
+      "year": "",
+      "note": "[Lisa M](https://www.discogs.com/artist/4971-Lisa-M) — Every Body Dancing Now",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-lisa-m-https-www-discogs-com-artist-4971-lisa-m-every-body-d/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-lisa-m-https-www-discogs-com-artist-4971-lisa-m-every-body-d",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-lisa-m-https-www-discogs-com-artist-4971-lisa-m-every-body-d/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-lisa-m-https-www-discogs-com-artist-4971-lisa-m-every-body-d/track-02.flac"
+        }
+      ],
+      "originalTitle": "[Lisa M](https://www.discogs.com/artist/4971-Lisa-M) — Every Body Dancing Now"
+    },
+    {
+      "id": "whigfield-saturday-night-cds-systematic-syscd3-uk-1994",
+      "title": "Whigfield – Saturday Night (CDS, UK 1994)",
+      "creator": "Whigfield",
+      "year": "1994",
+      "note": "Whigfield — Saturday Night (CDS) (Systematic - SYSCD3). UK (1994)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cds-systematic-syscd3-uk-1994/track-07.flac"
+        }
+      ],
+      "originalTitle": "Whigfield — Saturday Night (CDS) (Systematic - SYSCD3). UK (1994)"
+    },
+    {
+      "id": "kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor",
+      "title": "Kelly Llorenna – Brighter Day",
+      "creator": "Kelly Llorenna",
+      "year": "",
+      "note": "[Kelly Llorenna](https://www.discogs.com/artist/33496-Kelly-Llorenna) – Brighter Day",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-kelly-llorenna-https-www-discogs-com-artist-33496-kelly-llor/track-07.flac"
+        }
+      ],
+      "originalTitle": "[Kelly Llorenna](https://www.discogs.com/artist/33496-Kelly-Llorenna) – Brighter Day"
+    },
+    {
+      "id": "orion-too-featuring-caitlin-travelling-single-mostiko-23-208",
+      "title": "Orion Too feat. Caitlin – Travelling (Single, Belgium 2003)",
+      "creator": "Orion Too feat. Caitlin",
+      "year": "2003",
+      "note": "Orion Too Featuring Caitlin — Travelling (CD, Single) (Mostiko - 23 208552). Belgium (2003)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-orion-too-featuring-caitlin-travelling-single-mostiko-23-208/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-orion-too-featuring-caitlin-travelling-single-mostiko-23-208",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-featuring-caitlin-travelling-single-mostiko-23-208/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-featuring-caitlin-travelling-single-mostiko-23-208/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-orion-too-featuring-caitlin-travelling-single-mostiko-23-208/track-03.flac"
+        }
+      ],
+      "originalTitle": "Orion Too Featuring Caitlin — Travelling (CD, Single) (Mostiko - 23 208552). Belgium (2003)"
+    },
+    {
+      "id": "whigfield-saturday-night-cdm-zyx-music-zyx-7191-8-germany-19",
+      "title": "Whigfield – Saturday Night (CDM, Germany 1994)",
+      "creator": "Whigfield",
+      "year": "1994",
+      "note": "Whigfield — Saturday Night (CDM) (ZYX Music ZYX 7191-8). Germany (1994)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-zyx-music-zyx-7191-8-germany-19/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whigfield-saturday-night-cdm-zyx-music-zyx-7191-8-germany-19",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-zyx-music-zyx-7191-8-germany-19/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-zyx-music-zyx-7191-8-germany-19/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-zyx-music-zyx-7191-8-germany-19/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-saturday-night-cdm-zyx-music-zyx-7191-8-germany-19/track-04.flac"
+        }
+      ],
+      "originalTitle": "Whigfield — Saturday Night (CDM) (ZYX Music ZYX 7191-8). Germany (1994)"
+    },
+    {
+      "id": "silent-running-follow-me-cdm-move-or-die-records-mod-001-2-g",
+      "title": "Silent Running – Follow Me (CDM, Germany 1995)",
+      "creator": "Silent Running",
+      "year": "1995",
+      "note": "Silent Running — Follow Me (CDM) (Move Or Die Records - MOD 001-2). Germany (1995)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-silent-running-follow-me-cdm-move-or-die-records-mod-001-2-g/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-silent-running-follow-me-cdm-move-or-die-records-mod-001-2-g",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-silent-running-follow-me-cdm-move-or-die-records-mod-001-2-g/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-silent-running-follow-me-cdm-move-or-die-records-mod-001-2-g/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-silent-running-follow-me-cdm-move-or-die-records-mod-001-2-g/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-silent-running-follow-me-cdm-move-or-die-records-mod-001-2-g/track-04.flac"
+        }
+      ],
+      "originalTitle": "Silent Running — Follow Me (CDM) (Move Or Die Records - MOD 001-2). Germany (1995)"
+    },
+    {
+      "id": "whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996",
+      "title": "Whigfield – Sexy Eyes (CDM, Europe 1996)",
+      "creator": "Whigfield",
+      "year": "1996",
+      "note": "Whigfield — Sexy Eyes (CDM) (Danza - DACMS 95602). Europe (1996)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-sexy-eyes-cdm-danza-dacms-95602-europe-1996/track-06.flac"
+        }
+      ],
+      "originalTitle": "Whigfield — Sexy Eyes (CDM) (Danza - DACMS 95602). Europe (1996)"
+    },
+    {
+      "id": "whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa",
+      "title": "Whigfield – I Want to Love (U.S. RMX, CDM 1996)",
+      "creator": "Whigfield",
+      "year": "1996",
+      "note": "Whigfield — I Want To Love (U.S. RMX) (CDM) (VMP - VMP 1001196-8). Singapore & Malaysia (1996)",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-i-want-to-love-u-s-rmx-cdm-vmp-vmp-1001196-8-singa/track-11.flac"
+        }
+      ],
+      "originalTitle": "Whigfield — I Want To Love (U.S. RMX) (CDM) (VMP - VMP 1001196-8). Singapore & Malaysia (1996)"
+    },
+    {
       "id": "dts",
       "title": "施怡 – 阳光情人 (DTS)",
       "creator": "Various Artists",
