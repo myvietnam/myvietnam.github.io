@@ -1,12 +1,14 @@
-/* MyVietnam Audio Player — service worker (v2.0.21).
+/* MyVietnam Audio Player — service worker (v2.0.22).
    App shell: cache-first (installable + opens offline).
    Library index JSON + RSS feeds: stale-while-revalidate — the last
    good copy answers instantly (warm boot <1s), the network copy
    refreshes the cache behind it for the next open. A request with
    ?_mv= (manual Refresh) is network-first so Refresh really is fresh.
+   Optional audiophile-tags.json sidecar: same SWR treatment as
+   the indexes (a 404 is never cached; absent = no tag UI).
    Audio streams: never cached (too large, and range requests must pass
    through untouched). Bump CACHE below whenever the shell files change. */
-var CACHE = 'myvn-player-v13';
+var CACHE = 'myvn-player-v14';
 var SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 var INDEXES = ['index-albums.json', 'index-music.json', 'index-books.json', 'audiophile-parts.json'];
 var FEED_HOSTS = ['myvietnam.github.io', 'media.rss.com', 'protennis-player.github.io'];
@@ -39,7 +41,7 @@ function isFeed(url) {
 }
 
 function isIndex(url) {
-  return /\/player\/(index-(albums|music|books)|audiophile-parts)\.json$/.test(url.pathname);
+  return /\/(player\/(index-(albums|music|books)|audiophile-parts)|audiophile-tags)\.json$/.test(url.pathname);
 }
 
 function isAudio(url) {

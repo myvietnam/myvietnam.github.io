@@ -216,8 +216,13 @@
       .section-title { font-size: 1.18rem; font-weight: 700; margin: 26px 0 12px; }
       .chip-row { display:flex; gap:8px; overflow-x:auto; padding:2px 2px 8px; scrollbar-width:none; }
       .chip-row::-webkit-scrollbar{display:none}
-      .artist-chip{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:9px 14px;font-weight:600;cursor:pointer}
+      .artist-chip,.tag-chip{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:9px 14px;font-weight:600;cursor:pointer}
       .artist-chip b{color:var(--accent)}
+      .tag-chip b{color:var(--accent)}
+      .tag-chip.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+      .tag-chip.active b{color:var(--accent-ink)}
+      button.chip{font:inherit;cursor:pointer}
+      .tag-chips-label{color:var(--muted);font-size:.85rem;font-weight:700;margin:10px 2px 6px}
       .mix-grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
       @media(min-width:760px){.mix-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
       .mix-card{border:0;border-radius:16px;padding:16px;text-align:left;color:#fff;min-height:118px;cursor:pointer;background:linear-gradient(135deg,#7c3aed,#db2777)}
@@ -654,6 +659,7 @@
         <div class="search-box">
           <input type="search" id="search-input" placeholder="Tìm sách nói, album, tác giả, ca sĩ…" autocomplete="off" aria-label="Tìm kiếm" />
         </div>
+        <div id="tag-chips" hidden></div>
         <div id="search-results"><p class="hint">Nhập tên sách, album, tác giả hoặc ca sĩ — gõ không dấu cũng được.</p></div>
       </section>
       <section class="view" id="view-library" aria-label="Library — Thư viện" hidden></section>
@@ -1757,6 +1763,398 @@
         year: '', jumps: null, tracks: tracks, playlistPid: rec.pid
       };
     }
+
+    /* ---------------- audiophile tag sidecar (optional, v2.0.22) ----
+       audiophile-tags.json sits next to audiophile.xml and maps disc
+       guid -> {genres[], moods[], language, vocal, year, era,
+       tempo_bpm, tempo_band, energy, brightness, confidence, source}.
+       It is strictly optional: one quiet fetch at idle, and if the
+       file is absent (404), malformed or unreachable the player runs
+       exactly as before — no tag chips, no tag shelf, no errors.
+       A last-good copy is kept in the feed cache for offline opens.
+       The shelf/feeds are never touched; tags only join in memory
+       by guid (album rawId). */
+    var TAGS_URL = SITE + 'audiophile-tags.json';
+    var discTags = null;        /* guid -> normalized tag record */
+    var discTagsState = 'idle'; /* idle | loading | ready | absent */
+    var activeTagFilter = null; /* {type:'genre'|'mood'|'era'|'language', value} */
+    var TAG_LABELS = { /* slug -> [English, Vietnamese] */
+      'instrumental': ['Instrumental', 'Hòa tấu'], 'jazz': ['Jazz', 'Jazz'],
+      'classical': ['Classical', 'Cổ điển'], 'bolero': ['Bolero', 'Bolero'],
+      'blues': ['Blues', 'Blues'], 'rock': ['Rock', 'Rock'],
+      'trinh-cong-son': ['Trinh Cong Son', 'Nhạc Trịnh Công Sơn'],
+      'christmas': ['Christmas', 'Giáng sinh'], 'pop': ['Pop', 'Pop'],
+      'hai-ngoai': ['Overseas Vietnamese', 'Hải ngoại'],
+      'cafe-chill': ['Café chill', 'Nhạc café thư giãn'],
+      'latin': ['Latin', 'Latin'], 'folk': ['Folk', 'Dân ca'],
+      'country': ['Country', 'Đồng quê'], 'acoustic': ['Acoustic', 'Acoustic mộc'],
+      'pre-1975': ['Before 1975', 'Trước 1975'], 'pre1975': ['Before 1975', 'Trước 1975'],
+      '1975-1999': ['1975–1999', '1975–1999'], '2000+': ['2000 and later', 'Từ 2000'],
+      'tet-spring': ['Tet & spring', 'Tết & mùa xuân'],
+      'children': ['Children', 'Thiếu nhi'], 'electronic': ['Electronic', 'Điện tử'],
+      'viet-pop': ['Vietnamese pop', 'Pop Việt'], 'ballad': ['Ballad', 'Trữ tình'],
+      'international-pop': ['International pop', 'Pop quốc tế'],
+      'jazz-vocal': ['Jazz vocal', 'Jazz có hát'],
+      'nhac-vang': ['Golden music', 'Nhạc vàng'], 'tru-tinh': ['Sentimental', 'Trữ tình'],
+      'que-huong': ['Homeland songs', 'Quê hương'], 'dan-ca': ['Folk songs', 'Dân ca'],
+      'cai-luong': ['Cai luong', 'Cải lương'], 'phat-giao': ['Buddhist', 'Phật giáo'],
+      'romantic': ['Romantic', 'Lãng mạn'], 'sad-nostalgic': ['Sad & nostalgic', 'Buồn & hoài niệm'],
+      'upbeat': ['Upbeat', 'Sôi động'], 'calm': ['Calm', 'Êm dịu'],
+      'patriotic-homeland': ['Homeland', 'Quê hương & yêu nước'],
+      'happy': ['Happy', 'Vui tươi'], 'melancholic': ['Melancholic', 'U buồn'],
+      'energetic': ['Energetic', 'Mạnh mẽ'], 'relaxing': ['Relaxing', 'Thư giãn'],
+      'nostalgic': ['Nostalgic', 'Hoài niệm'], 'festive': ['Festive', 'Lễ hội'],
+      'vi': ['Vietnamese', 'Tiếng Việt'], 'international': ['International', 'Quốc tế'],
+      'vocal': ['Vocal', 'Có hát'], 'vocal-likely': ['Vocal (likely)', 'Có hát (dự đoán)'],
+      'mixed': ['Vocal & instrumental', 'Hát & hòa tấu'],
+      'low': ['Low energy', 'Năng lượng nhẹ'], 'med': ['Medium energy', 'Năng lượng vừa'],
+      'medium': ['Medium energy', 'Năng lượng vừa'], 'high': ['High energy', 'Năng lượng cao'],
+      'slow': ['Slow tempo', 'Nhịp chậm'], 'mid': ['Mid tempo', 'Nhịp vừa'],
+      'fast': ['Fast tempo', 'Nhịp nhanh'],
+      'warm': ['Warm sound', 'Âm ấm'], 'bright': ['Bright sound', 'Âm sáng']
+    };
+    function tagUiLang() {
+      try { return (window.mvLang && window.mvLang() === 'en') ? 'en' : 'vi'; }
+      catch (e) { return 'vi'; }
+    }
+    function tagLabel(value) {
+      var pair = TAG_LABELS[value];
+      if (pair) return tagUiLang() === 'en' ? pair[0] : pair[1];
+      return String(value || '').replace(/[-_]+/g, ' ')
+        .replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+    }
+    function tagTypeLabel(type) {
+      var m = { genre: ['Genre', 'Thể loại'], mood: ['Mood', 'Tâm trạng'],
+                era: ['Era', 'Thời kỳ'], language: ['Language', 'Ngôn ngữ'] };
+      var pair = m[type] || [type, type];
+      return tagUiLang() === 'en' ? pair[0] : pair[1];
+    }
+    /* Accept the planned schema and tolerant variants: a guid map, an
+       {items|tags|discs: map} wrapper, an array of {guid, ...}, and
+       records whose fields nest under .tags (the pilot catalog). */
+    function normalizeDiscTags(data) {
+      var src = null;
+      if (Array.isArray(data)) {
+        src = {};
+        data.forEach(function (r) { if (r && r.guid) src[r.guid] = r; });
+      } else if (data && typeof data === 'object') {
+        src = data.items || data.tags || data.discs || data;
+      }
+      if (!src || typeof src !== 'object') return null;
+      function arr(v) {
+        if (Array.isArray(v)) return v.filter(function (x) { return typeof x === 'string' && x; })
+          .map(function (x) { return x.toLowerCase(); });
+        return (typeof v === 'string' && v) ? [v.toLowerCase()] : [];
+      }
+      function str(v) { return typeof v === 'string' ? v.toLowerCase() : ''; }
+      var out = {}, n = 0;
+      Object.keys(src).forEach(function (guid) {
+        var r = src[guid];
+        if (!r || typeof r !== 'object') return;
+        var t = (r.tags && typeof r.tags === 'object') ? r.tags : r;
+        var year = parseInt(t.year, 10);
+        if (!isFinite(year) || year < 1900 || year > 2100) year = null;
+        var era = str(t.era).replace('pre-1975', 'pre1975');
+        if (!era && year) era = year < 1975 ? 'pre1975' : (year < 2000 ? '1975-1999' : '2000+');
+        var tempo = parseFloat(t.tempo_bpm);
+        if (!isFinite(tempo) || tempo <= 0) tempo = null;
+        var band = str(t.tempo_band);
+        if (!band && tempo) band = tempo < 80 ? 'slow' : (tempo <= 120 ? 'mid' : 'fast');
+        out[guid] = {
+          genres: arr(t.genres || t.genre), moods: arr(t.moods || t.mood),
+          language: str(t.language), vocal: str(t.vocal), year: year, era: era,
+          tempo_bpm: tempo, tempo_band: band, energy: str(t.energy),
+          brightness: str(t.brightness), confidence: str(t.confidence),
+          source: str(t.source)
+        };
+        n++;
+      });
+      return n ? out : null;
+    }
+    function tagsOf(item) {
+      if (!discTags || !item || item.kind !== 'album') return null;
+      return discTags[item.rawId] || null;
+    }
+    function loadDiscTags(force) {
+      if (discTagsState === 'loading') return;
+      discTagsState = 'loading';
+      var url = force ? TAGS_URL + '?_mv=' + Date.now() : TAGS_URL;
+      /* One attempt only — never the multi-mirror retry chain used for
+         feeds: a missing optional file must cost a single quiet 404. */
+      fetchAttempt(url, 10000, !!force).then(function (text) {
+        var parsed = normalizeDiscTags(JSON.parse(text));
+        if (!parsed) throw new Error('empty tags');
+        discTags = parsed;
+        discTagsState = 'ready';
+        cacheFeed(TAGS_URL, text); /* last-good copy for offline opens */
+        onDiscTagsReady();
+      }).catch(function (err) {
+        /* Manual refresh + 404 means the sidecar is really gone: do
+           not resurrect the cached copy. Any other failure (offline,
+           first deploy) falls back to the last-good copy if one
+           exists, else the player simply runs without tags. */
+        if (force && err && /HTTP (404|410)/.test(err.message || '')) {
+          discTags = null; discTagsState = 'absent'; activeTagFilter = null;
+          onDiscTagsReady();
+          return;
+        }
+        cachedFeed(TAGS_URL).then(function (text) {
+          var parsed = null;
+          try { parsed = text ? normalizeDiscTags(JSON.parse(text)) : null; } catch (e) {}
+          if (parsed) { discTags = parsed; discTagsState = 'ready'; }
+          else { discTags = null; discTagsState = 'absent'; }
+          onDiscTagsReady();
+        }).catch(function () { discTags = null; discTagsState = 'absent'; });
+      });
+    }
+    function onDiscTagsReady() {
+      renderTagChips();
+      if (currentTab === 'discover') renderDiscover();
+      if (currentTab === 'search') renderSearch(($('#search-input') || {}).value || '');
+      if (!$('#detail').hidden && detailState.id && catalog.items[detailState.id]) renderDetail();
+    }
+    /* Folded EN+VI label text so search matches "jazz", "lãng mạn",
+       "lang man", "trước 1975" and the raw slugs alike. Cached on the
+       item; catalog rebuilds replace items, so it never goes stale. */
+    function tagSearchText(item) {
+      if (item._tagHay !== undefined) return item._tagHay;
+      var t = tagsOf(item), bits = [];
+      if (t) {
+        t.genres.concat(t.moods).forEach(function (v) {
+          bits.push(v, (TAG_LABELS[v] || []).join(' '));
+        });
+        [t.era, t.language, t.vocal, t.energy, t.tempo_band, t.brightness]
+          .forEach(function (v) { if (v) bits.push(v, (TAG_LABELS[v] || []).join(' ')); });
+        if (t.year) bits.push(String(t.year));
+      }
+      item._tagHay = fold(bits.join(' '));
+      return item._tagHay;
+    }
+    function itemMatchesTag(item, filter) {
+      var t = tagsOf(item);
+      if (!t || !filter) return false;
+      if (filter.type === 'genre') return t.genres.indexOf(filter.value) !== -1;
+      if (filter.type === 'mood') return t.moods.indexOf(filter.value) !== -1;
+      if (filter.type === 'era') return t.era === filter.value;
+      if (filter.type === 'language') return t.language === filter.value;
+      return false;
+    }
+    var tagCountsCache = { key: '', counts: null };
+    function tagCounts() {
+      var key = catalog.albumCount + '|' + (discTags ? Object.keys(discTags).length : 0);
+      if (tagCountsCache.key === key && tagCountsCache.counts) return tagCountsCache.counts;
+      var counts = { genre: {}, mood: {}, era: {} };
+      if (discTags) Object.keys(catalog.items).forEach(function (id) {
+        var t = tagsOf(catalog.items[id]);
+        if (!t) return;
+        t.genres.forEach(function (v) { counts.genre[v] = (counts.genre[v] || 0) + 1; });
+        t.moods.forEach(function (v) { counts.mood[v] = (counts.mood[v] || 0) + 1; });
+        if (t.era) counts.era[t.era] = (counts.era[t.era] || 0) + 1;
+      });
+      tagCountsCache = { key: key, counts: counts };
+      return counts;
+    }
+    function topTags(type, limit, minCount) {
+      var counts = tagCounts()[type] || {};
+      return Object.keys(counts)
+        .filter(function (v) { return counts[v] >= (minCount || 8); })
+        .sort(function (a, b) { return counts[b] - counts[a]; })
+        .slice(0, limit)
+        .map(function (v) { return { type: type, value: v, count: counts[v] }; });
+    }
+    function tagChipHtml(entry) {
+      var on = activeTagFilter && activeTagFilter.type === entry.type &&
+               activeTagFilter.value === entry.value;
+      return '<button type="button" class="tag-chip' + (on ? ' active' : '') +
+        '" data-tag-filter="' + esc(entry.type + ':' + entry.value) +
+        '" aria-pressed="' + !!on + '" title="' + esc(tagTypeLabel(entry.type)) + '">' +
+        esc(tagLabel(entry.value)) + ' <b>' + entry.count + '</b></button>';
+    }
+    function renderTagChips() {
+      var box = $('#tag-chips');
+      if (!box) return;
+      if (!discTags) { box.hidden = true; box.innerHTML = ''; return; }
+      var chips = topTags('mood', 4).concat(topTags('genre', 8), topTags('era', 3));
+      if (!chips.length) { box.hidden = true; box.innerHTML = ''; return; }
+      box.hidden = false;
+      box.innerHTML = '<p class="tag-chips-label">Mood · Genre · Era — Tâm trạng · Thể loại · Thời kỳ</p>' +
+        '<div class="chip-row">' + chips.map(tagChipHtml).join('') + '</div>';
+    }
+    function toggleTagFilter(spec) {
+      var i = spec.indexOf(':');
+      if (i === -1) return;
+      var filter = { type: spec.slice(0, i), value: spec.slice(i + 1) };
+      activeTagFilter = (activeTagFilter && activeTagFilter.type === filter.type &&
+        activeTagFilter.value === filter.value) ? null : filter;
+      if (!$('#detail').hidden) closeDetail();
+      if (currentTab !== 'search') showTab('search');
+      renderTagChips();
+      renderSearch(($('#search-input') || {}).value || '');
+    }
+    /* Calm-evening preset: low energy + slow tempo + Vietnamese,
+       scored so it still works on metadata-only tags (calm/romantic
+       mood + Vietnamese) before audio features exist. */
+    function calmEveningScore(t) {
+      var s = 0;
+      if (t.moods.indexOf('calm') !== -1) s += 3;
+      if (t.moods.indexOf('romantic') !== -1) s += 2;
+      if (t.moods.indexOf('relaxing') !== -1) s += 3;
+      if (t.energy === 'low') s += 2;
+      if (t.tempo_band === 'slow') s += 2;
+      if (t.language === 'vi') s += 1;
+      if (t.energy === 'high' || t.tempo_band === 'fast' ||
+          t.moods.indexOf('upbeat') !== -1) s -= 4;
+      return s;
+    }
+    function tagShufflePool(type, value) {
+      var albums = Object.keys(catalog.items).map(function (id) { return catalog.items[id]; })
+        .filter(function (it) { return it.kind === 'album' && tagsOf(it); });
+      if (type === 'preset' && value === 'calm-evening') {
+        var scored = albums.map(function (it) { return { it: it, s: calmEveningScore(tagsOf(it)) }; })
+          .filter(function (x) { return x.s >= 3; })
+          .sort(function (a, b) { return b.s - a.s; });
+        return scored.slice(0, 120).map(function (x) { return x.it; });
+      }
+      return albums.filter(function (it) {
+        return itemMatchesTag(it, { type: type, value: value });
+      });
+    }
+    function shuffledCopy(arr) {
+      var out = arr.slice();
+      for (var i = out.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1)), tmp = out[i];
+        out[i] = out[j]; out[j] = tmp;
+      }
+      return out;
+    }
+    /* Up to `count` tracks, at most `perDisc` per disc, random tracks.
+       Partial (index-only) discs have no track URLs yet and are
+       skipped; they join automatically once their feed lands. */
+    function shuffleEntriesFromDiscs(discs, count, perDisc) {
+      var entries = [];
+      shuffledCopy(discs).forEach(function (it) {
+        if (entries.length >= count || it.partial) return;
+        var idx = shuffledCopy(it.tracks.map(function (t, i) { return i; })
+          .filter(function (i) { return it.tracks[i].url; }));
+        idx.slice(0, perDisc).forEach(function (i) {
+          if (entries.length < count) entries.push({ itemId: it.id, index: i });
+        });
+      });
+      return entries;
+    }
+    function playTagShuffle(type, value) {
+      if (!discTags) { toast('Chưa có dữ liệu thể loại / tâm trạng'); return; }
+      var pool = tagShufflePool(type, value);
+      var entries = shuffleEntriesFromDiscs(pool, 24, 2);
+      var name = (type === 'preset'
+        ? (tagUiLang() === 'en' ? 'Calm evening' : 'Êm dịu buổi tối')
+        : tagLabel(value)) + (tagUiLang() === 'en' ? ' shuffle' : ' · Trộn');
+      if (entries.length < 4) {
+        toast(pool.length ? 'Đang tải danh sách bài — thử lại sau ít giây'
+                          : 'Chưa có đĩa nào khớp mục này');
+        return;
+      }
+      var rec = makePlaylist(name, 'mixed', entries, {});
+      playItem(playlistItemId(rec), 0, 0);
+      toast('Đang phát ' + name + ' · ' + entries.length + ' bài · ' + pool.length + ' đĩa');
+    }
+    /* Similar discs: shared genre first, then mood, tempo band, era,
+       language and shelf — the PLAN's same-genre+tempo-band rule,
+       degrading gracefully when audio features are absent. */
+    function similarDiscs(item, limit) {
+      var seed = tagsOf(item);
+      if (!seed) return [];
+      var scored = [];
+      Object.keys(catalog.items).forEach(function (id) {
+        var it = catalog.items[id];
+        if (it.id === item.id || it.kind !== 'album') return;
+        var t = tagsOf(it);
+        if (!t) return;
+        var sharedGenre = t.genres.filter(function (v) { return seed.genres.indexOf(v) !== -1; }).length;
+        var sharedMood = t.moods.filter(function (v) { return seed.moods.indexOf(v) !== -1; }).length;
+        if (!sharedGenre && !sharedMood) return;
+        var s = sharedGenre * 40 + sharedMood * 25;
+        if (seed.tempo_band && t.tempo_band === seed.tempo_band) s += 20;
+        if (seed.energy && t.energy === seed.energy) s += 8;
+        if (seed.era && t.era === seed.era) s += 10;
+        if (seed.language && t.language === seed.language) s += 8;
+        if (seed.vocal && t.vocal === seed.vocal) s += 5;
+        if (it.shelf === item.shelf) s += 10;
+        if (favorites[it.id]) s += 6;
+        s += Math.random() * 4;
+        scored.push({ it: it, s: s });
+      });
+      scored.sort(function (a, b) { return b.s - a.s; });
+      return scored.slice(0, limit || 8).map(function (x) { return x.it; });
+    }
+    function playSimilarShuffle(item) {
+      if (!item) return;
+      var pool = similarDiscs(item, 40);
+      var entries = shuffleEntriesFromDiscs(pool, 24, 2);
+      if (entries.length < 4) { toast('Chưa tìm được đĩa tương tự để trộn'); return; }
+      var name = (tagUiLang() === 'en' ? 'Similar to ' : 'Tương tự ') + item.title;
+      var rec = makePlaylist(name.slice(0, 80), 'mixed', entries, {});
+      playItem(playlistItemId(rec), 0, 0);
+      toast('Đang phát ' + entries.length + ' bài từ ' + pool.length + ' đĩa tương tự');
+    }
+    /* Discover shelf: mood / genre / era shuffle cards, only when the
+       sidecar loaded — without it Discover is unchanged. */
+    function tagShelfHtml() {
+      if (!discTags) return '';
+      var cards = [];
+      var calm = tagShufflePool('preset', 'calm-evening');
+      if (calm.length >= 8) cards.push({ type: 'preset', value: 'calm-evening', count: calm.length,
+        title: tagUiLang() === 'en' ? 'Calm evening' : 'Êm dịu buổi tối',
+        sub: tagUiLang() === 'en' ? 'Slow, low-energy Vietnamese discs' : 'Đĩa Việt êm, nhịp chậm, nghe buổi tối' });
+      topTags('mood', 3).concat(topTags('genre', 4), topTags('era', 2)).forEach(function (e) {
+        cards.push({ type: e.type, value: e.value, count: e.count,
+          title: tagLabel(e.value),
+          sub: tagTypeLabel(e.type) + ' · ' + e.count + (tagUiLang() === 'en' ? ' discs' : ' đĩa') });
+      });
+      if (!cards.length) return '';
+      return '<div class="shelf"><span class="shelf-kind">Shuffle by mood · genre · era</span>' +
+        '<div class="shelf-head"><h2>Trộn theo tâm trạng · thể loại · thời kỳ</h2></div>' +
+        '<div class="mix-grid">' + cards.map(function (c) {
+          return '<button type="button" class="mix-card tag-card" data-tag-shuffle="' +
+            esc(c.type + ':' + c.value) + '"><h3>' + esc(c.title) + '</h3><p>' +
+            esc(c.sub) + '</p></button>';
+        }).join('') + '</div></div>';
+    }
+    /* Detail page: clickable genre/mood/era/language chips plus the
+       quiet facts (year, tempo, energy, vocal) as plain chips. */
+    function detailTagChipsHtml(item) {
+      var t = tagsOf(item);
+      if (!t) return '';
+      var chips = [];
+      t.genres.forEach(function (v) { chips.push(['genre', v]); });
+      t.moods.forEach(function (v) { chips.push(['mood', v]); });
+      if (t.era) chips.push(['era', t.era]);
+      if (t.language) chips.push(['language', t.language]);
+      var facts = [];
+      if (t.year) facts.push(String(t.year));
+      if (t.tempo_bpm) facts.push(Math.round(t.tempo_bpm) + ' BPM');
+      else if (t.tempo_band) facts.push(tagLabel(t.tempo_band));
+      if (t.energy) facts.push(tagLabel(t.energy));
+      if (t.vocal) facts.push(tagLabel(t.vocal));
+      if (!chips.length && !facts.length) return '';
+      return '<div class="chips">' + chips.map(function (c) {
+        return '<button type="button" class="chip tag-chip" data-tag-filter="' +
+          esc(c[0] + ':' + c[1]) + '" title="' + esc(tagTypeLabel(c[0])) + '">' +
+          esc(tagLabel(c[1])) + '</button>';
+      }).join('') + facts.map(function (f) {
+        return '<span class="chip">' + esc(f) + '</span>';
+      }).join('') + '</div>';
+    }
+    function similarHtml(item) {
+      var sims = similarDiscs(item, 8);
+      if (!sims.length) return '';
+      return '<div class="track-wrap"><h2>Similar discs · Đĩa tương tự</h2>' +
+        '<div class="detail-actions" style="margin-bottom:12px">' +
+        '<button type="button" class="btn-ghost" data-similar-shuffle="' + esc(item.id) +
+        '"><span>Shuffle similar · Trộn đĩa tương tự</span></button></div>' +
+        '<div class="grid">' + sims.map(cardHtml).join('') + '</div></div>';
+    }
+
     function playlistItemId(rec) { return 'playlist:' + rec.pid; }
     function addToPlaylist(rec, itemId, trackIndex) {
       var src = catalog.items[itemId];
@@ -2014,6 +2412,7 @@
                      : '<div class="empty-note">Nghe vài bài hoặc bấm yêu thích một album, gợi ý sẽ hiện ở đây.</div>') + '</div>';
       html += '<div class="shelf section-anchor" id="disc-mixed"><span class="shelf-kind">Mixed / Jam</span>' +
         '<div class="shelf-head"><h2>Bản trộn cho Henry</h2></div>' + mixesHtml() + '</div>';
+      html += tagShelfHtml();
       html += '<div class="shelf section-anchor" id="disc-stations"><span class="shelf-kind">Singer/Composer stations</span>' +
         '<div class="shelf-head"><h2>Khám phá theo ca sĩ / nhạc sĩ</h2></div>' + artistsHtml(36) + '</div>';
       $('#view-discover').innerHTML = html;
@@ -2324,26 +2723,42 @@
     function renderSearch(q) {
       var box = $('#search-results');
       q = clean(q);
-      if (!q) {
-        box.innerHTML = '<p class="hint">Nhập tên sách, album, tác giả hoặc ca sĩ — gõ không dấu cũng được.</p>';
+      if (!q && !activeTagFilter) {
+        box.innerHTML = '<p class="hint">Nhập tên sách, album, tác giả hoặc ca sĩ — gõ không dấu cũng được.' +
+          (discTags ? ' Hoặc chọn một nhãn tâm trạng / thể loại / thời kỳ ở trên, hay gõ “jazz”, “lãng mạn”, “trước 1975”.' : '') + '</p>';
         return;
       }
       var fq = fold(q);
       var hits = [];
       Object.keys(catalog.items).forEach(function (id) {
         var it = catalog.items[id];
-        var hay = fold(it.title + ' ' + it.sub + ' ' + it.shelf);
-        if (hay.indexOf(fq) !== -1) hits.push(it);
+        if (activeTagFilter && !itemMatchesTag(it, activeTagFilter)) return;
+        if (fq) {
+          var hay = fold(it.title + ' ' + it.sub + ' ' + it.shelf) + ' ' + tagSearchText(it);
+          if (hay.indexOf(fq) === -1) return;
+        }
+        hits.push(it);
       });
       if (!hits.length) {
-        box.innerHTML = '<p class="hint">Không tìm thấy kết quả cho “' + esc(q) + '”.</p>';
+        box.innerHTML = '<p class="hint">Không tìm thấy kết quả' +
+          (q ? ' cho “' + esc(q) + '”' : '') +
+          (activeTagFilter ? ' trong mục ' + esc(tagLabel(activeTagFilter.value)) : '') + '.</p>';
         return;
       }
+      var total = hits.length;
       hits = hits.slice(0, 60);
-      box.innerHTML = '<p class="hint">' + hits.length + ' kết quả</p><div class="row-list">' +
+      box.innerHTML = '<p class="hint">' + total + ' kết quả' +
+        (activeTagFilter ? ' · ' + esc(tagTypeLabel(activeTagFilter.type)) + ': <b>' +
+          esc(tagLabel(activeTagFilter.value)) + '</b>' : '') +
+        (total > hits.length ? ' (hiện ' + hits.length + ' đầu tiên)' : '') +
+        '</p><div class="row-list">' +
         hits.map(function (it) {
+          var t = tagsOf(it);
+          var tagNote = t ? t.genres.concat(t.moods).slice(0, 2)
+            .map(function (v) { return tagLabel(v); }).join(' · ') : '';
           return '<div class="row" role="button" tabindex="0" data-open="' + esc(it.id) + '">' + thumbHtml(it) +
-            '<span class="r-body"><h3>' + esc(it.title) + '</h3><p>' + esc(it.sub || it.shelf) + ' · ' + it.tracks.length + ' ' + trackWord(it) + '</p></span>' +
+            '<span class="r-body"><h3>' + esc(it.title) + '</h3><p>' + esc(it.sub || it.shelf) + ' · ' + it.tracks.length + ' ' + trackWord(it) +
+            (tagNote ? ' · ' + esc(tagNote) : '') + '</p></span>' +
             '<button type="button" class="r-play" data-play="' + esc(it.id) + '" aria-label="Nghe ' + esc(it.title) + '">' + ICON_PLAY + '</button></div>';
         }).join('') + '</div>';
     }
@@ -2372,6 +2787,7 @@
         '<div class="feature"><h3>+ Tạo: Playlist, Collaborative, Mixed, Blend</h3><p>Bấm nút <b>+ Tạo</b> ở góc trên hoặc dấu <b>+</b> cạnh tiêu đề Thư viện: tạo playlist thường, playlist cộng tác (ghi tên người cùng tạo), bản Mixed xen kẽ mượt mà, hoặc Blend trộn hai gu nhạc.</p></div>' +
         '<div class="feature"><h3>History &amp; menu nhiều lớp</h3><p>Menu Home / Library / Discover / Search nhiều lớp: Library có Recently Played, Play it back, Favourites, Playlists và History (lọc/tìm, waveform, nghe tiếp đúng chỗ, xóa hết lịch sử); Discover có More of what you like, Mixed / Jam và Singer/Composer stations.</p></div>' +
         '<div class="feature"><h3>Muse DJ &amp; Jam</h3><p>Viết vài chữ về tâm trạng (“nhạc vàng buồn nghe đêm khuya”), Muse DJ chọn khoảng 20 bài từ thư viện, ưu tiên mục bạn yêu thích. Jam mở một phiên nghe tự nối bài khi sắp hết danh sách.</p></div>' +
+        '<div class="feature"><h3>Trộn theo tâm trạng · thể loại · thời kỳ</h3><p>Khi dữ liệu nhãn đĩa (audiophile-tags.json) có sẵn, mục Discover có thêm các thẻ trộn theo tâm trạng, thể loại và thời kỳ; tìm kiếm có nhãn lọc và gõ “jazz” hay “lãng mạn” cũng ra đĩa; trang chi tiết album hiện đĩa tương tự. Thiếu tệp nhãn, ứng dụng chạy như cũ.</p></div>' +
         '<div class="feature"><h3>Tự phát cùng thể loại</h3><p>Như YouTube: hết một album, ứng dụng tự phát tiếp album cùng thể loại / nghệ sĩ, dựa trên mục yêu thích và lịch sử nghe của bạn. Bật/tắt trong màn hình Đang phát. Gợi ý tương tự nằm ở kệ “Gợi ý cho bạn” trên Trang chủ.</p></div>' +
         '</div>' +
         '<h2>Cài lên điện thoại Android</h2><ol>' +
@@ -2516,6 +2932,7 @@
         '<span class="chip">' + esc(item.kind === 'album' ? albumShelfName(item.shelf) : item.shelf) + '</span>' +
         (item.year ? '<span class="chip">' + esc(item.year) + '</span>' : '') +
         (item.external ? '<span class="chip">External · archive.org</span>' : '') + '</div>' +
+        detailTagChipsHtml(item) +
         '<div class="detail-actions">' +
         '<button type="button" class="btn-primary" id="detail-play">' + ICON_PLAY + '<span>' + esc(playLabel) + '</span></button>' +
         '<button type="button" class="btn-ghost" id="detail-fav" aria-pressed="' + isFav + '">' + (isFav ? ICON_HEART_FULL : ICON_HEART) + '<span>' + (isFav ? 'Đã yêu thích' : 'Yêu thích') + '</span></button>' +
@@ -2531,7 +2948,7 @@
         (item.tracks.length > detailState.shown
           ? '<button type="button" class="show-more" id="track-more">Hiện thêm ' + Math.min(200, item.tracks.length - detailState.shown) + ' ' + trackWord(item) + ' nữa</button>'
           : '') +
-        '</div>';
+        '</div>' + similarHtml(item);
       $('#detail-back').addEventListener('click', closeDetail);
       $('#detail-play').addEventListener('click', function () {
         var pp = progress[item.id];
@@ -3367,7 +3784,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.21';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.22';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
@@ -4064,6 +4481,16 @@
       if (play) { resumeOrPlay(play.getAttribute('data-play')); return; }
       var ht = t.closest('[data-htrack]');
       if (ht) { var hp = ht.getAttribute('data-htrack').split('|'); playItem(hp[0], parseInt(hp[1], 10), 0); if (currentTab === 'history') setTimeout(updateHistoryLists, 80); return; }
+      var tf = t.closest('[data-tag-filter]');
+      if (tf) { toggleTagFilter(tf.getAttribute('data-tag-filter')); return; }
+      var ts = t.closest('[data-tag-shuffle]');
+      if (ts) {
+        var spec = ts.getAttribute('data-tag-shuffle'), ci = spec.indexOf(':');
+        playTagShuffle(spec.slice(0, ci), spec.slice(ci + 1));
+        return;
+      }
+      var ss = t.closest('[data-similar-shuffle]');
+      if (ss) { playSimilarShuffle(catalog.items[ss.getAttribute('data-similar-shuffle')]); return; }
       var mx = t.closest('[data-mix]');
       if (mx) {
         var mode = mx.getAttribute('data-mix');
@@ -4160,7 +4587,7 @@
       if (name === 'queue') renderQueue();
       if (name === 'more') renderMore();
       updateLayeredMenu();
-      if (name === 'search') setTimeout(function () { $('#search-input').focus(); }, 60);
+      if (name === 'search') { renderTagChips(); setTimeout(function () { $('#search-input').focus(); }, 60); }
       if (currentSection) {
         setTimeout(function () {
           var target = document.getElementById(currentSection);
@@ -4247,6 +4674,7 @@
       refreshing = true;
       var btn = $('#refresh-btn');
       btn.classList.add('spinning');
+      if (manual) loadDiscTags(true); /* optional sidecar, parallel */
       return loadCatalog(function () {}, function (data) { scheduleShow(data, false); },
         { force: !!manual }).then(function (data) {
         if (!scheduleShow(data, true)) throw new Error('empty catalog');
@@ -4276,6 +4704,7 @@
       if (help) help.hidden = true;
       spin.style.display = '';
       status.textContent = 'Đang kết nối tới myvietnam.github.io…';
+      idle(function () { loadDiscTags(false); }, 4000); /* optional, never blocks boot */
       loadCatalog(function (msg) { status.textContent = msg; },
         function (data) { scheduleShow(data, false); }).then(function (data) {
         if (!scheduleShow(data, true)) throw new Error('empty catalog');
@@ -4374,7 +4803,7 @@ function trTextRaw(s){
   if(out.indexOf(a)!==-1){out=out.split(a).join(phrases[i][1]);changed=true;}}
  return changed?lead+out+trail:s;
 }
-var SKIP='.t-title,.card h3,.detail-info h1,.np-titles,#mini-title,.bio,.artist,.artist-chip,script,style,.lang-toggle';
+var SKIP='.tag-chip,.tag-card,.t-title,.card h3,.detail-info h1,.np-titles,#mini-title,.bio,.artist,.artist-chip,script,style,.lang-toggle';
 function skipEl(el){return !el||(el.closest&&el.closest(SKIP));}
 function walk(root){
  if(!root)return;
