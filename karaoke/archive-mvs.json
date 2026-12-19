@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 391,
+  "count": 396,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3130,6 +3130,46 @@
       "title": "Yeu (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-yeu-min-2/Yeu%20-%20MIN%20%28Karaoke%29.mp4",
       "added": "2026-12-18"
+    },
+    {
+      "id": "vn-karaoke-b500-dem-tam-su-le-quyen",
+      "song": "Dem Tam Su",
+      "singer": "",
+      "title": "Dem Tam Su (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dem-tam-su-le-quyen/Dem%20Tam%20Su%20-%20Le%20Quyen%20%28Karaoke%29.mp4",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "vn-karaoke-b500-du-tinh-yeu-da-mat-nguyen-hung",
+      "song": "Du Tinh Yeu Da Mat",
+      "singer": "",
+      "title": "Du Tinh Yeu Da Mat (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-du-tinh-yeu-da-mat-nguyen-hung/Du%20Tinh%20Yeu%20Da%20Mat%20-%20Nguyen%20Hung%20%28Karaoke%29.mp4",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "vn-karaoke-b500-ha-trang-khanh-ly-2",
+      "song": "Ha Trang",
+      "singer": "",
+      "title": "Ha Trang (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-trang-khanh-ly-2/Ha%20Trang%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "vn-karaoke-b500-nuoc-mat-mua-thu-khanh-ly",
+      "song": "Nuoc Mat Mua Thu",
+      "singer": "",
+      "title": "Nuoc Mat Mua Thu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nuoc-mat-mua-thu-khanh-ly/Nuoc%20Mat%20Mua%20Thu%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "vn-karaoke-b500-tuoi-da-buon-khanh-ly-2",
+      "song": "Tuoi Da Buon",
+      "singer": "",
+      "title": "Tuoi Da Buon (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tuoi-da-buon-khanh-ly-2/Tuoi%20Da%20Buon%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-19"
     }
   ]
 }
