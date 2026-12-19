@@ -5,9 +5,19 @@
 <link>https://myvietnam.github.io/audiophile.html</link>
 <description>Kệ đĩa audiophile — nhạc quốc tế và jazz, toàn bộ lossless từ archive.org.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 17:55:44 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:55:58 GMT</lastBuildDate>
 <generator>myvietnam rss generator</generator>
 <atom:link href="https://myvietnam.github.io/audiophile-international.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Album: Gaia</title>
+<link>https://myvietnam.github.io/audiophile.html</link>
+<guid isPermaLink="false">gaia</guid>
+<description><![CDATA[<p><img src="https://archive.org/download/vn-audiophile-gaia/cover.jpg" alt="Album: Gaia"></p><p>Various Artists · 12 bài</p><p>Tên gốc: Album: Gaia</p><p><a href="https://archive.org/details/vn-audiophile-gaia">Xem trên archive.org ↗</a></p>]]></description>
+<category>Quốc Tế</category>
+<media:thumbnail url="https://archive.org/download/vn-audiophile-gaia/cover.jpg"/>
+<itunes:image href="https://archive.org/download/vn-audiophile-gaia/cover.jpg"/>
+<myvn:tracks><![CDATA[[["Track 01","https://archive.org/download/vn-audiophile-gaia/track-01.flac"],["Track 02","https://archive.org/download/vn-audiophile-gaia/track-02.flac"],["Track 03","https://archive.org/download/vn-audiophile-gaia/track-03.flac"],["Track 04","https://archive.org/download/vn-audiophile-gaia/track-04.flac"],["Track 05","https://archive.org/download/vn-audiophile-gaia/track-05.flac"],["Track 06","https://archive.org/download/vn-audiophile-gaia/track-06.flac"],["Track 07","https://archive.org/download/vn-audiophile-gaia/track-07.flac"],["Track 08","https://archive.org/download/vn-audiophile-gaia/track-08.flac"],["Track 09","https://archive.org/download/vn-audiophile-gaia/track-09.flac"],["Track 10","https://archive.org/download/vn-audiophile-gaia/track-10.flac"],["Track 11","https://archive.org/download/vn-audiophile-gaia/track-11.flac"],["Track 12","https://archive.org/download/vn-audiophile-gaia/track-12.flac"]]]]></myvn:tracks>
+</item>
 <item>
 <title>Album: Stick Season (We'll All Be Here Forever)</title>
 <link>https://myvietnam.github.io/audiophile.html</link>
