@@ -1,6 +1,55 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "the-new-abnormal",
+      "title": "Album: The New Abnormal",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-the-new-abnormal/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-the-new-abnormal",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-the-new-abnormal/track-09.flac"
+        }
+      ],
+      "originalTitle": "Album: The New Abnormal"
+    },
+    {
       "id": "saludos-con-permiso-del-administrador-comparto-este-albun-ht",
       "title": "Saludos, con permiso del administrador comparto este albun https://drive.google+com/drive/folders/1EFHsI2EmRdUcfPEURM kUK3w4vDuSzMV",
       "creator": "Various Artists",
