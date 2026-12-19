@@ -1,6 +1,75 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "jesus-de-chamberi-364",
+      "title": "Album: Jesús De Chamberí",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jesus-de-chamberi-364",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-jesus-de-chamberi-364/track-14.flac"
+        }
+      ],
+      "originalTitle": "Album: Jesús De Chamberí"
+    },
+    {
       "id": "stick-season-we-ll-all-be-here-forever",
       "title": "Album: Stick Season (We'll All Be Here Forever)",
       "creator": "Various Artists",
