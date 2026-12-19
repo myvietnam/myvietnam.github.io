@@ -1,6 +1,43 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "sexo-pudor-y-lagrimas-remixes",
+      "title": "Album: Sexo, Pudor Y Lagrimas: Remixes",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-sexo-pudor-y-lagrimas-remixes/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-sexo-pudor-y-lagrimas-remixes",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-sexo-pudor-y-lagrimas-remixes/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-sexo-pudor-y-lagrimas-remixes/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-sexo-pudor-y-lagrimas-remixes/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-sexo-pudor-y-lagrimas-remixes/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-sexo-pudor-y-lagrimas-remixes/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-sexo-pudor-y-lagrimas-remixes/track-06.flac"
+        }
+      ],
+      "originalTitle": "Album: Sexo, Pudor Y Lagrimas: Remixes"
+    },
+    {
       "id": "the-new-abnormal",
       "title": "Album: The New Abnormal",
       "creator": "Various Artists",
