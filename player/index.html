@@ -3189,6 +3189,179 @@
        Playback engine
        ============================================================ */
     var audio = $('#audio');
+
+    /* ---------------- loudness normalization (v2.0.23, Henry Dec 19) ----
+       Many CDs (incl. external archive.org accounts) are far below
+       -14 LUFS and the source files cannot be re-normalized. So the
+       player measures each track while it plays (K-weighted RMS,
+       BS.1770-style approximation) and smoothly adjusts a WebAudio
+       gain toward -14 LUFS: quiet tracks are boosted (max +12 dB),
+       hot tracks are pulled down (max -9 dB). Boost is capped by the
+       measured peak so peak*gain stays under -1 dBFS, and a limiter
+       sits after the gain as a safety net. Measured gain is cached
+       per track URL, so a replay starts at the right level at once.
+       WebAudio routing silences non-CORS sources, so the graph is
+       used only for archive.org / same-origin audio (CORS * verified
+       Dec 19); any other host plays through a plain element,
+       unnormalized but never silent. Toggle in Settings. */
+    var NORM_TARGET_LUFS = -14, NORM_MAX_BOOST_DB = 12, NORM_MAX_CUT_DB = -9;
+    var NORM_CACHE_KEY = 'mvLoudness.v1';
+    var graphAudio = audio, plainAudio = null;
+    graphAudio.crossOrigin = 'anonymous';
+    var normCtx = null, normGain = null, normAnalyserK = null, normAnalyserRaw = null;
+    var norm = { url: '', energy: 0, windows: 0, peak: 0, gainDb: 0, lastSave: 0, active: false };
+    function normEnabled() {
+      return typeof uiSettings === 'undefined' || uiSettings.normalizeVolume !== false;
+    }
+    function normCorsOk(url) {
+      try {
+        var u = new URL(url, location.href);
+        return u.origin === location.origin || u.hostname === 'archive.org' ||
+          /\.archive\.org$/.test(u.hostname);
+      } catch (e) { return false; }
+    }
+    function useAudioElement(el) {
+      if (audio === el) return;
+      var old = audio;
+      try { old.pause(); } catch (e) {}
+      el.id = 'audio';
+      old.removeAttribute('id');
+      if (old.parentNode) old.parentNode.replaceChild(el, old);
+      audio = el;
+    }
+    function ensurePlainAudio() {
+      if (!plainAudio) {
+        plainAudio = document.createElement('audio');
+        plainAudio.preload = 'metadata';
+        attachAudioEvents(plainAudio);
+      }
+      return plainAudio;
+    }
+    function ensureNormGraph() {
+      if (normCtx) return true;
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return false;
+      try {
+        normCtx = new AC();
+        var src = normCtx.createMediaElementSource(graphAudio);
+        normGain = normCtx.createGain();
+        var limiter = normCtx.createDynamicsCompressor();
+        limiter.threshold.value = -3; limiter.knee.value = 0;
+        limiter.ratio.value = 20; limiter.attack.value = 0.003;
+        limiter.release.value = 0.25;
+        src.connect(normGain); normGain.connect(limiter);
+        limiter.connect(normCtx.destination);
+        /* K-weighting approximation for measurement only:
+           high shelf (pre-filter) + high-pass (RLB). */
+        var shelf = normCtx.createBiquadFilter();
+        shelf.type = 'highshelf'; shelf.frequency.value = 1681; shelf.gain.value = 4;
+        var hp = normCtx.createBiquadFilter();
+        hp.type = 'highpass'; hp.frequency.value = 38; hp.Q.value = 0.5;
+        normAnalyserK = normCtx.createAnalyser(); normAnalyserK.fftSize = 2048;
+        normAnalyserRaw = normCtx.createAnalyser(); normAnalyserRaw.fftSize = 2048;
+        src.connect(shelf); shelf.connect(hp); hp.connect(normAnalyserK);
+        src.connect(normAnalyserRaw);
+        return true;
+      } catch (e) { normCtx = null; return false; }
+    }
+    function normResume() {
+      if (normCtx && normCtx.state === 'suspended') {
+        var p = normCtx.resume(); if (p && p.catch) p.catch(function () {});
+      }
+    }
+    function normHash(url) {
+      var h = 5381;
+      for (var i = 0; i < url.length; i++) h = ((h << 5) + h + url.charCodeAt(i)) >>> 0;
+      return h.toString(36) + '.' + url.length;
+    }
+    function normCacheRead() {
+      try { return JSON.parse(localStorage.getItem(NORM_CACHE_KEY) || '{}') || {}; }
+      catch (e) { return {}; }
+    }
+    function normCacheSave() {
+      if (!norm.url || norm.windows < 20) return; /* >=5 s measured */
+      var lufs = normIntegrated();
+      if (lufs === null) return;
+      var cache = normCacheRead();
+      cache[normHash(norm.url)] = {
+        lufs: Math.round(lufs * 10) / 10,
+        peakDb: norm.peak > 0 ? Math.round(20 * Math.log10(norm.peak) * 10) / 10 : -60,
+        gainDb: Math.round(norm.gainDb * 10) / 10,
+        secs: Math.round(norm.windows / 4), ts: Date.now()
+      };
+      var keys = Object.keys(cache);
+      if (keys.length > 1500) {
+        keys.sort(function (a, b) { return (cache[a].ts || 0) - (cache[b].ts || 0); });
+        keys.slice(0, keys.length - 1500).forEach(function (k) { delete cache[k]; });
+      }
+      try { localStorage.setItem(NORM_CACHE_KEY, JSON.stringify(cache)); } catch (e) {}
+    }
+    function normIntegrated() {
+      if (!norm.windows) return null;
+      return -0.691 + 10 * Math.log10(norm.energy / norm.windows);
+    }
+    function normApplyGain(db, smooth) {
+      norm.gainDb = db;
+      if (!normGain) return;
+      var g = Math.pow(10, db / 20), t = normCtx.currentTime;
+      try {
+        normGain.gain.cancelScheduledValues(t);
+        if (smooth) normGain.gain.setTargetAtTime(g, t, 1.2);
+        else normGain.gain.setValueAtTime(g, t);
+      } catch (e) { normGain.gain.value = g; }
+    }
+    function normPrepareTrack(url) {
+      normCacheSave(); /* persist the track we are leaving */
+      norm = { url: url || '', energy: 0, windows: 0, peak: 0, gainDb: 0, lastSave: 0, active: false };
+      if (normEnabled() && url && normCorsOk(url) && ensureNormGraph()) {
+        useAudioElement(graphAudio);
+        norm.active = true;
+        normResume();
+        var hit = normCacheRead()[normHash(url)];
+        /* Cached gain applies immediately; measurement still refines it. */
+        normApplyGain(hit && isFinite(hit.gainDb) ? hit.gainDb : 0, false);
+      } else {
+        useAudioElement(ensurePlainAudio());
+        if (normGain) normApplyGain(0, false);
+      }
+    }
+    window.mvNormalizeSetEnabled = function (on) {
+      if (!on) { norm.active = false; if (normGain) normApplyGain(0, true); }
+      else if (audio === graphAudio && norm.url) { norm.active = true; normResume(); }
+      /* Turning on mid-track on a plain element applies from next track:
+         swapping elements mid-play would restart the stream. */
+    };
+    var normBufK = null, normBufRaw = null;
+    setInterval(function () {
+      if (!norm.active || !normCtx || audio !== graphAudio || audio.paused || audio.ended) return;
+      if (normCtx.state === 'suspended') { normResume(); return; }
+      if (!normBufK) {
+        normBufK = new Float32Array(normAnalyserK.fftSize);
+        normBufRaw = new Float32Array(normAnalyserRaw.fftSize);
+      }
+      normAnalyserK.getFloatTimeDomainData(normBufK);
+      normAnalyserRaw.getFloatTimeDomainData(normBufRaw);
+      var ms = 0, i, v;
+      for (i = 0; i < normBufK.length; i++) { v = normBufK[i]; ms += v * v; }
+      ms /= normBufK.length;
+      for (i = 0; i < normBufRaw.length; i++) {
+        v = Math.abs(normBufRaw[i]); if (v > norm.peak) norm.peak = v;
+      }
+      if (ms <= 0) return;
+      var winLufs = -0.691 + 10 * Math.log10(ms);
+      if (winLufs < -50) return; /* absolute gate: silence/intro gaps */
+      norm.energy += ms; norm.windows++;
+      if (norm.windows < 16) return; /* ~4 s before first adjustment */
+      var target = NORM_TARGET_LUFS - normIntegrated();
+      target = Math.max(NORM_MAX_CUT_DB, Math.min(NORM_MAX_BOOST_DB, target));
+      if (norm.peak > 0) {
+        /* Never boost peaks past -1 dBFS (limiter is only a backstop). */
+        target = Math.min(target, -1 - 20 * Math.log10(norm.peak));
+        target = Math.max(-12, target);
+      }
+      if (Math.abs(target - norm.gainDb) > 0.4) normApplyGain(target, true);
+      if (Date.now() - norm.lastSave > 10000) { norm.lastSave = Date.now(); normCacheSave(); }
+    }, 250);
     var player = {
       itemId: null, index: 0, playing: false,
       shuffle: false, repeat: 0, /* 0 off · 1 all · 2 one */
@@ -3240,6 +3413,7 @@
       player.triedAlt = false;
       player.stallReloads = 0;
       player.lastAdvance = Date.now();
+      normPrepareTrack(track.url);
       audio.src = track.url;
       audio.playbackRate = player.rate;
       var onMeta = function () {
@@ -3265,6 +3439,7 @@
     function togglePlay() {
       if (!currentItem()) return;
       if (audio.paused) {
+        normResume();
         player.wantPlay = true;
         var p = audio.play(); if (p && p.catch) p.catch(function () {});
       } else {
@@ -3617,7 +3792,8 @@
     }
 
     /* ---------------- audio events ---------------- */
-    audio.addEventListener('play', function () {
+    function attachAudioEvents(el) {
+    el.addEventListener('play', function () {
       player.playing = true;
       player.lastAdvance = Date.now();
       $('#mini-play').innerHTML = ICON_PAUSE;
@@ -3633,7 +3809,7 @@
       updatePositionState(true);
       requestWakeLock();
     });
-    audio.addEventListener('pause', function () {
+    el.addEventListener('pause', function () {
       player.playing = false;
       saveProgress(true);
       $('#mini-play').innerHTML = ICON_PLAY;
@@ -3648,20 +3824,20 @@
          controls remain available and visibilitychange retries on unlock. */
       if (player.wantPlay && document.hidden) tryResume();
     });
-    audio.addEventListener('timeupdate', function () {
+    el.addEventListener('timeupdate', function () {
       syncSeek();
       saveProgress(false);
       if (!audio.paused) player.lastAdvance = Date.now();
       updatePositionState(false);
     });
-    audio.addEventListener('loadedmetadata', function () { syncSeek(); updatePositionState(true); });
-    audio.addEventListener('seeked', function () { updatePositionState(true); });
-    audio.addEventListener('ratechange', function () { updatePositionState(true); });
-    audio.addEventListener('playing', function () {
+    el.addEventListener('loadedmetadata', function () { syncSeek(); updatePositionState(true); });
+    el.addEventListener('seeked', function () { updatePositionState(true); });
+    el.addEventListener('ratechange', function () { updatePositionState(true); });
+    el.addEventListener('playing', function () {
       player.stallReloads = 0;
       player.lastAdvance = Date.now();
     });
-    audio.addEventListener('ended', function () {
+    el.addEventListener('ended', function () {
       saveProgress(true);
       if (player.sleepAtTrackEnd) {
         player.sleepAtTrackEnd = false;
@@ -3673,11 +3849,12 @@
       if (player.repeat === 2) { loadTrack(0, true); return; }
       step(1, true);
     });
-    audio.addEventListener('error', function () {
+    el.addEventListener('error', function () {
       if (!currentItem() || !audio.src) return;
       var track = currentTrack();
       if (track && track.altUrl && !player.triedAlt) {
         player.triedAlt = true;
+        normPrepareTrack(track.altUrl);
         audio.src = track.altUrl;
         var p = audio.play();
         if (p && p.catch) p.catch(function () {});
@@ -3693,6 +3870,8 @@
       toast('Chương này lỗi, đang chuyển chương tiếp…');
       step(1, true);
     });
+    }
+    attachAudioEvents(audio);
     setInterval(function () {
       if (player.sleepEnd && Date.now() >= player.sleepEnd) {
         player.sleepEnd = 0;
@@ -3784,7 +3963,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.22';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.23';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
@@ -3809,7 +3988,7 @@
       {name:'MyVietnam · Audiophile 10/10',url:SITE+'audiophile-part10.xml'},
       {name:'MyVietnam · Âm nhạc',url:SITE+'music.xml'}];
     var uiSettings={theme:'automatic',fullBlack:false,dynamicColors:false,episodeCover:true,
-      skipBack:15,skipForward:30,queueAutoplay:true,mediaControls:true,
+      skipBack:15,skipForward:30,queueAutoplay:true,mediaControls:true,normalizeVolume:true,
       updateIntervalH:12,dataSaver:false,autoDownload:false,autoDeletePlayed:false,notifications:false};
     function loadUiSettings(){try{var d=JSON.parse(localStorage.getItem(UI_STORE_KEY)||'null');
       if(d)Object.keys(uiSettings).forEach(function(k){if(typeof d[k]===typeof uiSettings[k])uiSettings[k]=d[k];});}catch(e){}}
@@ -4271,6 +4450,7 @@
         segHtml('skipForward','Skip forward','Tua tới (giây) — phím → và tai nghe',[[15,'15s'],[30,'30s'],[60,'60s']])+
         switchHtml('queueAutoplay','Queue autoplay','Hết tập trong Queue tự phát tập kế')+
         switchHtml('mediaControls','Headphone / media controls','Điều khiển màn hình khóa & tai nghe (Media Session)')+
+        switchHtml('normalizeVolume','Normalize volume','Đo độ lớn từng bài, chỉnh về −14 LUFS — bài nhỏ được nâng, chống vỡ tiếng')+
         '<h2>Downloads · Tải xuống</h2>'+
         segHtml('updateIntervalH','Update interval','Tự làm mới feed khi app đang mở (web không chạy nền như app native)',[[0,'Tắt'],[6,'6h'],[12,'12h'],[24,'24h']])+
         switchHtml('dataSaver','Mobile data saver','Không tự làm mới/tải khi bật — chỉ khi bạn bấm')+
@@ -4392,6 +4572,7 @@
             if(perm!=='granted'){uiSettings.notifications=false;saveUiSettings();
               toast('Thông báo chưa được cho phép.');}});}
         if(key==='episodeCover')rerenderRssViews();
+        if(key==='normalizeVolume'&&window.mvNormalizeSetEnabled)window.mvNormalizeSetEnabled(!!t.checked);
         return;}
       if(t.id==='opml-import'&&t.files&&t.files[0]){
         t.files[0].text().then(importOpml).catch(function(){toast('Không đọc được file OPML.');});}
