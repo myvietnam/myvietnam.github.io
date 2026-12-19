@@ -781,7 +781,10 @@
     var FEEDS = [
       { url: SITE + 'audiophile.xml', kind: 'albums', index: SITE + 'player/index-albums.json', parts: SITE + 'player/audiophile-parts.json' },
       { url: SITE + 'music.xml', kind: 'music', index: SITE + 'player/index-music.json' },
-      { url: SITE + 'audiobooks.xml', kind: 'books', index: SITE + 'player/index-books.json', defer: true }
+      { url: SITE + 'audiobooks.xml', kind: 'books', index: SITE + 'player/index-books.json', defer: true,
+        /* Dilib audiobooks (v2.0.24, Henry Dec 19): separate feed,
+           merged into the Sách nói shelf; audio stays on Dilib. */
+        extra: [SITE + 'audiobooks-dilib.xml'] }
     ];
     /* Standard RSS podcast feeds: one series item per feed,
        one track per episode. */
@@ -1202,10 +1205,29 @@
         var n = data.rss.books.length + data.rss.albums.length + data.rss.music.length + data.podcasts.length;
         if (n > 0) { try { onPartial(data); } catch (e) {} }
       }
-      function setSection(kind, items, isFull) {
+      function setSection(kind, items, isFull, merge) {
         if (!items.length) return false;
-        if (full[kind] && !isFull) return false; /* never downgrade to index */
-        data.rss[kind] = items;
+        if (full[kind] && !isFull && !merge) return false; /* never downgrade to index */
+        if (merge && data.rss[kind].length) {
+          var seen = {};
+          data.rss[kind].forEach(function (it) { seen[it.id] = true; });
+          items.forEach(function (it) {
+            if (!seen[it.id]) { data.rss[kind].push(it); seen[it.id] = true; }
+          });
+        } else {
+          /* A full replace must keep any merged extras already loaded. */
+          var extras = data.rss[kind].filter(function (it) {
+            return String(it.rawId || '').indexOf('dilib-') === 0;
+          });
+          data.rss[kind] = items;
+          if (extras.length && isFull) {
+            var seen2 = {};
+            items.forEach(function (it) { seen2[it.id] = true; });
+            extras.forEach(function (it) {
+              if (!seen2[it.id]) data.rss[kind].push(it);
+            });
+          }
+        }
         if (isFull) full[kind] = true;
         partial();
         return true;
@@ -1266,7 +1288,16 @@
             return fullFeed().catch(function () { /* keep index/cached copy */ });
           });
         });
-        return Promise.all([indexJob, feedJob]);
+        /* Extra merged feeds (Dilib books): deferred with the section,
+           merged by id, failure never fatal. */
+        var extraJobs = (feed.extra || []).map(function (url) {
+          return feedStart.then(function () {
+            return fetchText(url, { force: opts.force }).then(function (xml) {
+              setSection(feed.kind, parseRssFeed(xml, feed.kind), false, true);
+            }).catch(function () {});
+          });
+        });
+        return Promise.all([indexJob, feedJob].concat(extraJobs));
       }
       var sectionJobs = FEEDS.map(loadSection);
       /* Podcasts: idle-deferred, progressive, never blocking. */
@@ -3963,7 +3994,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.23';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.24';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
