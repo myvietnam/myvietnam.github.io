@@ -1,6 +1,103 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "stick-season-we-ll-all-be-here-forever",
+      "title": "Album: Stick Season (We'll All Be Here Forever)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-stick-season-we-ll-all-be-here-forever",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-14.flac"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-15.flac"
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-16.flac"
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-17.flac"
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-18.flac"
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-19.flac"
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-20.flac"
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-stick-season-we-ll-all-be-here-forever/track-21.flac"
+        }
+      ],
+      "originalTitle": "Album: Stick Season (We'll All Be Here Forever)"
+    },
+    {
       "id": "guaco-historico",
       "title": "Album: Guaco Histórico",
       "creator": "Various Artists",
