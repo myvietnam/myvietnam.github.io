@@ -1,6 +1,128 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "saludos-con-permiso-del-administrador-comparto-este-albun-ht",
+      "title": "Saludos, con permiso del administrador comparto este albun https://drive.google+com/drive/folders/1EFHsI2EmRdUcfPEURM kUK3w4vDuSzMV",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-14.flac"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-15.flac"
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-16.flac"
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-saludos-con-permiso-del-administrador-comparto-este-albun-ht/track-17.flac"
+        }
+      ],
+      "originalTitle": "Saludos, con permiso del administrador comparto este albun https://drive.google+com/drive/folders/1EFHsI2EmRdUcfPEURM kUK3w4vDuSzMV"
+    },
+    {
+      "id": "dj-aligator-project-dr-alban-i-like-to-move-it",
+      "title": "DJ Aligator Project & Dr. Alban — I Like To Move It",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-dj-aligator-project-dr-alban-i-like-to-move-it",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-dj-aligator-project-dr-alban-i-like-to-move-it/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-dj-aligator-project-dr-alban-i-like-to-move-it/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-dj-aligator-project-dr-alban-i-like-to-move-it/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-dj-aligator-project-dr-alban-i-like-to-move-it/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-dj-aligator-project-dr-alban-i-like-to-move-it/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-dj-aligator-project-dr-alban-i-like-to-move-it/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-dj-aligator-project-dr-alban-i-like-to-move-it/track-07.flac"
+        }
+      ],
+      "originalTitle": "DJ Aligator Project & Dr. Alban — I Like To Move It"
+    },
+    {
       "id": "major-t-i-can-only-give-you-my-heart-cdm-hansa-74321-22395-2",
       "title": "Major T. — I Can Only Give You My Heart (CDM) (Hansa - 74321 22395 2). Germany (1994)",
       "creator": "Various Artists",
