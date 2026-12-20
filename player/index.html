@@ -781,9 +781,11 @@
     var FEEDS = [
       { url: SITE + 'audiophile.xml', kind: 'albums', index: SITE + 'player/index-albums.json', parts: SITE + 'player/audiophile-parts.json' },
       { url: SITE + 'music.xml', kind: 'music', index: SITE + 'player/index-music.json' },
-      { url: SITE + 'audiobooks.xml', kind: 'books', index: SITE + 'player/index-books.json', defer: true,
+      { url: SITE + 'audiobooks.xml', kind: 'books', index: SITE + 'player/index-books.json',
         /* Dilib audiobooks (v2.0.24, Henry Dec 19): separate feed,
-           merged into the Sách nói shelf; audio stays on Dilib. */
+           merged into the Sách nói shelf; audio on archive.org.
+           v2.0.26: books no longer deferred — Henry taps books first,
+           so the book feeds load with the first wave, not at idle. */
         extra: [SITE + 'audiobooks-dilib.xml'] }
     ];
     /* Standard RSS podcast feeds: one series item per feed,
@@ -1195,6 +1197,10 @@
        The promise resolves when the three library sections settle;
        podcasts keep arriving after. It rejects only when nothing at
        all loaded and no cache exists (all-fail-no-cache). */
+    /* Set by loadCatalog: playItem calls this when a partial (index-
+       only) item is tapped, to fetch that section's full feed(s) NOW
+       at high priority instead of waiting for background loading. */
+    var expediteSection = null;
     function loadCatalog(statusFn, onPartial, opts) {
       opts = opts || {};
       var data = { rss: { books: [], albums: [], music: [] }, podcasts: [], docs: {}, items: {}, musicItems: {}, releases: [], bios: {} };
@@ -1209,22 +1215,29 @@
         if (!items.length) return false;
         if (full[kind] && !isFull && !merge) return false; /* never downgrade to index */
         if (merge && data.rss[kind].length) {
-          var seen = {};
-          data.rss[kind].forEach(function (it) { seen[it.id] = true; });
+          /* Merge by id, REPLACING a partial index item with the full
+             feed item (v2.0.26 fix: the old merge skipped ids already
+             present, so the 60 Dilib books stayed partial forever —
+             tapping play queued pendingPlay and never played). */
+          var pos = {};
+          data.rss[kind].forEach(function (it, i) { pos[it.id] = i; });
           items.forEach(function (it) {
-            if (!seen[it.id]) { data.rss[kind].push(it); seen[it.id] = true; }
+            if (pos[it.id] === undefined) { pos[it.id] = data.rss[kind].length; data.rss[kind].push(it); }
+            else if (data.rss[kind][pos[it.id]].partial && !it.partial) data.rss[kind][pos[it.id]] = it;
           });
         } else {
-          /* A full replace must keep any merged extras already loaded. */
+          /* A replace must keep merged extras (Dilib) already loaded,
+             and a full extra must win over its partial index twin. */
           var extras = data.rss[kind].filter(function (it) {
             return String(it.rawId || '').indexOf('dilib-') === 0;
           });
           data.rss[kind] = items;
-          if (extras.length && isFull) {
-            var seen2 = {};
-            items.forEach(function (it) { seen2[it.id] = true; });
+          if (extras.length) {
+            var pos2 = {};
+            items.forEach(function (it, i) { pos2[it.id] = i; });
             extras.forEach(function (it) {
-              if (!seen2[it.id]) data.rss[kind].push(it);
+              if (pos2[it.id] === undefined) { pos2[it.id] = data.rss[kind].length; data.rss[kind].push(it); }
+              else if (!it.partial && data.rss[kind][pos2[it.id]].partial) data.rss[kind][pos2[it.id]] = it;
             });
           }
         }
@@ -1300,6 +1313,30 @@
         return Promise.all([indexJob, feedJob].concat(extraJobs));
       }
       var sectionJobs = FEEDS.map(loadSection);
+      /* Tap-to-play expedite (v2.0.26): fetch the tapped section's
+         feed + extras immediately (force = network-first past the SW
+         stale copy), merge, and let pendingPlay fire via partial().
+         Deduped per section; failure clears the dedupe so a re-tap
+         retries. Albums use genre parts in loadSection, skip here. */
+      var expedited = {};
+      expediteSection = function (kind) {
+        var feed = FEEDS.filter(function (f) { return f.kind === kind; })[0];
+        if (!feed || feed.parts) return Promise.resolve();
+        if (expedited[kind]) return expedited[kind];
+        var jobs = [fetchText(feed.url, { force: true }).then(function (xml) {
+          setSection(kind, parseRssFeed(xml, kind), true);
+        })];
+        (feed.extra || []).forEach(function (url) {
+          jobs.push(fetchText(url, { force: true }).then(function (xml) {
+            setSection(kind, parseRssFeed(xml, kind), false, true);
+          }));
+        });
+        expedited[kind] = Promise.all(jobs).catch(function (err) {
+          delete expedited[kind];
+          throw err;
+        });
+        return expedited[kind];
+      };
       /* Podcasts: idle-deferred, progressive, never blocking. */
       var podcastJobs = new Promise(function (resolve) { idle(resolve, 3000); }).then(function () {
         return Promise.all(PODCAST_FEEDS.map(function (feed) {
@@ -3423,7 +3460,26 @@
       if (!item || !item.tracks.length) return;
       if (item.partial || !item.tracks[Math.min(index || 0, item.tracks.length - 1)].url) {
         pendingPlay = { id: id, index: index || 0, seek: seek || 0 };
+        var pp = pendingPlay;
         toast('Đang tải dữ liệu phát — sẽ phát ngay khi sẵn sàng…');
+        /* Expedite this section's feed now (v2.0.26); never leave the
+           tap pending forever — failure/timeout clears it with a
+           clear message and a re-tap retries. */
+        var kind = item.kind === 'book' ? 'books' : (item.kind === 'album' ? 'albums' : item.kind);
+        if (expediteSection) {
+          expediteSection(kind).catch(function () {
+            if (pendingPlay === pp) {
+              pendingPlay = null;
+              toast('Không tải được dữ liệu phát — kiểm tra mạng rồi chạm lại.');
+            }
+          });
+        }
+        setTimeout(function () {
+          if (pendingPlay === pp) {
+            pendingPlay = null;
+            toast('Tải dữ liệu phát quá lâu — chạm lại để thử.');
+          }
+        }, 45000);
         return;
       }
       notePlay(item, Math.max(0, Math.min(index || 0, item.tracks.length - 1)));
@@ -3994,7 +4050,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.25';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.26';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
