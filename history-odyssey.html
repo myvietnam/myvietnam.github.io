@@ -206,23 +206,155 @@
       <p data-lang="vi">Tây Nguyên và vùng cao: đất đỏ bazan, cồng chiêng, cà phê, thác nước và đời sống buôn làng.</p>
       <p data-lang="en">The Central Highlands and uplands: red basalt soil, gongs, coffee, waterfalls and village life.</p>
 
+
+      <h2 data-lang="vi">Tập 5: Đồng bằng sông Cửu Long (17:50)</h2>
+      <h2 data-lang="en">Episode 5: The Mekong Delta (17:50)</h2>
+      <video id="odyssey-ep05" class="odyssey-video" controls playsinline preload="none" poster="media/odyssey/ep05-poster.jpg?v=1">
+        <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep05-mekong-delta.mp4?v=1" type="video/mp4">
+        <track kind="subtitles" src="media/odyssey/ep05-vi.vtt" srclang="vi" label="Tiếng Việt">
+        <track kind="subtitles" src="media/odyssey/ep05-en.vtt" srclang="en" label="English">
+      </video>
+      <div class="transcript-bar" role="group" aria-label="Transcript / Bản ghi lời bình">
+        <strong><span data-lang="vi">Bản ghi lời bình</span><span data-lang="en">Transcript</span></strong>
+        <button type="button" data-transcript5="vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-transcript5="en" aria-pressed="false">English</button>
+        <button type="button" data-transcript5="off" aria-pressed="false"><span data-lang="vi">Tắt</span><span data-lang="en">Off</span></button>
+      </div>
+      <div id="odyssey-transcript5" class="transcript" aria-live="off"></div>
+      <script>
+      (function(){
+        var video=document.getElementById('odyssey-ep05'),box=document.getElementById('odyssey-transcript5');
+        var cues=[],lang='vi',active=-1,userHold=0;
+        function parse(t){var out=[],blocks=t.replace(/\r/g,'').split(/\n\n+/);blocks.forEach(function(b){var m=b.match(/(\d+):(\d+):([\d.]+)\s*-->\s*(\d+):(\d+):([\d.]+)[^\n]*\n([\s\S]*)/);if(!m)return;out.push({s:+m[1]*3600+ +m[2]*60+ +m[3],e:+m[4]*3600+ +m[5]*60+ +m[6],text:m[7].replace(/\n/g,' ').trim()});});return out;}
+        function fmt(s){var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x;}
+        function render(){box.innerHTML='';active=-1;cues.forEach(function(c,i){var p=document.createElement('p');var tc=document.createElement('span');tc.className='tc';tc.textContent=fmt(c.s);p.appendChild(tc);p.appendChild(document.createTextNode(c.text));p.addEventListener('click',function(){video.currentTime=c.s;video.play();});box.appendChild(p);});}
+        function load(l){lang=l;document.querySelectorAll('[data-transcript5]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.transcript5===l?'true':'false');});if(l==='off'){box.style.display='none';return;}box.style.display='';fetch('media/odyssey/ep05-'+l+'.vtt').then(function(r){return r.text();}).then(function(t){cues=parse(t);render();sync();});}
+        function sync(){if(lang==='off'||!cues.length)return;var t=video.currentTime,i=-1;for(var k=0;k<cues.length;k++){if(t>=cues[k].s&&t<cues[k].e){i=k;break;}}if(i===active||i<0)return;if(active>=0&&box.children[active])box.children[active].classList.remove('active');active=i;var el=box.children[i];if(!el)return;el.classList.add('active');if(Date.now()>userHold){box.scrollTop=el.offsetTop-box.offsetTop-box.clientHeight/2+el.clientHeight/2;}}
+        box.addEventListener('wheel',function(){userHold=Date.now()+6000;},{passive:true});
+        box.addEventListener('touchmove',function(){userHold=Date.now()+6000;},{passive:true});
+        video.addEventListener('timeupdate',sync);video.addEventListener('seeked',sync);
+        document.querySelectorAll('[data-transcript5]').forEach(function(b){b.addEventListener('click',function(){load(b.dataset.transcript5);});});
+        for(var i=0;i<video.textTracks.length;i++)video.textTracks[i].mode='disabled';
+        load('vi');
+      })();
+      </script>
+      <p data-lang="vi">Kênh rạch, chợ nổi, vườn cây và mùa nước nổi: đời sống châu thổ theo nhịp sông Mê Kông.</p>
+      <p data-lang="en">Canals, floating markets, orchards and the flood season: delta life following the rhythm of the Mekong.</p>
+
+
+      <h2 data-lang="vi">Tập 6: Lãnh thổ qua thời gian (17:29)</h2>
+      <h2 data-lang="en">Episode 6: Territory Over Time (17:29)</h2>
+      <video id="odyssey-ep06" class="odyssey-video" controls playsinline preload="none" poster="media/odyssey/ep06-poster.jpg?v=1">
+        <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep06-territory-over-time.mp4?v=1" type="video/mp4">
+        <track kind="subtitles" src="media/odyssey/ep06-vi.vtt" srclang="vi" label="Tiếng Việt">
+        <track kind="subtitles" src="media/odyssey/ep06-en.vtt" srclang="en" label="English">
+      </video>
+      <div class="transcript-bar" role="group" aria-label="Transcript / Bản ghi lời bình">
+        <strong><span data-lang="vi">Bản ghi lời bình</span><span data-lang="en">Transcript</span></strong>
+        <button type="button" data-transcript6="vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-transcript6="en" aria-pressed="false">English</button>
+        <button type="button" data-transcript6="off" aria-pressed="false"><span data-lang="vi">Tắt</span><span data-lang="en">Off</span></button>
+      </div>
+      <div id="odyssey-transcript6" class="transcript" aria-live="off"></div>
+      <script>
+      (function(){
+        var video=document.getElementById('odyssey-ep06'),box=document.getElementById('odyssey-transcript6');
+        var cues=[],lang='vi',active=-1,userHold=0;
+        function parse(t){var out=[],blocks=t.replace(/\r/g,'').split(/\n\n+/);blocks.forEach(function(b){var m=b.match(/(\d+):(\d+):([\d.]+)\s*-->\s*(\d+):(\d+):([\d.]+)[^\n]*\n([\s\S]*)/);if(!m)return;out.push({s:+m[1]*3600+ +m[2]*60+ +m[3],e:+m[4]*3600+ +m[5]*60+ +m[6],text:m[7].replace(/\n/g,' ').trim()});});return out;}
+        function fmt(s){var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x;}
+        function render(){box.innerHTML='';active=-1;cues.forEach(function(c,i){var p=document.createElement('p');var tc=document.createElement('span');tc.className='tc';tc.textContent=fmt(c.s);p.appendChild(tc);p.appendChild(document.createTextNode(c.text));p.addEventListener('click',function(){video.currentTime=c.s;video.play();});box.appendChild(p);});}
+        function load(l){lang=l;document.querySelectorAll('[data-transcript6]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.transcript6===l?'true':'false');});if(l==='off'){box.style.display='none';return;}box.style.display='';fetch('media/odyssey/ep06-'+l+'.vtt').then(function(r){return r.text();}).then(function(t){cues=parse(t);render();sync();});}
+        function sync(){if(lang==='off'||!cues.length)return;var t=video.currentTime,i=-1;for(var k=0;k<cues.length;k++){if(t>=cues[k].s&&t<cues[k].e){i=k;break;}}if(i===active||i<0)return;if(active>=0&&box.children[active])box.children[active].classList.remove('active');active=i;var el=box.children[i];if(!el)return;el.classList.add('active');if(Date.now()>userHold){box.scrollTop=el.offsetTop-box.offsetTop-box.clientHeight/2+el.clientHeight/2;}}
+        box.addEventListener('wheel',function(){userHold=Date.now()+6000;},{passive:true});
+        box.addEventListener('touchmove',function(){userHold=Date.now()+6000;},{passive:true});
+        video.addEventListener('timeupdate',sync);video.addEventListener('seeked',sync);
+        document.querySelectorAll('[data-transcript6]').forEach(function(b){b.addEventListener('click',function(){load(b.dataset.transcript6);});});
+        for(var i=0;i<video.textTracks.length;i++)video.textTracks[i].mode='disabled';
+        load('vi');
+      })();
+      </script>
+      <p data-lang="vi">Quy mô lãnh thổ thay đổi qua các thời kỳ, qua bản đồ minh họa và những vùng đất, làng quê hình thành theo thời gian.</p>
+      <p data-lang="en">The scale of the territory across the centuries, shown with schematic maps and the lands and villages formed over time.</p>
+
+
+      <h2 data-lang="vi">Tập 7: Con người và phong tục (18:03)</h2>
+      <h2 data-lang="en">Episode 7: People and Customs (18:03)</h2>
+      <video id="odyssey-ep07" class="odyssey-video" controls playsinline preload="none" poster="media/odyssey/ep07-poster.jpg?v=1">
+        <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep07-people-and-customs.mp4?v=1" type="video/mp4">
+        <track kind="subtitles" src="media/odyssey/ep07-vi.vtt" srclang="vi" label="Tiếng Việt">
+        <track kind="subtitles" src="media/odyssey/ep07-en.vtt" srclang="en" label="English">
+      </video>
+      <div class="transcript-bar" role="group" aria-label="Transcript / Bản ghi lời bình">
+        <strong><span data-lang="vi">Bản ghi lời bình</span><span data-lang="en">Transcript</span></strong>
+        <button type="button" data-transcript7="vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-transcript7="en" aria-pressed="false">English</button>
+        <button type="button" data-transcript7="off" aria-pressed="false"><span data-lang="vi">Tắt</span><span data-lang="en">Off</span></button>
+      </div>
+      <div id="odyssey-transcript7" class="transcript" aria-live="off"></div>
+      <script>
+      (function(){
+        var video=document.getElementById('odyssey-ep07'),box=document.getElementById('odyssey-transcript7');
+        var cues=[],lang='vi',active=-1,userHold=0;
+        function parse(t){var out=[],blocks=t.replace(/\r/g,'').split(/\n\n+/);blocks.forEach(function(b){var m=b.match(/(\d+):(\d+):([\d.]+)\s*-->\s*(\d+):(\d+):([\d.]+)[^\n]*\n([\s\S]*)/);if(!m)return;out.push({s:+m[1]*3600+ +m[2]*60+ +m[3],e:+m[4]*3600+ +m[5]*60+ +m[6],text:m[7].replace(/\n/g,' ').trim()});});return out;}
+        function fmt(s){var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x;}
+        function render(){box.innerHTML='';active=-1;cues.forEach(function(c,i){var p=document.createElement('p');var tc=document.createElement('span');tc.className='tc';tc.textContent=fmt(c.s);p.appendChild(tc);p.appendChild(document.createTextNode(c.text));p.addEventListener('click',function(){video.currentTime=c.s;video.play();});box.appendChild(p);});}
+        function load(l){lang=l;document.querySelectorAll('[data-transcript7]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.transcript7===l?'true':'false');});if(l==='off'){box.style.display='none';return;}box.style.display='';fetch('media/odyssey/ep07-'+l+'.vtt').then(function(r){return r.text();}).then(function(t){cues=parse(t);render();sync();});}
+        function sync(){if(lang==='off'||!cues.length)return;var t=video.currentTime,i=-1;for(var k=0;k<cues.length;k++){if(t>=cues[k].s&&t<cues[k].e){i=k;break;}}if(i===active||i<0)return;if(active>=0&&box.children[active])box.children[active].classList.remove('active');active=i;var el=box.children[i];if(!el)return;el.classList.add('active');if(Date.now()>userHold){box.scrollTop=el.offsetTop-box.offsetTop-box.clientHeight/2+el.clientHeight/2;}}
+        box.addEventListener('wheel',function(){userHold=Date.now()+6000;},{passive:true});
+        box.addEventListener('touchmove',function(){userHold=Date.now()+6000;},{passive:true});
+        video.addEventListener('timeupdate',sync);video.addEventListener('seeked',sync);
+        document.querySelectorAll('[data-transcript7]').forEach(function(b){b.addEventListener('click',function(){load(b.dataset.transcript7);});});
+        for(var i=0;i<video.textTracks.length;i++)video.textTracks[i].mode='disabled';
+        load('vi');
+      })();
+      </script>
+      <p data-lang="vi">Lễ hội, tín ngưỡng, nghề thủ công và đời sống làng quê: những phong tục gắn kết cộng đồng.</p>
+      <p data-lang="en">Festivals, beliefs, crafts and village life: the customs that bind communities together.</p>
+
+
+      <h2 data-lang="vi">Tập 8: Ẩm thực ba miền (18:34)</h2>
+      <h2 data-lang="en">Episode 8: Food of Three Regions (18:34)</h2>
+      <video id="odyssey-ep08" class="odyssey-video" controls playsinline preload="none" poster="media/odyssey/ep08-poster.jpg?v=1">
+        <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep08-food-of-three-regions.mp4?v=1" type="video/mp4">
+        <track kind="subtitles" src="media/odyssey/ep08-vi.vtt" srclang="vi" label="Tiếng Việt">
+        <track kind="subtitles" src="media/odyssey/ep08-en.vtt" srclang="en" label="English">
+      </video>
+      <div class="transcript-bar" role="group" aria-label="Transcript / Bản ghi lời bình">
+        <strong><span data-lang="vi">Bản ghi lời bình</span><span data-lang="en">Transcript</span></strong>
+        <button type="button" data-transcript8="vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-transcript8="en" aria-pressed="false">English</button>
+        <button type="button" data-transcript8="off" aria-pressed="false"><span data-lang="vi">Tắt</span><span data-lang="en">Off</span></button>
+      </div>
+      <div id="odyssey-transcript8" class="transcript" aria-live="off"></div>
+      <script>
+      (function(){
+        var video=document.getElementById('odyssey-ep08'),box=document.getElementById('odyssey-transcript8');
+        var cues=[],lang='vi',active=-1,userHold=0;
+        function parse(t){var out=[],blocks=t.replace(/\r/g,'').split(/\n\n+/);blocks.forEach(function(b){var m=b.match(/(\d+):(\d+):([\d.]+)\s*-->\s*(\d+):(\d+):([\d.]+)[^\n]*\n([\s\S]*)/);if(!m)return;out.push({s:+m[1]*3600+ +m[2]*60+ +m[3],e:+m[4]*3600+ +m[5]*60+ +m[6],text:m[7].replace(/\n/g,' ').trim()});});return out;}
+        function fmt(s){var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x;}
+        function render(){box.innerHTML='';active=-1;cues.forEach(function(c,i){var p=document.createElement('p');var tc=document.createElement('span');tc.className='tc';tc.textContent=fmt(c.s);p.appendChild(tc);p.appendChild(document.createTextNode(c.text));p.addEventListener('click',function(){video.currentTime=c.s;video.play();});box.appendChild(p);});}
+        function load(l){lang=l;document.querySelectorAll('[data-transcript8]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.transcript8===l?'true':'false');});if(l==='off'){box.style.display='none';return;}box.style.display='';fetch('media/odyssey/ep08-'+l+'.vtt').then(function(r){return r.text();}).then(function(t){cues=parse(t);render();sync();});}
+        function sync(){if(lang==='off'||!cues.length)return;var t=video.currentTime,i=-1;for(var k=0;k<cues.length;k++){if(t>=cues[k].s&&t<cues[k].e){i=k;break;}}if(i===active||i<0)return;if(active>=0&&box.children[active])box.children[active].classList.remove('active');active=i;var el=box.children[i];if(!el)return;el.classList.add('active');if(Date.now()>userHold){box.scrollTop=el.offsetTop-box.offsetTop-box.clientHeight/2+el.clientHeight/2;}}
+        box.addEventListener('wheel',function(){userHold=Date.now()+6000;},{passive:true});
+        box.addEventListener('touchmove',function(){userHold=Date.now()+6000;},{passive:true});
+        video.addEventListener('timeupdate',sync);video.addEventListener('seeked',sync);
+        document.querySelectorAll('[data-transcript8]').forEach(function(b){b.addEventListener('click',function(){load(b.dataset.transcript8);});});
+        for(var i=0;i<video.textTracks.length;i++)video.textTracks[i].mode='disabled';
+        load('vi');
+      })();
+      </script>
+      <p data-lang="vi">Hương vị Bắc, Trung, Nam: món ăn, chợ quê và bàn ăn gia đình qua ba miền đất nước.</p>
+      <p data-lang="en">The flavours of the north, centre and south: dishes, village markets and the family table across three regions.</p>
+
       <div data-lang="vi">
         <h2>Các tập tiếp theo</h2>
         <div class="ep-grid">
-          <div class="ep-card"><h3>Tập 5: Đồng bằng sông Cửu Long</h3><p>Kênh rạch, chợ nổi, vườn cây và mùa nước nổi. Đang sản xuất.</p></div>
-          <div class="ep-card"><h3>Tập 6: Lãnh thổ qua thời gian</h3><p>Quy mô lãnh thổ thay đổi qua các thời kỳ, qua bản đồ minh họa. Đang sản xuất.</p></div>
-          <div class="ep-card"><h3>Tập 7: Con người và phong tục</h3><p>Lễ hội, tín ngưỡng, nghề thủ công và đời sống làng quê. Đang sản xuất.</p></div>
-          <div class="ep-card"><h3>Tập 8: Ẩm thực ba miền</h3><p>Hương vị Bắc, Trung, Nam. Đang sản xuất.</p></div>
         </div>
         <p>Mỗi tập mới sẽ được đăng tại trang này ngay khi hoàn thành kiểm tra chất lượng.</p>
       </div>
       <div data-lang="en">
         <h2>Coming episodes</h2>
         <div class="ep-grid">
-          <div class="ep-card"><h3>Episode 5: The Mekong Delta</h3><p>Canals, floating markets, orchards and the flood season. In production.</p></div>
-          <div class="ep-card"><h3>Episode 6: Territory Over Time</h3><p>The scale of the territory across the centuries, shown with schematic maps. In production.</p></div>
-          <div class="ep-card"><h3>Episode 7: People and Customs</h3><p>Festivals, beliefs, crafts and village life. In production.</p></div>
-          <div class="ep-card"><h3>Episode 8: Food of Three Regions</h3><p>The flavours of the north, centre and south. In production.</p></div>
         </div>
         <p>Each new episode will be published on this page as soon as it passes quality checks.</p>
       </div>
