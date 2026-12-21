@@ -101,10 +101,44 @@
       <p data-lang="vi">Từ vùng núi phía bắc xuống mũi Cà Mau: hai đồng bằng lớn, dãy Trường Sơn, dải bờ biển dài hơn 3.260 km và những hòn đảo gần bờ. Địa lý là người dẫn đường — sông ngòi, làng quê, phố thị và biển cả kể câu chuyện về một quê hương hình thành qua nhiều thế kỷ.</p>
       <p data-lang="en">From the northern mountains to Cape Ca Mau: two great deltas, the Truong Son range, a coastline of more than 3,260 km and the nearshore islands. Geography is the guide — rivers, villages, towns and the sea tell the story of a homeland formed over many centuries.</p>
 
+
+      <h2 data-lang="vi">Tập 2: Sông Hồng (17:59)</h2>
+      <h2 data-lang="en">Episode 2: The Red River (17:59)</h2>
+      <video id="odyssey-ep02" class="odyssey-video" controls playsinline preload="none" poster="media/odyssey/ep02-poster.jpg?v=1">
+        <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep02-red-river.mp4?v=1" type="video/mp4">
+        <track kind="subtitles" src="media/odyssey/ep02-vi.vtt" srclang="vi" label="Tiếng Việt">
+        <track kind="subtitles" src="media/odyssey/ep02-en.vtt" srclang="en" label="English">
+      </video>
+      <div class="transcript-bar" role="group" aria-label="Transcript / Bản ghi lời bình">
+        <strong><span data-lang="vi">Bản ghi lời bình</span><span data-lang="en">Transcript</span></strong>
+        <button type="button" data-transcript2="vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-transcript2="en" aria-pressed="false">English</button>
+        <button type="button" data-transcript2="off" aria-pressed="false"><span data-lang="vi">Tắt</span><span data-lang="en">Off</span></button>
+      </div>
+      <div id="odyssey-transcript2" class="transcript" aria-live="off"></div>
+      <script>
+      (function(){
+        var video=document.getElementById('odyssey-ep02'),box=document.getElementById('odyssey-transcript2');
+        var cues=[],lang='vi',active=-1,userHold=0;
+        function parse(t){var out=[],blocks=t.replace(/\r/g,'').split(/\n\n+/);blocks.forEach(function(b){var m=b.match(/(\d+):(\d+):([\d.]+)\s*-->\s*(\d+):(\d+):([\d.]+)[^\n]*\n([\s\S]*)/);if(!m)return;out.push({s:+m[1]*3600+ +m[2]*60+ +m[3],e:+m[4]*3600+ +m[5]*60+ +m[6],text:m[7].replace(/\n/g,' ').trim()});});return out;}
+        function fmt(s){var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x;}
+        function render(){box.innerHTML='';active=-1;cues.forEach(function(c,i){var p=document.createElement('p');var tc=document.createElement('span');tc.className='tc';tc.textContent=fmt(c.s);p.appendChild(tc);p.appendChild(document.createTextNode(c.text));p.addEventListener('click',function(){video.currentTime=c.s;video.play();});box.appendChild(p);});}
+        function load(l){lang=l;document.querySelectorAll('[data-transcript2]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.transcript2===l?'true':'false');});if(l==='off'){box.style.display='none';return;}box.style.display='';fetch('media/odyssey/ep02-'+l+'.vtt').then(function(r){return r.text();}).then(function(t){cues=parse(t);render();sync();});}
+        function sync(){if(lang==='off'||!cues.length)return;var t=video.currentTime,i=-1;for(var k=0;k<cues.length;k++){if(t>=cues[k].s&&t<cues[k].e){i=k;break;}}if(i===active||i<0)return;if(active>=0&&box.children[active])box.children[active].classList.remove('active');active=i;var el=box.children[i];if(!el)return;el.classList.add('active');if(Date.now()>userHold){box.scrollTop=el.offsetTop-box.offsetTop-box.clientHeight/2+el.clientHeight/2;}}
+        box.addEventListener('wheel',function(){userHold=Date.now()+6000;},{passive:true});
+        box.addEventListener('touchmove',function(){userHold=Date.now()+6000;},{passive:true});
+        video.addEventListener('timeupdate',sync);video.addEventListener('seeked',sync);
+        document.querySelectorAll('[data-transcript2]').forEach(function(b){b.addEventListener('click',function(){load(b.dataset.transcript2);});});
+        for(var i=0;i<video.textTracks.length;i++)video.textTracks[i].mode='disabled';
+        load('vi');
+      })();
+      </script>
+      <p data-lang="vi">Từ thượng nguồn vùng núi xuống cửa biển: phù sa đỏ, đê điều, làng nghề, Thăng Long – Hà Nội và đời sống châu thổ theo nhịp mùa nước.</p>
+      <p data-lang="en">From the mountain headwaters to the river mouth: red silt, dikes, craft villages, Thang Long – Hanoi and delta life following the rhythm of the seasons.</p>
+
       <div data-lang="vi">
         <h2>Các tập tiếp theo</h2>
         <div class="ep-grid">
-          <div class="ep-card"><h3>Tập 2: Sông Hồng</h3><p>Đồng bằng châu thổ, đê điều, làng nghề và Thăng Long – Hà Nội. Đang sản xuất.</p></div>
           <div class="ep-card"><h3>Tập 3: Dải đất miền Trung</h3><p>Bờ biển hẹp, đèo Hải Vân, Huế và Hội An. Đang sản xuất.</p></div>
           <div class="ep-card"><h3>Tập 4: Cao nguyên</h3><p>Tây Nguyên, cồng chiêng, cà phê và những buôn làng. Đang sản xuất.</p></div>
           <div class="ep-card"><h3>Tập 5: Đồng bằng sông Cửu Long</h3><p>Kênh rạch, chợ nổi, vườn cây và mùa nước nổi. Đang sản xuất.</p></div>
@@ -117,7 +151,6 @@
       <div data-lang="en">
         <h2>Coming episodes</h2>
         <div class="ep-grid">
-          <div class="ep-card"><h3>Episode 2: The Red River</h3><p>The delta, its dikes, craft villages and Thang Long – Hanoi. In production.</p></div>
           <div class="ep-card"><h3>Episode 3: The Central Coast</h3><p>The narrow coast, Hai Van Pass, Hue and Hoi An. In production.</p></div>
           <div class="ep-card"><h3>Episode 4: The Highlands</h3><p>The Central Highlands, gongs, coffee and village life. In production.</p></div>
           <div class="ep-card"><h3>Episode 5: The Mekong Delta</h3><p>Canals, floating markets, orchards and the flood season. In production.</p></div>
