@@ -1478,51 +1478,6 @@ window.ARCHIVE_AUDIOPHILE = {
       "originalTitle": "Album Pop, Soft Rock, Ballad...HAY...DIVA**, mình Up gửi các bạn **nghe...yêu thương...da diết...: Celine Dion - My Love Ultimate Essential Collection 2CD"
     },
     {
-      "id": "nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470",
-      "title": "Nhạc Đám Ma Miền Bắc – Việt-Nam (Arion)",
-      "creator": "Various Artists",
-      "year": "",
-      "note": "NHẠC ĐÁM MA -Hàng sưu tầm từ 2021 tặng anh em nghe cho đỡ buồn.",
-      "category": "vietnam-1975",
-      "cover": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/cover.jpg",
-      "item": "https://archive.org/details/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470",
-      "tracks": [
-        {
-          "title": "Track 01",
-          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-01.flac"
-        },
-        {
-          "title": "Track 02",
-          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-02.flac"
-        },
-        {
-          "title": "Track 03",
-          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-03.flac"
-        },
-        {
-          "title": "Track 04",
-          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-04.flac"
-        },
-        {
-          "title": "Track 05",
-          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-05.flac"
-        },
-        {
-          "title": "Track 06",
-          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-06.flac"
-        },
-        {
-          "title": "Track 07",
-          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-07.flac"
-        },
-        {
-          "title": "Track 08",
-          "src": "https://archive.org/download/vn-audiophile-nhac-dam-ma-hang-suu-tam-tu-2021-tang-anh-em-nghe-cho-do-buo-8470/track-08.flac"
-        }
-      ],
-      "originalTitle": "NHẠC ĐÁM MA -Hàng sưu tầm từ 2021 tặng anh em nghe cho đỡ buồn."
-    },
-    {
       "id": "jazz-classical-sampler-hay-linn-records-minh-up-gui-cac-ban",
       "title": "Linn Selektions – The Super Audio Surround Volume",
       "creator": "Various Artists",
