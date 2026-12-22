@@ -18,7 +18,7 @@
   var STORE_KEY = 'mvSpectrum.v1';
   var BANDS = 31, LEVELS = 16;
   var FREQ_LABELS = { 0: '25', 4: '63', 8: '160', 12: '400', 15: '1k', 19: '2.5k', 23: '6.3k', 27: '16k' };
-  var prefs = { on: true, mode: 'stereo', theme: 'classic' }; /* stereo | mirror */
+  var prefs = { on: true, mode: 'stereo', theme: 'ge4030' }; /* default: Kenwood GE-4030 color (Henry Dec 22) */ /* stereo | mirror */
   /* Skins, Winamp/Foobar-inspired: classic hi-fi LED, Winamp, Foobar2000,
      amber VFD (rack units), phosphor cyan. */
   var THEMES = {
@@ -30,9 +30,14 @@
     /* 1990s Kenwood GE-7030: black brushed-metal chassis, glowing
        blue-green VFD, 27-band analyzer, Peak Hold ~0.5s suspending
        the highest spike above each bouncing column. */
-    kenwood:  { name: 'Kenwood GE-7030', bg: '#020a0c', low: '#00d8c8', mid: '#2ff2d8', high: '#b8fff4', peak: '#eafffb', dim: '#07332f', label: '#4fd8c8', bands: 27, peakHoldFrames: 15, vfd: true }
+    kenwood:  { name: 'Kenwood GE-7030', bg: '#020a0c', low: '#00d8c8', mid: '#2ff2d8', high: '#b8fff4', peak: '#eafffb', dim: '#07332f', label: '#4fd8c8', bands: 27, peakHoldFrames: 15, vfd: true },
+    /* Kenwood GE-4030 (video 8TMxzAAiz54): dual 7-band L/R displays,
+       icy white / pale blue-white segmented columns on pure black,
+       floating white Peak Hold cap above each column (~0.5s),
+       tiny red indicator at the top of the scale. */
+    ge4030:   { name: 'Kenwood GE-4030', bg: '#010203', low: '#e8f2ff', mid: '#ffffff', high: '#ff2a1e', peak: '#ffffff', dim: '#161d26', label: '#cfe3f5', bands: 7, levels: 20, peakHoldFrames: 15, vfd: true, ge4030: true, dbText: 'GE-4030 · dual 7-band · PEAK HOLD', freqLabels: ['60','150','400','1k','2.4k','6k','15k'] }
   };
-  var THEME_ORDER = ['classic', 'kenwood', 'winamp', 'foobar', 'amber', 'phosphor'];
+  var THEME_ORDER = ['ge4030', 'kenwood', 'classic', 'winamp', 'foobar', 'amber', 'phosphor'];
   try {
     var saved = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
     if (saved && typeof saved.on === 'boolean') prefs.on = saved.on;
@@ -62,6 +67,11 @@
       '.mv-spec.mv-spec-kenwood .mv-spec-btn{background:linear-gradient(180deg,#34383b,#141617);color:#9ff5e8;border:1px solid #4a5054;border-radius:3px;box-shadow:0 2px 0 #000,inset 0 1px 0 rgba(255,255,255,.25);letter-spacing:.08em;text-transform:uppercase}' +
       '.mv-spec.mv-spec-kenwood .mv-spec-btn:active{transform:translateY(1px);box-shadow:0 1px 0 #000}' +
       '.mv-spec.mv-spec-kenwood .mv-spec-btn[aria-pressed="true"]{background:#07332f;color:#eafffb;border-color:#00d8c8;text-shadow:0 0 6px rgba(0,216,200,.9)}' +
+      '.mv-spec.mv-spec-ge4030{background:linear-gradient(180deg,#26282a,#0c0d0e 20%,#000 55%,#141617);border:1px solid #33373b;border-radius:6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 30px rgba(210,230,255,.10),0 3px 12px rgba(0,0,0,.65);color:#cfe3f5}' +
+      '.mv-spec.mv-spec-ge4030 .mv-spec-title{color:#fff;letter-spacing:.22em;text-shadow:0 0 8px rgba(220,238,255,.95)}' +
+      '.mv-spec.mv-spec-ge4030 .mv-spec-btn{background:linear-gradient(180deg,#2e3134,#101112);color:#e8f2ff;border:1px solid #454b51;border-radius:3px;box-shadow:0 2px 0 #000,inset 0 1px 0 rgba(255,255,255,.22);letter-spacing:.08em;text-transform:uppercase}' +
+      '.mv-spec.mv-spec-ge4030 .mv-spec-btn:active{transform:translateY(1px);box-shadow:0 1px 0 #000}' +
+      '.mv-spec.mv-spec-ge4030 .mv-spec-btn[aria-pressed="true"]{background:#1a2634;color:#fff;border-color:#e8f2ff;text-shadow:0 0 6px rgba(220,238,255,.95)}' +
       '@media (max-width:560px){.mv-spec canvas{height:160px}}';
     var s = document.createElement('style'); s.textContent = css;
     document.head.appendChild(s);
@@ -111,9 +121,10 @@
       btnMode.setAttribute('aria-pressed', prefs.mode === 'mirror' ? 'true' : 'false');
       el.classList.toggle('mv-spec-off', !prefs.on);
       var th = THEMES[prefs.theme];
-      el.classList.toggle('mv-spec-kenwood', !!th.vfd);
+      el.classList.toggle('mv-spec-kenwood', !!th.vfd && !th.ge4030);
+      el.classList.toggle('mv-spec-ge4030', !!th.ge4030);
       var db = el.querySelector('[data-spec-db]');
-      if (db) db.textContent = th.vfd ? 'GE-7030 · 27-band VFD · PEAK HOLD' : '31-band · L/R · dB';
+      if (db) db.textContent = th.dbText || (th.vfd ? 'GE-7030 · 27-band VFD · PEAK HOLD' : '31-band · L/R · dB');
     }
     btnToggle.addEventListener('click', function () {
       prefs.on = !prefs.on; savePrefs(); syncButtons(); kick();
@@ -173,19 +184,20 @@
       var bands = th0.bands || BANDS;
       var gap = Math.max(1, w * 0.004);
       var bw = (w - gap * (bands - 1)) / bands;
+      var levels = th0.levels || LEVELS;
       var segGap = Math.max(1, rowH * 0.045);
-      var segH = (rowH - segGap * (LEVELS - 1)) / LEVELS;
+      var segH = (rowH - segGap * (levels - 1)) / levels;
       for (var b = 0; b < bands; b++) {
         var srcB = Math.floor(b * BANDS / bands);
         var v = vals[srcB];
         if (v >= peaks[ch][b]) { peaks[ch][b] = v; peakHold[ch][b] = th0.peakHoldFrames || 15 /* ~0.5s at 30fps, all skins */; }
         else if (peakHold[ch][b] > 0) peakHold[ch][b]--;
         else peaks[ch][b] = Math.max(v, peaks[ch][b] - 0.012);
-        var lit = Math.round(v * LEVELS);
-        var peakSeg = Math.min(LEVELS - 1, Math.round(peaks[ch][b] * LEVELS));
+        var lit = Math.round(v * levels);
+        var peakSeg = Math.min(levels - 1, Math.round(peaks[ch][b] * levels));
         var x = x0 + b * (bw + gap);
-        for (var sIdx = 0; sIdx < LEVELS; sIdx++) {
-          var frac = sIdx / (LEVELS - 1);
+        for (var sIdx = 0; sIdx < levels; sIdx++) {
+          var frac = sIdx / (levels - 1);
           var y = mirrored
             ? yBase + sIdx * (segH + segGap)
             : yBase - (sIdx + 1) * segH - sIdx * segGap;
@@ -194,7 +206,7 @@
             ctx2d.fillStyle = frac > 0.86 ? th.high : (frac > 0.66 ? th.mid : th.low);
             ctx2d.globalAlpha = 0.55 + frac * 0.45;
           } else if (sIdx === peakSeg && peaks[ch][b] > 0.03) {
-            ctx2d.fillStyle = frac > 0.86 ? th.high : th.peak;
+            ctx2d.fillStyle = (frac > 0.86 && !th.ge4030) ? th.high : th.peak;
             ctx2d.globalAlpha = 0.95;
           } else {
             ctx2d.fillStyle = th.dim;
@@ -244,10 +256,12 @@
       ctx2d.fillStyle = THEMES[prefs.theme].label; ctx2d.globalAlpha = 0.75;
       var bands = THEMES[prefs.theme].bands || BANDS;
       var gap = Math.max(1, plotW * 0.004), bw = (plotW - gap * (bands - 1)) / bands;
+      var fl = THEMES[prefs.theme].freqLabels;
       for (var b = 0; b < bands; b++) {
-        if (!FREQ_LABELS[Math.floor(b * BANDS / bands)]) continue;
+        var lab = fl ? fl[b] : FREQ_LABELS[Math.floor(b * BANDS / bands)];
+        if (!lab) continue;
         var x = sideW + b * (bw + gap);
-        ctx2d.fillText(FREQ_LABELS[Math.floor(b * BANDS / bands)], x, H - 2 * dpr);
+        ctx2d.fillText(lab, x, H - 2 * dpr);
       }
       if (!src) {
         ctx2d.fillStyle = 'rgba(159,216,180,.65)';
