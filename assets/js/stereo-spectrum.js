@@ -62,6 +62,8 @@
       '.mv-spec-btn[aria-pressed="true"]{background:#12351f;color:#d8ffe4;border-color:#2f7a4a}' +
       '.mv-spec canvas{display:block;width:100%;height:200px}' +
       '.mv-spec.mv-spec-off canvas{display:none}' +
+      '.mv-spec-check{display:inline-flex;align-items:center;gap:4px;cursor:pointer;font-size:11px;min-height:26px}' +
+      '.mv-spec-check input{width:16px;height:16px;accent-color:#2f7a4a;cursor:pointer;margin:0}' +
       '.mv-spec.mv-spec-kenwood{background:linear-gradient(180deg,#2a2d2f,#111314 18%,#050707 55%,#171a1b);border:1px solid #3a3f42;border-radius:6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 0 28px rgba(0,216,200,.14),0 3px 12px rgba(0,0,0,.6);color:#4fd8c8}' +
       '.mv-spec.mv-spec-kenwood .mv-spec-title{color:#b8fff4;letter-spacing:.22em;text-shadow:0 0 8px rgba(0,216,200,.9)}' +
       '.mv-spec.mv-spec-kenwood .mv-spec-btn{background:linear-gradient(180deg,#34383b,#141617);color:#9ff5e8;border:1px solid #4a5054;border-radius:3px;box-shadow:0 2px 0 #000,inset 0 1px 0 rgba(255,255,255,.25);letter-spacing:.08em;text-transform:uppercase}' +
@@ -99,7 +101,7 @@
       '<span class="mv-spec-db" data-spec-db>31-band · L/R · dB</span><span class="mv-spec-spacer"></span>' +
       '<button type="button" class="mv-spec-btn" data-spec-theme aria-label="Spectrum skin"></button>' +
       '<button type="button" class="mv-spec-btn" data-spec-mode aria-label="Spectrum mode"></button>' +
-      '<button type="button" class="mv-spec-btn" data-spec-toggle aria-label="Toggle spectrum display"></button></div>' +
+      '<label class="mv-spec-check"><input type="checkbox" data-spec-toggle aria-label="Show spectrum display">✓ Spectrum</label></div>' +
       '<canvas role="img" aria-label="Stereo spectrum analyzer"></canvas>';
     var canvas = el.querySelector('canvas');
     var ctx2d = canvas.getContext('2d');
@@ -114,8 +116,7 @@
     var freqData = [null, null], binsCache = null, binsKey = '';
 
     function syncButtons() {
-      btnToggle.textContent = prefs.on ? 'On · Bật' : 'Off · Tắt';
-      btnToggle.setAttribute('aria-pressed', prefs.on ? 'true' : 'false');
+      btnToggle.checked = prefs.on; /* checkbox toggle, remembered */
       btnTheme.textContent = THEMES[prefs.theme].name;
       btnMode.textContent = prefs.mode === 'stereo' ? 'Stereo L/R' : 'Mirror';
       btnMode.setAttribute('aria-pressed', prefs.mode === 'mirror' ? 'true' : 'false');
@@ -126,8 +127,8 @@
       var db = el.querySelector('[data-spec-db]');
       if (db) db.textContent = th.dbText || (th.vfd ? 'GE-7030 · 27-band VFD · PEAK HOLD' : '31-band · L/R · dB');
     }
-    btnToggle.addEventListener('click', function () {
-      prefs.on = !prefs.on; savePrefs(); syncButtons(); kick();
+    btnToggle.addEventListener('change', function () {
+      prefs.on = btnToggle.checked; savePrefs(); syncButtons(); kick(); try{window.dispatchEvent(new Event('mv-spec-prefs'));}catch(e){}
     });
     btnMode.addEventListener('click', function () {
       prefs.mode = prefs.mode === 'stereo' ? 'mirror' : 'stereo';
@@ -147,6 +148,7 @@
     }
     function onVis() { kick(); }
     document.addEventListener('visibilitychange', onVis);
+    window.addEventListener('mv-spec-prefs', function(){syncButtons();kick();});
 
     function resize() {
       var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
