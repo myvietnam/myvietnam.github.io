@@ -26,9 +26,13 @@
     winamp:   { name: 'Winamp',   bg: '#0a0a18', low: '#00e676', mid: '#ffee58', high: '#ff1744', peak: '#ffffff', dim: '#1a1a3a', label: '#8e9bff' },
     foobar:   { name: 'Foobar',   bg: '#101418', low: '#3d9bdc', mid: '#7cc4f5', high: '#d6efff', peak: '#ffffff', dim: '#1c2a36', label: '#7fa6c4' },
     amber:    { name: 'Amber VFD',bg: '#140c02', low: '#ff9f1a', mid: '#ffc53d', high: '#ff5a1f', peak: '#ffe9b8', dim: '#38240a', label: '#d8a860' },
-    phosphor: { name: 'Phosphor', bg: '#02100f', low: '#00e5cc', mid: '#5ff2e0', high: '#d8fff8', peak: '#ffffff', dim: '#0a2e2a', label: '#5fb8ac' }
+    phosphor: { name: 'Phosphor', bg: '#02100f', low: '#00e5cc', mid: '#5ff2e0', high: '#d8fff8', peak: '#ffffff', dim: '#0a2e2a', label: '#5fb8ac' },
+    /* 1990s Kenwood GE-7030: black brushed-metal chassis, glowing
+       blue-green VFD, 27-band analyzer, Peak Hold ~0.5s suspending
+       the highest spike above each bouncing column. */
+    kenwood:  { name: 'Kenwood GE-7030', bg: '#020a0c', low: '#00d8c8', mid: '#2ff2d8', high: '#b8fff4', peak: '#eafffb', dim: '#07332f', label: '#4fd8c8', bands: 27, peakHoldFrames: 15, vfd: true }
   };
-  var THEME_ORDER = ['classic', 'winamp', 'foobar', 'amber', 'phosphor'];
+  var THEME_ORDER = ['classic', 'kenwood', 'winamp', 'foobar', 'amber', 'phosphor'];
   try {
     var saved = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
     if (saved && typeof saved.on === 'boolean') prefs.on = saved.on;
@@ -53,6 +57,11 @@
       '.mv-spec-btn[aria-pressed="true"]{background:#12351f;color:#d8ffe4;border-color:#2f7a4a}' +
       '.mv-spec canvas{display:block;width:100%;height:118px}' +
       '.mv-spec.mv-spec-off canvas{display:none}' +
+      '.mv-spec.mv-spec-kenwood{background:linear-gradient(180deg,#2a2d2f,#111314 18%,#050707 55%,#171a1b);border:1px solid #3a3f42;border-radius:6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 0 28px rgba(0,216,200,.14),0 3px 12px rgba(0,0,0,.6);color:#4fd8c8}' +
+      '.mv-spec.mv-spec-kenwood .mv-spec-title{color:#b8fff4;letter-spacing:.22em;text-shadow:0 0 8px rgba(0,216,200,.9)}' +
+      '.mv-spec.mv-spec-kenwood .mv-spec-btn{background:linear-gradient(180deg,#34383b,#141617);color:#9ff5e8;border:1px solid #4a5054;border-radius:3px;box-shadow:0 2px 0 #000,inset 0 1px 0 rgba(255,255,255,.25);letter-spacing:.08em;text-transform:uppercase}' +
+      '.mv-spec.mv-spec-kenwood .mv-spec-btn:active{transform:translateY(1px);box-shadow:0 1px 0 #000}' +
+      '.mv-spec.mv-spec-kenwood .mv-spec-btn[aria-pressed="true"]{background:#07332f;color:#eafffb;border-color:#00d8c8;text-shadow:0 0 6px rgba(0,216,200,.9)}' +
       '@media (max-width:560px){.mv-spec canvas{height:96px}}';
     var s = document.createElement('style'); s.textContent = css;
     document.head.appendChild(s);
@@ -77,7 +86,7 @@
     el.classList.add('mv-spec');
     el.innerHTML =
       '<div class="mv-spec-head"><span class="mv-spec-title">' + (opts.label || 'Spectrum · Phổ âm') + '</span>' +
-      '<span class="mv-spec-db">31-band · L/R · dB</span><span class="mv-spec-spacer"></span>' +
+      '<span class="mv-spec-db" data-spec-db>31-band · L/R · dB</span><span class="mv-spec-spacer"></span>' +
       '<button type="button" class="mv-spec-btn" data-spec-theme aria-label="Spectrum skin"></button>' +
       '<button type="button" class="mv-spec-btn" data-spec-mode aria-label="Spectrum mode"></button>' +
       '<button type="button" class="mv-spec-btn" data-spec-toggle aria-label="Toggle spectrum display"></button></div>' +
@@ -101,6 +110,10 @@
       btnMode.textContent = prefs.mode === 'stereo' ? 'Stereo L/R' : 'Mirror';
       btnMode.setAttribute('aria-pressed', prefs.mode === 'mirror' ? 'true' : 'false');
       el.classList.toggle('mv-spec-off', !prefs.on);
+      var th = THEMES[prefs.theme];
+      el.classList.toggle('mv-spec-kenwood', !!th.vfd);
+      var db = el.querySelector('[data-spec-db]');
+      if (db) db.textContent = th.vfd ? 'GE-7030 · 27-band VFD · PEAK HOLD' : '31-band · L/R · dB';
     }
     btnToggle.addEventListener('click', function () {
       prefs.on = !prefs.on; savePrefs(); syncButtons(); kick();
@@ -156,13 +169,16 @@
     }
 
     function drawRow(vals, ch, x0, yBase, w, rowH, mirrored) {
+      var th0 = THEMES[prefs.theme];
+      var bands = th0.bands || BANDS;
       var gap = Math.max(1, w * 0.004);
-      var bw = (w - gap * (BANDS - 1)) / BANDS;
+      var bw = (w - gap * (bands - 1)) / bands;
       var segGap = Math.max(1, rowH * 0.045);
       var segH = (rowH - segGap * (LEVELS - 1)) / LEVELS;
-      for (var b = 0; b < BANDS; b++) {
-        var v = vals[b];
-        if (v >= peaks[ch][b]) { peaks[ch][b] = v; peakHold[ch][b] = 28; }
+      for (var b = 0; b < bands; b++) {
+        var srcB = Math.floor(b * BANDS / bands);
+        var v = vals[srcB];
+        if (v >= peaks[ch][b]) { peaks[ch][b] = v; peakHold[ch][b] = th0.peakHoldFrames || 15 /* ~0.5s at 30fps, all skins */; }
         else if (peakHold[ch][b] > 0) peakHold[ch][b]--;
         else peaks[ch][b] = Math.max(v, peaks[ch][b] - 0.012);
         var lit = Math.round(v * LEVELS);
@@ -184,7 +200,8 @@
             ctx2d.fillStyle = th.dim;
             ctx2d.globalAlpha = 0.5;
           }
-          ctx2d.fillRect(x, y, bw, segH);
+          if (th.vfd && (sIdx < lit || sIdx === peakSeg)) { ctx2d.shadowColor = th.low; ctx2d.shadowBlur = 6; } else ctx2d.shadowBlur = 0;
+          ctx2d.fillRect(x, y, bw, segH); ctx2d.shadowBlur = 0;
         }
       }
       ctx2d.globalAlpha = 1;
@@ -225,11 +242,12 @@
       }
       /* Frequency labels */
       ctx2d.fillStyle = THEMES[prefs.theme].label; ctx2d.globalAlpha = 0.75;
-      var gap = Math.max(1, plotW * 0.004), bw = (plotW - gap * (BANDS - 1)) / BANDS;
-      for (var b = 0; b < BANDS; b++) {
-        if (!FREQ_LABELS[b]) continue;
+      var bands = THEMES[prefs.theme].bands || BANDS;
+      var gap = Math.max(1, plotW * 0.004), bw = (plotW - gap * (bands - 1)) / bands;
+      for (var b = 0; b < bands; b++) {
+        if (!FREQ_LABELS[Math.floor(b * BANDS / bands)]) continue;
         var x = sideW + b * (bw + gap);
-        ctx2d.fillText(FREQ_LABELS[b], x, H - 2 * dpr);
+        ctx2d.fillText(FREQ_LABELS[Math.floor(b * BANDS / bands)], x, H - 2 * dpr);
       }
       if (!src) {
         ctx2d.fillStyle = 'rgba(159,216,180,.65)';
