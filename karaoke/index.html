@@ -347,6 +347,7 @@
       <span id="time-now">0:00</span> / <span id="time-total">0:00</span>
       <label>🔊 <input id="vol" type="range" min="0" max="1" step="0.05" value="0.9" aria-label="Âm lượng"></label>
     </div>
+    <div id="karaoke-spectrum"></div>
     <div class="keytempo" role="group" aria-label="Tone và tốc độ">
       <span>🎚 Tone · Key:</span>
       <span id="key-btns">
@@ -2675,6 +2676,59 @@ function maybeResumeLast() {
       /* a phone tried a wrong/old code — nothing to do on the TV side */
     } else {
       setStatus('Điều khiển từ xa mất kết nối — tải lại trang để thử lại. / Remote lost connection — reload the page to retry.');
+    }
+  });
+})();
+</script>
+<script src="../assets/js/stereo-spectrum.js?v=1"></script>
+<script>
+/* Stereo spectrum display (31-band LED, L/R). All karaoke media is
+   archive.org (CORS *), so routing through Web Audio is safe; YouTube
+   embeds cannot be analysed and show the idle display. */
+(function () {
+  var audioEl = document.getElementById('audio');
+  var videoEl = document.getElementById('stage-video');
+  var mountEl = document.getElementById('karaoke-spectrum');
+  if (!audioEl || !videoEl || !mountEl || !window.MVSpectrum) return;
+  audioEl.crossOrigin = 'anonymous';
+  videoEl.crossOrigin = 'anonymous';
+  var ctx = null, anL = null, anR = null, routed = {};
+  function corsSafe(el) {
+    try {
+      var u = new URL(el.currentSrc || el.src, location.href);
+      return u.origin === location.origin || u.hostname === 'archive.org' || /\.archive\.org$/.test(u.hostname);
+    } catch (e) { return false; }
+  }
+  function route(el) {
+    if (routed[el.id] || !corsSafe(el)) return;
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    try {
+      if (!ctx) {
+        ctx = new AC();
+        var splitter = ctx.createChannelSplitter(2);
+        anL = ctx.createAnalyser(); anL.fftSize = 2048; anL.smoothingTimeConstant = 0.72;
+        anR = ctx.createAnalyser(); anR.fftSize = 2048; anR.smoothingTimeConstant = 0.72;
+        splitter.connect(anL, 0); splitter.connect(anR, 1);
+        ctx.__splitter = splitter;
+      }
+      var src = ctx.createMediaElementSource(el);
+      src.connect(ctx.destination);
+      src.connect(ctx.__splitter);
+      routed[el.id] = true;
+    } catch (e) { /* leave element unrouted: playback untouched */ }
+    if (ctx && ctx.state === 'suspended') { var pr = ctx.resume(); if (pr && pr.catch) pr.catch(function () {}); }
+  }
+  [audioEl, videoEl].forEach(function (el) {
+    el.addEventListener('play', function () { route(el); });
+  });
+  window.MVSpectrum.mount(mountEl, {
+    idleText: '— play a song · phát một bài (YouTube: no signal) —',
+    getSource: function () {
+      var yt = document.getElementById('stage-yt');
+      if (yt && yt.classList.contains('on')) return null;
+      if (!anL || !anR) return null;
+      return { left: anL, right: anR };
     }
   });
 })();

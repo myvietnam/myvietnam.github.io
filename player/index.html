@@ -749,6 +749,7 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <audio id="audio" preload="metadata"></audio>
+    <script src="../assets/js/stereo-spectrum.js?v=1"></script>
     <script>
     'use strict';
     /* ============================================================
@@ -3277,6 +3278,7 @@
     var graphAudio = audio, plainAudio = null;
     graphAudio.crossOrigin = 'anonymous';
     var normCtx = null, normGain = null, normAnalyserK = null, normAnalyserRaw = null;
+    var specAnalyserL = null, specAnalyserR = null;
     var norm = { url: '', energy: 0, windows: 0, peak: 0, gainDb: 0, lastSave: 0, active: false };
     function normEnabled() {
       return typeof uiSettings === 'undefined' || uiSettings.normalizeVolume !== false;
@@ -3329,6 +3331,11 @@
         normAnalyserRaw = normCtx.createAnalyser(); normAnalyserRaw.fftSize = 2048;
         src.connect(shelf); shelf.connect(hp); hp.connect(normAnalyserK);
         src.connect(normAnalyserRaw);
+        /* Stereo spectrum display: split post-limiter signal L/R. */
+        var splitter = normCtx.createChannelSplitter(2);
+        specAnalyserL = normCtx.createAnalyser(); specAnalyserL.fftSize = 2048; specAnalyserL.smoothingTimeConstant = 0.72;
+        specAnalyserR = normCtx.createAnalyser(); specAnalyserR.fftSize = 2048; specAnalyserR.smoothingTimeConstant = 0.72;
+        limiter.connect(splitter); splitter.connect(specAnalyserL, 0); splitter.connect(specAnalyserR, 1);
         return true;
       } catch (e) { normCtx = null; return false; }
     }
@@ -3378,12 +3385,19 @@
         else normGain.gain.setValueAtTime(g, t);
       } catch (e) { normGain.gain.value = g; }
     }
+    function spectrumEnabled() {
+      return !window.MVSpectrum || window.MVSpectrum.prefs().on;
+    }
+    window.mvSpectrumSource = function () {
+      if (!normCtx || !specAnalyserL || audio !== graphAudio) return null;
+      return { left: specAnalyserL, right: specAnalyserR };
+    };
     function normPrepareTrack(url) {
       normCacheSave(); /* persist the track we are leaving */
       norm = { url: url || '', energy: 0, windows: 0, peak: 0, gainDb: 0, lastSave: 0, active: false };
-      if (normEnabled() && url && normCorsOk(url) && ensureNormGraph()) {
+      if ((normEnabled() || spectrumEnabled()) && url && normCorsOk(url) && ensureNormGraph()) {
         useAudioElement(graphAudio);
-        norm.active = true;
+        norm.active = normEnabled();
         normResume();
         var hit = normCacheRead()[normHash(url)];
         /* Cached gain applies immediately; measurement still refines it. */
@@ -3741,6 +3755,7 @@
         '<div class="np-titles"><h2>' + esc(item.title) + '</h2>' +
         (item.sub ? '<p>' + esc(item.sub) + '</p>' : '') +
         '<p class="np-track">' + (player.index + 1) + '/' + item.tracks.length + ' · ' + esc(track.title) + '</p></div>' +
+        '<div id="np-spectrum"></div>' +
         '<div class="seek-wrap"><input type="range" class="seek" id="np-seek" min="0" max="1000" value="0" aria-label="Tua">' +
         '<div class="time-row"><span id="np-cur">0:00</span><span id="np-dur">0:00</span></div></div>' +
         '<div class="transport">' +
@@ -3783,6 +3798,12 @@
           loadTrack(0, true);
         });
       });
+      if (window.__npSpectrum) { window.__npSpectrum.destroy(); window.__npSpectrum = null; }
+      if (window.MVSpectrum && $('#np-spectrum')) {
+        window.__npSpectrum = window.MVSpectrum.mount($('#np-spectrum'), {
+          getSource: function () { return window.mvSpectrumSource ? window.mvSpectrumSource() : null; }
+        });
+      }
       renderNpTools();
       syncSeek();
     }
@@ -4050,7 +4071,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.26';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.27';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
