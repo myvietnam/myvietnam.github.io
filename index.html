@@ -7,6 +7,7 @@
 <meta name="description" content="A bilingual library of Vietnamese culture drawn from six books on identity, archaeology, ancestor worship, religion and Hanoi.">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js" defer></script>
+<style>.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin:20px 0}.doc-card{border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:16px}.doc-card h3{margin:.1em 0 12px;font-size:1.05rem;line-height:1.35}.doc-card video{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px}.doc-card p{font-size:.95rem;line-height:1.6}.doc-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 0;font-size:.9rem}.doc-bar button{padding:5px 12px;border-radius:999px;border:1px solid rgba(128,128,128,.5);background:transparent;color:inherit;cursor:pointer;font:inherit}.doc-bar button[aria-pressed="true"]{background:#b3541e;color:#fff;border-color:#b3541e}.doc-transcript{max-height:220px;overflow-y:auto;border:1px solid rgba(128,128,128,.35);border-radius:10px;padding:8px 14px;margin-top:10px;scroll-behavior:smooth}.doc-transcript p{margin:0;padding:8px;border-radius:8px;cursor:pointer;opacity:.65}.doc-transcript p:hover{opacity:1}.doc-transcript p.active{opacity:1;background:rgba(179,84,30,.14)}.doc-transcript .tc{font-size:.82em;opacity:.7;margin-right:8px}</style>
 </head>
 <body>
 <a class="skip-link" href="#main" data-lang-ui data-lang-ui-vi="Chuyển đến nội dung" data-lang-ui-en="Skip to content">Chuyển đến nội dung</a>
@@ -161,12 +162,12 @@
           <p data-lang="en">The 15-volume History of Vietnam, the Nguyễn Quang A shelf and 30 selected titles, hosted on GitHub Releases.</p>
           <a class="read-more" href="library.html#bo-sach"><span data-lang="vi">Xem bộ sách →</span><span data-lang="en">See the collections →</span></a>
         </article>
-        <article class="card topic-card" data-searchable="video youtube phim tài liệu vietnam on film documentary Heritage Champa ceramics crafts">
+        <article class="card topic-card" data-searchable="video phim tài liệu vietnam on film documentary hành trình dân tộc odyssey sông hồng mekong ẩm thực phong tục">
           <span class="topic-icon" aria-hidden="true">▷</span>
           <span class="card-index" data-lang="vi">12 · VIDEO</span><span class="card-index" data-lang="en">12 · VIDEO</span>
           <h3 data-lang="vi">Việt Nam trên phim</h3><h3 data-lang="en">Vietnam on film</h3>
-          <p data-lang="vi">Chín đoạn phim đã kiểm tra nguồn: từ nhà Triệu và Champa đến di sản, nghề thủ công và hành trình Hà Nội – TP. Hồ Chí Minh.</p>
-          <p data-lang="en">Nine source-checked films: from the Triệu kingdom and Champa to heritage, crafts and the Hanoi – Ho Chi Minh City journey.</p>
+          <p data-lang="vi">Tám tập phim tài liệu Việt Nam: Hành Trình Của Một Dân Tộc — địa lý, sông ngòi, làng quê, phong tục và ẩm thực ba miền, xem ngay tại trang.</p>
+          <p data-lang="en">Eight episodes of the documentary Vietnam: A Nation’s Odyssey — geography, rivers, villages, customs and food of three regions, playing right on this page.</p>
           <a class="read-more" href="index.html#video"><span data-lang="vi">Xem video →</span><span data-lang="en">Watch the videos →</span></a>
         </article>
       </div>
@@ -179,95 +180,309 @@
         <div>
           <p class="eyebrow" data-lang="vi">Video</p><p class="eyebrow" data-lang="en">Video</p>
           <h2 data-lang="vi">Việt Nam trên phim</h2><h2 data-lang="en">Vietnam on film</h2>
-          <p data-lang="vi">Chín đoạn phim đã kiểm tra nguồn: hai từ danh sách bạn gửi, bảy từ các kênh uy tín — Vietnam Today / VTV World, CNA Insider, DW Documentary, Vietnam Tourism Board và Lonely Planet.</p>
-          <p data-lang="en">Nine source-checked films: two from your playlist and seven from established channels — Vietnam Today / VTV World, CNA Insider, DW Documentary, Vietnam Tourism Board and Lonely Planet.</p>
+          <p data-lang="vi"><strong>Việt Nam: Hành Trình Của Một Dân Tộc</strong> — tám tập phim tài liệu về địa lý, sông ngòi, làng quê, phong tục và ẩm thực ba miền. Mỗi thẻ dưới đây xem được ngay tại trang; chọn lời bình tiếng Việt hoặc tiếng Anh, và bật bản ghi lời bình bên dưới trình phát khi cần.</p>
+          <p data-lang="en"><strong>Vietnam: A Nation's Odyssey</strong> — eight documentary episodes on the geography, rivers, villages, customs and food of three regions. Each card below plays right here; choose Vietnamese or English narration, and open the transcript below the player when you wish.</p>
         </div>
-        <a class="section-link" href="https://www.youtube.com/playlist?list=PLcR4VlogIiszk_GcN5kz4xa-PhTfCVnjh"><span data-lang="vi">Danh sách gốc →</span><span data-lang="en">Source playlist →</span></a>
+        <a class="section-link" href="history-odyssey.html"><span data-lang="vi">Trang loạt phim →</span><span data-lang="en">Series page →</span></a>
       </div>
-      <div class="video-grid">
-        <article class="card video-card" data-searchable="nhà triệu triệu đà nam việt 208 tcn 111 tcn lịch sử sử lược video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/ghFTmdwgQkU" title="Tóm tắt: Nhà Triệu (208 TCN - 111 TCN) — Triệu Đà lập nước Nam Việt" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Nhà Triệu, 208–111 TCN</h3><h3 data-lang="en">The Triệu Kingdom, 208–111 BCE</h3>
-          <span class="video-channel" data-lang="vi">Sử Lược – Tóm Tắt Lịch Sử · từ danh sách bạn gửi</span><span class="video-channel" data-lang="en">Sử Lược – Tóm Tắt Lịch Sử · from your playlist</span>
-          <p data-lang="vi">Tóm tắt sự thành lập Nam Việt của Triệu Đà và hơn một thế kỷ cai quản vùng đất phương Nam.</p>
-          <p data-lang="en">A short account of Triệu Đà's founding of Nam Việt and a century of rule in the south.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=ghFTmdwgQkU"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
+      <div data-lang="vi">
+<div class="doc-grid">
+<article class="doc-card" data-doc-card data-ep="ep01">
+          <h3>Tập 1: Vùng đất hình chữ S (18:58)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep01-poster.jpg?v=2" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep01-s-shaped-land.mp4?v=2" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep01-s-shaped-land-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep01-s-shaped-land.mp4?v=2" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep01-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep01-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Âm thanh"><strong>Âm thanh</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Bản ghi lời bình"><strong>Bản ghi lời bình</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Tắt</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Từ vùng núi phía bắc xuống mũi Cà Mau: hai đồng bằng lớn, dãy Trường Sơn, dải bờ biển dài và những hòn đảo gần bờ.</p>
+          <p><a href="history-odyssey.html#odyssey-ep01">Xem trang tập phim →</a></p>
         </article>
-
-        <article class="card video-card" data-searchable="lịch sử lãnh thổ việt nam từng thời kỳ mở rộng địa lý video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/81IjaZ4-1pE" title="Việt Nam từng rộng lớn như thế nào — Lịch sử lãnh thổ từng thời kỳ" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Lịch sử lãnh thổ Việt Nam</h3><h3 data-lang="en">The Territory of Vietnam through the Ages</h3>
-          <span class="video-channel" data-lang="vi">Những Vấn Đề Địa Lý – 5 Phút Thôi · từ danh sách bạn gửi</span><span class="video-channel" data-lang="en">Những Vấn Đề Địa Lý – 5 Phút Thôi · from your playlist</span>
-          <p data-lang="vi">Bản đồ và biên giới Việt Nam qua các thời kỳ, từ Nam Việt của Triệu Đà đến các triều đại sau.</p>
-          <p data-lang="en">Maps and borders across Vietnamese periods, from the Triệu kingdom to later dynasties.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=81IjaZ4-1pE"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
+<article class="doc-card" data-doc-card data-ep="ep02">
+          <h3>Tập 2: Sông Hồng (17:59)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep02-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep02-red-river.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep02-red-river-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep02-red-river.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep02-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep02-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Âm thanh"><strong>Âm thanh</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Bản ghi lời bình"><strong>Bản ghi lời bình</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Tắt</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Từ thượng nguồn vùng núi xuống cửa biển: phù sa đỏ, đê điều, làng nghề, Thăng Long – Hà Nội và đời sống châu thổ.</p>
+          <p><a href="history-odyssey.html#odyssey-ep02">Xem trang tập phim →</a></p>
         </article>
-
-        <article class="card video-card" data-searchable="di sản văn hóa việt nam vietnam today vtv heritage video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/8QjK_N3EFfs" title="Vietnam Cultural Heritage Highlights — Vietnam Today" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Di sản văn hóa Việt Nam</h3><h3 data-lang="en">Vietnam Cultural Heritage Highlights</h3>
-          <span class="video-channel" data-lang="vi">Vietnam Today · Đài Truyền hình Việt Nam</span><span class="video-channel" data-lang="en">Vietnam Today · Vietnam Television</span>
-          <p data-lang="vi">Tổng quan ngắn về các di sản được ghi nhận, từ Hội An, Thăng Long đến Tràng An.</p>
-          <p data-lang="en">A short survey of recognised heritage sites, from Hội An and Thăng Long to Tràng An.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=8QjK_N3EFfs"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
+<article class="doc-card" data-doc-card data-ep="ep03">
+          <h3>Tập 3: Dải đất miền Trung (17:48)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep03-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep03-central-coast.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep03-central-coast-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep03-central-coast.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep03-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep03-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Âm thanh"><strong>Âm thanh</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Bản ghi lời bình"><strong>Bản ghi lời bình</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Tắt</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Bờ biển hẹp, đèo Hải Vân, Huế và Hội An: sông ngắn, đầm phá, làng chài và phố cảng cổ.</p>
+          <p><a href="history-odyssey.html#odyssey-ep03">Xem trang tập phim →</a></p>
         </article>
-
-        <article class="card video-card" data-searchable="gốm sứ việt nam bát tràng chu đậu vtv world ceramics history video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/HGl7rKtV1Co" title="The Hidden History of Vietnamese Ceramics part 1 — VTV World" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Lịch sử gốm Việt, phần 1</h3><h3 data-lang="en">The Hidden History of Vietnamese Ceramics, part 1</h3>
-          <span class="video-channel" data-lang="vi">VTV World · Vietnam Today</span><span class="video-channel" data-lang="en">VTV World · Vietnam Today</span>
-          <p data-lang="vi">Phần đầu của loạt phim ba tập về gốm Việt, từ các lò cổ đến đường xuất khẩu.</p>
-          <p data-lang="en">The first of a three-part series on Vietnamese ceramics, from early kilns to export routes.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=HGl7rKtV1Co"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
+<article class="doc-card" data-doc-card data-ep="ep04">
+          <h3>Tập 4: Cao nguyên (17:53)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep04-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep04-highlands.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep04-highlands-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep04-highlands.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep04-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep04-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Âm thanh"><strong>Âm thanh</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Bản ghi lời bình"><strong>Bản ghi lời bình</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Tắt</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Tây Nguyên và vùng cao: đất đỏ bazan, cồng chiêng, cà phê, thác nước và đời sống buôn làng.</p>
+          <p><a href="history-odyssey.html#odyssey-ep04">Xem trang tập phim →</a></p>
         </article>
-
-        <article class="card video-card" data-searchable="nghề thủ công tinh hoa việt nam vtv world crafts video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/8K9lA88mJxA" title="The Quintessence of Vietnamese Crafts — VTV World" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Tinh hoa nghề thủ công</h3><h3 data-lang="en">The Quintessence of Vietnamese Crafts</h3>
-          <span class="video-channel" data-lang="vi">VTV World · Vietnam Today</span><span class="video-channel" data-lang="en">VTV World · Vietnam Today</span>
-          <p data-lang="vi">Phim tài liệu về các nghề truyền thống và bàn tay người thợ giữ nghề qua nhiều thế hệ.</p>
-          <p data-lang="en">A documentary on traditional crafts and the artisans who keep them alive across generations.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=8K9lA88mJxA"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
+<article class="doc-card" data-doc-card data-ep="ep05">
+          <h3>Tập 5: Đồng bằng sông Cửu Long (17:50)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep05-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep05-mekong-delta.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep05-mekong-delta-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep05-mekong-delta.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep05-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep05-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Âm thanh"><strong>Âm thanh</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Bản ghi lời bình"><strong>Bản ghi lời bình</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Tắt</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Kênh rạch, chợ nổi, vườn cây và mùa nước nổi: đời sống châu thổ theo nhịp sông Mê Kông.</p>
+          <p><a href="history-odyssey.html#odyssey-ep05">Xem trang tập phim →</a></p>
         </article>
-
-        <article class="card video-card" data-searchable="champa vương quốc 1500 năm cna insider tôn giáo di tích video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/jo67hUwNf8w" title="Vietnam's 1,500-Year Empire Lost To History: Living Relics Of Champa Kingdom — CNA Insider" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Champa: đế quốc 1.500 năm</h3><h3 data-lang="en">Champa: A 1,500-Year Empire</h3>
-          <span class="video-channel" data-lang="vi">CNA Insider · The Mark of Empire</span><span class="video-channel" data-lang="en">CNA Insider · The Mark of Empire</span>
-          <p data-lang="vi">Di tích Champa ở miền Trung Việt Nam và câu chuyện về một vương quốc từng kéo dài một thiên niên kỷ rưỡi.</p>
-          <p data-lang="en">Champa relics in central Vietnam and the story of a kingdom that lasted a thousand and a half years.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=jo67hUwNf8w"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
+<article class="doc-card" data-doc-card data-ep="ep06">
+          <h3>Tập 6: Lãnh thổ qua thời gian (17:29)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep06-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep06-territory-over-time.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep06-territory-over-time-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep06-territory-over-time.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep06-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep06-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Âm thanh"><strong>Âm thanh</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Bản ghi lời bình"><strong>Bản ghi lời bình</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Tắt</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Quy mô lãnh thổ thay đổi qua các thời kỳ, qua bản đồ minh họa và những vùng đất, làng quê hình thành theo thời gian.</p>
+          <p><a href="history-odyssey.html#odyssey-ep06">Xem trang tập phim →</a></p>
         </article>
-
-        <article class="card video-card" data-searchable="đường tàu hà nội thành phố hồ chí minh dw documentary du lịch video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/mzSxHe-hRho" title="By train through Vietnam — From Hanoi to Ho Chi Minh City | DW Documentary" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Tàu hỏa ngang Việt Nam</h3><h3 data-lang="en">By Train through Vietnam</h3>
-          <span class="video-channel" data-lang="vi">DW Documentary</span><span class="video-channel" data-lang="en">DW Documentary</span>
-          <p data-lang="vi">Hành trình từ Hà Nội vào TP. Hồ Chí Minh qua những vùng đất, con người và cảnh quan dọc đường.</p>
-          <p data-lang="en">The journey from Hanoi to Ho Chi Minh City through the landscapes and people along the line.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=mzSxHe-hRho"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
+<article class="doc-card" data-doc-card data-ep="ep07">
+          <h3>Tập 7: Con người và phong tục (18:03)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep07-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep07-people-and-customs.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep07-people-and-customs-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep07-people-and-customs.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep07-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep07-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Âm thanh"><strong>Âm thanh</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Bản ghi lời bình"><strong>Bản ghi lời bình</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Tắt</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Lễ hội, tín ngưỡng, nghề thủ công và đời sống làng quê: những phong tục gắn kết cộng đồng.</p>
+          <p><a href="history-odyssey.html#odyssey-ep07">Xem trang tập phim →</a></p>
         </article>
-
-        <article class="card video-card" data-searchable="chào mừng việt nam vietnam tourism board official welcome video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/04Kf_0kppPM" title="Welcome to Vietnam — Vietnam Tourism Board" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Chào mừng đến Việt Nam</h3><h3 data-lang="en">Welcome to Vietnam</h3>
-          <span class="video-channel" data-lang="vi">Vietnam Tourism Board · kênh chính thức</span><span class="video-channel" data-lang="en">Vietnam Tourism Board · official channel</span>
-          <p data-lang="vi">Đoạn phim ngắn chính thức giới thiệu đất nước, từ phố cổ Hà Nội đến vịnh Hạ Long và miền Tây.</p>
-          <p data-lang="en">A short official introduction to the country, from Hanoi's old quarter to Hạ Long Bay and the Mekong delta.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=04Kf_0kppPM"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
+<article class="doc-card" data-doc-card data-ep="ep08">
+          <h3>Tập 8: Ẩm thực ba miền (18:34)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep08-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep08-food-of-three-regions.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep08-food-of-three-regions-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep08-food-of-three-regions.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep08-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep08-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Âm thanh"><strong>Âm thanh</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Bản ghi lời bình"><strong>Bản ghi lời bình</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Tắt</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Hương vị Bắc, Trung, Nam: món ăn, chợ quê và bàn ăn gia đình qua ba miền đất nước.</p>
+          <p><a href="history-odyssey.html#odyssey-ep08">Xem trang tập phim →</a></p>
         </article>
-
-        <article class="card video-card" data-searchable="introducing vietnam lonely planet giới thiệu việt nam video">
-          <div class="video-frame"><iframe src="https://www.youtube.com/embed/rZztMpGC42s" title="Introducing Vietnam — Lonely Planet" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-          <h3 data-lang="vi">Giới thiệu Việt Nam</h3><h3 data-lang="en">Introducing Vietnam</h3>
-          <span class="video-channel" data-lang="vi">Lonely Planet</span><span class="video-channel" data-lang="en">Lonely Planet</span>
-          <p data-lang="vi">Cái nhìn ngắn gọn của Lonely Planet về địa hình, ẩm thực và đời sống thường nhật trên ba miền.</p>
-          <p data-lang="en">Lonely Planet's concise look at the country's terrain, food and everyday life across its three regions.</p>
-          <a class="read-more" href="https://www.youtube.com/watch?v=rZztMpGC42s"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a>
-        </article>
+</div>
       </div>
-      <p class="source-note" data-lang="vi"><strong>Nguồn và chọn lọc:</strong> bảy video từ Vietnam Today / VTV World, CNA Insider, DW Documentary, Vietnam Tourism Board và Lonely Planet. Tên kênh và tiêu đề được đối chiếu qua YouTube oEmbed. Không dùng video tạo bởi AI, kênh tổng hợp hay chủ đề chiến tranh hiện đại.</p>
-      <p class="source-note" data-lang="en"><strong>Sources and selection:</strong> seven videos from Vietnam Today / VTV World, CNA Insider, DW Documentary, Vietnam Tourism Board and Lonely Planet. Titles and channels were checked through YouTube oEmbed. AI-generated videos, compilation channels and modern-war topics are excluded.</p>
+      <div data-lang="en">
+<div class="doc-grid">
+<article class="doc-card" data-doc-card data-ep="ep01">
+          <h3>Episode 1: The S-Shaped Land (18:58)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep01-poster.jpg?v=2" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep01-s-shaped-land.mp4?v=2" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep01-s-shaped-land-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep01-s-shaped-land.mp4?v=2" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep01-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep01-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Audio"><strong>Audio</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Transcript"><strong>Transcript</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Off</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>From the northern mountains to Cape Ca Mau: two great deltas, the Truong Son range, a long coastline and nearshore islands.</p>
+          <p><a href="history-odyssey.html#odyssey-ep01">Open episode page →</a></p>
+        </article>
+<article class="doc-card" data-doc-card data-ep="ep02">
+          <h3>Episode 2: The Red River (17:59)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep02-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep02-red-river.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep02-red-river-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep02-red-river.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep02-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep02-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Audio"><strong>Audio</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Transcript"><strong>Transcript</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Off</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>From mountain headwaters to the river mouth: red silt, dikes, craft villages, Thang Long – Hanoi and delta life.</p>
+          <p><a href="history-odyssey.html#odyssey-ep02">Open episode page →</a></p>
+        </article>
+<article class="doc-card" data-doc-card data-ep="ep03">
+          <h3>Episode 3: The Central Coast (17:48)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep03-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep03-central-coast.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep03-central-coast-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep03-central-coast.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep03-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep03-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Audio"><strong>Audio</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Transcript"><strong>Transcript</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Off</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>The narrow coast, Hai Van Pass, Hue and Hoi An: short rivers, lagoons, fishing villages and old trading ports.</p>
+          <p><a href="history-odyssey.html#odyssey-ep03">Open episode page →</a></p>
+        </article>
+<article class="doc-card" data-doc-card data-ep="ep04">
+          <h3>Episode 4: The Highlands (17:53)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep04-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep04-highlands.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep04-highlands-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep04-highlands.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep04-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep04-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Audio"><strong>Audio</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Transcript"><strong>Transcript</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Off</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>The Central Highlands and uplands: red basalt soil, gongs, coffee, waterfalls and village life.</p>
+          <p><a href="history-odyssey.html#odyssey-ep04">Open episode page →</a></p>
+        </article>
+<article class="doc-card" data-doc-card data-ep="ep05">
+          <h3>Episode 5: The Mekong Delta (17:50)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep05-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep05-mekong-delta.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep05-mekong-delta-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep05-mekong-delta.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep05-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep05-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Audio"><strong>Audio</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Transcript"><strong>Transcript</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Off</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Canals, floating markets, orchards and the flood season: delta life following the Mekong.</p>
+          <p><a href="history-odyssey.html#odyssey-ep05">Open episode page →</a></p>
+        </article>
+<article class="doc-card" data-doc-card data-ep="ep06">
+          <h3>Episode 6: Territory Over Time (17:29)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep06-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep06-territory-over-time.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep06-territory-over-time-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep06-territory-over-time.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep06-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep06-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Audio"><strong>Audio</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Transcript"><strong>Transcript</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Off</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>The scale of the territory across the centuries, with schematic maps and lands and villages formed over time.</p>
+          <p><a href="history-odyssey.html#odyssey-ep06">Open episode page →</a></p>
+        </article>
+<article class="doc-card" data-doc-card data-ep="ep07">
+          <h3>Episode 7: People and Customs (18:03)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep07-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep07-people-and-customs.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep07-people-and-customs-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep07-people-and-customs.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep07-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep07-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Audio"><strong>Audio</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Transcript"><strong>Transcript</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Off</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>Festivals, beliefs, crafts and village life: the customs that bind communities together.</p>
+          <p><a href="history-odyssey.html#odyssey-ep07">Open episode page →</a></p>
+        </article>
+<article class="doc-card" data-doc-card data-ep="ep08">
+          <h3>Episode 8: Food of Three Regions (18:34)</h3>
+          <video controls playsinline preload="none" poster="media/odyssey/ep08-poster.jpg?v=1" data-src-vi="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep08-food-of-three-regions.mp4?v=1" data-src-en="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep08-food-of-three-regions-en.mp4?v=1">
+            <source src="https://archive.org/download/vietnam-nations-odyssey/vietnam-nations-odyssey-ep08-food-of-three-regions.mp4?v=1" type="video/mp4">
+            <track kind="subtitles" src="media/odyssey/ep08-vi.vtt" srclang="vi" label="Tiếng Việt">
+            <track kind="subtitles" src="media/odyssey/ep08-en.vtt" srclang="en" label="English">
+          </video>
+          <div class="doc-bar" role="group" aria-label="Audio"><strong>Audio</strong>
+            <button type="button" data-audio-lang="vi" aria-pressed="true">Tiếng Việt</button>
+            <button type="button" data-audio-lang="en" aria-pressed="false">English</button></div>
+          <div class="doc-bar" role="group" aria-label="Transcript"><strong>Transcript</strong>
+            <button type="button" data-tr="vi" aria-pressed="false">Tiếng Việt</button>
+            <button type="button" data-tr="en" aria-pressed="false">English</button>
+            <button type="button" data-tr="off" aria-pressed="true">Off</button></div>
+          <div class="doc-transcript" hidden></div>
+          <p>The flavours of north, centre and south: dishes, village markets and the family table across three regions.</p>
+          <p><a href="history-odyssey.html#odyssey-ep08">Open episode page →</a></p>
+        </article>
+</div>
+      </div>
+      <p class="source-note" data-lang="vi"><strong>Giới thiệu:</strong> loạt phim do thư viện biên soạn, lời bình tiếng Việt và tiếng Anh riêng biệt, bản ghi lời bình cuộn bên dưới trình phát. Xem thêm tại <a href="history-odyssey.html">trang loạt phim</a> và mục <a href="history.html">Lịch sử</a>.</p>
+      <p class="source-note" data-lang="en"><strong>About the series:</strong> produced by this library, with separate Vietnamese and English narration and a scrolling transcript below each player. See also the <a href="history-odyssey.html">series page</a> and the <a href="history.html">History section</a>.</p>
     </div>
   </section>
 
@@ -393,6 +608,38 @@
     <p data-lang="en">This website was built with ❤️ for Vietnamese people by Henry Phạm</p>
   </div>
 </footer>
+<script>
+document.querySelectorAll('[data-doc-card]').forEach(function(card){
+  var video=card.querySelector('video'),box=card.querySelector('.doc-transcript'),ep=card.getAttribute('data-ep');
+  var cues=[],active=-1;
+  for(var i=0;i<video.textTracks.length;i++)video.textTracks[i].mode='disabled';
+  card.querySelectorAll('[data-audio-lang]').forEach(function(b){b.addEventListener('click',function(){
+    var lang=b.getAttribute('data-audio-lang');
+    card.querySelectorAll('[data-audio-lang]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    var t=video.currentTime,paused=video.paused;
+    video.src=video.getAttribute('data-src-'+lang);video.load();
+    video.addEventListener('loadedmetadata',function h(){video.removeEventListener('loadedmetadata',h);try{video.currentTime=t;}catch(e){}if(!paused)video.play().catch(function(){});});
+  });});
+  function parse(txt){var out=[];txt.replace(/\r/g,'').split(/\n\n+/).forEach(function(bl){var m=bl.match(/(\d+):(\d+):([\d.]+)\s*-->\s*(\d+):(\d+):([\d.]+)[^\n]*\n([\s\S]*)/);if(m)out.push({s:+m[1]*3600+ +m[2]*60+ +m[3],e:+m[4]*3600+ +m[5]*60+ +m[6],text:m[7].replace(/\n/g,' ').trim()});});return out;}
+  function fmt(s){var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x;}
+  card.querySelectorAll('[data-tr]').forEach(function(b){b.addEventListener('click',function(){
+    var lang=b.getAttribute('data-tr');
+    card.querySelectorAll('[data-tr]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    if(lang==='off'){box.hidden=true;cues=[];return;}
+    fetch('media/odyssey/'+ep+'-'+lang+'.vtt').then(function(r){return r.text();}).then(function(txt){
+      cues=parse(txt);active=-1;box.innerHTML='';box.hidden=false;
+      cues.forEach(function(c){var p=document.createElement('p');var tc=document.createElement('span');tc.className='tc';tc.textContent=fmt(c.s);p.appendChild(tc);p.appendChild(document.createTextNode(c.text));p.addEventListener('click',function(){video.currentTime=c.s;video.play().catch(function(){});});box.appendChild(p);});
+    });
+  });});
+  video.addEventListener('timeupdate',function(){
+    if(box.hidden||!cues.length)return;var t=video.currentTime,i=-1;
+    for(var k=0;k<cues.length;k++){if(t>=cues[k].s&&t<cues[k].e){i=k;break;}}
+    if(i===active||i<0)return;
+    if(active>=0&&box.children[active])box.children[active].classList.remove('active');
+    active=i;var el=box.children[i];if(el){el.classList.add('active');box.scrollTop=el.offsetTop-box.offsetTop-box.clientHeight/2+el.clientHeight/2;}
+  });
+});
+</script>
 <script src="ask/ask.js" data-index="ask/index.json" data-lang="vi"></script>
 </body>
 </html>
