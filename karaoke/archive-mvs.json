@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-24",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 499,
+  "count": 500,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -257,22 +257,6 @@
       "singer": "",
       "title": "Ba Bà Đi Bán Lợn Con - Karaoke",
       "mp4": "https://archive.org/download/karaoke-tre-em-2026-ba-ba-di-ban-lon-con/Ba%20B%C3%A0%20%C4%90i%20B%C3%A1n%20L%E1%BB%A3n%20Con%20-%20Karaoke.mp4",
-      "added": "2026-12-11"
-    },
-    {
-      "id": "karaoke-tre-em-2026-ba-ba-di-ban-lon-con-2",
-      "song": "Ba Bà Đi Bán Lợn Con",
-      "singer": "",
-      "title": "Ba Bà Đi Bán Lợn Con - Karaoke",
-      "mp4": "https://archive.org/download/karaoke-tre-em-2026-ba-ba-di-ban-lon-con-2/ba-ba-di-ban-lon-con-karaoke.mp4",
-      "added": "2026-12-11"
-    },
-    {
-      "id": "karaoke-tre-em-2026-ba-ba-di-ban-lon-con-3",
-      "song": "Ba Bà Đi Bán Lợn Con",
-      "singer": "",
-      "title": "Ba Bà Đi Bán Lợn Con - Karaoke",
-      "mp4": "https://archive.org/download/karaoke-tre-em-2026-ba-ba-di-ban-lon-con-3/ba-ba-di-ban-lon-con-karaoke.mp4",
       "added": "2026-12-11"
     },
     {
@@ -1060,6 +1044,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-co-gai-sai-gon-di-tai-dan-trang-nhung",
+      "song": "Cô Gái Sài Gòn Đi Tải Đạn",
+      "singer": "Trang Nhung",
+      "title": "Cô Gái Sài Gòn Đi Tải Đạn - Trang Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-co-gai-sai-gon-di-tai-dan-trang-nhung/Co%20Gai%20Sai%20Gon%20Di%20Tai%20Dan%20-%20Trang%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-co-ua-che-linh",
       "song": "Co Ua",
       "singer": "Che Linh",
@@ -1657,6 +1649,14 @@
       "singer": "Tuan Ngoc",
       "title": "Em Den Tham Anh Dem 30 - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-em-den-tham-anh-dem-30-tuan-ngoc/Em%20Den%20Tham%20Anh%20Dem%2030%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-gan-lam-truong-sa-trong-tan",
+      "song": "Gần Lắm Trường Sa",
+      "singer": "Trọng Tấn",
+      "title": "Gần Lắm Trường Sa - Trọng Tấn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-gan-lam-truong-sa-trong-tan/Gan%20Lam%20Truong%20Sa%20-%20Trong%20Tan%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
@@ -2916,6 +2916,14 @@
       "added": "2026-12-16"
     },
     {
+      "id": "vn-karaoke-b500-hay-khoc-di-em-vu-khanh",
+      "song": "Hãy khóc đi em",
+      "singer": "Vũ Khanh",
+      "title": "Hãy khóc đi em - Vũ Khanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hay-khoc-di-em-vu-khanh/Hay%20khoc%20di%20em%20-%20Vu%20Khanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-16"
+    },
+    {
       "id": "vn-karaoke-b500-het-roi-ho-quang-hieu",
       "song": "Het Roi",
       "singer": "",
@@ -3341,25 +3349,25 @@
     },
     {
       "id": "vn-karaoke-b500-che-linh-em-tren-inh-sau",
-      "song": "Chế Linh",
-      "singer": "Đêm Trên Đỉnh Sầu",
-      "title": "Chế Linh - Đêm Trên Đỉnh Sầu (Karaoke)",
+      "song": "Đêm Trên Đỉnh Sầu",
+      "singer": "Chế Linh",
+      "title": "Đêm Trên Đỉnh Sầu - Chế Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-che-linh-em-tren-inh-sau/Ch%E1%BA%BF%20Linh%20-%20%C4%90%C3%AAm%20Tr%C3%AAn%20%C4%90%E1%BB%89nh%20S%E1%BA%A7u%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
     {
       "id": "vn-karaoke-b500-che-linh-oan-buon-em-mua",
-      "song": "Chế Linh",
-      "singer": "Đoạn Buồn Đêm Mưa",
-      "title": "Chế Linh - Đoạn Buồn Đêm Mưa (Karaoke)",
+      "song": "Đoạn Buồn Đêm Mưa",
+      "singer": "Chế Linh",
+      "title": "Đoạn Buồn Đêm Mưa - Chế Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-che-linh-oan-buon-em-mua/Ch%E1%BA%BF%20Linh%20-%20%C4%90o%E1%BA%A1n%20Bu%E1%BB%93n%20%C4%90%C3%AAm%20M%C6%B0a%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
     {
       "id": "vn-karaoke-b500-che-linh-tren-bon-vung-chien-thuat",
-      "song": "Chế Linh",
-      "singer": "Trên Bốn Vùng Chiến Thuật",
-      "title": "Chế Linh - Trên Bốn Vùng Chiến Thuật (Karaoke)",
+      "song": "Trên Bốn Vùng Chiến Thuật",
+      "singer": "Chế Linh",
+      "title": "Trên Bốn Vùng Chiến Thuật - Chế Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-che-linh-tren-bon-vung-chien-thuat/Ch%E1%BA%BF%20Linh%20-%20Tr%C3%AAn%20B%E1%BB%91n%20V%C3%B9ng%20Chi%E1%BA%BFn%20Thu%E1%BA%ADt%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
@@ -3637,25 +3645,25 @@
     },
     {
       "id": "vn-karaoke-b500-huong-lan-cong-cha-nghia-nang",
-      "song": "Hương Lan",
-      "singer": "Công cha nghĩa nặng",
-      "title": "Hương Lan - Công cha nghĩa nặng (Karaoke)",
+      "song": "Công cha nghĩa nặng",
+      "singer": "Hương Lan",
+      "title": "Công cha nghĩa nặng - Hương Lan (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-huong-lan-cong-cha-nghia-nang/H%C6%B0%C6%A1ng%20Lan%20-%20C%C3%B4ng%20cha%20ngh%C4%A9a%20n%E1%BA%B7ng%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
     {
       "id": "vn-karaoke-b500-huong-lan-mau-nang-que-huong",
-      "song": "Hương Lan",
-      "singer": "Màu nắng quê hương",
-      "title": "Hương Lan - Màu nắng quê hương (Karaoke)",
+      "song": "Màu nắng quê hương",
+      "singer": "Hương Lan",
+      "title": "Màu nắng quê hương - Hương Lan (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-huong-lan-mau-nang-que-huong/H%C6%B0%C6%A1ng%20Lan%20-%20M%C3%A0u%20n%E1%BA%AFng%20qu%C3%AA%20h%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
     {
       "id": "vn-karaoke-b500-huong-lan-thieng-lieng-tinh-me",
-      "song": "Hương Lan",
-      "singer": "Thiêng liêng tình mẹ",
-      "title": "Hương Lan - Thiêng liêng tình mẹ (Karaoke)",
+      "song": "Thiêng liêng tình mẹ",
+      "singer": "Hương Lan",
+      "title": "Thiêng liêng tình mẹ - Hương Lan (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-huong-lan-thieng-lieng-tinh-me/H%C6%B0%C6%A1ng%20Lan%20-%20Thi%C3%AAng%20li%C3%AAng%20t%C3%ACnh%20m%E1%BA%B9%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
@@ -3725,9 +3733,9 @@
     },
     {
       "id": "vn-karaoke-b500-khanh-ly-thu-ca",
-      "song": "Khánh Ly",
-      "singer": "Thu Ca",
-      "title": "Khánh Ly - Thu Ca (Karaoke)",
+      "song": "Thu Ca",
+      "singer": "Khánh Ly",
+      "title": "Thu Ca - Khánh Ly (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-khanh-ly-thu-ca/Kh%C3%A1nh%20Ly%20-%20Thu%20Ca%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
@@ -3749,25 +3757,25 @@
     },
     {
       "id": "vn-karaoke-b500-le-quyen-chan-tinh",
-      "song": "Lệ Quyên",
-      "singer": "Chân Tình",
-      "title": "Lệ Quyên - Chân Tình (Karaoke)",
+      "song": "Chân Tình",
+      "singer": "Lệ Quyên",
+      "title": "Chân Tình - Lệ Quyên (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-le-quyen-chan-tinh/L%E1%BB%87%20Quy%C3%AAn%20-%20Ch%C3%A2n%20T%C3%ACnh%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
     {
       "id": "vn-karaoke-b500-le-quyen-mai-mai-ben-em",
-      "song": "Lệ Quyên",
-      "singer": "Mãi mãi bên Em",
-      "title": "Lệ Quyên - Mãi mãi bên Em (Karaoke)",
+      "song": "Mãi mãi bên Em",
+      "singer": "Lệ Quyên",
+      "title": "Mãi mãi bên Em - Lệ Quyên (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-le-quyen-mai-mai-ben-em/L%E1%BB%87%20Quy%C3%AAn%20-%20M%C3%A3i%20m%C3%A3i%20b%C3%AAn%20Em%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
     {
       "id": "vn-karaoke-b500-le-quyen-tinh-ep-nhu-mo",
-      "song": "Lệ Quyên",
-      "singer": "Tình Đẹp Như Mơ",
-      "title": "Lệ Quyên - Tình Đẹp Như Mơ (Karaoke)",
+      "song": "Tình Đẹp Như Mơ",
+      "singer": "Lệ Quyên",
+      "title": "Tình Đẹp Như Mơ - Lệ Quyên (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-le-quyen-tinh-ep-nhu-mo/L%E1%BB%87%20Quy%C3%AAn%20-%20T%C3%ACnh%20%C4%90%E1%BA%B9p%20Nh%C6%B0%20M%C6%A1%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
