@@ -826,6 +826,18 @@
         url: 'https://media.rss.com/mot-doi-chuyen-ong/feed.xml',
         name: 'Một Đời Chuyển Động',
         page: 'https://rss.com/podcasts/mot-doi-chuyen-ong/'
+      },
+      /* Nhân Tử (v2.0.31, Henry Dec 23): VI 51 + EN 30 playlist
+         RSS from the private Nhân Tử pages, shelved in Sách nói. */
+      {
+        url: 'https://henryphamduc.github.io/private-notes/nhan-tu/vi/feed.xml',
+        name: 'Nhân Tử — Trở Về Với Nhất',
+        page: 'https://henryphamduc.github.io/private-notes/nhan-tu/vi/'
+      },
+      {
+        url: 'https://henryphamduc.github.io/private-notes/nhan-tu/en/feed.xml',
+        name: 'Nhân Tử — The Return to the One (English)',
+        page: 'https://henryphamduc.github.io/private-notes/nhan-tu/en/'
       }
     ];
     var PAGES = [
@@ -4071,7 +4083,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.30';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.31';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;

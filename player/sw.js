@@ -8,10 +8,10 @@
    the indexes (a 404 is never cached; absent = no tag UI).
    Audio streams: never cached (too large, and range requests must pass
    through untouched). Bump CACHE below whenever the shell files change. */
-var CACHE = 'myvn-player-v19';
+var CACHE = 'myvn-player-v20';
 var SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', '../assets/js/stereo-spectrum.js?v=4'];
 var INDEXES = ['index-albums.json', 'index-music.json', 'index-books.json', 'audiophile-parts.json'];
-var FEED_HOSTS = ['myvietnam.github.io', 'media.rss.com', 'protennis-player.github.io'];
+var FEED_HOSTS = ['myvietnam.github.io', 'media.rss.com', 'protennis-player.github.io', 'henryphamduc.github.io'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
