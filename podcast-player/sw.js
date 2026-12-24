@@ -11,7 +11,7 @@
 var CACHE = 'myvn-podcast-player-v2';
 var SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', '../assets/js/stereo-spectrum.js?v=5'];
 var INDEXES = [];
-var FEED_HOSTS = ['myvietnam.github.io','taichinow.github.io','taichikb.github.io','protennis-player.github.io','henryphamduc.github.io','arts-master.github.io','esotericism-huyenhoc.github.io'];
+var FEED_HOSTS = ['myvietnam.github.io','taichinow.github.io','taichikb.github.io','protennis-player.github.io','henryphamduc.github.io','arts-master.github.io','esotericism-huyenhoc.github.io','bioworld-life.github.io'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
