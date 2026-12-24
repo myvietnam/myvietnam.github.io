@@ -64,14 +64,15 @@
         }
       }
       * { box-sizing: border-box; }
-      html { -webkit-text-size-adjust: 100%; }
+      html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+      body { overflow-x: clip; max-width: 100dvw; }
       body {
         margin: 0;
         font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
         background: var(--bg);
         color: var(--text);
         line-height: 1.45;
-        padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom, 0px));
+        padding-bottom: calc(var(--tabbar-h) + var(--mini-h) + env(safe-area-inset-bottom, 0px));
       }
       body.has-mini { padding-bottom: calc(var(--tabbar-h) + var(--mini-h) + env(safe-area-inset-bottom, 0px)); }
       button, input { font: inherit; color: inherit; }
@@ -342,7 +343,9 @@
          player stays visible above the content at all times. */
       .dock {
         position: fixed; left: 0; right: 0; bottom: 0; z-index: 65;
+        width: 100%; max-width: 100dvw;
         transform: translateZ(0);
+        visibility: visible;
       }
       .miniplayer {
         background: var(--surface); border-top: 1px solid var(--line);
@@ -616,7 +619,7 @@
       @media(max-width:420px){.menu-btn{font-size:.88rem;padding:0 11px}.tabbar button span{white-space:nowrap}}
     </style>
   </head>
-  <body>
+  <body class="has-mini">
     <div class="boot" id="boot" hidden>
       <img src="icon-192.png" alt="" width="52" height="52" />
       <h1>Podcast Player</h1>
@@ -675,17 +678,17 @@
     <section class="np" id="nowplaying" hidden aria-label="Đang phát"></section>
 
     <div class="dock">
-    <div class="miniplayer" id="miniplayer" hidden>
+    <div class="miniplayer" id="miniplayer">
       <div class="mini-progress"><i id="mini-progress-bar"></i></div>
       <div class="mini-inner">
         <button type="button" class="m-open" id="mini-open" aria-label="Mở trình phát">
           <span id="mini-cover-slot"></span>
-          <span class="m-body"><h3 id="mini-title">—</h3><p id="mini-sub">—</p></span>
+          <span class="m-body"><h3 id="mini-title">Chưa phát</h3><p id="mini-sub">Chọn một mục để nghe</p></span>
         </button>
         <button type="button" class="m-btn" id="mini-prev" aria-label="Bài trước">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9.5 12z"/></svg>
         </button>
-        <button type="button" class="m-btn main" id="mini-play" aria-label="Phát hoặc tạm dừng"></button>
+        <button type="button" class="m-btn main" id="mini-play" aria-label="Phát hoặc tạm dừng"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
         <button type="button" class="m-btn" id="mini-next" aria-label="Bài tiếp">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z"/></svg>
         </button>
@@ -4010,7 +4013,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='podcastRssSubs.v1', UI_STORE_KEY='podcastUiSettings.v1', PLAYER_VERSION='1.0.0-podcast';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.32';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
