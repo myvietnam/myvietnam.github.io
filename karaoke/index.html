@@ -25,13 +25,13 @@
      would touch this app's document, so the toggle is wired inline. */
   .wrap { width:min(1140px, calc(100% - 40px)); margin:0 auto; }
   .site-header { position:sticky; top:0; z-index:30; background:#0d0a09; border-bottom:1px solid var(--line); }
-  .header-inner { display:flex; align-items:center; gap:24px; min-height:72px; }
+  .header-inner { display:flex; align-items:center; gap:16px; min-height:72px; min-width:0; }
   .brand { display:inline-flex; align-items:center; gap:11px; text-decoration:none; color:var(--text); flex-shrink:0; }
   .brand-mark { width:38px; height:38px; border-radius:50%; background:var(--accent2); color:#0d0a09; display:grid; place-items:center; font-size:22px; line-height:1; box-shadow:inset 0 0 0 3px rgba(255,255,255,.22); }
   .brand-text { display:flex; flex-direction:column; line-height:1.15; }
   .brand-text strong { font-size:17px; letter-spacing:.01em; }
   .brand-text small { font-size:10px; letter-spacing:.17em; text-transform:uppercase; color:var(--muted); }
-  .site-nav { display:flex; align-items:center; gap:1px; margin-left:auto; flex-wrap:wrap; justify-content:flex-end; }
+  .site-nav { display:flex; align-items:center; gap:1px; margin-left:auto; flex-wrap:wrap; justify-content:flex-end; min-width:0; }
   .site-nav a { color:var(--text); text-decoration:none; font-size:13px; font-weight:600; padding:9px 9px; border-radius:8px; white-space:nowrap; }
   .site-nav a:hover { background:var(--panel2); color:#fff; box-shadow:inset 0 -3px 0 var(--accent); }
   .menu-toggle { display:none; border:1px solid var(--line); background:var(--panel2); border-radius:8px; padding:8px 11px; cursor:pointer; color:var(--text); font-size:18px; }
@@ -39,8 +39,10 @@
   footer.site-foot { padding:1.2rem; border-top:1px solid var(--line); color:var(--muted); font-size:0.95rem; }
   footer.site-foot a { color:var(--muted); }
   footer.site-foot .credit { display:block; margin-top:0.5rem; color:var(--text); }
-  @media (max-width:860px) {
-    .site-nav { display:none; position:absolute; top:71px; left:0; right:0; background:#0d0a09; border-bottom:1px solid var(--line); flex-direction:column; align-items:stretch; padding:12px 20px 18px; }
+  @media (max-width:1500px) {
+    .site-nav { display:none; position:absolute; top:71px; left:0; right:0; background:#0d0a09; border-bottom:1px solid var(--line); flex-direction:column; align-items:stretch; padding:12px 20px 18px; max-height:calc(100vh - 72px); overflow-y:auto; }
+    .brand { min-width:0; flex-shrink:1; }
+    .brand-text strong { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
     .site-nav.is-open { display:flex; }
     .site-nav a { font-size:1rem; padding:12px 9px; }
     .menu-toggle { display:inline-block; margin-left:auto; }
@@ -307,7 +309,7 @@
     <div id="stage" aria-label="Video window">
       <div id="stage-screen">
         <div id="stage-yt"><div id="yt-player"></div></div>
-        <video id="stage-video" controls preload="metadata"></video>
+        <video id="stage-video" controls preload="metadata" playsinline webkit-playsinline></video>
         <div id="stage-audio">
           <img id="stage-cover" alt="" hidden>
           <div id="stage-full"><div id="stage-full-line"></div><div id="stage-full-next"></div></div>
@@ -484,7 +486,7 @@
       <li><b>Hàng chờ &amp; đã hát:</b> hàng chờ và lịch sử bài đã hát đều lưu trên chính TV box — tắt trang mở lại vẫn còn nguyên, mở lại là hát tiếp từ chỗ cũ. Lịch sử giữ 100 bài gần nhất. Mục đầu trang (“Bản karaoke có sẵn trong thư viện”) hiện danh sách bài trong hàng chờ và bài đã hát; bấm ▶ để hát lại, ＋ để thêm lại vào hàng chờ. Các bản karaoke và MV karaoke vẫn xem được bằng nhóm “Bản karaoke” ở mục Duyệt theo album. / <b>Queue &amp; played:</b> the queue and the played history are saved on the TV box — close the page and reopen it, everything is still there. History keeps the last 100 songs. The top section shows queued and played songs; ▶ replays, ＋ re-adds to the queue. The karaoke versions and karaoke MVs are still under the “Karaoke versions” filter in Browse.</li>
       <li><b>Ưu tiên (★):</b> bấm ★ trên một bài trong hàng chờ để đưa bài đó lên hát ngay sau bài đang phát, không làm ngắt bài đang hát (kiểu Smart Karaoke Player / MKPlayer). Bài ưu tiên được tô sáng và gắn nhãn “★ Ưu tiên · Priority”; hát xong là hết ưu tiên. Trạng thái ưu tiên lưu cùng hàng chờ. / <b>Priority (★):</b> press ★ on a queued song to make it play right after the current song, without interrupting the singer (Smart Karaoke Player / MKPlayer style). Priority songs are highlighted and labelled; the flag clears once the song plays. Priority is saved with the queue.</li>
       <li><b>Bỏ qua (⏭):</b> nút “Bỏ qua · Skip” ở đầu trang phát (hoặc phím <span class="kbd">S</span> / <span class="kbd">N</span>) bỏ bài đang hát và chuyển sang bài tiếp theo trong hàng chờ, hoặc bài ngẫu nhiên tiếp theo nếu hàng chờ đã hết. / <b>Skip (⏭):</b> the “Bỏ qua · Skip” button at the top of the player (or the <span class="kbd">S</span> / <span class="kbd">N</span> keys) skips the current song and moves to the next in the queue, or the next shuffled song when the queue is finished.</li>
-      <li><b>Phát liên tục &amp; ngẫu nhiên:</b> hát hết hàng chờ, trang tự phát tiếp các bài cùng thể loại với bài bạn chọn gần nhất, xáo trộn không lặp bài cho đến khi hết lượt rồi xáo lại — hát mãi không dừng, vẫn giữ chế độ đang hát (Bản gốc / MV karaoke / YouTube) khi bài tiếp theo có chế độ đó. Thêm bài vào hàng chờ bất cứ lúc nào: bài đó hát ngay sau bài đang phát, hết hàng chờ lại phát ngẫu nhiên tiếp. Chọn một bài khác là đổi thể loại xáo trộn theo bài đó. Mở lại trang: nếu hàng chờ đã hát hết, bài cuối cùng của lần trước tự chạy lại — nếu trình duyệt chặn tự phát, bấm ▶ Phát. / <b>Continuous shuffle play:</b> when the queue runs out, the page keeps playing shuffled songs from the same category as the song you last picked — every song once before reshuffling, never the same song twice in a row — staying in the current mode (Original / karaoke MV / YouTube) whenever the next song supports it. Add songs to the queue at any time: they play right after the current song, then shuffle resumes. Picking a different song re-seeds the shuffle to that song's category. Reopening the page: if the queue had finished, the last song from the previous session starts again — if the browser blocks autoplay, press ▶ Play.</li>
+      <li><b>Phát liên tục &amp; ngẫu nhiên:</b> hát hết hàng chờ, trang tự phát tiếp các bài cùng thể loại với bài bạn chọn gần nhất, xáo trộn không lặp bài cho đến khi hết lượt rồi xáo lại — hát mãi không dừng, vẫn giữ chế độ đang hát (Bản gốc / MV karaoke / YouTube) khi bài tiếp theo có chế độ đó. Thêm bài vào hàng chờ bất cứ lúc nào: bài đó hát ngay sau bài đang phát, hết hàng chờ lại phát ngẫu nhiên tiếp. Chọn một bài khác là đổi thể loại xáo trộn theo bài đó. Mở lại trang: nếu hàng chờ đã hát hết, bài cuối cùng của lần trước được tải sẵn — bấm ▶ Phát để hát. / <b>Continuous shuffle play:</b> when the queue runs out, the page keeps playing shuffled songs from the same category as the song you last picked — every song once before reshuffling, never the same song twice in a row — staying in the current mode (Original / karaoke MV / YouTube) whenever the next song supports it. Add songs to the queue at any time: they play right after the current song, then shuffle resumes. Picking a different song re-seeds the shuffle to that song's category. Reopening the page: if the queue had finished, the last song from the previous session is loaded ready — press ▶ Play to start.</li>
       <li><b>YouTube karaoke:</b> mở video karaoke trên YouTube (nhúng chính thức, không tải về). Chỉ những bài đã có video trong danh sách mới dùng được — mục “Video karaoke YouTube” có <b>993 video đã kiểm chứng</b> (xem <code>karaoke/videos.json</code>), xoay vòng bằng nút “Tải thêm” — bấm “▶” để phát trong khung video. Mục “Tìm karaoke trên YouTube” tìm trong thư viện đã kiểm chứng, hoặc dán link YouTube để phát ngay. Nếu bài có nhiều video, chọn tone trong hộp xổ xuống trên khung video. Mục “YouTube Karaoke” có 27 playlist chính thức từ Hiếu Organ (~4,8 triệu subs), Karaoke Tuấn Cò (~2 triệu), Karaoke Huỳnh Lê (~1,4 triệu), Thúy Nga Paris By Night Karaoke, ASIA Karaoke và Thích Nghe Nhạc Sống — bấm “▶ Phát playlist” để hát cả playlist, hoặc “Mở trên YouTube” để xem trên YouTube. 4 playlist theo tone (Nam / Nữ / Song Ca / Liên Khúc) và 15 bài hay theo tone, hầu hết đã có video Hiếu Organ đã kiểm chứng. / <b>YouTube karaoke:</b> plays an official YouTube embed (no downloading). Only mapped songs work — the “YouTube karaoke videos” list has <b>993 verified videos</b> (see <code>karaoke/videos.json</code>), rotating with the “Load more” button — press “▶” to play in the video window. “Search YouTube karaoke” searches the verified library, or paste a YouTube link to play it right away. The “YouTube Karaoke” section has 27 official playlists from Hiếu Organ (~4.8M subs), Karaoke Tuấn Cò (~2M), Karaoke Huỳnh Lê (~1.4M), Thúy Nga Paris By Night Karaoke, ASIA Karaoke and Thích Nghe Nhạc Sống — “▶ Phát playlist” plays the whole playlist, “Mở trên YouTube” opens it on YouTube. Four vocal-key playlists (Male / Female / Duet / Medley) and 15 popular tracks by key, most with a verified Hiếu Organ video.</li>
       <li><b>MV Karaoke trên archive.org:</b> mục “MV Karaoke trên archive.org” liệt kê các MV karaoke từng bài hát trên tài khoản Pro Karaoke Singer, mỗi MV có ảnh bìa — bấm ảnh bìa hoặc ▶ để xem video trong khung video ở đầu trang. Lọc nhanh bằng ô tìm kiếm của mục. Trang <a href="../musicvideo/">Music Video</a> xem MV theo kênh. / <b>Karaoke MVs on archive.org:</b> the “MV Karaoke on archive.org” section lists single-song karaoke MVs from the Pro Karaoke Singer account, each with a cover image — press the cover or ▶ to watch the video in the video window at the top of the page. Filter with the section's search box. The <a href="../musicvideo/">Music Video</a> page browses MVs by channel.</li>
       <li><b>Đăng nhập YouTube:</b> bấm “🔑 Đăng nhập YouTube” để mở YouTube trong Chrome trên TV box và đăng nhập một lần bằng tài khoản Google của bạn. Ứng dụng không tự đăng nhập giúp bạn và không biết tài khoản có Premium hay không — nhưng các video nhúng sẽ dùng chung phiên đăng nhập đó, nên nếu tài khoản có YouTube Premium thì video phát không quảng cáo. / <b>YouTube log in:</b> press “🔑 Đăng nhập YouTube” to open YouTube in Chrome on the TV box and sign in once with your Google account. The app cannot sign you in and cannot tell whether the account has Premium — but embedded videos share that browser session, so if the account has YouTube Premium they play without ads.</li>
@@ -904,7 +906,7 @@ function playDvd(idx) {
   renderLyrics();
   setLyricsStatus('Video karaoke đã có lời trên màn hình. / This karaoke video has lyrics on screen.');
   updateStageLyrics(0);
-  v.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); });
+  startStageVideo();
   $('stage').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 /* The MV shelf now shows ONLY the Pro Karaoke Singer MVs from
@@ -1013,7 +1015,7 @@ function ensureArchMvSelect(mvs) {
   }
 }
 var archMvSelect = null, archMvSelectKey = '';
-function playArchiveMv(t) {
+function playArchiveMv(t, cueOnly) {
   var mv = (t.archMvs && t.archMvs[archMvIdx]) || t.archMv;
   if (!mv) return;
   dvdActive = true;
@@ -1030,7 +1032,7 @@ function playArchiveMv(t) {
   renderLyrics();
   setLyricsStatus('Video karaoke đã có lời trên màn hình. / This karaoke video has lyrics on screen.');
   updateStageLyrics(0);
-  v.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); });
+  if (cueOnly) { $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); } else startStageVideo();
   $('stage').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
@@ -1665,6 +1667,22 @@ var dvdActive = false;      // the stage video (DVD/MV) is the current source
 var stageLyricsOn = true;
 try { stageLyricsOn = localStorage.getItem('myvn-karaoke-stage-lyrics-v1') !== 'off'; } catch (e) {}
 var stageVideo = $('stage-video');
+/* Robust MV start: explicit load() after setting src (some Android
+   WebViews ignore a bare src change), honest Play label if the
+   browser refuses, and a visible error + direct link if the stream
+   itself fails instead of a silent black stage. */
+function startStageVideo() {
+  var v = stageVideo;
+  try { v.load(); } catch (e) {}
+  var p = v.play();
+  if (p && p.then) p.then(function () { playBlocked = false; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); })
+    .catch(function () { playBlocked = true; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); setStatus('Bấm ▶ trên video để phát. / Tap ▶ on the video to play.', false); });
+}
+stageVideo.addEventListener('error', function () {
+  if (!dvdActive) return;
+  $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused');
+  setStatus('Video chưa tải được — kiểm tra mạng rồi bấm ▶ lại, hoặc mở link archive.org dưới khung video. / The video could not load — check the network and tap ▶ again, or open the archive.org link under the video.', true);
+}, true);
 
 function stageTime() {
   if (stageSource === 'youtube') { try { return ytPlayer && ytPlayer.getCurrentTime ? ytPlayer.getCurrentTime() || 0 : 0; } catch (e) { return 0; } }
@@ -1810,15 +1828,15 @@ function playTrack(key, wantMode, opts) {
   if (wantMode === 'youtube' && yts) mode = 'youtube';
   else if (wantMode === 'karaoke' && (t.karaoke || t.archMv)) mode = 'karaoke';
   else mode = 'original';
-  if (mode === 'youtube') { playYouTube(yts); }
-  else if (mode === 'karaoke' && t.archMv) { playArchiveMv(t); }
+  if (mode === 'youtube') { if (opts.cue) { showStage('youtube'); $('yt-wrap').classList.add('show'); ensureToneSelect(yts); } else playYouTube(yts); }
+  else if (mode === 'karaoke' && t.archMv) { playArchiveMv(t, opts.cue); }
   else {
     stopYT();
     showStage('audio');
     var url = audioURL(t);
     if (!url) { setStatus('Bài này không có đường phát. / This song has no playable URL.', true); return; }
     if (audio.getAttribute('data-key') !== key) { audio.src = url; audio.setAttribute('data-key', key); }
-    audio.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); setStatus('Bấm Phát để bắt đầu — trình duyệt chặn tự phát. / Press Play — the browser blocked autoplay.', true); });
+    if (!opts.cue) audio.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); setStatus('Bấm Phát để bắt đầu — trình duyệt chặn tự phát. / Press Play — the browser blocked autoplay.', true); });
   }
   saveLastSong(key, mode, t.category || '', opts.auto);
   loadSettingsForTrack(key);
@@ -1830,7 +1848,8 @@ function playTrack(key, wantMode, opts) {
      player's real PLAYING event instead (see onStateChange). Audio modes
      call audio.play() synchronously in the tap handler, so the Pause
      label is honest there. */
-  if (mode !== 'youtube') { $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); }
+  if (opts.cue) { $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); setStatus('Bài lần trước đã sẵn sàng — bấm Phát để hát. / Your last song is ready — press Play.', false); }
+  else if (mode !== 'youtube') { $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); }
   setMediaSession();
   updateModeButtons();
   /* Shuffle songs do not enter the played history or the queue: the
@@ -1846,8 +1865,8 @@ function playTrack(key, wantMode, opts) {
 }
 
 function resumePlayback() {
-  if (dvdActive) { stageVideo.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; }); return; }
-  if (mode === 'youtube') { if (ytPlayer && ytPlayer.playVideo) { ytExpectPlaying = true; ytResumeTries = 0; clearTimeout(ytResumeTimer); try { ytPlayer.mute(); ytAutoMuted = true; } catch (e) {} ytPlayer.playVideo(); } return; }
+  if (dvdActive) { startStageVideo(); return; }
+  if (mode === 'youtube') { if (!ytPlayer && currentTrack && ytFor(currentTrack)) { playYouTube(ytFor(currentTrack)); return; } if (ytPlayer && ytPlayer.playVideo) { ytExpectPlaying = true; ytResumeTries = 0; clearTimeout(ytResumeTimer); try { ytPlayer.mute(); ytAutoMuted = true; } catch (e) {} ytPlayer.playVideo(); } return; }
   if (!currentTrack) { if (queue.length) playTrack(queue[0].key); return; }
   audio.play().then(function () { playBlocked = false; }).catch(function () { playBlocked = true; });
 }
@@ -1862,6 +1881,7 @@ function togglePlay() {
     return;
   }
   if (mode === 'youtube') {
+    if (!ytPlayer) { resumePlayback(); return; }
     if (ytPlayer && ytPlayer.getPlayerState) {
       var s = ytPlayer.getPlayerState();
       if (s === 1) pauseYT(); else resumePlayback();
@@ -2406,7 +2426,7 @@ function maybeResumeLast() {
     if (idx !== -1 && i > idx) return;                            // queued songs after the last song
     if (idx === -1 && !playedEntry(queue[i].key)) return;         // never-played queued song waiting
   }
-  playTrack(last.key, last.mode, { noQueue: true });
+  playTrack(last.key, last.mode, { noQueue: true, cue: true }); // cue only — never attempt autoplay on reopen (no blocked banner)
 }
 
 /* ---------- init ---------- */

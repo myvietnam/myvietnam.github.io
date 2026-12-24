@@ -5,7 +5,7 @@
    archive.org and YouTube streams/embeds: never cached (video data
    must pass through untouched). Bump CACHE below whenever the shell
    files change. */
-var CACHE = 'myvn-mvplayer-v9';
+var CACHE = 'myvn-mvplayer-v10';
 var SHELL = ['./', 'index.html', 'manifest.json', 'youtube.json', 'unplayable.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
@@ -52,7 +52,7 @@ self.addEventListener('fetch', function (e) {
   }
   if (url.origin === self.location.origin && url.pathname.indexOf('/musicvideo/') === 0) {
     e.respondWith(
-      caches.match(e.request).then(function (hit) { return hit || fetch(e.request); })
+      caches.match(e.request).then(function (hit) { var net = fetch(e.request).then(function (res) { if (res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(e.request, copy); }); } return res; }); if (hit) { e.waitUntil(net.catch(function () {})); return hit; } return net; })
     );
   }
 });
