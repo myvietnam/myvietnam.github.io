@@ -434,7 +434,7 @@
 
     <details class="panel" aria-label="Karaoke MVs on archive.org">
       <summary><span class="win-title">MV Karaoke trên archive.org <span class="en">· Karaoke MVs on archive.org</span></span><span class="win-more"><span class="more-closed">Xem thêm · More…</span><span class="more-open">Thu gọn · Show less</span></span></summary>
-      <p class="hint">MV karaoke từng bài hát trên tài khoản archive.org Pro Karaoke Singer — bấm ảnh bìa (hoặc ▶) để xem video ngay trong trang (file MP4, không tải về), lời đã có trên màn hình video. Danh sách đang tăng dần theo các video được tải lên, mục tiêu 500 bài. / Single-song karaoke MVs from the Pro Karaoke Singer account on archive.org — press a cover (or ▶) to watch it right here (MP4, no downloading), lyrics on screen. The list grows as more videos are uploaded, aiming for 500 songs.</p>
+      <p class="hint">MV karaoke từng bài hát trên tài khoản archive.org Pro Karaoke Singer — bấm ảnh bìa (hoặc ▶) để xem video ngay trong trang (file MP4, không tải về), lời đã có trên màn hình video. Gồm MV tiếng Việt và tiếng Anh, danh sách tăng dần theo các video đã tải lên và kiểm chứng. / Single-song karaoke MVs from the Pro Karaoke Singer account on archive.org — press a cover (or ▶) to watch it right here (MP4, no downloading), lyrics on screen. Includes Vietnamese and English MVs; the list grows as more videos are uploaded and verified.</p>
       <p class="meta" id="dvd-now"></p>
       <input id="dvd-filter" type="search" placeholder="Lọc MV karaoke theo tên bài hoặc ca sĩ… / Filter karaoke MVs by song or singer…" autocomplete="off">
       <div id="dvd-list"><p class="hint">Đang tải danh sách MV karaoke… / Loading karaoke MVs…</p></div>
@@ -912,7 +912,12 @@ function playDvd(idx) {
    (Synergy, Thúy Nga, Paris By Night, Asia…) is no longer loaded. */
 function buildDvdList() {
   DVDS = ARCH_MVS.filter(function (mv) { return mv.mp4; }).map(function (mv) {
-    return { id: mv.id, title: mv.song, creator: 'Pro Karaoke Singer', singer: mv.singer || '', mp4: mv.mp4, tracks: 1, year: '' };
+    /* English feed titles are "Artist - Song (Karaoke)", so its song/singer
+       fields are swapped vs the Vietnamese feed; normalize for display. */
+    var en = /^(vn-karaoke-en-|en-karaoke-)/.test(mv.id);
+    return { id: mv.id, title: en ? (mv.singer || mv.song) : mv.song,
+      creator: en ? 'Pro Karaoke Singer · English' : 'Pro Karaoke Singer · Tiếng Việt',
+      singer: en ? mv.song : (mv.singer || ''), mp4: mv.mp4, tracks: 1, year: '' };
   });
   DVD_LOADED = true;
   renderDvds();
@@ -943,11 +948,19 @@ var ARCHMV_MAP = {};        // fold(song) -> [mv, ...] — every MV of a song at
 var archMvSig = '';         // ids of the last loaded MV list — a re-fetch that changes nothing leaves the page alone
 var archMvIdx = 0;          // selected MV for the current track
 function loadArchiveMvs() {
-  return fetch('archive-mvs.json', { cache: 'no-cache' }).then(function (r) {
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return r.json();
-  }).then(function (data) {
-    var items = data.items || [];
+  /* Vietnamese + English MV feeds (both regenerated from archive.org,
+     published items only). English failure must not hide Vietnamese. */
+  var grab = function (url) {
+    return fetch(url, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (d) { return d.items || []; }).catch(function () { return []; });
+  };
+  return Promise.all([grab('archive-mvs.json'), grab('archive-mvs-en.json')]).then(function (both) {
+    var seen = {}, items = [];
+    both[0].concat(both[1]).forEach(function (m) {
+      if (m && m.id && !seen[m.id]) { seen[m.id] = 1; items.push(m); }
+    });
     var sig = items.map(function (m) { return m.id; }).join('|');
     if (sig === archMvSig) return;  // no new MVs — do not touch the page (a re-render would wipe an open album list)
     archMvSig = sig;
@@ -955,7 +968,8 @@ function loadArchiveMvs() {
     ARCHMV_MAP = {};
     ARCH_MVS.forEach(function (mv) {
       if (!mv.song || !mv.mp4) return;
-      var key = fold(mv.song);
+      var en = /^(vn-karaoke-en-|en-karaoke-)/.test(mv.id);
+      var key = fold(en ? (mv.singer || mv.song) : mv.song);
       (ARCHMV_MAP[key] = ARCHMV_MAP[key] || []).push(mv);
     });
     TRACKS.forEach(function (t) {
@@ -1580,8 +1594,11 @@ function audiophileSongCount() {
 }
 function updateReadyStatus() {
   if (!hasMediaSession) return;  // the warning line stays put instead
-  // Song count from the audiophile shelf, MV count from archive.org (archive-mvs.json).
-  setStatus(audiophileSongCount().toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length + ' MV karaoke / karaoke MVs.', false);
+  // Song count from the audiophile shelf, MV count from archive.org
+  // (archive-mvs.json Vietnamese + archive-mvs-en.json English).
+  var enCount = ARCH_MVS.filter(function (m) { return /^(vn-karaoke-en-|en-karaoke-)/.test(m.id); }).length;
+  setStatus(audiophileSongCount().toLocaleString('vi-VN') + ' bài / songs · ' + ARCH_MVS.length +
+    ' MV karaoke / karaoke MVs (' + (ARCH_MVS.length - enCount) + ' Việt · ' + enCount + ' English).', false);
 }
 
 function audioURL(t) { return t.mp3 || t.src || ''; }
