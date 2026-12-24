@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-24",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 396,
+  "count": 499,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -425,6 +425,14 @@
       "singer": "Dam Vinh Hung",
       "title": "Ai Dua Em Ve - Dam Vinh Hung (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ai-dua-em-ve-dam-vinh-hung/Ai%20Dua%20Em%20Ve%20-%20Dam%20Vinh%20Hung%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-ai-kho-vi-ai-dan-truong",
+      "song": "Ai Kho Vi Ai",
+      "singer": "Dan Truong",
+      "title": "Ai Kho Vi Ai - Dan Truong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ai-kho-vi-ai-dan-truong/Ai%20Kho%20Vi%20Ai%20-%20Dan%20Truong%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
@@ -3170,6 +3178,822 @@
       "title": "Tuoi Da Buon (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tuoi-da-buon-khanh-ly-2/Tuoi%20Da%20Buon%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
       "added": "2026-12-19"
+    },
+    {
+      "id": "vn-karaoke-b500-africa-toto",
+      "song": "Africa",
+      "singer": "Toto",
+      "title": "Africa - Toto (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-africa-toto/Africa%20-%20Toto%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-against-all-odds-take-a-look-at-me-now-phil-collins",
+      "song": "Against All Odds Take a Look at Me Now",
+      "singer": "Phil Collins",
+      "title": "Against All Odds Take a Look at Me Now - Phil Collins (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-against-all-odds-take-a-look-at-me-now-phil-collins/Against%20All%20Odds%20Take%20a%20Look%20at%20Me%20Now%20-%20Phil%20Collins%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-cho-em-mua-xuan-thai-thanh",
+      "song": "Anh Cho Em Mua Xuan",
+      "singer": "Thai Thanh",
+      "title": "Anh Cho Em Mua Xuan - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-cho-em-mua-xuan-thai-thanh/Anh%20Cho%20Em%20Mua%20Xuan%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-as-long-as-you-love-me-backstreet-boys",
+      "song": "As Long as You Love Me",
+      "singer": "Backstreet Boys",
+      "title": "As Long as You Love Me - Backstreet Boys (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-as-long-as-you-love-me-backstreet-boys/As%20Long%20as%20You%20Love%20Me%20-%20Backstreet%20Boys%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-back-to-black-amy-winehouse",
+      "song": "Back to Black",
+      "singer": "Amy Winehouse",
+      "title": "Back to Black - Amy Winehouse (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-back-to-black-amy-winehouse/Back%20to%20Black%20-%20Amy%20Winehouse%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-huong-ca-vo-tan-che-linh",
+      "song": "Bai Huong Ca Vo Tan",
+      "singer": "Che Linh",
+      "title": "Bai Huong Ca Vo Tan - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-huong-ca-vo-tan-che-linh/Bai%20Huong%20Ca%20Vo%20Tan%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-khong-ten-so-7-tuan-ngoc",
+      "song": "Bai Khong Ten So 7",
+      "singer": "Tuan Ngoc",
+      "title": "Bai Khong Ten So 7 - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-so-7-tuan-ngoc/Bai%20Khong%20Ten%20So%207%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-bay-gio-thang-may-tuan-ngoc",
+      "song": "Bay Gio Thang May",
+      "singer": "Tuan Ngoc",
+      "title": "Bay Gio Thang May - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bay-gio-thang-may-tuan-ngoc/Bay%20Gio%20Thang%20May%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-beat-it-michael-jackson",
+      "song": "Beat It",
+      "singer": "Michael Jackson",
+      "title": "Beat It - Michael Jackson (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-beat-it-michael-jackson/Beat%20It%20-%20Michael%20Jackson%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-because-you-loved-me-celine-dion",
+      "song": "Because You Loved Me",
+      "singer": "Celine Dion",
+      "title": "Because You Loved Me - Celine Dion (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-because-you-loved-me-celine-dion/Because%20You%20Loved%20Me%20-%20Celine%20Dion%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-believer-imagine-dragons",
+      "song": "Believer",
+      "singer": "Imagine Dragons",
+      "title": "Believer - Imagine Dragons (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-believer-imagine-dragons/Believer%20-%20Imagine%20Dragons%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-ben-em-la-bien-rong-lam-truong",
+      "song": "Ben Em La Bien Rong",
+      "singer": "Lam Truong",
+      "title": "Ben Em La Bien Rong - Lam Truong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ben-em-la-bien-rong-lam-truong/Ben%20Em%20La%20Bien%20Rong%20-%20Lam%20Truong%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-billie-jean-michael-jackson",
+      "song": "Billie Jean",
+      "singer": "Michael Jackson",
+      "title": "Billie Jean - Michael Jackson (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-billie-jean-michael-jackson/Billie%20Jean%20-%20Michael%20Jackson%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-blowin-in-the-wind-bob-dylan",
+      "song": "Blowin in the Wind",
+      "singer": "Bob Dylan",
+      "title": "Blowin in the Wind - Bob Dylan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-blowin-in-the-wind-bob-dylan/Blowin%20in%20the%20Wind%20-%20Bob%20Dylan%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-bong-chieu-xua-thai-thanh",
+      "song": "Bong Chieu Xua",
+      "singer": "Thai Thanh",
+      "title": "Bong Chieu Xua - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bong-chieu-xua-thai-thanh/Bong%20Chieu%20Xua%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-bong-hong-cai-ao-thanh-tuyen",
+      "song": "Bong Hong Cai Ao",
+      "singer": "Thanh Tuyen",
+      "title": "Bong Hong Cai Ao - Thanh Tuyen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bong-hong-cai-ao-thanh-tuyen/Bong%20Hong%20Cai%20Ao%20-%20Thanh%20Tuyen%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-buon-oi-chao-mi-khanh-ly",
+      "song": "Buon Oi Chao Mi",
+      "singer": "Khanh Ly",
+      "title": "Buon Oi Chao Mi - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-buon-oi-chao-mi-khanh-ly/Buon%20Oi%20Chao%20Mi%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-cant-help-falling-in-love-elvis-presley",
+      "song": "Cant Help Falling in Love",
+      "singer": "Elvis Presley",
+      "title": "Cant Help Falling in Love - Elvis Presley (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cant-help-falling-in-love-elvis-presley/Cant%20Help%20Falling%20in%20Love%20-%20Elvis%20Presley%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-cay-cau-dua-che-linh",
+      "song": "Cay Cau Dua",
+      "singer": "Che Linh",
+      "title": "Cay Cau Dua - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cay-cau-dua-che-linh/Cay%20Cau%20Dua%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-chandelier-sia",
+      "song": "Chandelier",
+      "singer": "Sia",
+      "title": "Chandelier - Sia (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chandelier-sia/Chandelier%20-%20Sia%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-che-linh-em-tren-inh-sau",
+      "song": "Chế Linh",
+      "singer": "Đêm Trên Đỉnh Sầu",
+      "title": "Chế Linh - Đêm Trên Đỉnh Sầu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-che-linh-em-tren-inh-sau/Ch%E1%BA%BF%20Linh%20-%20%C4%90%C3%AAm%20Tr%C3%AAn%20%C4%90%E1%BB%89nh%20S%E1%BA%A7u%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-che-linh-oan-buon-em-mua",
+      "song": "Chế Linh",
+      "singer": "Đoạn Buồn Đêm Mưa",
+      "title": "Chế Linh - Đoạn Buồn Đêm Mưa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-che-linh-oan-buon-em-mua/Ch%E1%BA%BF%20Linh%20-%20%C4%90o%E1%BA%A1n%20Bu%E1%BB%93n%20%C4%90%C3%AAm%20M%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-che-linh-tren-bon-vung-chien-thuat",
+      "song": "Chế Linh",
+      "singer": "Trên Bốn Vùng Chiến Thuật",
+      "title": "Chế Linh - Trên Bốn Vùng Chiến Thuật (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-che-linh-tren-bon-vung-chien-thuat/Ch%E1%BA%BF%20Linh%20-%20Tr%C3%AAn%20B%E1%BB%91n%20V%C3%B9ng%20Chi%E1%BA%BFn%20Thu%E1%BA%ADt%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-cheap-thrills-sia",
+      "song": "Cheap Thrills",
+      "singer": "Sia",
+      "title": "Cheap Thrills - Sia (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cheap-thrills-sia/Cheap%20Thrills%20-%20Sia%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-chi-toi-tran-tien",
+      "song": "Chi Toi",
+      "singer": "Tran Tien",
+      "title": "Chi Toi - Tran Tien (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chi-toi-tran-tien/Chi%20Toi%20-%20Tran%20Tien%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-chiec-ao-ba-ba-huong-lan",
+      "song": "Chiec Ao Ba Ba",
+      "singer": "Huong Lan",
+      "title": "Chiec Ao Ba Ba - Huong Lan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chiec-ao-ba-ba-huong-lan/Chiec%20Ao%20Ba%20Ba%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-chiec-vong-cau-hon-tran-tien",
+      "song": "Chiec Vong Cau Hon",
+      "singer": "Tran Tien",
+      "title": "Chiec Vong Cau Hon - Tran Tien (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chiec-vong-cau-hon-tran-tien/Chiec%20Vong%20Cau%20Hon%20-%20Tran%20Tien%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-chieu-mua-bien-gioi-che-linh",
+      "song": "Chieu Mua Bien Gioi",
+      "singer": "Che Linh",
+      "title": "Chieu Mua Bien Gioi - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chieu-mua-bien-gioi-che-linh/Chieu%20Mua%20Bien%20Gioi%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-chieu-thai-thanh",
+      "song": "Chieu",
+      "singer": "Thai Thanh",
+      "title": "Chieu - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chieu-thai-thanh/Chieu%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-cho-lan-cuoi-le-uyen-phuong",
+      "song": "Cho Lan Cuoi",
+      "singer": "Le Uyen Phuong",
+      "title": "Cho Lan Cuoi - Le Uyen Phuong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cho-lan-cuoi-le-uyen-phuong/Cho%20Lan%20Cuoi%20-%20Le%20Uyen%20Phuong%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-co-phai-em-mua-thu-ha-noi-thu-phuong",
+      "song": "Co Phai Em Mua Thu Ha Noi",
+      "singer": "Thu Phuong",
+      "title": "Co Phai Em Mua Thu Ha Noi - Thu Phuong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-co-phai-em-mua-thu-ha-noi-thu-phuong/Co%20Phai%20Em%20Mua%20Thu%20Ha%20Noi%20-%20Thu%20Phuong%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-con-ta-voi-nong-nan-quang-dung",
+      "song": "Con Ta Voi Nong Nan",
+      "singer": "Quang Dung",
+      "title": "Con Ta Voi Nong Nan - Quang Dung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-con-ta-voi-nong-nan-quang-dung/Con%20Ta%20Voi%20Nong%20Nan%20-%20Quang%20Dung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-dancing-queen-abba",
+      "song": "Dancing Queen",
+      "singer": "ABBA",
+      "title": "Dancing Queen - ABBA (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dancing-queen-abba/Dancing%20Queen%20-%20ABBA%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-dem-ganh-hao-nghe-dieu-hoai-lang-huong-lan",
+      "song": "Dem Ganh Hao Nghe Dieu Hoai Lang",
+      "singer": "Huong Lan",
+      "title": "Dem Ganh Hao Nghe Dieu Hoai Lang - Huong Lan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dem-ganh-hao-nghe-dieu-hoai-lang-huong-lan/Dem%20Ganh%20Hao%20Nghe%20Dieu%20Hoai%20Lang%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-dem-tan-ben-ngu-thai-thanh",
+      "song": "Dem Tan Ben Ngu",
+      "singer": "Thai Thanh",
+      "title": "Dem Tan Ben Ngu - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dem-tan-ben-ngu-thai-thanh/Dem%20Tan%20Ben%20Ngu%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-di-de-tro-ve-soobin-hoang-son",
+      "song": "Di De Tro Ve",
+      "singer": "Soobin Hoang Son",
+      "title": "Di De Tro Ve - Soobin Hoang Son (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-di-de-tro-ve-soobin-hoang-son/Di%20De%20Tro%20Ve%20-%20Soobin%20Hoang%20Son%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-di-ve-noi-xa-dan-truong",
+      "song": "Di Ve Noi Xa",
+      "singer": "Dan Truong",
+      "title": "Di Ve Noi Xa - Dan Truong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-di-ve-noi-xa-dan-truong/Di%20Ve%20Noi%20Xa%20-%20Dan%20Truong%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-dieu-gian-di-hong-nhung",
+      "song": "Dieu Gian Di",
+      "singer": "Hong Nhung",
+      "title": "Dieu Gian Di - Hong Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dieu-gian-di-hong-nhung/Dieu%20Gian%20Di%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-dreams-fleetwood-mac",
+      "song": "Dreams",
+      "singer": "Fleetwood Mac",
+      "title": "Dreams - Fleetwood Mac (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dreams-fleetwood-mac/Dreams%20-%20Fleetwood%20Mac%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-eternal-flame-the-bangles",
+      "song": "Eternal Flame",
+      "singer": "The Bangles",
+      "title": "Eternal Flame - The Bangles (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-eternal-flame-the-bangles/Eternal%20Flame%20-%20The%20Bangles%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-eye-of-the-tiger-survivor",
+      "song": "Eye of the Tiger",
+      "singer": "Survivor",
+      "title": "Eye of the Tiger - Survivor (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-eye-of-the-tiger-survivor/Eye%20of%20the%20Tiger%20-%20Survivor%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-footloose-kenny-loggins",
+      "song": "Footloose",
+      "singer": "Kenny Loggins",
+      "title": "Footloose - Kenny Loggins (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-footloose-kenny-loggins/Footloose%20-%20Kenny%20Loggins%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-get-lucky-daft-punk",
+      "song": "Get Lucky",
+      "singer": "Daft Punk",
+      "title": "Get Lucky - Daft Punk (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-get-lucky-daft-punk/Get%20Lucky%20-%20Daft%20Punk%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-ghost-justin-bieber",
+      "song": "Ghost",
+      "singer": "Justin Bieber",
+      "title": "Ghost - Justin Bieber (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ghost-justin-bieber/Ghost%20-%20Justin%20Bieber%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-giac-mo-chapi-tran-tien",
+      "song": "Giac Mo Chapi",
+      "singer": "Tran Tien",
+      "title": "Giac Mo Chapi - Tran Tien (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giac-mo-chapi-tran-tien/Giac%20Mo%20Chapi%20-%20Tran%20Tien%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hallelujah-jeff-buckley",
+      "song": "Hallelujah",
+      "singer": "Jeff Buckley",
+      "title": "Hallelujah - Jeff Buckley (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hallelujah-jeff-buckley/Hallelujah%20-%20Jeff%20Buckley%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hat-voi-chu-ve-con-thanh-tung",
+      "song": "Hat Voi Chu Ve Con",
+      "singer": "Thanh Tung",
+      "title": "Hat Voi Chu Ve Con - Thanh Tung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hat-voi-chu-ve-con-thanh-tung/Hat%20Voi%20Chu%20Ve%20Con%20-%20Thanh%20Tung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hay-ngoi-xuong-day-le-uyen-phuong",
+      "song": "Hay Ngoi Xuong Day",
+      "singer": "Le Uyen Phuong",
+      "title": "Hay Ngoi Xuong Day - Le Uyen Phuong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hay-ngoi-xuong-day-le-uyen-phuong/Hay%20Ngoi%20Xuong%20Day%20-%20Le%20Uyen%20Phuong%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hello-lionel-richie",
+      "song": "Hello",
+      "singer": "Lionel Richie",
+      "title": "Hello - Lionel Richie (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hello-lionel-richie/Hello%20-%20Lionel%20Richie%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hero-mariah-carey",
+      "song": "Hero",
+      "singer": "Mariah Carey",
+      "title": "Hero - Mariah Carey (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hero-mariah-carey/Hero%20-%20Mariah%20Carey%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hey-jude-the-beatles",
+      "song": "Hey Jude",
+      "singer": "The Beatles",
+      "title": "Hey Jude - The Beatles (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hey-jude-the-beatles/Hey%20Jude%20-%20The%20Beatles%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hit-the-road-jack-ray-charles",
+      "song": "Hit the Road Jack",
+      "singer": "Ray Charles",
+      "title": "Hit the Road Jack - Ray Charles (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hit-the-road-jack-ray-charles/Hit%20the%20Road%20Jack%20-%20Ray%20Charles%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-ho-tren-nui-my-linh",
+      "song": "Ho Tren Nui",
+      "singer": "My Linh",
+      "title": "Ho Tren Nui - My Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ho-tren-nui-my-linh/Ho%20Tren%20Nui%20-%20My%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hoa-tim-ngoai-san-thanh-tung",
+      "song": "Hoa Tim Ngoai San",
+      "singer": "Thanh Tung",
+      "title": "Hoa Tim Ngoai San - Thanh Tung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoa-tim-ngoai-san-thanh-tung/Hoa%20Tim%20Ngoai%20San%20-%20Thanh%20Tung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hoai-cam-tuan-ngoc",
+      "song": "Hoai Cam",
+      "singer": "Tuan Ngoc",
+      "title": "Hoai Cam - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoai-cam-tuan-ngoc/Hoai%20Cam%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hotel-california-eagles",
+      "song": "Hotel California",
+      "singer": "Eagles",
+      "title": "Hotel California - Eagles (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hotel-california-eagles/Hotel%20California%20-%20Eagles%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-hue-thuong-quang-linh",
+      "song": "Hue Thuong",
+      "singer": "Quang Linh",
+      "title": "Hue Thuong - Quang Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hue-thuong-quang-linh/Hue%20Thuong%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-huong-lan-cong-cha-nghia-nang",
+      "song": "Hương Lan",
+      "singer": "Công cha nghĩa nặng",
+      "title": "Hương Lan - Công cha nghĩa nặng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huong-lan-cong-cha-nghia-nang/H%C6%B0%C6%A1ng%20Lan%20-%20C%C3%B4ng%20cha%20ngh%C4%A9a%20n%E1%BA%B7ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-huong-lan-mau-nang-que-huong",
+      "song": "Hương Lan",
+      "singer": "Màu nắng quê hương",
+      "title": "Hương Lan - Màu nắng quê hương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huong-lan-mau-nang-que-huong/H%C6%B0%C6%A1ng%20Lan%20-%20M%C3%A0u%20n%E1%BA%AFng%20qu%C3%AA%20h%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-huong-lan-thieng-lieng-tinh-me",
+      "song": "Hương Lan",
+      "singer": "Thiêng liêng tình mẹ",
+      "title": "Hương Lan - Thiêng liêng tình mẹ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huong-lan-thieng-lieng-tinh-me/H%C6%B0%C6%A1ng%20Lan%20-%20Thi%C3%AAng%20li%C3%AAng%20t%C3%ACnh%20m%E1%BA%B9%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-huong-ngoc-lan-my-linh",
+      "song": "Huong Ngoc Lan",
+      "singer": "My Linh",
+      "title": "Huong Ngoc Lan - My Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huong-ngoc-lan-my-linh/Huong%20Ngoc%20Lan%20-%20My%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-i-got-you-babe-sonny",
+      "song": "I Got You Babe",
+      "singer": "Sonny",
+      "title": "I Got You Babe - Sonny (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-i-got-you-babe-sonny/I%20Got%20You%20Babe%20-%20Sonny%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-i-have-nothing-whitney-houston",
+      "song": "I Have Nothing",
+      "singer": "Whitney Houston",
+      "title": "I Have Nothing - Whitney Houston (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-i-have-nothing-whitney-houston/I%20Have%20Nothing%20-%20Whitney%20Houston%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-i-want-it-that-way-backstreet-boys",
+      "song": "I Want It That Way",
+      "singer": "Backstreet Boys",
+      "title": "I Want It That Way - Backstreet Boys (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-i-want-it-that-way-backstreet-boys/I%20Want%20It%20That%20Way%20-%20Backstreet%20Boys%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-i-will-always-love-you-dolly-parton",
+      "song": "I Will Always Love You",
+      "singer": "Dolly Parton",
+      "title": "I Will Always Love You - Dolly Parton (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-i-will-always-love-you-dolly-parton/I%20Will%20Always%20Love%20You%20-%20Dolly%20Parton%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-im-not-the-only-one-sam-smith",
+      "song": "Im Not the Only One",
+      "singer": "Sam Smith",
+      "title": "Im Not the Only One - Sam Smith (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-im-not-the-only-one-sam-smith/Im%20Not%20the%20Only%20One%20-%20Sam%20Smith%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-in-the-air-tonight-phil-collins",
+      "song": "In the Air Tonight",
+      "singer": "Phil Collins",
+      "title": "In the Air Tonight - Phil Collins (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-in-the-air-tonight-phil-collins/In%20the%20Air%20Tonight%20-%20Phil%20Collins%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-isnt-she-lovely-stevie-wonder",
+      "song": "Isnt She Lovely",
+      "singer": "Stevie Wonder",
+      "title": "Isnt She Lovely - Stevie Wonder (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-isnt-she-lovely-stevie-wonder/Isnt%20She%20Lovely%20-%20Stevie%20Wonder%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-khanh-ly-thu-ca",
+      "song": "Khánh Ly",
+      "singer": "Thu Ca",
+      "title": "Khánh Ly - Thu Ca (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-khanh-ly-thu-ca/Kh%C3%A1nh%20Ly%20-%20Thu%20Ca%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-khuc-mua-thu-hong-nhung",
+      "song": "Khuc Mua Thu",
+      "singer": "Hong Nhung",
+      "title": "Khuc Mua Thu - Hong Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-khuc-mua-thu-hong-nhung/Khuc%20Mua%20Thu%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-killing-me-softly-with-his-song-roberta-flack",
+      "song": "Killing Me Softly with His Song",
+      "singer": "Roberta Flack",
+      "title": "Killing Me Softly with His Song - Roberta Flack (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-killing-me-softly-with-his-song-roberta-flack/Killing%20Me%20Softly%20with%20His%20Song%20-%20Roberta%20Flack%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-le-quyen-chan-tinh",
+      "song": "Lệ Quyên",
+      "singer": "Chân Tình",
+      "title": "Lệ Quyên - Chân Tình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-quyen-chan-tinh/L%E1%BB%87%20Quy%C3%AAn%20-%20Ch%C3%A2n%20T%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-le-quyen-mai-mai-ben-em",
+      "song": "Lệ Quyên",
+      "singer": "Mãi mãi bên Em",
+      "title": "Lệ Quyên - Mãi mãi bên Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-quyen-mai-mai-ben-em/L%E1%BB%87%20Quy%C3%AAn%20-%20M%C3%A3i%20m%C3%A3i%20b%C3%AAn%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-le-quyen-tinh-ep-nhu-mo",
+      "song": "Lệ Quyên",
+      "singer": "Tình Đẹp Như Mơ",
+      "title": "Lệ Quyên - Tình Đẹp Như Mơ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-quyen-tinh-ep-nhu-mo/L%E1%BB%87%20Quy%C3%AAn%20-%20T%C3%ACnh%20%C4%90%E1%BA%B9p%20Nh%C6%B0%20M%C6%A1%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-let-it-be-the-beatles",
+      "song": "Let It Be",
+      "singer": "The Beatles",
+      "title": "Let It Be - The Beatles (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-let-it-be-the-beatles/Let%20It%20Be%20-%20The%20Beatles%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-like-a-rolling-stone-bob-dylan",
+      "song": "Like a Rolling Stone",
+      "singer": "Bob Dylan",
+      "title": "Like a Rolling Stone - Bob Dylan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-like-a-rolling-stone-bob-dylan/Like%20a%20Rolling%20Stone%20-%20Bob%20Dylan%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-livin-on-a-prayer-bon-jovi",
+      "song": "Livin on a Prayer",
+      "singer": "Bon Jovi",
+      "title": "Livin on a Prayer - Bon Jovi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-livin-on-a-prayer-bon-jovi/Livin%20on%20a%20Prayer%20-%20Bon%20Jovi%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-locked-out-of-heaven-bruno-mars",
+      "song": "Locked Out of Heaven",
+      "singer": "Bruno Mars",
+      "title": "Locked Out of Heaven - Bruno Mars (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-locked-out-of-heaven-bruno-mars/Locked%20Out%20of%20Heaven%20-%20Bruno%20Mars%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-losing-my-religion-rem",
+      "song": "Losing My Religion",
+      "singer": "REM",
+      "title": "Losing My Religion - REM (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-losing-my-religion-rem/Losing%20My%20Religion%20-%20REM%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-love-story-taylor-swift",
+      "song": "Love Story",
+      "singer": "Taylor Swift",
+      "title": "Love Story - Taylor Swift (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-love-story-taylor-swift/Love%20Story%20-%20Taylor%20Swift%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-mamma-mia-abba",
+      "song": "Mamma Mia",
+      "singer": "ABBA",
+      "title": "Mamma Mia - ABBA (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mamma-mia-abba/Mamma%20Mia%20-%20ABBA%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-mat-le-cho-nguoi-tuan-ngoc",
+      "song": "Mat Le Cho Nguoi",
+      "singer": "Tuan Ngoc",
+      "title": "Mat Le Cho Nguoi - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mat-le-cho-nguoi-tuan-ngoc/Mat%20Le%20Cho%20Nguoi%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-mat-troi-be-con-tran-tien",
+      "song": "Mat Troi Be Con",
+      "singer": "Tran Tien",
+      "title": "Mat Troi Be Con - Tran Tien (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mat-troi-be-con-tran-tien/Mat%20Troi%20Be%20Con%20-%20Tran%20Tien%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-may-lang-thang-che-linh",
+      "song": "May Lang Thang",
+      "singer": "Che Linh",
+      "title": "May Lang Thang - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-may-lang-thang-che-linh/May%20Lang%20Thang%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-me-hong-nhung",
+      "song": "Me",
+      "singer": "Hong Nhung",
+      "title": "Me - Hong Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-me-hong-nhung/Me%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-me-toi-tran-tien",
+      "song": "Me Toi",
+      "singer": "Tran Tien",
+      "title": "Me Toi - Tran Tien (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-me-toi-tran-tien/Me%20Toi%20-%20Tran%20Tien%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-mong-duoi-hoa-bang-kieu",
+      "song": "Mong Duoi Hoa",
+      "singer": "Bang Kieu",
+      "title": "Mong Duoi Hoa - Bang Kieu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mong-duoi-hoa-bang-kieu/Mong%20Duoi%20Hoa%20-%20Bang%20Kieu%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-mua-dem-tinh-nho-truong-vu",
+      "song": "Mua Dem Tinh Nho",
+      "singer": "Truong Vu",
+      "title": "Mua Dem Tinh Nho - Truong Vu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mua-dem-tinh-nho-truong-vu/Mua%20Dem%20Tinh%20Nho%20-%20Truong%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-mua-ngau-thanh-tung",
+      "song": "Mua Ngau",
+      "singer": "Thanh Tung",
+      "title": "Mua Ngau - Thanh Tung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mua-ngau-thanh-tung/Mua%20Ngau%20-%20Thanh%20Tung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-mua-xuan-tren-dinh-binh-yen-tuan-ngoc",
+      "song": "Mua Xuan Tren Dinh Binh Yen",
+      "singer": "Tuan Ngoc",
+      "title": "Mua Xuan Tren Dinh Binh Yen - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mua-xuan-tren-dinh-binh-yen-tuan-ngoc/Mua%20Xuan%20Tren%20Dinh%20Binh%20Yen%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-my-heart-will-go-on-celine-dion",
+      "song": "My Heart Will Go On",
+      "singer": "Celine Dion",
+      "title": "My Heart Will Go On - Celine Dion (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-my-heart-will-go-on-celine-dion/My%20Heart%20Will%20Go%20On%20-%20Celine%20Dion%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-my-way-frank-sinatra",
+      "song": "My Way",
+      "singer": "Frank Sinatra",
+      "title": "My Way - Frank Sinatra (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-my-way-frank-sinatra/My%20Way%20-%20Frank%20Sinatra%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-nang-chieu-thanh-tuyen",
+      "song": "Nang Chieu",
+      "singer": "Thanh Tuyen",
+      "title": "Nang Chieu - Thanh Tuyen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nang-chieu-thanh-tuyen/Nang%20Chieu%20-%20Thanh%20Tuyen%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-ngau-hung-song-hong-tran-tien",
+      "song": "Ngau Hung Song Hong",
+      "singer": "Tran Tien",
+      "title": "Ngau Hung Song Hong - Tran Tien (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngau-hung-song-hong-tran-tien/Ngau%20Hung%20Song%20Hong%20-%20Tran%20Tien%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-ngay-sau-se-ra-sao-hoang-oanh",
+      "song": "Ngay Sau Se Ra Sao",
+      "singer": "Hoang Oanh",
+      "title": "Ngay Sau Se Ra Sao - Hoang Oanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-sau-se-ra-sao-hoang-oanh/Ngay%20Sau%20Se%20Ra%20Sao%20-%20Hoang%20Oanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-ngay-tet-que-em-hong-nhung",
+      "song": "Ngay Tet Que Em",
+      "singer": "Hong Nhung",
+      "title": "Ngay Tet Que Em - Hong Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-tet-que-em-hong-nhung/Ngay%20Tet%20Que%20Em%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-ngay-xua-anh-noi-che-linh",
+      "song": "Ngay Xua Anh Noi",
+      "singer": "Che Linh",
+      "title": "Ngay Xua Anh Noi - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngay-xua-anh-noi-che-linh/Ngay%20Xua%20Anh%20Noi%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-ngoc-son-than-tuong-cua-toi",
+      "song": "Ngọc Sơn",
+      "singer": "Thần Tượng Của Tôi",
+      "title": "Ngọc Sơn - Thần Tượng Của Tôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngoc-son-than-tuong-cua-toi/Ng%E1%BB%8Dc%20S%C6%A1n%20-%20Th%E1%BA%A7n%20T%C6%B0%E1%BB%A3ng%20C%E1%BB%A7a%20T%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-nguoi-em-xom-dao-truong-vu",
+      "song": "Nguoi Em Xom Dao",
+      "singer": "Truong Vu",
+      "title": "Nguoi Em Xom Dao - Truong Vu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-em-xom-dao-truong-vu/Nguoi%20Em%20Xom%20Dao%20-%20Truong%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-nguoi-ha-noi-hong-nhung",
+      "song": "Nguoi Ha Noi",
+      "singer": "Hong Nhung",
+      "title": "Nguoi Ha Noi - Hong Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-ha-noi-hong-nhung/Nguoi%20Ha%20Noi%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-nho-ve-ha-noi-hong-nhung",
+      "song": "Nho Ve Ha Noi",
+      "singer": "Hong Nhung",
+      "title": "Nho Ve Ha Noi - Hong Nhung (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nho-ve-ha-noi-hong-nhung/Nho%20Ve%20Ha%20Noi%20-%20Hong%20Nhung%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-nhu-chiec-que-diem-tuan-ngoc",
+      "song": "Nhu Chiec Que Diem",
+      "singer": "Tuan Ngoc",
+      "title": "Nhu Chiec Que Diem - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-chiec-que-diem-tuan-ngoc/Nhu%20Chiec%20Que%20Diem%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
     }
   ]
 }

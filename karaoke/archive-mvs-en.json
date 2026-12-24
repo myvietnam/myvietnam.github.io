@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-24",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 251,
+  "count": 254,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2010,6 +2010,30 @@
       "title": "Joe Cocker & Jennifer Warnes - Up Where We Belong (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-en-up-where-we-belong/Joe%20Cocker%20%26%20Jennifer%20Warnes%20-%20Up%20Where%20We%20Belong%20%28Karaoke%29.mp4",
       "added": "2026-12-17"
+    },
+    {
+      "id": "en-karaoke-24kgoldn-featuring-iann-dior-mood",
+      "song": "24kGoldn featuring iann dior",
+      "singer": "Mood",
+      "title": "24kGoldn featuring iann dior - Mood (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-24kgoldn-featuring-iann-dior-mood/24kGoldn%20featuring%20iann%20dior%20-%20Mood%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "en-karaoke-2pac-feat-dr-dre-california-love",
+      "song": "2Pac feat. Dr. Dre",
+      "singer": "California Love",
+      "title": "2Pac feat. Dr. Dre - California Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-2pac-feat-dr-dre-california-love/2Pac%20feat.%20Dr.%20Dre%20-%20California%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "en-karaoke-3-doors-down-kryptonite",
+      "song": "3 Doors Down",
+      "singer": "Kryptonite",
+      "title": "3 Doors Down - Kryptonite (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-3-doors-down-kryptonite/3%20Doors%20Down%20-%20Kryptonite%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
     }
   ]
 }
