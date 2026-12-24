@@ -1686,14 +1686,22 @@ var stageVideo = $('stage-video');
    browser refuses, and a visible error + direct link if the stream
    itself fails instead of a silent black stage. */
 var mvStreamCache = {}, mvAltUrl = null, mvWantPlay = false, mvWatchdog = null;
-/* archive.org/download redirects to a storage node and that hop stalls
-   on large MV files (black stage, 0:00) while YouTube/songs play fine.
-   Resolve the direct node URL from the metadata API (CORS-open) and
-   stream from there; keep the download URL as the alternate. A stall
-   watchdog swaps to the alternate once instead of spinning forever. */
+/* ROOT CAUSE of the black stage / 0:00 MVs (verified Dec 24, 2026):
+   the spectrum script set crossOrigin='anonymous' on this video, but
+   the MV storage nodes (ia*.us.archive.org) send NO
+   Access-Control-Allow-Origin header, so the browser blocked every
+   MV load outright. Song audio lives on dn*.ca.archive.org nodes
+   that DO send CORS *, which is why songs played and MVs did not.
+   The video element must therefore stay in no-CORS mode and must
+   never be routed through Web Audio (that would silence it).
+   Also: set src ONCE, synchronously in the tap handler, so play()
+   keeps the user gesture on iPhone Safari. The metadata lookup only
+   fills in the direct-node alternate for the stall watchdog; it must
+   not swap src under a pending play(). */
 function setMvSource(id, mp4, cue) {
   var v = stageVideo;
   mvWantPlay = !cue;
+  v.removeAttribute('crossorigin');
   v.preload = 'auto';
   if (id) v.poster = 'https://archive.org/services/img/' + encodeURIComponent(id);
   var direct = id ? mvStreamCache[id] : null;
@@ -1707,9 +1715,7 @@ function setMvSource(id, mp4, cue) {
         var file = mp4.split('/').pop();
         var u = 'https://' + d.server + d.dir + '/' + file;
         mvStreamCache[id] = u;
-        if (!dvdActive) return;
-        if (v.readyState < 1) { mvAltUrl = mp4; v.src = u; if (mvWantPlay) startStageVideo(); }
-        else if (!mvAltUrl) mvAltUrl = u;
+        if (!mvAltUrl && v.src !== u) mvAltUrl = u;  // alternate only; never swap under a pending play()
       }).catch(function () {});
   }
   if (mvWatchdog) clearTimeout(mvWatchdog);
@@ -2779,16 +2785,18 @@ function maybeResumeLast() {
 </script>
 <script src="../assets/js/stereo-spectrum.js?v=5"></script>
 <script>
-/* Stereo spectrum display (31-band LED, L/R). All karaoke media is
-   archive.org (CORS *), so routing through Web Audio is safe; YouTube
-   embeds cannot be analysed and show the idle display. */
+/* Stereo spectrum display (31-band LED, L/R) — AUDIO element only.
+   Song audio nodes (dn*.ca.archive.org) send CORS *, so routing the
+   audio element through Web Audio is safe. The MV video element must
+   NEVER get crossOrigin or Web Audio routing: MV nodes
+   (ia*.us.archive.org) send no CORS header, so crossOrigin blocks
+   every MV load (black stage, 0:00 — Henry, Dec 24, 2026) and
+   Web Audio routing would silence it. Spectrum idles during MVs. */
 (function () {
   var audioEl = document.getElementById('audio');
-  var videoEl = document.getElementById('stage-video');
   var mountEl = document.getElementById('karaoke-spectrum');
-  if (!audioEl || !videoEl || !mountEl || !window.MVSpectrum) return;
+  if (!audioEl || !mountEl || !window.MVSpectrum) return;
   audioEl.crossOrigin = 'anonymous';
-  videoEl.crossOrigin = 'anonymous';
   var ctx = null, anL = null, anR = null, routed = {};
   function corsSafe(el) {
     try {
@@ -2816,9 +2824,7 @@ function maybeResumeLast() {
     } catch (e) { /* leave element unrouted: playback untouched */ }
     if (ctx && ctx.state === 'suspended') { var pr = ctx.resume(); if (pr && pr.catch) pr.catch(function () {}); }
   }
-  [audioEl, videoEl].forEach(function (el) {
-    el.addEventListener('play', function () { route(el); });
-  });
+  audioEl.addEventListener('play', function () { route(audioEl); });
   window.MVSpectrum.mount(mountEl, {
     idleText: '— play a song · phát một bài (YouTube: no signal) —',
     getSource: function () {
