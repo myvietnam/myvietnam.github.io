@@ -544,6 +544,7 @@ var BY_KEY = {};            // key -> track
 var ALBUMS = [];            // {id, title, category, source, cover}
 var YT_MAP = {};            // folded song title -> [{videoId, tone, channel, title}]
 var mvMusicSig = '';        // videoIds of the last loaded mv-music list — an unchanged re-fetch leaves the page alone
+var mvMusicIds = {};        // videoIds merged from mv-music.json — removed again on refresh so videos.json entries survive
 var YT_LOADED = false;
 
 function addTrack(tr) { TRACKS.push(tr); BY_KEY[tr.key] = tr; }
@@ -629,11 +630,24 @@ function loadMvMusic() {
     var sig = videos.map(function (v) { return v.videoId; }).join('|');
     if (sig === mvMusicSig) return;  // unchanged — leave the page alone
     mvMusicSig = sig;
-    YT_MAP = {};
+    /* Merge into YT_MAP — never wipe it: videos.json entries must survive
+       (wiping left only the MV Music videos mapped, so the YouTube button
+       offered the MV Music version instead of the verified karaoke ones).
+       Drop stale MV Music entries from a previous load, then add the
+       current ones once each. */
+    Object.keys(YT_MAP).forEach(function (key) {
+      YT_MAP[key] = YT_MAP[key].filter(function (v) { return !mvMusicIds[v.videoId]; });
+      if (!YT_MAP[key].length) delete YT_MAP[key];
+    });
+    mvMusicIds = {};
     videos.forEach(function (v) {
       if (!v.videoId || !v.song) return;
+      mvMusicIds[v.videoId] = 1;
       var key = fold(v.song);
-      (YT_MAP[key] = YT_MAP[key] || []).push({ videoId: v.videoId, tone: '', channel: 'Pro KaraokeSInger', title: v.title || v.song, song: v.song });
+      var list = (YT_MAP[key] = YT_MAP[key] || []);
+      if (!list.some(function (x) { return x.videoId === v.videoId; })) {
+        list.push({ videoId: v.videoId, tone: '', channel: 'Pro KaraokeSInger', title: v.title || v.song, song: v.song });
+      }
     });
     updateModeButtons();
   }).catch(function () {});
