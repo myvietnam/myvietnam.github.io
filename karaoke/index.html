@@ -886,7 +886,7 @@ function playDvd(idx) {
   stopYT();
   var v = stageVideo;
   showStage('dvd');
-  v.src = d.mp4;
+  setMvSource(d.id, d.mp4, false);
   var itemLink = '<a href="https://archive.org/details/' + esc(d.id) + '" target="_blank" rel="noopener">archive.org ↗</a>';
   $('dvd-now').innerHTML = '<b>' + esc(d.title) + '</b> — ' + esc(d.creator || '') + (d.tracks > 1 ? ' · ' + d.tracks + ' video trong đĩa này — xem các video còn lại tại ' + itemLink : ' · ' + itemLink);
   $('now-title').textContent = d.title;
@@ -1023,7 +1023,7 @@ function playArchiveMv(t, cueOnly) {
   stopYT();
   var v = stageVideo;
   showStage('dvd');
-  v.src = mv.mp4;
+  setMvSource(mv.id, mv.mp4, cueOnly);
   $('dvd-now').innerHTML = '<b>' + esc(mv.title) + '</b> — MV karaoke trên archive.org · <a href="https://archive.org/details/' + esc(mv.id) + '" target="_blank" rel="noopener">archive.org ↗</a>';
   $('btn-play').textContent = '⏸ Dừng · Pause';
   setPlaybackState('playing');
@@ -1671,15 +1671,61 @@ var stageVideo = $('stage-video');
    WebViews ignore a bare src change), honest Play label if the
    browser refuses, and a visible error + direct link if the stream
    itself fails instead of a silent black stage. */
+var mvStreamCache = {}, mvAltUrl = null, mvWantPlay = false, mvWatchdog = null;
+/* archive.org/download redirects to a storage node and that hop stalls
+   on large MV files (black stage, 0:00) while YouTube/songs play fine.
+   Resolve the direct node URL from the metadata API (CORS-open) and
+   stream from there; keep the download URL as the alternate. A stall
+   watchdog swaps to the alternate once instead of spinning forever. */
+function setMvSource(id, mp4, cue) {
+  var v = stageVideo;
+  mvWantPlay = !cue;
+  v.preload = 'auto';
+  if (id) v.poster = 'https://archive.org/services/img/' + encodeURIComponent(id);
+  var direct = id ? mvStreamCache[id] : null;
+  mvAltUrl = direct ? mp4 : null;
+  v.src = direct || mp4;
+  if (!direct && id && window.fetch) {
+    fetch('https://archive.org/metadata/' + encodeURIComponent(id))
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.server || !d.dir) return;
+        var file = mp4.split('/').pop();
+        var u = 'https://' + d.server + d.dir + '/' + file;
+        mvStreamCache[id] = u;
+        if (!dvdActive) return;
+        if (v.readyState < 1) { mvAltUrl = mp4; v.src = u; if (mvWantPlay) startStageVideo(); }
+        else if (!mvAltUrl) mvAltUrl = u;
+      }).catch(function () {});
+  }
+  if (mvWatchdog) clearTimeout(mvWatchdog);
+  mvWatchdog = setTimeout(function () {
+    if (!dvdActive || v.readyState >= 2 || !mvAltUrl || v.src === mvAltUrl) return;
+    var alt = mvAltUrl; mvAltUrl = v.src; v.src = alt;
+    setStatus('Đang đổi đường truyền video… / Switching video stream…', false);
+    if (mvWantPlay) startStageVideo(); else v.load();
+  }, 12000);
+}
+stageVideo.addEventListener('canplay', function () { if (mvWatchdog) { clearTimeout(mvWatchdog); mvWatchdog = null; } });
 function startStageVideo() {
   var v = stageVideo;
-  try { v.load(); } catch (e) {}
+  mvWantPlay = true;
+  /* No load() here: it discards buffered data and restarts a slow
+     archive.org stream from zero on every Play press. Only reload
+     after a real error. */
+  if (v.error) { try { v.load(); } catch (e) {} }
   var p = v.play();
   if (p && p.then) p.then(function () { playBlocked = false; $('btn-play').textContent = '⏸ Dừng · Pause'; setPlaybackState('playing'); })
     .catch(function () { playBlocked = true; $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused'); setStatus('Bấm ▶ trên video để phát. / Tap ▶ on the video to play.', false); });
 }
 stageVideo.addEventListener('error', function () {
   if (!dvdActive) return;
+  if (mvAltUrl && stageVideo.src !== mvAltUrl) {
+    var alt = mvAltUrl; mvAltUrl = null; stageVideo.src = alt;
+    setStatus('Đang đổi đường truyền video… / Switching video stream…', false);
+    if (mvWantPlay) startStageVideo();
+    return;
+  }
   $('btn-play').textContent = '▶ Phát · Play'; setPlaybackState('paused');
   setStatus('Video chưa tải được — kiểm tra mạng rồi bấm ▶ lại, hoặc mở link archive.org dưới khung video. / The video could not load — check the network and tap ▶ again, or open the archive.org link under the video.', true);
 }, true);
