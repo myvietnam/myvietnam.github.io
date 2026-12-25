@@ -3346,9 +3346,15 @@
        sits after the gain as a safety net. Measured gain is cached
        per track URL, so a replay starts at the right level at once.
        WebAudio routing silences non-CORS sources, so the graph is
-       used only for archive.org / same-origin audio (CORS * verified
-       Dec 19); any other host plays through a plain element,
-       unnormalized but never silent. Toggle in Settings. */
+       used only for archive.org / same-origin audio; any other host
+       plays through a plain element, unnormalized but never silent.
+       Toggle in Settings. Exception found Dec 25: some archive.org
+       items (the .m4a shelves Doc Truyen / Ngam Tho) serve NO
+       Access-Control-Allow-Origin on the redirect or the storage
+       node, unlike the .mp3 items (CORS *). With crossOrigin set,
+       the browser then refuses the load outright and every chapter
+       errors/skips. Those items are remembered in normNoCors and
+       retried/played on the plain element (see error handler). */
     var NORM_TARGET_LUFS = -14, NORM_MAX_BOOST_DB = 12, NORM_MAX_CUT_DB = -9;
     var NORM_CACHE_KEY = 'mvLoudness.v1';
     var graphAudio = audio, plainAudio = null;
@@ -3365,6 +3371,14 @@
         return u.origin === location.origin || u.hostname === 'archive.org' ||
           /\.archive\.org$/.test(u.hostname);
       } catch (e) { return false; }
+    }
+    var normNoCors = {};
+    function normNoCorsKey(url) {
+      try {
+        var u = new URL(url, location.href);
+        var m = u.pathname.match(/^\/download\/([^\/]+)\//);
+        return u.hostname + (m ? '/' + m[1] : '');
+      } catch (e) { return ''; }
     }
     function useAudioElement(el) {
       if (audio === el) return;
@@ -3471,7 +3485,7 @@
     function normPrepareTrack(url) {
       normCacheSave(); /* persist the track we are leaving */
       norm = { url: url || '', energy: 0, windows: 0, peak: 0, gainDb: 0, lastSave: 0, active: false };
-      if ((normEnabled() || spectrumEnabled()) && url && normCorsOk(url) && ensureNormGraph()) {
+      if ((normEnabled() || spectrumEnabled()) && url && normCorsOk(url) && !normNoCors[normNoCorsKey(url)] && ensureNormGraph()) {
         useAudioElement(graphAudio);
         norm.active = normEnabled();
         normResume();
@@ -3524,7 +3538,7 @@
       itemId: null, index: 0, playing: false,
       shuffle: false, repeat: 0, /* 0 off · 1 all · 2 one */
       rate: 1, sleepEnd: 0, sleepAtTrackEnd: false,
-      errStreak: 0, triedAlt: false, lastSave: 0,
+      errStreak: 0, triedAlt: false, triedPlain: false, pendingSeek: 0, lastSave: 0,
       /* wantPlay = the listener intends playback to be running. It is what
          lets the player tell a system pause (screen lock, browser throttling)
          apart from a pause the listener asked for, so it can resume. */
@@ -3588,6 +3602,8 @@
       var item = currentItem(), track = currentTrack();
       if (!item || !track) return;
       player.triedAlt = false;
+      player.triedPlain = false;
+      player.pendingSeek = seek || 0;
       player.stallReloads = 0;
       player.lastAdvance = Date.now();
       normPrepareTrack(track.url);
@@ -4019,6 +4035,7 @@
     el.addEventListener('ratechange', function () { updatePositionState(true); });
     el.addEventListener('playing', function () {
       player.stallReloads = 0;
+      player.errStreak = 0;
       player.lastAdvance = Date.now();
     });
     el.addEventListener('ended', function () {
@@ -4034,12 +4051,39 @@
       step(1, true);
     });
     el.addEventListener('error', function () {
-      if (!currentItem() || !audio.src) return;
+      if (el !== audio || !currentItem() || !audio.src) return;
       var track = currentTrack();
+      if (track && audio === graphAudio && !player.triedPlain) {
+        /* Non-CORS source blocked by crossOrigin (normNoCors note
+           above): retry the same chapter on the plain element and
+           remember the item so later chapters start plain at once. */
+        player.triedPlain = true;
+        var failedUrl = (player.triedAlt && track.altUrl) ? track.altUrl : track.url;
+        normNoCors[normNoCorsKey(failedUrl)] = true;
+        var resumeAt = Math.max(audio.currentTime || 0, player.pendingSeek || 0);
+        useAudioElement(ensurePlainAudio());
+        norm.active = false;
+        if (normGain) normApplyGain(0, false);
+        audio.src = failedUrl;
+        audio.playbackRate = player.rate;
+        if (resumeAt > 1) {
+          var onMetaPlain = function () {
+            audio.removeEventListener('loadedmetadata', onMetaPlain);
+            try { audio.currentTime = resumeAt; } catch (e) { /* noop */ }
+          };
+          audio.addEventListener('loadedmetadata', onMetaPlain);
+        }
+        if (player.wantPlay) {
+          var pp = audio.play();
+          if (pp && pp.catch) pp.catch(function () {});
+        }
+        return;
+      }
       if (track && track.altUrl && !player.triedAlt) {
         player.triedAlt = true;
         normPrepareTrack(track.altUrl);
         audio.src = track.altUrl;
+        audio.playbackRate = player.rate;
         var p = audio.play();
         if (p && p.catch) p.catch(function () {});
         return;
@@ -4147,7 +4191,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.34';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.35';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;

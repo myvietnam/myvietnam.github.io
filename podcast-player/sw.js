@@ -1,4 +1,4 @@
-/* MyVietnam Audio Player — service worker (v2.0.32).
+/* MyVietnam Audio Player — service worker (v2.0.33).
    App shell: cache-first (installable + opens offline).
    Library index JSON + RSS feeds: stale-while-revalidate — the last
    good copy answers instantly (warm boot <1s), the network copy
@@ -8,7 +8,7 @@
    the indexes (a 404 is never cached; absent = no tag UI).
    Audio streams: never cached (too large, and range requests must pass
    through untouched). Bump CACHE below whenever the shell files change. */
-var CACHE = 'myvn-podcast-player-v2';
+var CACHE = 'myvn-podcast-player-v3';
 var SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', '../assets/js/stereo-spectrum.js?v=5'];
 var INDEXES = [];
 var FEED_HOSTS = ['myvietnam.github.io','taichinow.github.io','taichikb.github.io','protennis-player.github.io','henryphamduc.github.io','arts-master.github.io','esotericism-huyenhoc.github.io','bioworld-life.github.io'];
