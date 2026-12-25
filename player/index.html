@@ -618,6 +618,18 @@
       .hist-actions button:hover{color:var(--accent);border-color:var(--accent)}
       .tabbar button{font-size:.68rem}
       @media(max-width:420px){.menu-btn{font-size:.88rem;padding:0 11px}.tabbar button span{white-space:nowrap}}
+      /* v2.0.34 mobile header fix (Henry screenshot Dec 25): search text
+         wrapped to 3 lines, growing the sticky topbar over the menu. */
+      .topbar{gap:8px;padding-left:12px;padding-right:12px}
+      .topbar .search-pill{flex:1 1 auto;min-width:0;height:44px;padding:0 14px}
+      .topbar .search-pill span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+      .create-pill{padding:0 13px;white-space:nowrap}
+      .lang-toggle button{padding:7px 8px}
+      .shelf-head h2{min-width:0}
+      .shelf-head .more{flex:none;white-space:nowrap}
+      .tabbar button{min-width:0;padding:0 2px}
+      .tabbar button span{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+      @media (max-width:430px){.tabbar button{font-size:.62rem}.topbar .search-pill{font-size:.9rem}}
     </style>
   </head>
   <body class="has-mini">
@@ -4135,7 +4147,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.33';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.34';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
