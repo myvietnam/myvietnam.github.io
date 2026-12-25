@@ -1,4 +1,4 @@
-/* MyVietnam Audio Player — service worker (v2.0.35).
+/* MyVietnam Audio Player — service worker (v2.0.36).
    App shell: cache-first (installable + opens offline).
    Library index JSON + RSS feeds: stale-while-revalidate — the last
    good copy answers instantly (warm boot <1s), the network copy
@@ -8,7 +8,7 @@
    the indexes (a 404 is never cached; absent = no tag UI).
    Audio streams: never cached (too large, and range requests must pass
    through untouched). Bump CACHE below whenever the shell files change. */
-var CACHE = 'myvn-player-v25';
+var CACHE = 'myvn-player-v26';
 var SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', '../assets/js/stereo-spectrum.js?v=4'];
 var INDEXES = ['index-albums.json', 'index-music.json', 'index-books.json', 'audiophile-parts.json'];
 var FEED_HOSTS = ['myvietnam.github.io', 'media.rss.com', 'protennis-player.github.io', 'henryphamduc.github.io', 'taichinow.github.io', 'arts-master.github.io', 'bioworld-life.github.io', 'esotericism-huyenhoc.github.io'];
@@ -82,6 +82,20 @@ self.addEventListener('fetch', function (e) {
     return;
   }
   if (url.origin === self.location.origin && url.pathname.indexOf('/player/') === 0) {
+    /* Shell HTML network-first (Dec 25): stale-while-revalidate served
+       the pre-fix player on Henry's first reload after a deploy, so a
+       playback fix looked like it had not worked. Fresh HTML first,
+       cached shell only when offline. Other shell files stay SWR. */
+    var isShellHtml = e.request.mode === 'navigate' || /\/(index\.html)?$/.test(url.pathname);
+    if (isShellHtml) {
+      e.respondWith(
+        fetch(e.request).then(function (res) {
+          if (res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(e.request, copy); }); }
+          return res;
+        }).catch(function () { return caches.match(e.request).then(function (hit) { return hit || caches.match('index.html'); }); })
+      );
+      return;
+    }
     e.respondWith(
       caches.match(e.request).then(function (hit) { var net = fetch(e.request).then(function (res) { if (res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(e.request, copy); }); } return res; }); if (hit) { e.waitUntil(net.catch(function () {})); return hit; } return net; })
     );

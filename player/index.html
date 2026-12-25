@@ -3368,11 +3368,19 @@
     function normCorsOk(url) {
       try {
         var u = new URL(url, location.href);
+        /* Archive .m4a shelves (Ngam Tho / Doc Truyen / Truyen Dem
+           Khuya) serve NO Access-Control-Allow-Origin (verified
+           Dec 25, ch.8 Ngam Tho: 206, ACAO none), so crossOrigin
+           makes the browser refuse every chapter. Play .m4a on the
+           plain element from the start -- no error/retry needed;
+           only loudness/spectrum are skipped for those tracks. */
+        if (/\.m4a$/i.test(u.pathname)) return false;
         return u.origin === location.origin || u.hostname === 'archive.org' ||
           /\.archive\.org$/.test(u.hostname);
       } catch (e) { return false; }
     }
     var normNoCors = {};
+    try { normNoCors = JSON.parse(localStorage.getItem('mvNoCors.v1') || '{}') || {}; } catch (e) { normNoCors = {}; }
     function normNoCorsKey(url) {
       try {
         var u = new URL(url, location.href);
@@ -4060,6 +4068,7 @@
         player.triedPlain = true;
         var failedUrl = (player.triedAlt && track.altUrl) ? track.altUrl : track.url;
         normNoCors[normNoCorsKey(failedUrl)] = true;
+        try { localStorage.setItem('mvNoCors.v1', JSON.stringify(normNoCors)); } catch (e) {}
         var resumeAt = Math.max(audio.currentTime || 0, player.pendingSeek || 0);
         useAudioElement(ensurePlainAudio());
         norm.active = false;
@@ -4191,7 +4200,7 @@
        <=50 subs; all state on-device localStorage, no login.
        Web limits: no background refresh when closed, downloads in
        Cache Storage may be evicted by the browser. */
-    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.35';
+    var RSS_STORE_KEY='mvRssSubs.v1', UI_STORE_KEY='mvUiSettings.v1', PLAYER_VERSION='2.0.36';
     var RSS_MAX_SUBS=50, RSS_MAX_EPS=300, RSS_MAX_BYTES=5*1024*1024;
     var rssState={subs:[],queue:[],inboxSeen:0,downloaded:{},queuePos:0};
     var rssLoaded=false, rssPreview=null, rssQuery='', settingsQuery='', queuePlaying=false;
