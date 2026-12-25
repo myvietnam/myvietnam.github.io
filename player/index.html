@@ -5191,7 +5191,7 @@
         });
       }
     </script>
-<!-- MV i18n EN/VI v2.0.18 -->
+<!-- MV i18n EN/VI v2.0.19 -->
 <style>
 .lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface);flex:none}
 .lang-toggle button{border:0;background:transparent;padding:7px 10px;font-weight:700;font-size:13px;color:var(--muted)}
@@ -5223,13 +5223,18 @@ function trText(s){
  if(trCache[s]!==undefined)return trCache[s];
  var out0=trTextRaw(s);trCache[s]=out0;return out0;
 }
+/* Course/series names where Play means play an instrument, not media
+   playback: never let the dictionary turn them into Phat. */
+var PROTECT=['Learn to Play Guitar','Learn to Play'];
 function trTextRaw(s){
  var map=lang==='vi'?toVi:toEn, phrases=lang==='vi'?phrasesVi:phrasesEn;
  var lead=s.match(/^\s*/)[0],trail=s.match(/\s*$/)[0],core=s.trim();
  if(map[core])return lead+map[core]+trail;
  var out=core,changed=false;
+ PROTECT.forEach(function(p,i){out=out.split(p).join('\uE000'+i+'\uE001');});
  for(var i=0;i<phrases.length;i++){var a=phrases[i][0];
   if(out.indexOf(a)!==-1){out=out.split(a).join(phrases[i][1]);changed=true;}}
+ PROTECT.forEach(function(p,i){out=out.split('\uE000'+i+'\uE001').join(p);});
  return changed?lead+out+trail:s;
 }
 var SKIP='.tag-chip,.tag-card,.t-title,.card h3,.detail-info h1,.np-titles,#mini-title,.bio,.artist,.artist-chip,script,style,.lang-toggle';
