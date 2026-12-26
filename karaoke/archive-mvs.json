@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-26",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 454,
+  "count": 456,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3628,11 +3628,27 @@
       "added": "2026-12-26"
     },
     {
+      "id": "vn-karaoke-b500-bich-phuong-em-em-cho",
+      "song": "Bích Phương",
+      "singer": "Đêm Em Chờ",
+      "title": "Bích Phương - Đêm Em Chờ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bich-phuong-em-em-cho/B%C3%ADch%20Ph%C6%B0%C6%A1ng%20-%20%C4%90%C3%AAm%20Em%20Ch%E1%BB%9D%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
       "id": "vn-karaoke-b500-bich-phuong-giup-em-tra-loi-nhung-cau-hoi",
       "song": "Bích Phương",
       "singer": "Giúp Em Trả Lời Những Câu Hỏi",
       "title": "Bích Phương - Giúp Em Trả Lời Những Câu Hỏi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bich-phuong-giup-em-tra-loi-nhung-cau-hoi/B%C3%ADch%20Ph%C6%B0%C6%A1ng%20-%20Gi%C3%BAp%20Em%20Tr%E1%BA%A3%20L%E1%BB%9Di%20Nh%E1%BB%AFng%20C%C3%A2u%20H%E1%BB%8Fi%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-anh-tuan-buong",
+      "song": "Bùi Anh Tuấn",
+      "singer": "Buông",
+      "title": "Bùi Anh Tuấn - Buông (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-anh-tuan-buong/B%C3%B9i%20Anh%20Tu%E1%BA%A5n%20-%20Bu%C3%B4ng%20%28Karaoke%29.mp4",
       "added": "2026-12-26"
     }
   ]
