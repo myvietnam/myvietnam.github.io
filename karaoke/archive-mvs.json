@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-26",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 456,
+  "count": 458,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3644,11 +3644,27 @@
       "added": "2026-12-26"
     },
     {
+      "id": "vn-karaoke-b500-bui-anh-tuan-bi-mat-khong-ten",
+      "song": "Bùi Anh Tuấn",
+      "singer": "Bí Mật Không Tên",
+      "title": "Bùi Anh Tuấn - Bí Mật Không Tên (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-anh-tuan-bi-mat-khong-ten/B%C3%B9i%20Anh%20Tu%E1%BA%A5n%20-%20B%C3%AD%20M%E1%BA%ADt%20Kh%C3%B4ng%20T%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
       "id": "vn-karaoke-b500-bui-anh-tuan-buong",
       "song": "Bùi Anh Tuấn",
       "singer": "Buông",
       "title": "Bùi Anh Tuấn - Buông (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bui-anh-tuan-buong/B%C3%B9i%20Anh%20Tu%E1%BA%A5n%20-%20Bu%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-anh-tuan-chi-con-lai-tinh-yeu",
+      "song": "Bùi Anh Tuấn",
+      "singer": "Chỉ Còn Lại Tình Yêu",
+      "title": "Bùi Anh Tuấn - Chỉ Còn Lại Tình Yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-anh-tuan-chi-con-lai-tinh-yeu/B%C3%B9i%20Anh%20Tu%E1%BA%A5n%20-%20Ch%E1%BB%89%20C%C3%B2n%20L%E1%BA%A1i%20T%C3%ACnh%20Y%C3%AAu%20%28Karaoke%29.mp4",
       "added": "2026-12-26"
     }
   ]
