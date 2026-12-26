@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-26",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 508,
+  "count": 509,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4066,6 +4066,14 @@
       "title": "Sac Mau - Tran Tien (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-sac-mau-tran-tien/Sac%20Mau%20-%20Tran%20Tien%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-tho-ninh-binh-que-me",
+      "song": "Anh Thơ",
+      "singer": "Ninh Bình Quê Mẹ",
+      "title": "Anh Thơ - Ninh Bình Quê Mẹ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-tho-ninh-binh-que-me/Anh%20Th%C6%A1%20-%20Ninh%20B%C3%ACnh%20Qu%C3%AA%20M%E1%BA%B9%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
     }
   ]
 }
