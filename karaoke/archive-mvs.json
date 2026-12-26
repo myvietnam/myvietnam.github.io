@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-26",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 464,
+  "count": 465,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3657,6 +3657,14 @@
       "singer": "Mình Yêu Nhau Bao Lâu",
       "title": "Bảo Anh - Mình Yêu Nhau Bao Lâu (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bao-anh-minh-yeu-nhau-bao-lau/B%E1%BA%A3o%20Anh%20-%20M%C3%ACnh%20Y%C3%AAu%20Nhau%20Bao%20L%C3%A2u%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-bao-thy-bao-em-em-khoc",
+      "song": "Bảo Thy",
+      "singer": "Bao Đêm Em Khóc",
+      "title": "Bảo Thy - Bao Đêm Em Khóc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bao-thy-bao-em-em-khoc/B%E1%BA%A3o%20Thy%20-%20Bao%20%C4%90%C3%AAm%20Em%20Kh%C3%B3c%20%28Karaoke%29.mp4",
       "added": "2026-12-26"
     },
     {
