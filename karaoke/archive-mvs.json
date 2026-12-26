@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-26",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 452,
+  "count": 454,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3617,6 +3617,22 @@
       "singer": "Ninh Bình Quê Mẹ",
       "title": "Anh Thơ - Ninh Bình Quê Mẹ (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-anh-tho-ninh-binh-que-me/Anh%20Th%C6%A1%20-%20Ninh%20B%C3%ACnh%20Qu%C3%AA%20M%E1%BA%B9%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-tho-tinh-at",
+      "song": "Anh Thơ",
+      "singer": "Tình Đất",
+      "title": "Anh Thơ - Tình Đất (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-tho-tinh-at/Anh%20Th%C6%A1%20-%20T%C3%ACnh%20%C4%90%E1%BA%A5t%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-bich-phuong-giup-em-tra-loi-nhung-cau-hoi",
+      "song": "Bích Phương",
+      "singer": "Giúp Em Trả Lời Những Câu Hỏi",
+      "title": "Bích Phương - Giúp Em Trả Lời Những Câu Hỏi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bich-phuong-giup-em-tra-loi-nhung-cau-hoi/B%C3%ADch%20Ph%C6%B0%C6%A1ng%20-%20Gi%C3%BAp%20Em%20Tr%E1%BA%A3%20L%E1%BB%9Di%20Nh%E1%BB%AFng%20C%C3%A2u%20H%E1%BB%8Fi%20%28Karaoke%29.mp4",
       "added": "2026-12-26"
     }
   ]
