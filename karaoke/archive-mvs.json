@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-26",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 459,
+  "count": 461,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3628,6 +3628,14 @@
       "added": "2026-12-26"
     },
     {
+      "id": "vn-karaoke-b500-bao-anh-cau-chuyen-ngay-mua",
+      "song": "Bảo Anh",
+      "singer": "Câu Chuyện Ngày Mưa",
+      "title": "Bảo Anh - Câu Chuyện Ngày Mưa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bao-anh-cau-chuyen-ngay-mua/B%E1%BA%A3o%20Anh%20-%20C%C3%A2u%20Chuy%E1%BB%87n%20Ng%C3%A0y%20M%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
       "id": "vn-karaoke-b500-bich-phuong-em-em-cho",
       "song": "Bích Phương",
       "singer": "Đêm Em Chờ",
@@ -3673,6 +3681,14 @@
       "singer": "Nghe Nói Anh Sắp Kết Hôn",
       "title": "Bùi Anh Tuấn - Nghe Nói Anh Sắp Kết Hôn (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bui-anh-tuan-nghe-noi-anh-sap-ket-hon/B%C3%B9i%20Anh%20Tu%E1%BA%A5n%20-%20Nghe%20N%C3%B3i%20Anh%20S%E1%BA%AFp%20K%E1%BA%BFt%20H%C3%B4n%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-anh-tuan-noi-tinh-yeu-ket-thuc",
+      "song": "Bùi Anh Tuấn",
+      "singer": "Nơi Tình Yêu Kết Thúc",
+      "title": "Bùi Anh Tuấn - Nơi Tình Yêu Kết Thúc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-anh-tuan-noi-tinh-yeu-ket-thuc/B%C3%B9i%20Anh%20Tu%E1%BA%A5n%20-%20N%C6%A1i%20T%C3%ACnh%20Y%C3%AAu%20K%E1%BA%BFt%20Th%C3%BAc%20%28Karaoke%29.mp4",
       "added": "2026-12-26"
     }
   ]
