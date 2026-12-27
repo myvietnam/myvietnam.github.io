@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 562,
+  "count": 563,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4497,6 +4497,14 @@
       "singer": "Giã Từ Trong Cơn Mưa",
       "title": "Noo Phước Thịnh - Giã Từ Trong Cơn Mưa (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-noo-phuoc-thinh-gia-tu-trong-con-mua/Noo%20Ph%C6%B0%E1%BB%9Bc%20Th%E1%BB%8Bnh%20-%20Gi%C3%A3%20T%E1%BB%AB%20Trong%20C%C6%A1n%20M%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-noo-phuoc-thinh-mai-mai-ben-nhau",
+      "song": "Noo Phước Thịnh",
+      "singer": "Mãi Mãi Bên Nhau",
+      "title": "Noo Phước Thịnh - Mãi Mãi Bên Nhau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-noo-phuoc-thinh-mai-mai-ben-nhau/Noo%20Ph%C6%B0%E1%BB%9Bc%20Th%E1%BB%8Bnh%20-%20M%C3%A3i%20M%C3%A3i%20B%C3%AAn%20Nhau%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
