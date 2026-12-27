@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 525,
+  "count": 531,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4201,6 +4201,54 @@
       "singer": "Mùa Yêu",
       "title": "Lê Cát Trọng Lý - Mùa Yêu (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-le-cat-trong-ly-mua-yeu/L%C3%AA%20C%C3%A1t%20Tr%E1%BB%8Dng%20L%C3%BD%20-%20M%C3%B9a%20Y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-le-cat-trong-ly-nghe-toi-ke-nay",
+      "song": "Lê Cát Trọng Lý",
+      "singer": "Nghe Tôi Kể Này",
+      "title": "Lê Cát Trọng Lý - Nghe Tôi Kể Này (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-cat-trong-ly-nghe-toi-ke-nay/L%C3%AA%20C%C3%A1t%20Tr%E1%BB%8Dng%20L%C3%BD%20-%20Nghe%20T%C3%B4i%20K%E1%BB%83%20N%C3%A0y%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-le-cat-trong-ly-oi-bo",
+      "song": "Lê Cát Trọng Lý",
+      "singer": "Đôi Bờ",
+      "title": "Lê Cát Trọng Lý - Đôi Bờ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-cat-trong-ly-oi-bo/L%C3%AA%20C%C3%A1t%20Tr%E1%BB%8Dng%20L%C3%BD%20-%20%C4%90%C3%B4i%20B%E1%BB%9D%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-le-cat-trong-ly-troi-oi",
+      "song": "Lê Cát Trọng Lý",
+      "singer": "Trời Ơi",
+      "title": "Lê Cát Trọng Lý - Trời Ơi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-cat-trong-ly-troi-oi/L%C3%AA%20C%C3%A1t%20Tr%E1%BB%8Dng%20L%C3%BD%20-%20Tr%E1%BB%9Di%20%C6%A0i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-le-hieu-em-ve-tinh-khoi",
+      "song": "Lê Hiếu",
+      "singer": "Em Về Tinh Khôi",
+      "title": "Lê Hiếu - Em Về Tinh Khôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-hieu-em-ve-tinh-khoi/L%C3%AA%20Hi%E1%BA%BFu%20-%20Em%20V%E1%BB%81%20Tinh%20Kh%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-luu-bich-giac-mo-ngot-ngao",
+      "song": "Lưu Bích",
+      "singer": "Giấc Mơ Ngọt Ngào",
+      "title": "Lưu Bích - Giấc Mơ Ngọt Ngào (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-luu-bich-giac-mo-ngot-ngao/L%C6%B0u%20B%C3%ADch%20-%20Gi%E1%BA%A5c%20M%C6%A1%20Ng%E1%BB%8Dt%20Ng%C3%A0o%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-luu-bich-giac-mo-nong-say",
+      "song": "Lưu Bích",
+      "singer": "Giấc Mơ Nồng Say",
+      "title": "Lưu Bích - Giấc Mơ Nồng Say (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-luu-bich-giac-mo-nong-say/L%C6%B0u%20B%C3%ADch%20-%20Gi%E1%BA%A5c%20M%C6%A1%20N%E1%BB%93ng%20Say%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
