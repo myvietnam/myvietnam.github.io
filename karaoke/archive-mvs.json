@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 582,
+  "count": 593,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4548,6 +4548,14 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-quach-tuan-du-mong-the-gioi-binh-yen",
+      "song": "Quách Tuấn Du",
+      "singer": "Mong Thế Giới Bình Yên",
+      "title": "Quách Tuấn Du - Mong Thế Giới Bình Yên (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quach-tuan-du-mong-the-gioi-binh-yen/Qu%C3%A1ch%20Tu%E1%BA%A5n%20Du%20-%20Mong%20Th%E1%BA%BF%20Gi%E1%BB%9Bi%20B%C3%ACnh%20Y%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-quach-tuan-du-tau-ve-que-huong",
       "song": "Quách Tuấn Du",
       "singer": "Tàu Về Quê Hương",
@@ -4561,6 +4569,38 @@
       "singer": "Vết Thương Vô Hình",
       "title": "Quách Tuấn Du - Vết Thương Vô Hình (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-quach-tuan-du-vet-thuong-vo-hinh/Qu%C3%A1ch%20Tu%E1%BA%A5n%20Du%20-%20V%E1%BA%BFt%20Th%C6%B0%C6%A1ng%20V%C3%B4%20H%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quach-tuan-du-yeu-rat-that",
+      "song": "Quách Tuấn Du",
+      "singer": "Yêu Rất Thật",
+      "title": "Quách Tuấn Du - Yêu Rất Thật (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quach-tuan-du-yeu-rat-that/Qu%C3%A1ch%20Tu%E1%BA%A5n%20Du%20-%20Y%C3%AAu%20R%E1%BA%A5t%20Th%E1%BA%ADt%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quan-a-p-ai-la-nguoi-thuong-em",
+      "song": "Quân A.P",
+      "singer": "Ai Là Người Thương Em",
+      "title": "Quân A.P - Ai Là Người Thương Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quan-a-p-ai-la-nguoi-thuong-em/Qu%C3%A2n%20A.P%20-%20Ai%20L%C3%A0%20Ng%C6%B0%E1%BB%9Di%20Th%C6%B0%C6%A1ng%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quan-a-p-bong-hoa-ep-nhat",
+      "song": "Quân A.P",
+      "singer": "Bông Hoa Đẹp Nhất",
+      "title": "Quân A.P - Bông Hoa Đẹp Nhất (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quan-a-p-bong-hoa-ep-nhat/Qu%C3%A2n%20A.P%20-%20B%C3%B4ng%20Hoa%20%C4%90%E1%BA%B9p%20Nh%E1%BA%A5t%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quan-a-p-con-gi-au-hon-chu-a-tung",
+      "song": "Quân A.P",
+      "singer": "Còn Gì Đau Hơn Chữ Đã Từng",
+      "title": "Quân A.P - Còn Gì Đau Hơn Chữ Đã Từng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quan-a-p-con-gi-au-hon-chu-a-tung/Qu%C3%A2n%20A.P%20-%20C%C3%B2n%20G%C3%AC%20%C4%90au%20H%C6%A1n%20Ch%E1%BB%AF%20%C4%90%C3%A3%20T%E1%BB%ABng%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     },
     {
@@ -4657,6 +4697,54 @@
       "singer": "Ngôi Nhà Hoa Hồng",
       "title": "Quang Vinh - Ngôi Nhà Hoa Hồng (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-quang-vinh-ngoi-nha-hoa-hong/Quang%20Vinh%20-%20Ng%C3%B4i%20Nh%C3%A0%20Hoa%20H%E1%BB%93ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quang-vinh-tinh-yeu-dieu-ky",
+      "song": "Quang Vinh",
+      "singer": "Tình Yêu Diệu Kỳ",
+      "title": "Quang Vinh - Tình Yêu Diệu Kỳ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quang-vinh-tinh-yeu-dieu-ky/Quang%20Vinh%20-%20T%C3%ACnh%20Y%C3%AAu%20Di%E1%BB%87u%20K%E1%BB%B3%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-set-fire-to-the-rain-adele",
+      "song": "Set Fire to the Rain",
+      "singer": "Adele",
+      "title": "Set Fire to the Rain - Adele (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-set-fire-to-the-rain-adele/Set%20Fire%20to%20the%20Rain%20-%20Adele%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-shape-of-you-ed-sheeran",
+      "song": "Shape of You",
+      "singer": "Ed Sheeran",
+      "title": "Shape of You - Ed Sheeran (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-shape-of-you-ed-sheeran/Shape%20of%20You%20-%20Ed%20Sheeran%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-sir-duke-stevie-wonder",
+      "song": "Sir Duke",
+      "singer": "Stevie Wonder",
+      "title": "Sir Duke - Stevie Wonder (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-sir-duke-stevie-wonder/Sir%20Duke%20-%20Stevie%20Wonder%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-somebody-that-i-used-to-know-gotye",
+      "song": "Somebody That I Used to Know",
+      "singer": "Gotye",
+      "title": "Somebody That I Used to Know - Gotye (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-somebody-that-i-used-to-know-gotye/Somebody%20That%20I%20Used%20to%20Know%20-%20Gotye%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-soobin-hoang-son-em-khong-ton-tai",
+      "song": "Soobin Hoàng Sơn",
+      "singer": "Em Không Tồn Tại",
+      "title": "Soobin Hoàng Sơn - Em Không Tồn Tại (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-soobin-hoang-son-em-khong-ton-tai/Soobin%20Ho%C3%A0ng%20S%C6%A1n%20-%20Em%20Kh%C3%B4ng%20T%E1%BB%93n%20T%E1%BA%A1i%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
