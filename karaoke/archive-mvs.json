@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 548,
+  "count": 555,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4385,6 +4385,62 @@
       "singer": "Trên Tình Bạn Dưới Tình Yêu",
       "title": "Min - Trên Tình Bạn Dưới Tình Yêu (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-min-tren-tinh-ban-duoi-tinh-yeu/Min%20-%20Tr%C3%AAn%20T%C3%ACnh%20B%E1%BA%A1n%20D%C6%B0%E1%BB%9Bi%20T%C3%ACnh%20Y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-my-tam-au-the-ma",
+      "song": "Mỹ Tâm",
+      "singer": "Đau Thế Mà",
+      "title": "Mỹ Tâm - Đau Thế Mà (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-my-tam-au-the-ma/M%E1%BB%B9%20T%C3%A2m%20-%20%C4%90au%20Th%E1%BA%BF%20M%C3%A0%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-my-tam-co-ay-la-ai",
+      "song": "Mỹ Tâm",
+      "singer": "Cô Ấy Là Ai",
+      "title": "Mỹ Tâm - Cô Ấy Là Ai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-my-tam-co-ay-la-ai/M%E1%BB%B9%20T%C3%A2m%20-%20C%C3%B4%20%E1%BA%A4y%20L%C3%A0%20Ai%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-my-tam-neu-co-buong-tay",
+      "song": "Mỹ Tâm",
+      "singer": "Nếu Có Buông Tay",
+      "title": "Mỹ Tâm - Nếu Có Buông Tay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-my-tam-neu-co-buong-tay/M%E1%BB%B9%20T%C3%A2m%20-%20N%E1%BA%BFu%20C%C3%B3%20Bu%C3%B4ng%20Tay%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-my-tam-nguoi-hay-quen-em-i",
+      "song": "Mỹ Tâm",
+      "singer": "Người Hãy Quên Em Đi",
+      "title": "Mỹ Tâm - Người Hãy Quên Em Đi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-my-tam-nguoi-hay-quen-em-i/M%E1%BB%B9%20T%C3%A2m%20-%20Ng%C6%B0%E1%BB%9Di%20H%C3%A3y%20Qu%C3%AAn%20Em%20%C4%90i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-my-tam-ung-hoi-em",
+      "song": "Mỹ Tâm",
+      "singer": "Đừng hỏi em",
+      "title": "Mỹ Tâm - Đừng hỏi em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-my-tam-ung-hoi-em/M%E1%BB%B9%20T%C3%A2m%20-%20%C4%90%E1%BB%ABng%20h%E1%BB%8Fi%20em%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-nguyen-phi-hung-anh-van-yeu-em",
+      "song": "Nguyễn Phi Hùng",
+      "singer": "Anh Vẫn Yêu Em",
+      "title": "Nguyễn Phi Hùng - Anh Vẫn Yêu Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nguyen-phi-hung-anh-van-yeu-em/Nguy%E1%BB%85n%20Phi%20H%C3%B9ng%20-%20Anh%20V%E1%BA%ABn%20Y%C3%AAu%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-nguyen-phi-hung-mua-tuyet-vong",
+      "song": "Nguyễn Phi Hùng",
+      "singer": "Mưa Tuyệt Vọng",
+      "title": "Nguyễn Phi Hùng - Mưa Tuyệt Vọng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nguyen-phi-hung-mua-tuyet-vong/Nguy%E1%BB%85n%20Phi%20H%C3%B9ng%20-%20M%C6%B0a%20Tuy%E1%BB%87t%20V%E1%BB%8Dng%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
