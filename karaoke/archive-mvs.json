@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 465,
+  "count": 471,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3628,6 +3628,22 @@
       "added": "2026-12-26"
     },
     {
+      "id": "vn-karaoke-b500-bang-kieu-em-lao-xao",
+      "song": "Bằng Kiều",
+      "singer": "Đêm Lao Xao",
+      "title": "Bằng Kiều - Đêm Lao Xao (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bang-kieu-em-lao-xao/B%E1%BA%B1ng%20Ki%E1%BB%81u%20-%20%C4%90%C3%AAm%20Lao%20Xao%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-bang-kieu-nguoi-ung-sau-hanh-phuc",
+      "song": "Bằng Kiều",
+      "singer": "Người Đứng Sau Hạnh Phúc",
+      "title": "Bằng Kiều - Người Đứng Sau Hạnh Phúc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bang-kieu-nguoi-ung-sau-hanh-phuc/B%E1%BA%B1ng%20Ki%E1%BB%81u%20-%20Ng%C6%B0%E1%BB%9Di%20%C4%90%E1%BB%A9ng%20Sau%20H%E1%BA%A1nh%20Ph%C3%BAc%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
       "id": "vn-karaoke-b500-bao-anh-cau-chuyen-ngay-mua",
       "song": "Bảo Anh",
       "singer": "Câu Chuyện Ngày Mưa",
@@ -3722,6 +3738,38 @@
       "title": "Bùi Anh Tuấn - Nơi Tình Yêu Kết Thúc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bui-anh-tuan-noi-tinh-yeu-ket-thuc/B%C3%B9i%20Anh%20Tu%E1%BA%A5n%20-%20N%C6%A1i%20T%C3%ACnh%20Y%C3%AAu%20K%E1%BA%BFt%20Th%C3%BAc%20%28Karaoke%29.mp4",
       "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-chau-khai-phong-dau-anh-khong-nhin-thay",
+      "song": "Châu Khải Phong",
+      "singer": "Dẫu Anh Không Nhìn Thấy",
+      "title": "Châu Khải Phong - Dẫu Anh Không Nhìn Thấy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-dau-anh-khong-nhin-thay/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20D%E1%BA%ABu%20Anh%20Kh%C3%B4ng%20Nh%C3%ACn%20Th%E1%BA%A5y%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-chau-khai-phong-em-phai-quen-anh",
+      "song": "Châu Khải Phong",
+      "singer": "Em Phải Quên Anh",
+      "title": "Châu Khải Phong - Em Phải Quên Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-em-phai-quen-anh/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20Em%20Ph%E1%BA%A3i%20Qu%C3%AAn%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "vn-karaoke-b500-chau-khai-phong-em-a-en",
+      "song": "Châu Khải Phong",
+      "singer": "Em Đã Đến",
+      "title": "Châu Khải Phong - Em Đã Đến (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-em-a-en/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20Em%20%C4%90%C3%A3%20%C4%90%E1%BA%BFn%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-chau-khai-phong-ngam-hoa-le-roi",
+      "song": "Châu Khải Phong",
+      "singer": "Ngắm Hoa Lệ Rơi",
+      "title": "Châu Khải Phong - Ngắm Hoa Lệ Rơi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-ngam-hoa-le-roi/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20Ng%E1%BA%AFm%20Hoa%20L%E1%BB%87%20R%C6%A1i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
     }
   ]
 }
