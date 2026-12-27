@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 604,
+  "count": 605,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4737,6 +4737,14 @@
       "singer": "Gotye",
       "title": "Somebody That I Used to Know - Gotye (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-somebody-that-i-used-to-know-gotye/Somebody%20That%20I%20Used%20to%20Know%20-%20Gotye%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-son-tung-m-tp-chay-ngay-i",
+      "song": "Sơn Tùng M-TP",
+      "singer": "Chạy Ngay Đi",
+      "title": "Sơn Tùng M-TP - Chạy Ngay Đi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-son-tung-m-tp-chay-ngay-i/S%C6%A1n%20T%C3%B9ng%20M-TP%20-%20Ch%E1%BA%A1y%20Ngay%20%C4%90i%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     },
     {
