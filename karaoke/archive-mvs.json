@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 507,
+  "count": 515,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3900,6 +3900,14 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-ha-van-ieu-hanh-phuc-mua-xuan",
+      "song": "Hà Vân",
+      "singer": "Điều Hạnh Phúc Mùa Xuân",
+      "title": "Hà Vân - Điều Hạnh Phúc Mùa Xuân (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-van-ieu-hanh-phuc-mua-xuan/H%C3%A0%20V%C3%A2n%20-%20%C4%90i%E1%BB%81u%20H%E1%BA%A1nh%20Ph%C3%BAc%20M%C3%B9a%20Xu%C3%A2n%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-hien-thuc-chieu-tren-que-huong-toi",
       "song": "Hiền Thục",
       "singer": "Chiều Trên Quê Hương Tôi",
@@ -4057,6 +4065,62 @@
       "singer": "Vô Lượng Kiếp",
       "title": "Hoàng Thùy Linh - Vô Lượng Kiếp (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-thuy-linh-vo-luong-kiep/Ho%C3%A0ng%20Th%C3%B9y%20Linh%20-%20V%C3%B4%20L%C6%B0%E1%BB%A3ng%20Ki%E1%BA%BFp%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-nhung-co-nu-hoa-hong-bong-goi-ten-anh",
+      "song": "Hồng Nhung",
+      "singer": "Có nụ hoa hồng bỗng gọi tên anh",
+      "title": "Hồng Nhung - Có nụ hoa hồng bỗng gọi tên anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-nhung-co-nu-hoa-hong-bong-goi-ten-anh/H%E1%BB%93ng%20Nhung%20-%20C%C3%B3%20n%E1%BB%A5%20hoa%20h%E1%BB%93ng%20b%E1%BB%97ng%20g%E1%BB%8Di%20t%C3%AAn%20anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-nhung-co-oi-khi",
+      "song": "Hồng Nhung",
+      "singer": "Có đôi khi",
+      "title": "Hồng Nhung - Có đôi khi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-nhung-co-oi-khi/H%E1%BB%93ng%20Nhung%20-%20C%C3%B3%20%C4%91%C3%B4i%20khi%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-nhung-van-hat-loi-tinh-yeu",
+      "song": "Hồng Nhung",
+      "singer": "Vẫn Hát Lời Tình Yêu",
+      "title": "Hồng Nhung - Vẫn Hát Lời Tình Yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-nhung-van-hat-loi-tinh-yeu/H%E1%BB%93ng%20Nhung%20-%20V%E1%BA%ABn%20H%C3%A1t%20L%E1%BB%9Di%20T%C3%ACnh%20Y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-huong-tram-ai-ang-sau-lung-em",
+      "song": "Hương Tràm",
+      "singer": "Ai Đằng Sau Lưng Em",
+      "title": "Hương Tràm - Ai Đằng Sau Lưng Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huong-tram-ai-ang-sau-lung-em/H%C6%B0%C6%A1ng%20Tr%C3%A0m%20-%20Ai%20%C4%90%E1%BA%B1ng%20Sau%20L%C6%B0ng%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-huong-tram-em-gai-mua",
+      "song": "Hương Tràm",
+      "singer": "Em Gái Mưa",
+      "title": "Hương Tràm - Em Gái Mưa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huong-tram-em-gai-mua/H%C6%B0%C6%A1ng%20Tr%C3%A0m%20-%20Em%20G%C3%A1i%20M%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-huong-tram-nguoi-tung-yeu-anh-rat-sau-nang",
+      "song": "Hương Tràm",
+      "singer": "Người Từng Yêu Anh Rất Sâu Nặng",
+      "title": "Hương Tràm - Người Từng Yêu Anh Rất Sâu Nặng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huong-tram-nguoi-tung-yeu-anh-rat-sau-nang/H%C6%B0%C6%A1ng%20Tr%C3%A0m%20-%20Ng%C6%B0%E1%BB%9Di%20T%E1%BB%ABng%20Y%C3%AAu%20Anh%20R%E1%BA%A5t%20S%C3%A2u%20N%E1%BA%B7ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-justatee-bang-khuang",
+      "song": "JustaTee",
+      "singer": "Bâng Khuâng",
+      "title": "JustaTee - Bâng Khuâng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-justatee-bang-khuang/JustaTee%20-%20B%C3%A2ng%20Khu%C3%A2ng%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
