@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 578,
+  "count": 582,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4540,6 +4540,30 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-quach-tuan-du-giot-nuoc-mat-muon-mang",
+      "song": "Quách Tuấn Du",
+      "singer": "Giọt Nước Mắt Muộn Màng",
+      "title": "Quách Tuấn Du - Giọt Nước Mắt Muộn Màng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quach-tuan-du-giot-nuoc-mat-muon-mang/Qu%C3%A1ch%20Tu%E1%BA%A5n%20Du%20-%20Gi%E1%BB%8Dt%20N%C6%B0%E1%BB%9Bc%20M%E1%BA%AFt%20Mu%E1%BB%99n%20M%C3%A0ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quach-tuan-du-tau-ve-que-huong",
+      "song": "Quách Tuấn Du",
+      "singer": "Tàu Về Quê Hương",
+      "title": "Quách Tuấn Du - Tàu Về Quê Hương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quach-tuan-du-tau-ve-que-huong/Qu%C3%A1ch%20Tu%E1%BA%A5n%20Du%20-%20T%C3%A0u%20V%E1%BB%81%20Qu%C3%AA%20H%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quach-tuan-du-vet-thuong-vo-hinh",
+      "song": "Quách Tuấn Du",
+      "singer": "Vết Thương Vô Hình",
+      "title": "Quách Tuấn Du - Vết Thương Vô Hình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quach-tuan-du-vet-thuong-vo-hinh/Qu%C3%A1ch%20Tu%E1%BA%A5n%20Du%20-%20V%E1%BA%BFt%20Th%C6%B0%C6%A1ng%20V%C3%B4%20H%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-quang-dung-binh-yen",
       "song": "Quang Dũng",
       "singer": "Bình Yên",
@@ -4625,6 +4649,14 @@
       "singer": "Lần Đầu Tiên Anh Biết",
       "title": "Quang Vinh - Lần Đầu Tiên Anh Biết (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-quang-vinh-lan-au-tien-anh-biet/Quang%20Vinh%20-%20L%E1%BA%A7n%20%C4%90%E1%BA%A7u%20Ti%C3%AAn%20Anh%20Bi%E1%BA%BFt%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quang-vinh-ngoi-nha-hoa-hong",
+      "song": "Quang Vinh",
+      "singer": "Ngôi Nhà Hoa Hồng",
+      "title": "Quang Vinh - Ngôi Nhà Hoa Hồng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quang-vinh-ngoi-nha-hoa-hong/Quang%20Vinh%20-%20Ng%C3%B4i%20Nh%C3%A0%20Hoa%20H%E1%BB%93ng%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
