@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 542,
+  "count": 548,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4337,6 +4337,54 @@
       "singer": "Yêu Lầm",
       "title": "Lý Hải - Yêu Lầm (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ly-hai-yeu-lam/L%C3%BD%20H%E1%BA%A3i%20-%20Y%C3%AAu%20L%E1%BA%A7m%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-mai-thien-van-buon-khong-em",
+      "song": "Mai Thiên Vân",
+      "singer": "Buồn Không Em",
+      "title": "Mai Thiên Vân - Buồn Không Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mai-thien-van-buon-khong-em/Mai%20Thi%C3%AAn%20V%C3%A2n%20-%20Bu%E1%BB%93n%20Kh%C3%B4ng%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-manh-quynh-xuan-thi",
+      "song": "Mạnh Quỳnh",
+      "singer": "Xuân Thì",
+      "title": "Mạnh Quỳnh - Xuân Thì (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-manh-quynh-xuan-thi/M%E1%BA%A1nh%20Qu%E1%BB%B3nh%20-%20Xu%C3%A2n%20Th%C3%AC%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-min-anh-qua-ay-i",
+      "song": "Min",
+      "singer": "Anh Qua Đây Đi",
+      "title": "Min - Anh Qua Đây Đi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-min-anh-qua-ay-i/Min%20-%20Anh%20Qua%20%C4%90%C3%A2y%20%C4%90i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-min-chua-bao-gio-me-ke",
+      "song": "Min",
+      "singer": "Chưa Bao Giờ Mẹ Kể",
+      "title": "Min - Chưa Bao Giờ Mẹ Kể (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-min-chua-bao-gio-me-ke/Min%20-%20Ch%C6%B0a%20Bao%20Gi%E1%BB%9D%20M%E1%BA%B9%20K%E1%BB%83%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-min-em-moi-la-nguoi-yeu-anh",
+      "song": "Min",
+      "singer": "Em Mới Là Người Yêu Anh",
+      "title": "Min - Em Mới Là Người Yêu Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-min-em-moi-la-nguoi-yeu-anh/Min%20-%20Em%20M%E1%BB%9Bi%20L%C3%A0%20Ng%C6%B0%E1%BB%9Di%20Y%C3%AAu%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-min-tren-tinh-ban-duoi-tinh-yeu",
+      "song": "Min",
+      "singer": "Trên Tình Bạn Dưới Tình Yêu",
+      "title": "Min - Trên Tình Bạn Dưới Tình Yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-min-tren-tinh-ban-duoi-tinh-yeu/Min%20-%20Tr%C3%AAn%20T%C3%ACnh%20B%E1%BA%A1n%20D%C6%B0%E1%BB%9Bi%20T%C3%ACnh%20Y%C3%AAu%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
