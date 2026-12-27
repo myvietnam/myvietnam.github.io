@@ -52,6 +52,17 @@
     artistVi: 'Sách nói · mười chương',
     artistEn: 'Audiobook · ten chapters'
   };
+  /* English section: same audiobook, English chapters (yeu voice).
+     Vietnamese section keeps the Vietnamese chapters untouched. */
+  var BOOT_ITEM_EN = {
+    id: 'audiobook-nghe-lai-mot-the-ky-en',
+    title: 'Listening Back Across a Century',
+    artistVi: 'Sách nói · mười chương',
+    artistEn: 'Audiobook · ten chapters'
+  };
+
+  function bootItem() { return isEnglish() ? BOOT_ITEM_EN : BOOT_ITEM; }
+  function isBootId(id) { return id === BOOT_ITEM.id || id === BOOT_ITEM_EN.id; }
 
   function isEnglish() {
     return document.documentElement.getAttribute('lang') === 'en';
@@ -174,7 +185,8 @@
     });
     // Chapter rows (audiobooks.html): the loaded chapter is marked.
     Array.prototype.forEach.call(document.querySelectorAll('[data-mp-jump]'), function (n) {
-      var on = (n.getAttribute('data-mp-item') || BOOT_ITEM.id) === state.id &&
+      var on = isBootId(n.getAttribute('data-mp-item') || bootItem().id) === isBootId(state.id) &&
+               (isBootId(state.id) || (n.getAttribute('data-mp-item') || '') === state.id) &&
                Number(n.getAttribute('data-mp-jump')) === state.index;
       n.classList.toggle('is-current', on);
     });
@@ -256,6 +268,15 @@
       markTriggers();
     });
     audio.addEventListener('ended', function () { step(1); });
+    audio.addEventListener('error', function () {
+      if (state.id === BOOT_ITEM_EN.id && !state.enFallback) {
+        state.enFallback = true;
+        var wasPlaying = started && !audio.paused;
+        var idx = state.index;
+        state.id = BOOT_ITEM.id;
+        play(BOOT_ITEM.id, idx, wasPlaying);
+      }
+    }, true);
     audio.addEventListener('timeupdate', syncProgress);
     audio.addEventListener('loadedmetadata', syncProgress);
   }
@@ -284,10 +305,12 @@
     var jump = ev.target.closest ? ev.target.closest('[data-mp-jump]') : null;
     if (jump) {
       ev.preventDefault();
-      var jid = jump.getAttribute('data-mp-item') || BOOT_ITEM.id;
+      var jid = jump.getAttribute('data-mp-item') || bootItem().id;
+      if (isBootId(jid)) jid = bootItem().id;
       var jdx = parseInt(jump.getAttribute('data-mp-jump'), 10) || 0;
       var jt = jump.getAttribute('data-title');
-      if (jt) state.title = jt;
+      if (isBootId(jid)) { state.title = bootItem().title; state.artist = isEnglish() ? bootItem().artistEn : bootItem().artistVi; }
+      else if (jt) state.title = jt;
       var ja = jump.getAttribute('data-artist');
       if (ja) state.artist = ja;
       if (state.id === jid && state.index === jdx) {
@@ -347,14 +370,39 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
+  /* ---- language toggle: swap the boot audiobook's language ------- */
+
+  Array.prototype.forEach.call(document.querySelectorAll('.lang-toggle button'), function (btn) {
+    btn.addEventListener('click', function () {
+      setTimeout(function () {
+        if (!isBootId(state.id)) return;
+        var target = bootItem();
+        if (state.id === target.id) {
+          state.title = target.title;
+          state.artist = isEnglish() ? target.artistEn : target.artistVi;
+          if (titleEl) titleEl.textContent = state.title;
+          if (artistEl) artistEl.textContent = state.artist;
+          syncBar();
+          return;
+        }
+        var wasPlaying = !audio.paused;
+        var idx = state.index;
+        state.enFallback = false;
+        state.title = target.title;
+        state.artist = isEnglish() ? target.artistEn : target.artistVi;
+        play(target.id, idx, wasPlaying);
+      }, 0);
+    });
+  });
+
   /* ---- boot: show the first disc, ready but silent --------------- */
 
   var first = document.querySelector('[data-embed]');
   initDocks();
-  if (item(BOOT_ITEM.id)) {
-    state.title = BOOT_ITEM.title;
-    state.artist = isEnglish() ? BOOT_ITEM.artistEn : BOOT_ITEM.artistVi;
-    play(BOOT_ITEM.id, 0, false);
+  if (item(bootItem().id)) {
+    state.title = bootItem().title;
+    state.artist = isEnglish() ? bootItem().artistEn : bootItem().artistVi;
+    play(bootItem().id, 0, false);
   } else if (first) {
     state.title = first.getAttribute('data-title') || '';
     state.artist = artistOf(first);
