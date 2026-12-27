@@ -44,8 +44,8 @@
   var started = false;
   var dismissed = false;
 
-  /* The page opens on the audiobook: ten spoken chapters hosted on GitHub
-     Releases (see music-player-data.js). Everything else stays a click away. */
+  /* The page opens on the audiobook: ten spoken chapters hosted on archive.org
+     (see music-player-data.js). Everything else stays a click away. */
   var BOOT_ITEM = {
     id: 'audiobook-nghe-lai-mot-the-ky',
     title: 'Nghe lại một thế kỷ',
@@ -268,15 +268,6 @@
       markTriggers();
     });
     audio.addEventListener('ended', function () { step(1); });
-    audio.addEventListener('error', function () {
-      if (state.id === BOOT_ITEM_EN.id && !state.enFallback) {
-        state.enFallback = true;
-        var wasPlaying = started && !audio.paused;
-        var idx = state.index;
-        state.id = BOOT_ITEM.id;
-        play(BOOT_ITEM.id, idx, wasPlaying);
-      }
-    }, true);
     audio.addEventListener('timeupdate', syncProgress);
     audio.addEventListener('loadedmetadata', syncProgress);
   }
@@ -387,7 +378,6 @@
         }
         var wasPlaying = !audio.paused;
         var idx = state.index;
-        state.enFallback = false;
         state.title = target.title;
         state.artist = isEnglish() ? target.artistEn : target.artistVi;
         play(target.id, idx, wasPlaying);
