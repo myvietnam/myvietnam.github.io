@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Composer Từ Huy — My Childhood Homeland | MyVietnam</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;max-width:920px;margin:0 auto;padding:18px;line-height:1.7;color:#1c2b33;background:#fbfaf7}
+@media(prefers-color-scheme:dark){body{background:#101613;color:#eef3ee}.card{background:#1a2420!important;border-color:#33463a!important}nav a{background:#23402f!important;color:#d9f2e2!important}}
+.card{border:1px solid #e5e0d5;border-radius:14px;padding:16px;margin:14px 0;background:#fff;overflow:hidden}
+.card img{width:120px;height:120px;object-fit:cover;border-radius:12px;float:left;margin-right:16px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;align-items:center}nav a{padding:9px 12px;background:#eef3f1;border-radius:999px;text-decoration:none;color:#14532d;min-height:24px}
+img.cover{width:100%;max-width:420px;border-radius:14px;display:block}
+h1{line-height:1.25} .meta{opacity:.8}.video{position:relative;padding-top:56.25%;margin:16px 0}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px}button{font:inherit;padding:10px 14px;border-radius:999px;border:1px solid #9db8a6;background:#14532d;color:#fff;cursor:pointer;margin:4px}ol li{margin:8px 0}ol a{cursor:pointer;text-decoration:underline}a{color:#9a1b1b}a:visited{color:#7a1530}@media(prefers-color-scheme:dark){a{color:#ffd166!important}a:visited{color:#ffbe7a!important}nav a{color:#d9f2e2!important}}</style></head><body id="top">
+<nav><a href="../../../">Home</a> › <a href="../../../music.html">Music</a> › <a href="../../">Music Trends &amp; Figures</a> › <span>Composer Từ Huy</span></nav>
+<h1>Composer Từ Huy — My Childhood Homeland</h1><img class="cover" src="../../covers/tu-huy.jpg" alt="Composer Từ Huy — My Childhood Homeland cover">
+<p class="meta">Artist introduction · 6 episodes, continuous play</p>
+<p>Từ Huy, born Tạ Từ Huy (15 October 1948, Điện Bàn, Quảng Nam – 10 September 2006, Ho Chi Minh City), was a composer, poet and painter. He studied at Saigon's Faculty of Letters and the Huế College of Fine Arts; after 1975 he devoted himself mainly to songwriting, publishing collections of poems, songs and author albums.</p>
+<h2>The soul of Quảng Nam</h2><p>From his first youth songs such as <em>Những lời em hát</em> and <em>Mùa xuân tình yêu</em>, young audiences embraced him. Then came the songs that left a deep mark: <em>Chiều thứ bảy</em>, <em>Lời yêu thương</em>, <em>Một thoáng quê hương</em> (co-written with Thanh Tùng), <em>Mong đợi ngậm ngùi</em>, <em>Ngày em đến</em> — the 1994 album of that name with Thanh Lam and Hồng Nhung — and <em>Ngày Tết quê em</em> (1994), the Tết song “Tết Tết Tết Tết đến rồi” heard everywhere each spring, now even in music textbooks.</p>
+<h2>My Childhood Homeland</h2><p>His best-loved song paints Quảng Nam in a tender voice: the gentle Thu River, green bamboo hedges, kites over summer fields, the tu hú bird calling the season of longing. He was one of the seven members of the composers' group <a href="../nhom-nhung-nguoi-ban/">Những người bạn (The Friends)</a>, composing while also running the Musicians' Club that introduced new works and young singers. He died young, at 57, at the height of his powers.</p>
+<h2>Listen — 6 episodes, continuous play</h2><button onclick="playAll()">▶ Play continuously from episode 1</button>
+<div class="video"><div id="yt"></div></div>
+<ol><li data-ep="0"><a onclick="playEp(0)">Từ Huy — chân dung nhạc sĩ</a> · <a href="https://youtu.be/YztifL7dIFU" rel="noopener">YouTube</a></li>
+<li data-ep="1"><a onclick="playEp(1)">Quê hương tuổi thơ tôi — Mỹ Tâm</a> · <a href="https://youtu.be/NI1Jh4CCjv4" rel="noopener">YouTube</a></li>
+<li data-ep="2"><a onclick="playEp(2)">Ngày em đến — Quang Hà, đêm nhạc Từ Huy</a> · <a href="https://youtu.be/plzrnzscolo" rel="noopener">YouTube</a></li>
+<li data-ep="3"><a onclick="playEp(3)">Mong đợi ngậm ngùi — Thế Sơn và Thủy Tiên</a> · <a href="https://youtu.be/XjRIZJK7gwo" rel="noopener">YouTube</a></li>
+<li data-ep="4"><a onclick="playEp(4)">Ngày Tết quê em</a> · <a href="https://youtu.be/6iZizz5025s" rel="noopener">YouTube</a></li>
+<li data-ep="5"><a onclick="playEp(5)">Quê hương tuổi thơ tôi — Quang Dũng</a> · <a href="https://youtu.be/qSE8H8e16dw" rel="noopener">YouTube</a></li>
+</ol><script src="https://www.youtube.com/iframe_api"></script><script>
+let eps=["YztifL7dIFU", "NI1Jh4CCjv4", "plzrnzscolo", "XjRIZJK7gwo", "6iZizz5025s", "qSE8H8e16dw"],cur=0,player;
+function onYouTubeIframeAPIReady(){player=new YT.Player('yt',{videoId:eps[0],playerVars:{rel:0},events:{onStateChange:e=>{if(e.data===0&&cur<eps.length-1)playEp(cur+1)}}})}
+function playEp(i){cur=i;document.querySelectorAll('[data-ep]').forEach((el,j)=>el.style.fontWeight=j===i?'700':'');if(player&&player.loadVideoById)player.loadVideoById(eps[i]);}
+function playAll(){playEp(0)}
+</script>
+<p>Source: YouTube videos credited per episode; biography cross-checked against Vietnamese Wikipedia. The introduction is original writing.</p>
+<nav><a href="../../../">Home</a><a href="../../">All Music Trends &amp; Figures</a><a href="../../../music.html">Music</a><a href="../../vi/nhac-si-tu-huy/">Tiếng Việt</a><a href="#top">Back to top ↑</a></nav></body></html>
