@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Composer Thanh Tùng — Works and Songs | MyVietnam</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;max-width:920px;margin:0 auto;padding:18px;line-height:1.7;color:#1c2b33;background:#fbfaf7}
+@media(prefers-color-scheme:dark){body{background:#101613;color:#eef3ee}.card{background:#1a2420!important;border-color:#33463a!important}nav a,button{background:#23402f!important;color:#d9f2e2!important}}
+.card{border:1px solid #e5e0d5;border-radius:14px;padding:16px;margin:14px 0;background:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;align-items:center}nav a{padding:9px 12px;background:#eef3f1;border-radius:999px;text-decoration:none;color:#14532d}
+img.cover{width:100%;max-width:420px;border-radius:14px;display:block}.meta{opacity:.8}
+.video{position:relative;padding-top:56.25%;margin:16px 0}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px}
+button{font:inherit;padding:10px 14px;border-radius:999px;border:1px solid #9db8a6;background:#14532d;color:#fff;cursor:pointer;margin:4px}
+ol li{margin:8px 0}ol a{cursor:pointer;text-decoration:underline}</style></head><body id="top"><nav><a href="../../../">Home</a> › <a href="../../../music.html">Music</a> › <a href="../../">Music Trends &amp; Figures</a> › <span>Composer Thanh Tùng</span></nav><h1>Composer Thanh Tùng — Works and Songs</h1><img class="cover" src="../../covers/thanh-tung.jpg" alt="Composer Thanh Tùng — Works and Songs cover"><p>Thanh Tùng was a Vietnamese pop composer and songwriter, born in Nha Trang and raised in Hanoi from age six, loved for youthful, tender songs such as Mưa ngâu, Giọt sương trên mí mắt, Hoa cúc vàng, Vĩnh biệt mùa hè and Lối cũ ta về. This page opens with the Thúy Nga collection of his works, then Musique de Salon performances, playing continuously.</p>
+<button onclick="playAll()">▶ Play continuously from episode 1</button>
+<div class="video"><div id="yt"></div></div>
+<ol><li data-ep="0"><a onclick="playEp(0)">Những tác phẩm nhạc sĩ Thanh Tùng — Thúy Nga</a> · <a href="https://youtu.be/mu7d8xGiuJM" rel="noopener">YouTube</a></li>
+<li data-ep="1"><a onclick="playEp(1)">Mưa Ngâu — Lân Nhã & Thuỳ Chi</a> · <a href="https://youtu.be/GcV3QOd_1G4" rel="noopener">YouTube</a></li>
+<li data-ep="2"><a onclick="playEp(2)">Giọt Sương Trên Mí Mắt — Hồng Nhung & Hoàng Hải</a> · <a href="https://youtu.be/9nokoctGZaU" rel="noopener">YouTube</a></li>
+<li data-ep="3"><a onclick="playEp(3)">Hoa Cúc Vàng — Lân Nhã</a> · <a href="https://youtu.be/1cQcxr7Jq0w" rel="noopener">YouTube</a></li>
+<li data-ep="4"><a onclick="playEp(4)">Vĩnh Biệt Mùa Hè — Lân Nhã</a> · <a href="https://youtu.be/xs8qX3DzGtU" rel="noopener">YouTube</a></li>
+<li data-ep="5"><a onclick="playEp(5)">Lối Cũ Ta Về — Trọng Bắc</a> · <a href="https://youtu.be/bitNjCrr2lg" rel="noopener">YouTube</a></li>
+<li data-ep="6"><a onclick="playEp(6)">Album Thanh Tùng Vol.2 — Trái Tim Không Ngủ Yên</a> · <a href="https://youtu.be/VIY6x0iBnYc" rel="noopener">YouTube</a></li>
+<li data-ep="7"><a onclick="playEp(7)">Hoa Tím Ngoài Sân — Thanh Lam, đêm nhạc Legacy of Love</a> · <a href="https://youtu.be/wo6rQ6e06AU" rel="noopener">YouTube</a></li></ol><p>Source credited: <a href="https://youtu.be/mu7d8xGiuJM" rel="noopener">Thuy Nga; Musique de Salon @musiquedesalon; Wikipedia (Thanh Tùng)</a>. Videos belong to their creators; introduction is original MyVietnam writing.</p><nav><a href="../../../">Home</a><a href="../../">All Music Trends &amp; Figures</a><a href="../../vi/nhac-si-thanh-tung/">Tiếng Việt</a><a href="#top">Back to top ↑</a></nav><script src="https://www.youtube.com/iframe_api"></script><script>
+let eps=["mu7d8xGiuJM", "GcV3QOd_1G4", "9nokoctGZaU", "1cQcxr7Jq0w", "xs8qX3DzGtU", "bitNjCrr2lg", "VIY6x0iBnYc", "wo6rQ6e06AU"],cur=0,player;
+function onYouTubeIframeAPIReady(){player=new YT.Player('yt',{videoId:eps[0],playerVars:{rel:0},events:{onStateChange:e=>{if(e.data===0&&cur<eps.length-1)playEp(cur+1)}}})}
+function playEp(i){cur=i;document.querySelectorAll('[data-ep]').forEach((el,j)=>el.style.fontWeight=j===i?'700':'');if(player&&player.loadVideoById)player.loadVideoById(eps[i]);}
+function playAll(){playEp(0)}
+</script></body></html>
