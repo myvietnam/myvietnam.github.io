@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Composer Phú Quang — Love Songs and Hanoi | MyVietnam</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;max-width:920px;margin:0 auto;padding:18px;line-height:1.7;color:#1c2b33;background:#fbfaf7}
+@media(prefers-color-scheme:dark){body{background:#101613;color:#eef3ee}.card{background:#1a2420!important;border-color:#33463a!important}nav a,button{background:#23402f!important;color:#d9f2e2!important}}
+.card{border:1px solid #e5e0d5;border-radius:14px;padding:16px;margin:14px 0;background:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;align-items:center}nav a{padding:9px 12px;background:#eef3f1;border-radius:999px;text-decoration:none;color:#14532d}
+img.cover{width:100%;max-width:420px;border-radius:14px;display:block}.meta{opacity:.8}
+.video{position:relative;padding-top:56.25%;margin:16px 0}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px}
+button{font:inherit;padding:10px 14px;border-radius:999px;border:1px solid #9db8a6;background:#14532d;color:#fff;cursor:pointer;margin:4px}
+ol li{margin:8px 0}ol a{cursor:pointer;text-decoration:underline}</style></head><body id="top"><nav><a href="../../../">Home</a> › <a href="../../../music.html">Music</a> › <a href="../../">Music Trends &amp; Figures</a> › <span>Composer Phú Quang</span></nav><h1>Composer Phú Quang — Love Songs and Hanoi</h1><img class="cover" src="../../covers/phu-quang.jpg" alt="Composer Phú Quang — Love Songs and Hanoi cover"><p>Phú Quang (Nguyễn Phú Quang) was an influential Vietnamese composer, loved above all for his love songs and songs about Hanoi, alongside symphonies, concertos and film scores. His official audio is gathered on the Phú Quang – Topic channel. This series introduces his best-known songs and plays continuously.</p>
+<button onclick="playAll()">▶ Play continuously from episode 1</button>
+<div class="video"><div id="yt"></div></div>
+<ol><li data-ep="0"><a onclick="playEp(0)">Muộn</a> · <a href="https://youtu.be/9kaI3_diTuo" rel="noopener">YouTube</a></li>
+<li data-ep="1"><a onclick="playEp(1)">Gửi Một Tình Yêu</a> · <a href="https://youtu.be/abzMyTSO7xE" rel="noopener">YouTube</a></li>
+<li data-ep="2"><a onclick="playEp(2)">Điều Giản Dị</a> · <a href="https://youtu.be/xNTTbKDRAss" rel="noopener">YouTube</a></li>
+<li data-ep="3"><a onclick="playEp(3)">Gửi Đôi Mắt</a> · <a href="https://youtu.be/uSTNJ8bRR9Q" rel="noopener">YouTube</a></li>
+<li data-ep="4"><a onclick="playEp(4)">Nỗi Nhớ Mùa Đông</a> · <a href="https://youtu.be/1NzOyAZC1Ag" rel="noopener">YouTube</a></li>
+<li data-ep="5"><a onclick="playEp(5)">Đêm nhạc Phú Quang — Tình Yêu Ở Lại</a> · <a href="https://youtu.be/diemr1gQEFw" rel="noopener">YouTube</a></li>
+<li data-ep="6"><a onclick="playEp(6)">Nỗi Nhớ Mùa Đông — tình khúc Phú Quang</a> · <a href="https://youtu.be/9ZrnQDHvPqw" rel="noopener">YouTube</a></li></ol><p>Source credited: <a href="https://www.youtube.com/channel/UC18OgsoyQFpWwFxaN-Tygqw" rel="noopener">Phú Quang – Topic, YouTube channel UC18OgsoyQFpWwFxaN-Tygqw</a>. Videos belong to their creators; introduction is original MyVietnam writing.</p><nav><a href="../../../">Home</a><a href="../../">All Music Trends &amp; Figures</a><a href="../../vi/nhac-si-phu-quang/">Tiếng Việt</a><a href="#top">Back to top ↑</a></nav><script src="https://www.youtube.com/iframe_api"></script><script>
+let eps=["9kaI3_diTuo", "abzMyTSO7xE", "xNTTbKDRAss", "uSTNJ8bRR9Q", "1NzOyAZC1Ag", "diemr1gQEFw", "9ZrnQDHvPqw"],cur=0,player;
+function onYouTubeIframeAPIReady(){player=new YT.Player('yt',{videoId:eps[0],playerVars:{rel:0},events:{onStateChange:e=>{if(e.data===0&&cur<eps.length-1)playEp(cur+1)}}})}
+function playEp(i){cur=i;document.querySelectorAll('[data-ep]').forEach((el,j)=>el.style.fontWeight=j===i?'700':'');if(player&&player.loadVideoById)player.loadVideoById(eps[i]);}
+function playAll(){playEp(0)}
+</script></body></html>

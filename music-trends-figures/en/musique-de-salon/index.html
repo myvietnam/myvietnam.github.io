@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Musique de Salon — A Salon Stage for Vietnamese Song | MyVietnam</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;max-width:920px;margin:0 auto;padding:18px;line-height:1.7;color:#1c2b33;background:#fbfaf7}
+@media(prefers-color-scheme:dark){body{background:#101613;color:#eef3ee}.card{background:#1a2420!important;border-color:#33463a!important}nav a,button{background:#23402f!important;color:#d9f2e2!important}}
+.card{border:1px solid #e5e0d5;border-radius:14px;padding:16px;margin:14px 0;background:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;align-items:center}nav a{padding:9px 12px;background:#eef3f1;border-radius:999px;text-decoration:none;color:#14532d}
+img.cover{width:100%;max-width:420px;border-radius:14px;display:block}.meta{opacity:.8}
+.video{position:relative;padding-top:56.25%;margin:16px 0}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px}
+button{font:inherit;padding:10px 14px;border-radius:999px;border:1px solid #9db8a6;background:#14532d;color:#fff;cursor:pointer;margin:4px}
+ol li{margin:8px 0}ol a{cursor:pointer;text-decoration:underline}</style></head><body id="top"><nav><a href="../../../">Home</a> › <a href="../../../music.html">Music</a> › <a href="../../">Music Trends &amp; Figures</a> › <span>Musique de Salon</span></nav><h1>Musique de Salon — A Salon Stage for Vietnamese Song</h1><img class="cover" src="../../covers/musique-de-salon.jpg" alt="Musique de Salon — A Salon Stage for Vietnamese Song cover"><p>Musique de Salon is a live concert series and YouTube channel (@musiquedesalon) that honours Vietnamese songwriting on a salon stage: themed nights, orchestras, jazz and film music, and singers of several generations. This curated series plays continuously — a first doorway into the channel.</p>
+<button onclick="playAll()">▶ Play continuously from episode 1</button>
+<div class="video"><div id="yt"></div></div>
+<ol><li data-ep="0"><a onclick="playEp(0)">Biển Cạn — Kim Tuấn, Lân Nhã</a> · <a href="https://youtu.be/QlYec-DkduA" rel="noopener">YouTube</a></li>
+<li data-ep="1"><a onclick="playEp(1)">Lullaby of Birdland — Bùi Lan Hương</a> · <a href="https://youtu.be/liUBik2oLxk" rel="noopener">YouTube</a></li>
+<li data-ep="2"><a onclick="playEp(2)">L-O-V-E — Lân Nhã</a> · <a href="https://youtu.be/mli2s1nZAqs" rel="noopener">YouTube</a></li>
+<li data-ep="3"><a onclick="playEp(3)">Bỗng Dưng Muốn Khóc — Minh Thư, Nguyên Hà</a> · <a href="https://youtu.be/g3mF3vUjEYM" rel="noopener">YouTube</a></li>
+<li data-ep="4"><a onclick="playEp(4)">Chờ Người Nơi Ấy — Uyên Linh</a> · <a href="https://youtu.be/V9nmdbyW718" rel="noopener">YouTube</a></li>
+<li data-ep="5"><a onclick="playEp(5)">Chút Tàn Phai — Bảo Chấn, Lê Hiếu</a> · <a href="https://youtu.be/JeHd5WEzJLE" rel="noopener">YouTube</a></li>
+<li data-ep="6"><a onclick="playEp(6)">Còn Thương Rau Đắng Mọc Sau Hè — Hương Lan</a> · <a href="https://youtu.be/3CGf0Derib8" rel="noopener">YouTube</a></li>
+<li data-ep="7"><a onclick="playEp(7)">Quê Hương Tuổi Thơ Tôi — Võ Hạ Trâm</a> · <a href="https://youtu.be/ug3wy2YooCo" rel="noopener">YouTube</a></li>
+<li data-ep="8"><a onclick="playEp(8)">Đêm Nằm Mơ Phố — Võ Hạ Trâm & Đông Hùng</a> · <a href="https://youtu.be/BKgIFtG6agk" rel="noopener">YouTube</a></li>
+<li data-ep="9"><a onclick="playEp(9)">Ru Em Từng Ngón Xuân Nồng — Hồng Nhung</a> · <a href="https://youtu.be/CwtzeF0g7IU" rel="noopener">YouTube</a></li>
+<li data-ep="10"><a onclick="playEp(10)">Chiều Một Mình Qua Phố — Cẩm Vân</a> · <a href="https://youtu.be/k3-WnkuOXns" rel="noopener">YouTube</a></li>
+<li data-ep="11"><a onclick="playEp(11)">Xin Cho Tôi — Cẩm Vân</a> · <a href="https://youtu.be/961dht0e1GM" rel="noopener">YouTube</a></li></ol><p>Source credited: <a href="https://www.youtube.com/@musiquedesalon" rel="noopener">Musique de Salon, YouTube @musiquedesalon</a>. Videos belong to their creators; introduction is original MyVietnam writing.</p><nav><a href="../../../">Home</a><a href="../../">All Music Trends &amp; Figures</a><a href="../../vi/musique-de-salon/">Tiếng Việt</a><a href="#top">Back to top ↑</a></nav><script src="https://www.youtube.com/iframe_api"></script><script>
+let eps=["QlYec-DkduA", "liUBik2oLxk", "mli2s1nZAqs", "g3mF3vUjEYM", "V9nmdbyW718", "JeHd5WEzJLE", "3CGf0Derib8", "ug3wy2YooCo", "BKgIFtG6agk", "CwtzeF0g7IU", "k3-WnkuOXns", "961dht0e1GM"],cur=0,player;
+function onYouTubeIframeAPIReady(){player=new YT.Player('yt',{videoId:eps[0],playerVars:{rel:0},events:{onStateChange:e=>{if(e.data===0&&cur<eps.length-1)playEp(cur+1)}}})}
+function playEp(i){cur=i;document.querySelectorAll('[data-ep]').forEach((el,j)=>el.style.fontWeight=j===i?'700':'');if(player&&player.loadVideoById)player.loadVideoById(eps[i]);}
+function playAll(){playEp(0)}
+</script></body></html>
