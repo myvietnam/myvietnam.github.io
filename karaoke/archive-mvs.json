@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 488,
+  "count": 495,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3868,6 +3868,30 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-hien-thuc-chieu-tren-que-huong-toi",
+      "song": "Hiền Thục",
+      "singer": "Chiều Trên Quê Hương Tôi",
+      "title": "Hiền Thục - Chiều Trên Quê Hương Tôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hien-thuc-chieu-tren-que-huong-toi/Hi%E1%BB%81n%20Th%E1%BB%A5c%20-%20Chi%E1%BB%81u%20Tr%C3%AAn%20Qu%C3%AA%20H%C6%B0%C6%A1ng%20T%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hien-thuc-mo-mot-hanh-phuc",
+      "song": "Hiền Thục",
+      "singer": "Mơ Một Hạnh Phúc",
+      "title": "Hiền Thục - Mơ Một Hạnh Phúc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hien-thuc-mo-mot-hanh-phuc/Hi%E1%BB%81n%20Th%E1%BB%A5c%20-%20M%C6%A1%20M%E1%BB%99t%20H%E1%BA%A1nh%20Ph%C3%BAc%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hien-thuc-sac-mau-que-huong",
+      "song": "Hiền Thục",
+      "singer": "Sắc Màu Quê Hương",
+      "title": "Hiền Thục - Sắc Màu Quê Hương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hien-thuc-sac-mau-que-huong/Hi%E1%BB%81n%20Th%E1%BB%A5c%20-%20S%E1%BA%AFc%20M%C3%A0u%20Qu%C3%AA%20H%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-hieuthuhai-gio-thi-ai-cuoi",
       "song": "HIEUTHUHAI",
       "singer": "Giờ Thì Ai Cười",
@@ -3905,6 +3929,38 @@
       "singer": "Người Im Lặng Gặp Người Hay Nói",
       "title": "HIEUTHUHAI - Người Im Lặng Gặp Người Hay Nói (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hieuthuhai-nguoi-im-lang-gap-nguoi-hay-noi/HIEUTHUHAI%20-%20Ng%C6%B0%E1%BB%9Di%20Im%20L%E1%BA%B7ng%20G%E1%BA%B7p%20Ng%C6%B0%E1%BB%9Di%20Hay%20N%C3%B3i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hoang-dung-chang-noi-nen-loi",
+      "song": "Hoàng Dũng",
+      "singer": "Chẳng Nói Nên Lời",
+      "title": "Hoàng Dũng - Chẳng Nói Nên Lời (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-dung-chang-noi-nen-loi/Ho%C3%A0ng%20D%C5%A9ng%20-%20Ch%E1%BA%B3ng%20N%C3%B3i%20N%C3%AAn%20L%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hoang-dung-co-nhung-mua-ong",
+      "song": "Hoàng Dũng",
+      "singer": "Có Những Mùa Đông",
+      "title": "Hoàng Dũng - Có Những Mùa Đông (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-dung-co-nhung-mua-ong/Ho%C3%A0ng%20D%C5%A9ng%20-%20C%C3%B3%20Nh%E1%BB%AFng%20M%C3%B9a%20%C4%90%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hoang-dung-i-au-e-thay-hoa-bay",
+      "song": "Hoàng Dũng",
+      "singer": "Đi Đâu Để Thấy Hoa Bay",
+      "title": "Hoàng Dũng - Đi Đâu Để Thấy Hoa Bay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-dung-i-au-e-thay-hoa-bay/Ho%C3%A0ng%20D%C5%A9ng%20-%20%C4%90i%20%C4%90%C3%A2u%20%C4%90%E1%BB%83%20Th%E1%BA%A5y%20Hoa%20Bay%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hoang-dung-yeu-uoi",
+      "song": "Hoàng Dũng",
+      "singer": "Yếu Đuối",
+      "title": "Hoàng Dũng - Yếu Đuối (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-dung-yeu-uoi/Ho%C3%A0ng%20D%C5%A9ng%20-%20Y%E1%BA%BFu%20%C4%90u%E1%BB%91i%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
