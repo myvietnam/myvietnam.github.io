@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 482,
+  "count": 488,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3852,11 +3852,59 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-giao-linh-em-tam-giao",
+      "song": "Giao Linh",
+      "singer": "Đêm Tâm Giao",
+      "title": "Giao Linh - Đêm Tâm Giao (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giao-linh-em-tam-giao/Giao%20Linh%20-%20%C4%90%C3%AAm%20T%C3%A2m%20Giao%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-giao-linh-hoa-tim-ngay-xua",
       "song": "Giao Linh",
       "singer": "Hoa tím ngày xưa",
       "title": "Giao Linh - Hoa tím ngày xưa (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-giao-linh-hoa-tim-ngay-xua/Giao%20Linh%20-%20Hoa%20t%C3%ADm%20ng%C3%A0y%20x%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hieuthuhai-gio-thi-ai-cuoi",
+      "song": "HIEUTHUHAI",
+      "singer": "Giờ Thì Ai Cười",
+      "title": "HIEUTHUHAI - Giờ Thì Ai Cười (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hieuthuhai-gio-thi-ai-cuoi/HIEUTHUHAI%20-%20Gi%E1%BB%9D%20Th%C3%AC%20Ai%20C%C6%B0%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hieuthuhai-i-hop-lop",
+      "song": "HIEUTHUHAI",
+      "singer": "Đi Họp Lớp",
+      "title": "HIEUTHUHAI - Đi Họp Lớp (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hieuthuhai-i-hop-lop/HIEUTHUHAI%20-%20%C4%90i%20H%E1%BB%8Dp%20L%E1%BB%9Bp%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hieuthuhai-khong-phai-gu",
+      "song": "HIEUTHUHAI",
+      "singer": "Không Phải Gu",
+      "title": "HIEUTHUHAI - Không Phải Gu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hieuthuhai-khong-phai-gu/HIEUTHUHAI%20-%20Kh%C3%B4ng%20Ph%E1%BA%A3i%20Gu%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hieuthuhai-khong-the-say",
+      "song": "HIEUTHUHAI",
+      "singer": "Không Thể Say",
+      "title": "HIEUTHUHAI - Không Thể Say (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hieuthuhai-khong-the-say/HIEUTHUHAI%20-%20Kh%C3%B4ng%20Th%E1%BB%83%20Say%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hieuthuhai-nguoi-im-lang-gap-nguoi-hay-noi",
+      "song": "HIEUTHUHAI",
+      "singer": "Người Im Lặng Gặp Người Hay Nói",
+      "title": "HIEUTHUHAI - Người Im Lặng Gặp Người Hay Nói (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hieuthuhai-nguoi-im-lang-gap-nguoi-hay-noi/HIEUTHUHAI%20-%20Ng%C6%B0%E1%BB%9Di%20Im%20L%E1%BA%B7ng%20G%E1%BA%B7p%20Ng%C6%B0%E1%BB%9Di%20Hay%20N%C3%B3i%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
