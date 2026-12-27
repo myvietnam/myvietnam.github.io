@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 593,
+  "count": 604,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4740,11 +4740,99 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-son-tung-m-tp-chung-ta-khong-thuoc-ve-nhau",
+      "song": "Sơn Tùng M-TP",
+      "singer": "Chúng ta không thuộc về nhau",
+      "title": "Sơn Tùng M-TP - Chúng ta không thuộc về nhau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-son-tung-m-tp-chung-ta-khong-thuoc-ve-nhau/S%C6%A1n%20T%C3%B9ng%20M-TP%20-%20Ch%C3%BAng%20ta%20kh%C3%B4ng%20thu%E1%BB%99c%20v%E1%BB%81%20nhau%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-son-tuyen-nhung-oi-hoa-sim",
+      "song": "Sơn Tuyền",
+      "singer": "Những Đồi Hoa Sim",
+      "title": "Sơn Tuyền - Những Đồi Hoa Sim (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-son-tuyen-nhung-oi-hoa-sim/S%C6%A1n%20Tuy%E1%BB%81n%20-%20Nh%E1%BB%AFng%20%C4%90%E1%BB%93i%20Hoa%20Sim%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-son-tuyen-oi-khong-nhu-la-mo",
+      "song": "Sơn Tuyền",
+      "singer": "Đời Không Như Là Mơ",
+      "title": "Sơn Tuyền - Đời Không Như Là Mơ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-son-tuyen-oi-khong-nhu-la-mo/S%C6%A1n%20Tuy%E1%BB%81n%20-%20%C4%90%E1%BB%9Di%20Kh%C3%B4ng%20Nh%C6%B0%20L%C3%A0%20M%C6%A1%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-son-tuyen-tat-nuoc-au-inh",
+      "song": "Sơn Tuyền",
+      "singer": "Tát Nước Đầu Đình",
+      "title": "Sơn Tuyền - Tát Nước Đầu Đình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-son-tuyen-tat-nuoc-au-inh/S%C6%A1n%20Tuy%E1%BB%81n%20-%20T%C3%A1t%20N%C6%B0%E1%BB%9Bc%20%C4%90%E1%BA%A7u%20%C4%90%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-soobin-hoang-son-em-khong-ton-tai",
       "song": "Soobin Hoàng Sơn",
       "singer": "Em Không Tồn Tại",
       "title": "Soobin Hoàng Sơn - Em Không Tồn Tại (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-soobin-hoang-son-em-khong-ton-tai/Soobin%20Ho%C3%A0ng%20S%C6%A1n%20-%20Em%20Kh%C3%B4ng%20T%E1%BB%93n%20T%E1%BA%A1i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-soobin-hoang-son-xin-ung-lang-im",
+      "song": "Soobin Hoàng Sơn",
+      "singer": "Xin Đừng Lặng Im",
+      "title": "Soobin Hoàng Sơn - Xin Đừng Lặng Im (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-soobin-hoang-son-xin-ung-lang-im/Soobin%20Ho%C3%A0ng%20S%C6%A1n%20-%20Xin%20%C4%90%E1%BB%ABng%20L%E1%BA%B7ng%20Im%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-stand-by-me-ben-e-king",
+      "song": "Stand by Me",
+      "singer": "Ben E King",
+      "title": "Stand by Me - Ben E King (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-stand-by-me-ben-e-king/Stand%20by%20Me%20-%20Ben%20E%20King%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-stay-with-me-sam-smith",
+      "song": "Stay with Me",
+      "singer": "Sam Smith",
+      "title": "Stay with Me - Sam Smith (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-stay-with-me-sam-smith/Stay%20with%20Me%20-%20Sam%20Smith%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-suong-lanh-chieu-dong-che-linh",
+      "song": "Suong Lanh Chieu Dong",
+      "singer": "Che Linh",
+      "title": "Suong Lanh Chieu Dong - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-suong-lanh-chieu-dong-che-linh/Suong%20Lanh%20Chieu%20Dong%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-superstition-stevie-wonder",
+      "song": "Superstition",
+      "singer": "Stevie Wonder",
+      "title": "Superstition - Stevie Wonder (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-superstition-stevie-wonder/Superstition%20-%20Stevie%20Wonder%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-sweet-child-o-mine-guns-n-roses",
+      "song": "Sweet Child O Mine",
+      "singer": "Guns N Roses",
+      "title": "Sweet Child O Mine - Guns N Roses (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-sweet-child-o-mine-guns-n-roses/Sweet%20Child%20O%20Mine%20-%20Guns%20N%20Roses%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-sweet-dreams-are-made-of-this-eurythmics",
+      "song": "Sweet Dreams Are Made of This",
+      "singer": "Eurythmics",
+      "title": "Sweet Dreams Are Made of This - Eurythmics (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-sweet-dreams-are-made-of-this-eurythmics/Sweet%20Dreams%20Are%20Made%20of%20This%20-%20Eurythmics%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
