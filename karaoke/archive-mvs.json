@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 471,
+  "count": 472,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3769,6 +3769,14 @@
       "singer": "Ngắm Hoa Lệ Rơi",
       "title": "Châu Khải Phong - Ngắm Hoa Lệ Rơi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-ngam-hoa-le-roi/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20Ng%E1%BA%AFm%20Hoa%20L%E1%BB%87%20R%C6%A1i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-chau-khai-phong-noi-au-minh-anh",
+      "song": "Châu Khải Phong",
+      "singer": "Nỗi Đau Mình Anh",
+      "title": "Châu Khải Phong - Nỗi Đau Mình Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-noi-au-minh-anh/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20N%E1%BB%97i%20%C4%90au%20M%C3%ACnh%20Anh%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
