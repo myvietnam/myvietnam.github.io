@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 563,
+  "count": 570,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4505,6 +4505,62 @@
       "singer": "Mãi Mãi Bên Nhau",
       "title": "Noo Phước Thịnh - Mãi Mãi Bên Nhau (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-noo-phuoc-thinh-mai-mai-ben-nhau/Noo%20Ph%C6%B0%E1%BB%9Bc%20Th%E1%BB%8Bnh%20-%20M%C3%A3i%20M%C3%A3i%20B%C3%AAn%20Nhau%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-noo-phuoc-thinh-thuong-em-la-ieu-anh-khong-the-ngo",
+      "song": "Noo Phước Thịnh",
+      "singer": "Thương Em Là Điều Anh Không Thể Ngờ",
+      "title": "Noo Phước Thịnh - Thương Em Là Điều Anh Không Thể Ngờ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-noo-phuoc-thinh-thuong-em-la-ieu-anh-khong-the-ngo/Noo%20Ph%C6%B0%E1%BB%9Bc%20Th%E1%BB%8Bnh%20-%20Th%C6%B0%C6%A1ng%20Em%20L%C3%A0%20%C4%90i%E1%BB%81u%20Anh%20Kh%C3%B4ng%20Th%E1%BB%83%20Ng%E1%BB%9D%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-noo-phuoc-thinh-ung-ban-tam-anh",
+      "song": "Noo Phước Thịnh",
+      "singer": "Đừng Bận Tâm Anh",
+      "title": "Noo Phước Thịnh - Đừng Bận Tâm Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-noo-phuoc-thinh-ung-ban-tam-anh/Noo%20Ph%C6%B0%E1%BB%9Bc%20Th%E1%BB%8Bnh%20-%20%C4%90%E1%BB%ABng%20B%E1%BA%ADn%20T%C3%A2m%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-quynh-anh-noi-au-ban-phep-mau",
+      "song": "Phạm Quỳnh Anh",
+      "singer": "Nơi Đâu Bán Phép Màu",
+      "title": "Phạm Quỳnh Anh - Nơi Đâu Bán Phép Màu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-quynh-anh-noi-au-ban-phep-mau/Ph%E1%BA%A1m%20Qu%E1%BB%B3nh%20Anh%20-%20N%C6%A1i%20%C4%90%C3%A2u%20B%C3%A1n%20Ph%C3%A9p%20M%C3%A0u%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-phuong-thanh-la-vang-roi",
+      "song": "Phương Thanh",
+      "singer": "Lá vàng rơi",
+      "title": "Phương Thanh - Lá vàng rơi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-phuong-thanh-la-vang-roi/Ph%C6%B0%C6%A1ng%20Thanh%20-%20L%C3%A1%20v%C3%A0ng%20r%C6%A1i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quang-dung-binh-yen",
+      "song": "Quang Dũng",
+      "singer": "Bình Yên",
+      "title": "Quang Dũng - Bình Yên (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quang-dung-binh-yen/Quang%20D%C5%A9ng%20-%20B%C3%ACnh%20Y%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quang-dung-hoa-hong-em-noel",
+      "song": "Quang Dũng",
+      "singer": "Hoa Hồng Đêm Noel",
+      "title": "Quang Dũng - Hoa Hồng Đêm Noel (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quang-dung-hoa-hong-em-noel/Quang%20D%C5%A9ng%20-%20Hoa%20H%E1%BB%93ng%20%C4%90%C3%AAm%20Noel%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-quang-dung-khong-con-mua-thu",
+      "song": "Quang Dũng",
+      "singer": "Không Còn Mùa Thu",
+      "title": "Quang Dũng - Không Còn Mùa Thu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quang-dung-khong-con-mua-thu/Quang%20D%C5%A9ng%20-%20Kh%C3%B4ng%20C%C3%B2n%20M%C3%B9a%20Thu%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
