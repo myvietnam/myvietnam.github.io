@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 474,
+  "count": 477,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3756,6 +3756,14 @@
       "added": "2026-12-26"
     },
     {
+      "id": "vn-karaoke-b500-chau-khai-phong-e-anh-ben-em",
+      "song": "Châu Khải Phong",
+      "singer": "Để Anh Bên Em",
+      "title": "Châu Khải Phong - Để Anh Bên Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-e-anh-ben-em/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20%C4%90%E1%BB%83%20Anh%20B%C3%AAn%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-chau-khai-phong-em-a-en",
       "song": "Châu Khải Phong",
       "singer": "Em Đã Đến",
@@ -3788,11 +3796,27 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-chau-khai-phong-on-au-anh-van-yeu",
+      "song": "Châu Khải Phong",
+      "singer": "Đớn Đau Anh Vẫn Yêu",
+      "title": "Châu Khải Phong - Đớn Đau Anh Vẫn Yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-on-au-anh-van-yeu/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20%C4%90%E1%BB%9Bn%20%C4%90au%20Anh%20V%E1%BA%ABn%20Y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-chau-khai-phong-xin-ung-en-ben-anh",
       "song": "Châu Khải Phong",
       "singer": "Xin Đừng Đến Bên Anh",
       "title": "Châu Khải Phong - Xin Đừng Đến Bên Anh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-xin-ung-en-ben-anh/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20Xin%20%C4%90%E1%BB%ABng%20%C4%90%E1%BA%BFn%20B%C3%AAn%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-duy-khanh-em-ung-nhu-the",
+      "song": "Duy Khánh",
+      "singer": "Em đừng như thế",
+      "title": "Duy Khánh - Em đừng như thế (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-duy-khanh-em-ung-nhu-the/Duy%20Kh%C3%A1nh%20-%20Em%20%C4%91%E1%BB%ABng%20nh%C6%B0%20th%E1%BA%BF%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
