@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 472,
+  "count": 474,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3777,6 +3777,22 @@
       "singer": "Nỗi Đau Mình Anh",
       "title": "Châu Khải Phong - Nỗi Đau Mình Anh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-noi-au-minh-anh/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20N%E1%BB%97i%20%C4%90au%20M%C3%ACnh%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-chau-khai-phong-nu-cuoi-khong-vui",
+      "song": "Châu Khải Phong",
+      "singer": "Nụ Cười Không Vui",
+      "title": "Châu Khải Phong - Nụ Cười Không Vui (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-nu-cuoi-khong-vui/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20N%E1%BB%A5%20C%C6%B0%E1%BB%9Di%20Kh%C3%B4ng%20Vui%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-chau-khai-phong-xin-ung-en-ben-anh",
+      "song": "Châu Khải Phong",
+      "singer": "Xin Đừng Đến Bên Anh",
+      "title": "Châu Khải Phong - Xin Đừng Đến Bên Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-khai-phong-xin-ung-en-ben-anh/Ch%C3%A2u%20Kh%E1%BA%A3i%20Phong%20-%20Xin%20%C4%90%E1%BB%ABng%20%C4%90%E1%BA%BFn%20B%C3%AAn%20Anh%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
