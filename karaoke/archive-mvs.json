@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 495,
+  "count": 499,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -3956,11 +3956,43 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-hoang-dung-oan-ket-moi",
+      "song": "Hoàng Dũng",
+      "singer": "Đoạn Kết Mới",
+      "title": "Hoàng Dũng - Đoạn Kết Mới (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-dung-oan-ket-moi/Ho%C3%A0ng%20D%C5%A9ng%20-%20%C4%90o%E1%BA%A1n%20K%E1%BA%BFt%20M%E1%BB%9Bi%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hoang-dung-oi-loi",
+      "song": "Hoàng Dũng",
+      "singer": "Đôi Lời",
+      "title": "Hoàng Dũng - Đôi Lời (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-dung-oi-loi/Ho%C3%A0ng%20D%C5%A9ng%20-%20%C4%90%C3%B4i%20L%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-hoang-dung-yeu-uoi",
       "song": "Hoàng Dũng",
       "singer": "Yếu Đuối",
       "title": "Hoàng Dũng - Yếu Đuối (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-dung-yeu-uoi/Ho%C3%A0ng%20D%C5%A9ng%20-%20Y%E1%BA%BFu%20%C4%90u%E1%BB%91i%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hoang-oanh-chieu-tay-o",
+      "song": "Hoàng Oanh",
+      "singer": "Chiều Tây Đô",
+      "title": "Hoàng Oanh - Chiều Tây Đô (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-oanh-chieu-tay-o/Ho%C3%A0ng%20Oanh%20-%20Chi%E1%BB%81u%20T%C3%A2y%20%C4%90%C3%B4%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-hoang-thuy-linh-cho-nhau-loi-i-rieng",
+      "song": "Hoàng Thùy Linh",
+      "singer": "Cho Nhau Lối Đi Riêng",
+      "title": "Hoàng Thùy Linh - Cho Nhau Lối Đi Riêng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-thuy-linh-cho-nhau-loi-i-rieng/Ho%C3%A0ng%20Th%C3%B9y%20Linh%20-%20Cho%20Nhau%20L%E1%BB%91i%20%C4%90i%20Ri%C3%AAng%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
