@@ -60,6 +60,26 @@
    "slug": "thien-nhien",
    "vi": "Thiên nhiên · Thời tiết",
    "en": "Nature · Weather"
+  },
+  {
+   "slug": "gia-dinh-hieu-dao",
+   "vi": "Gia đình · Hiếu đạo",
+   "en": "Family · Filial piety"
+  },
+  {
+   "slug": "hoc-tap-y-chi",
+   "vi": "Học tập · Ý chí",
+   "en": "Learning · Perseverance"
+  },
+  {
+   "slug": "que-huong-thien-nhien",
+   "vi": "Quê hương · Thiên nhiên",
+   "en": "Homeland · Nature"
+  },
+  {
+   "slug": "ung-xu-dao-ly",
+   "vi": "Ứng xử · Đạo lý",
+   "en": "Conduct · Ethics"
   }
  ],
  "entries": [
@@ -190,7 +210,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "doi-nhan"
+    "doi-nhan",
+    "ung-xu-dao-ly"
    ],
    "title": "Lá lành đùm lá rách.",
    "content_text": "Lá lành đùm lá rách.",
@@ -210,7 +231,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "doi-nhan"
+    "doi-nhan",
+    "ung-xu-dao-ly"
    ],
    "title": "Bầu ơi thương lấy bí cùng,",
    "content_text": "Bầu ơi thương lấy bí cùng, / Tuy rằng khác giống nhưng chung một giàn.",
@@ -230,7 +252,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "doi-nhan"
+    "doi-nhan",
+    "ung-xu-dao-ly"
    ],
    "title": "Lời nói chẳng mất tiền mua,",
    "content_text": "Lời nói chẳng mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau.",
@@ -241,7 +264,11 @@
    "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
    "lyrics": "Lời nói chẳng mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau.",
    "artist": "",
-   "youtube_id": null
+   "youtube_id": null,
+   "variants": [
+    "Lời nói không mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau."
+   ],
+   "annotation_vi": "Chú giải: nghịch lý “không mất tiền” nhưng lời nói có sức nặng xã hội; gần nghĩa: “Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.”"
   },
   {
    "id": "cd-10",
@@ -250,7 +277,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "doi-nhan"
+    "doi-nhan",
+    "ung-xu-dao-ly"
    ],
    "title": "Một điều nhịn, chín điều lành.",
    "content_text": "Một điều nhịn, chín điều lành.",
@@ -270,7 +298,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "doi-nhan"
+    "doi-nhan",
+    "ung-xu-dao-ly"
    ],
    "title": "Ăn quả nhớ kẻ trồng cây.",
    "content_text": "Ăn quả nhớ kẻ trồng cây.",
@@ -290,7 +319,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "doi-nhan"
+    "doi-nhan",
+    "hoc-tap-y-chi"
    ],
    "title": "Gần mực thì đen, gần đèn thì sáng.",
    "content_text": "Gần mực thì đen, gần đèn thì sáng.",
@@ -310,7 +340,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "gia-dinh"
+    "gia-dinh",
+    "gia-dinh-hieu-dao"
    ],
    "title": "Công cha như núi Thái Sơn,",
    "content_text": "Công cha như núi Thái Sơn, / Nghĩa mẹ như nước trong nguồn chảy ra.",
@@ -321,7 +352,12 @@
    "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
    "lyrics": "Công cha như núi Thái Sơn, / Nghĩa mẹ như nước trong nguồn chảy ra.",
    "artist": "",
-   "youtube_id": null
+   "youtube_id": null,
+   "variants": [
+    "Công cha như núi ngất trời, / Nghĩa mẹ như nước ở ngoài biển Đông.",
+    "Nghĩa mẹ như nước ngời ngời chảy ra (dị bản câu 2, lưu hành truyền miệng)."
+   ],
+   "annotation_vi": "Chú giải: núi Thái Sơn và nước nguồn là hình ảnh đối xứng — cha vững chãi, mẹ bền bỉ không cạn; hai câu sau chuyển từ ca ngợi sang bổn phận hiếu đạo. Khi trích nên ghi bản dùng."
   },
   {
    "id": "cd-14",
@@ -330,7 +366,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "gia-dinh"
+    "gia-dinh",
+    "gia-dinh-hieu-dao"
    ],
    "title": "Một lòng thờ mẹ kính cha,",
    "content_text": "Một lòng thờ mẹ kính cha, / Cho tròn chữ hiếu mới là đạo con.",
@@ -350,7 +387,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "gia-dinh"
+    "gia-dinh",
+    "gia-dinh-hieu-dao"
    ],
    "title": "Anh em như thể tay chân,",
    "content_text": "Anh em như thể tay chân, / Rách lành đùm bọc, dở hay đỡ đần.",
@@ -370,7 +408,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "gia-dinh"
+    "gia-dinh",
+    "gia-dinh-hieu-dao"
    ],
    "title": "Mẹ già như chuối chín cây,",
    "content_text": "Mẹ già như chuối chín cây, / Gió lay mẹ rụng con phải mồ côi.",
@@ -410,7 +449,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "gia-dinh"
+    "gia-dinh",
+    "gia-dinh-hieu-dao"
    ],
    "title": "Cá không ăn muối cá ươn,",
    "content_text": "Cá không ăn muối cá ươn, / Con cãi cha mẹ trăm đường con hư.",
@@ -430,7 +470,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "que-huong"
+    "que-huong",
+    "que-huong-thien-nhien"
    ],
    "title": "Quê hương là chùm khế ngọt,",
    "content_text": "Quê hương là chùm khế ngọt, / Cho con trèo hái mỗi ngày.",
@@ -474,7 +515,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "que-huong"
+    "que-huong",
+    "que-huong-thien-nhien"
    ],
    "title": "Đường vô xứ Nghệ quanh quanh,",
    "content_text": "Đường vô xứ Nghệ quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
@@ -485,7 +527,12 @@
    "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
    "lyrics": "Đường vô xứ Nghệ quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
    "artist": "",
-   "youtube_id": null
+   "youtube_id": null,
+   "variants": [
+    "Đường vô xứ Huế quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
+    "Đường vô xứ Lạng quanh quanh, / Non xanh nước biếc như tranh họa đồ."
+   ],
+   "annotation_vi": "Chú giải: dị bản theo địa danh là dấu hiệu truyền miệng — cùng khuôn lục bát được địa phương hóa. Bản trang này là bản xứ Nghệ; bản xứ Huế gặp trong sách giáo khoa."
   },
   {
    "id": "cd-22",
@@ -494,7 +541,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "que-huong"
+    "que-huong",
+    "que-huong-thien-nhien"
    ],
    "title": "Gió đưa cành trúc la đà,",
    "content_text": "Gió đưa cành trúc la đà, / Tiếng chuông Trấn Vũ, canh gà Thọ Xương.",
@@ -554,7 +602,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "lao-dong"
+    "lao-dong",
+    "hoc-tap-y-chi"
    ],
    "title": "Có công mài sắt, có ngày nên kim.",
    "content_text": "Có công mài sắt, có ngày nên kim.",
@@ -565,7 +614,11 @@
    "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
    "lyrics": "Có công mài sắt, có ngày nên kim.",
    "artist": "",
-   "youtube_id": null
+   "youtube_id": null,
+   "variants": [
+    "Chí công mài sắt, chầy ngày nên kim."
+   ],
+   "annotation_vi": "Chú giải: “chầy ngày” nhấn thời gian dài; giai thoại Lý Bạch/bà lão mài sắt thường được liên hệ nhưng là giai thoại văn học, không phải bằng chứng lịch sử về nguồn gốc câu."
   },
   {
    "id": "cd-26",
@@ -794,7 +847,8 @@
    "sub_region": "",
    "melody": "",
    "themes": [
-    "thien-nhien"
+    "thien-nhien",
+    "que-huong-thien-nhien"
    ],
    "title": "Chuồn chuồn bay thấp thì mưa,",
    "content_text": "Chuồn chuồn bay thấp thì mưa, / Bay cao thì nắng, bay vừa thì râm.",
@@ -1565,9 +1619,273 @@
    "lyrics": "Lý mười thương, mười thương anh thương em mười điều.",
    "artist": "NSƯT Vân Khánh",
    "youtube_id": "F6xIjRZENk8"
+  },
+  {
+   "id": "cd-43",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "gia-dinh-hieu-dao"
+   ],
+   "title": "Uống nước nhớ nguồn.",
+   "content_text": "Uống nước nhớ nguồn.",
+   "content_en": "When you drink water, remember its source.",
+   "note_vi": "Biết ơn người đi trước và cội nguồn nuôi dưỡng mình.",
+   "note_en": "Gratitude to those who came before.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Uống nước nhớ nguồn.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-44",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "gia-dinh-hieu-dao"
+   ],
+   "title": "Con có cha như nhà có nóc.",
+   "content_text": "Con có cha như nhà có nóc, / Con không cha như nòng nọc đứt đuôi.",
+   "content_en": "A child with a father is a house with a roof.",
+   "note_vi": "Cha là chỗ dựa, mái che cho con.",
+   "note_en": "A father as shelter and support.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Con có cha như nhà có nóc, / Con không cha như nòng nọc đứt đuôi.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-45",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "gia-dinh-hieu-dao"
+   ],
+   "title": "Chị ngã em nâng.",
+   "content_text": "Chị ngã em nâng.",
+   "content_en": "When a sister falls, her sibling lifts her.",
+   "note_vi": "Anh chị em đùm bọc nhau lúc khó khăn.",
+   "note_en": "Siblings support one another.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Chị ngã em nâng.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-46",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "hoc-tap-y-chi"
+   ],
+   "title": "Đi một ngày đàng, học một sàng khôn.",
+   "content_text": "Đi một ngày đàng, học một sàng khôn.",
+   "content_en": "A day on the road teaches a basket of wisdom.",
+   "note_vi": "Trải nghiệm thực tế dạy điều sách vở chưa dạy.",
+   "note_en": "Experience teaches what books cannot.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Đi một ngày đàng, học một sàng khôn.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-47",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "hoc-tap-y-chi"
+   ],
+   "title": "Học thầy không tày học bạn.",
+   "content_text": "Học thầy không tày học bạn.",
+   "content_en": "Learning from friends can rival learning from teachers.",
+   "note_vi": "Bạn bè là nguồn học hỏi ngang thầy trong đời sống.",
+   "note_en": "Peers teach as much as teachers.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Học thầy không tày học bạn.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-48",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "hoc-tap-y-chi"
+   ],
+   "title": "Muốn biết phải hỏi, muốn giỏi phải học.",
+   "content_text": "Muốn biết phải hỏi, muốn giỏi phải học.",
+   "content_en": "To know, ask; to excel, learn.",
+   "note_vi": "Chủ động hỏi và học là đường tới hiểu biết.",
+   "note_en": "Asking and learning lead to mastery.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Muốn biết phải hỏi, muốn giỏi phải học.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-49",
+   "type": "ca_dao",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "que-huong-thien-nhien"
+   ],
+   "title": "Đồng Đăng có phố Kỳ Lừa,",
+   "content_text": "Đồng Đăng có phố Kỳ Lừa, / Có nàng Tô Thị, có chùa Tam Thanh.",
+   "content_en": "Đồng Đăng has Kỳ Lừa street, Lady Tô Thị, Tam Thanh pagoda.",
+   "note_vi": "Ca dao địa danh Lạng Sơn, gắn cảnh với tích truyện.",
+   "note_en": "Place ca dao of Lạng Sơn.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Đồng Đăng có phố Kỳ Lừa, / Có nàng Tô Thị, có chùa Tam Thanh.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-50",
+   "type": "ca_dao",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "que-huong-thien-nhien"
+   ],
+   "title": "Gió đưa cây cải về trời,",
+   "content_text": "Gió đưa cây cải về trời, / Rau răm ở lại chịu lời đắng cay.",
+   "content_en": "Wind carries the mustard plant to the sky; smartweed stays with bitter words.",
+   "note_vi": "Hình ảnh thiên nhiên nói nỗi chia lìa, ở lại.",
+   "note_en": "Nature imagery of parting and remaining.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Gió đưa cây cải về trời, / Rau răm ở lại chịu lời đắng cay.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-51",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "que-huong-thien-nhien"
+   ],
+   "title": "Đất lành chim đậu.",
+   "content_text": "Đất lành chim đậu.",
+   "content_en": "Birds settle on good land.",
+   "note_vi": "Nơi yên ổn, nhân hậu thì người tìm đến ở.",
+   "note_en": "Good land draws settlers.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Đất lành chim đậu.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-52",
+   "type": "ca_dao",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "ung-xu-dao-ly"
+   ],
+   "title": "Chim khôn kêu tiếng rảnh rang,",
+   "content_text": "Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.",
+   "content_en": "A wise bird sings clearly; a wise person speaks gently.",
+   "note_vi": "Lời nói dịu dàng là dấu hiệu người khôn.",
+   "note_en": "Gentle speech marks wisdom.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-53",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "ung-xu-dao-ly"
+   ],
+   "title": "Kính trên nhường dưới.",
+   "content_text": "Kính trên nhường dưới.",
+   "content_en": "Respect elders, yield to juniors.",
+   "note_vi": "Ứng xử có trên có dưới, giữ hòa khí.",
+   "note_en": "Respect and forbearance keep harmony.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Kính trên nhường dưới.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+  },
+  {
+   "id": "cd-54",
+   "type": "tuc_ngu",
+   "region": "toàn quốc",
+   "sub_region": "",
+   "melody": "",
+   "themes": [
+    "ung-xu-dao-ly"
+   ],
+   "title": "Ăn trông nồi, ngồi trông hướng.",
+   "content_text": "Ăn trông nồi, ngồi trông hướng.",
+   "content_en": "At meals watch the pot; sitting, mind your place.",
+   "note_vi": "Biết ý, biết chừng mực trong sinh hoạt chung.",
+   "note_en": "Consideration in shared life.",
+   "audio_embed": null,
+   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+   "lyrics": "Ăn trông nồi, ngồi trông hướng.",
+   "artist": "",
+   "youtube_id": null,
+   "variants": [],
+   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
   }
  ],
- "schema": "id,type(tuc_ngu|ca_dao|dan_ca),region,sub_region,melody,themes[],title,content_text,audio_embed{platform,youtube_id,credit}|null,source_book",
+ "schema": "id,type(tuc_ngu|ca_dao|dan_ca),region,sub_region,melody,themes[],title,content_text,content_en,note_vi,note_en,variants[],annotation_vi,audio_embed{platform,youtube_id,credit}|null,source_book",
  "sources": [
   "Vũ Ngọc Phan — Tục ngữ ca dao dân ca Việt Nam (NXB Văn Học, 1956; bản scan 590 trang, TVE-4U chia tập)",
   "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc 2006, archive.org/details/stk.dancavnnhunglandieuphobien",
@@ -1576,6 +1894,43 @@
   "VnDoc — ca dao tục ngữ theo chủ đề",
   "Thư Viện Pháp Luật — ca dao tục ngữ",
   "Văn Học Dân Gian (YouTube) — 280 câu đối nhân xử thế",
-  "NSND Thúy Hường, NSND Thu Hiền, NSƯT Vân Khánh — kênh/bản ghi YouTube có ghi nguồn"
+  "NSND Thúy Hường, NSND Thu Hiền, NSƯT Vân Khánh — kênh/bản ghi YouTube có ghi nguồn",
+  "Wikiquote — Ca dao tục ngữ Việt Nam",
+  "VietJack / Loigiaihay — chú giải học đường (tham khảo)",
+  "Nguyễn Lân — Từ điển thành ngữ và tục ngữ Việt Nam",
+  "Kho tàng ca dao người Việt — Nguyễn Xuân Kính (chủ biên)",
+  "Thư viện Quốc gia Việt Nam (NLV) / Viện Hán Nôm — tra cứu bản cổ"
+ ],
+ "research_sources": [
+  {
+   "name": "Wikiquote — Ca dao tục ngữ Việt Nam",
+   "url": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+   "note": "Đối chiếu lời và dị bản phổ biến."
+  },
+  {
+   "name": "VietJack — Ý nghĩa Lời nói chẳng mất tiền mua",
+   "url": "https://vietjack.com/tai-lieu-tieng-viet/y-nghia-cau-loi-noi-chang-mat-tien-mua-a2026.jsp",
+   "note": "Chú giải học đường, chỉ tham khảo diễn giải."
+  },
+  {
+   "name": "Loigiaihay — dị bản Đường vô xứ Nghệ/Huế",
+   "url": "https://loigiaihay.com/bai-tap-252831.html",
+   "note": "Dị bản địa danh trong chương trình Ngữ văn."
+  },
+  {
+   "name": "Nguyễn Lân — Từ điển thành ngữ và tục ngữ Việt Nam (1989)",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000013632",
+   "note": "Tra cứu thư mục; dùng thận trọng, đối chiếu thêm nguồn khác."
+  },
+  {
+   "name": "Kho tàng ca dao người Việt — Nguyễn Xuân Kính, Phan Đăng Nhật (chủ biên, 1995)",
+   "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-Ia1000016685",
+   "note": "Kho tư liệu lớn, có bảng tra chủ đề và chú dẫn nguồn."
+  },
+  {
+   "name": "Digitizing Việt Nam — NLV Hán Nôm collections",
+   "url": "https://www.digitizingvietnam.com/en/online-resources/digital-collections",
+   "note": "Thư viện Quốc gia Việt Nam / Hán Nôm: hướng tra cứu bản cổ."
+  }
  ]
 }
