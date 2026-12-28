@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 750,
+  "count": 762,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -492,6 +492,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-chuyen-tinh-buon-khanh-ly",
+      "song": "Chuyen Tinh Buon",
+      "singer": "Khanh Ly",
+      "title": "Chuyen Tinh Buon - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chuyen-tinh-buon-khanh-ly/Chuyen%20Tinh%20Buon%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-chuyen-xe-lam-chieu-phi-nhung",
       "song": "Chuyen Xe Lam Chieu",
       "singer": "Phi Nhung",
@@ -537,6 +545,14 @@
       "singer": "Dam Vinh Hung",
       "title": "Da Khuc Cho Tinh Nhan - Dam Vinh Hung (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-da-khuc-cho-tinh-nhan-dam-vinh-hung/Da%20Khuc%20Cho%20Tinh%20Nhan%20-%20Dam%20Vinh%20Hung%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-dap-mo-cuoc-tinh-dan-nguyen",
+      "song": "Dap Mo Cuoc Tinh",
+      "singer": "Dan Nguyen",
+      "title": "Dap Mo Cuoc Tinh - Dan Nguyen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dap-mo-cuoc-tinh-dan-nguyen/Dap%20Mo%20Cuoc%20Tinh%20-%20Dan%20Nguyen%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
@@ -660,6 +676,14 @@
       "added": "2026-12-11"
     },
     {
+      "id": "vn-karaoke-b500-hoa-no-ve-dem-hoang-chau",
+      "song": "Hoa No Ve Dem",
+      "singer": "Hoang Chau",
+      "title": "Hoa No Ve Dem - Hoang Chau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoa-no-ve-dem-hoang-chau/Hoa%20No%20Ve%20Dem%20-%20Hoang%20Chau%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
       "id": "vn-karaoke-b500-hoa-su-nha-nang-khanh-duy",
       "song": "Hoa Su Nha Nang",
       "singer": "Khanh Duy",
@@ -729,6 +753,14 @@
       "singer": "Manh Quynh",
       "title": "Nguoi Yeu Co Don - Manh Quynh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-nguoi-yeu-co-don-manh-quynh/Nguoi%20Yeu%20Co%20Don%20-%20Manh%20Quynh%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-nhat-ky-doi-toi-giao-linh",
+      "song": "Nhat Ky Doi Toi",
+      "singer": "Giao Linh",
+      "title": "Nhat Ky Doi Toi - Giao Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhat-ky-doi-toi-giao-linh/Nhat%20Ky%20Doi%20Toi%20-%20Giao%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
@@ -972,6 +1004,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-do-chieu-tam-doan",
+      "song": "Do Chieu",
+      "singer": "Tam Doan",
+      "title": "Do Chieu - Tam Doan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-do-chieu-tam-doan/Do%20Chieu%20-%20Tam%20Doan%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-doi-bong-che-linh",
       "song": "Doi Bong",
       "singer": "Che Linh",
@@ -1201,6 +1241,14 @@
       "singer": "Thanh Tuyen",
       "title": "Phut Cuoi - Thanh Tuyen (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-phut-cuoi-thanh-tuyen/Phut%20Cuoi%20-%20Thanh%20Tuyen%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-que-ngheo-quang-linh",
+      "song": "Que Ngheo",
+      "singer": "Quang Linh",
+      "title": "Que Ngheo - Quang Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-que-ngheo-quang-linh/Que%20Ngheo%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
@@ -5289,6 +5337,54 @@
       "singer": "Cuộc Chiến Của Tôi",
       "title": "Hưng Cao - Cuộc Chiến Của Tôi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hung-cao-cuoc-chien-cua-toi/H%C6%B0ng%20Cao%20-%20Cu%E1%BB%99c%20Chi%E1%BA%BFn%20C%E1%BB%A7a%20T%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-jaykii-cang-lon-cang-co-on",
+      "song": "JayKii",
+      "singer": "Càng Lớn Càng Cô Đơn",
+      "title": "JayKii - Càng Lớn Càng Cô Đơn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jaykii-cang-lon-cang-co-on/JayKii%20-%20C%C3%A0ng%20L%E1%BB%9Bn%20C%C3%A0ng%20C%C3%B4%20%C4%90%C6%A1n%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-jaykii-ung-nhu-thoi-quen",
+      "song": "JayKii",
+      "singer": "Đừng Như Thói Quen",
+      "title": "JayKii - Đừng Như Thói Quen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jaykii-ung-nhu-thoi-quen/JayKii%20-%20%C4%90%E1%BB%ABng%20Nh%C6%B0%20Th%C3%B3i%20Quen%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-juky-san-khoc-cuoi",
+      "song": "Juky San",
+      "singer": "Khóc Cười",
+      "title": "Juky San - Khóc Cười (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-juky-san-khoc-cuoi/Juky%20San%20-%20Kh%C3%B3c%20C%C6%B0%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-juun-d-khong-con-binh-yen",
+      "song": "JUUN D",
+      "singer": "Không Còn Bình Yên",
+      "title": "JUUN D - Không Còn Bình Yên (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-juun-d-khong-con-binh-yen/JUUN%20D%20-%20Kh%C3%B4ng%20C%C3%B2n%20B%C3%ACnh%20Y%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-juun-d-mong-chieu-xuan",
+      "song": "JUUN D",
+      "singer": "Mộng Chiều Xuân",
+      "title": "JUUN D - Mộng Chiều Xuân (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-juun-d-mong-chieu-xuan/JUUN%20D%20-%20M%E1%BB%99ng%20Chi%E1%BB%81u%20Xu%C3%A2n%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-juun-d-va-con-mua-toi",
+      "song": "JUUN D",
+      "singer": "Và Cơn Mưa Tới",
+      "title": "JUUN D - Và Cơn Mưa Tới (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-juun-d-va-con-mua-toi/JUUN%20D%20-%20V%C3%A0%20C%C6%A1n%20M%C6%B0a%20T%E1%BB%9Bi%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
