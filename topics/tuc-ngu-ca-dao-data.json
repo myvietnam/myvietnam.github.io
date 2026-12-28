@@ -437,11 +437,15 @@
    "content_en": "Homeland is a bunch of sweet starfruit / for a child to climb and pick each day.",
    "note_vi": "Quê hương gắn với tuổi thơ, cây trái vườn nhà.",
    "note_en": "Homeland tastes of childhood and the garden tree.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "uvaEIOCTlb0",
+    "credit": "Bùi Lê Mận"
+   },
    "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
    "lyrics": "Quê hương là chùm khế ngọt, / Cho con trèo hái mỗi ngày.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Bùi Lê Mận",
+   "youtube_id": "uvaEIOCTlb0"
   },
   {
    "id": "cd-20",
@@ -938,11 +942,15 @@
    "title": "Qua cầu gió bay",
    "content_text": "Yêu nhau cởi áo cho nhau, về nhà mẹ hỏi qua cầu gió bay.",
    "content_en": "Lovers exchange shirts; asked at home — the wind blew it off the bridge.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "B_xzpij8L1o",
+    "credit": "Đỗ Tố Hoa"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Yêu nhau cởi áo cho nhau, về nhà mẹ hỏi qua cầu gió bay.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Đỗ Tố Hoa",
+   "youtube_id": "B_xzpij8L1o"
   },
   {
    "id": "dc-03",
@@ -956,11 +964,15 @@
    "title": "Đào liễu",
    "content_text": "Đào liễu có một mình, em đi đâu hỡi cô nàng ơi.",
    "content_en": "Peach and willow stand alone — where are you going, maiden?",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "EpVaCergNsk",
+    "credit": "Thu Hòa"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Đào liễu có một mình, em đi đâu hỡi cô nàng ơi.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Thu Hòa",
+   "youtube_id": "EpVaCergNsk"
   },
   {
    "id": "dc-04",
@@ -975,11 +987,15 @@
    "title": "Bèo dạt mây trôi",
    "content_text": "Bèo dạt mây trôi, chốn xa xôi, anh ơi em vẫn đợi chờ.",
    "content_en": "Duckweed drifts, clouds float far away; still I wait for you.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "xsmLhfvyDcI",
+    "credit": "Anh Thơ"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Bèo dạt mây trôi, chốn xa xôi, anh ơi em vẫn đợi chờ.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Anh Thơ",
+   "youtube_id": "xsmLhfvyDcI"
   },
   {
    "id": "dc-05",
@@ -994,11 +1010,15 @@
    "title": "Người ở đừng về",
    "content_text": "Người ở đừng về, người về em vẫn khóc thầm.",
    "content_en": "Stay, do not leave; if you go, I will weep in silence.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "0nB6unss85c",
+    "credit": "NS Thu Thủy"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Người ở đừng về, người về em vẫn khóc thầm.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "NS Thu Thủy",
+   "youtube_id": "0nB6unss85c"
   },
   {
    "id": "dc-06",
@@ -1035,11 +1055,15 @@
    "title": "Ru con Bắc Bộ",
    "content_text": "Cái cò, cái vạc, cái nông, sao mày giẫm lúa nhà ông hỡi cò.",
    "content_en": "Stork, heron, pelican — why trample the master's rice, oh stork?",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "us5q1QtgBL8",
+    "credit": "NSND Thu Hiền"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Cái cò, cái vạc, cái nông, sao mày giẫm lúa nhà ông hỡi cò.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "NSND Thu Hiền",
+   "youtube_id": "us5q1QtgBL8"
   },
   {
    "id": "dc-08",
@@ -1054,11 +1078,15 @@
    "title": "Xẩm thập ân",
    "content_text": "Một ơn cha mẹ sinh thành, hai ơn thầy dạy, ba ơn bạn hiền.",
    "content_en": "First gratitude to parents, then teachers, then true friends.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "lLU_G6fqaqY",
+    "credit": "NSND Minh Thu"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Một ơn cha mẹ sinh thành, hai ơn thầy dạy, ba ơn bạn hiền.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "NSND Minh Thu",
+   "youtube_id": "lLU_G6fqaqY"
   },
   {
    "id": "dc-09",
@@ -1072,11 +1100,15 @@
    "title": "Hát Xoan Phú Thọ",
    "content_text": "Đố hoa, mó cá — hát Xoan cửa đình mùa xuân đất Tổ.",
    "content_en": "Flower riddles and fish-catching songs at the spring village gate.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "v9zQFUhtUew",
+    "credit": "Phường Xoan Kim Đới"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Đố hoa, mó cá — hát Xoan cửa đình mùa xuân đất Tổ.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Phường Xoan Kim Đới",
+   "youtube_id": "v9zQFUhtUew"
   },
   {
    "id": "dc-10",
@@ -1091,11 +1123,15 @@
    "title": "Trống quân",
    "content_text": "Hát trống quân đối đáp nam nữ trong đêm hội làng.",
    "content_en": "Antiphonal singing of young men and women at the village festival.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "34xlrakA97Q",
+    "credit": "CLB Trống Quân Dạ Trạch"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Hát trống quân đối đáp nam nữ trong đêm hội làng.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "CLB Trống Quân Dạ Trạch",
+   "youtube_id": "34xlrakA97Q"
   },
   {
    "id": "dc-11",
@@ -1131,11 +1167,15 @@
    "title": "Lý ngựa ô",
    "content_text": "Lý ngựa ô, ngựa ô anh thắng, anh thắng cái kiệu vàng.",
    "content_en": "The black horse, harnessed to a golden palanquin.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "WMEeRacys7s",
+    "credit": "NNND Thanh Hương"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Lý ngựa ô, ngựa ô anh thắng, anh thắng cái kiệu vàng.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "NNND Thanh Hương",
+   "youtube_id": "WMEeRacys7s"
   },
   {
    "id": "dc-13",
@@ -1149,11 +1189,15 @@
    "title": "Tương tư",
    "content_text": "Tương tư thức mấy đêm ròng, nhớ ai ai có nhớ mình hay không.",
    "content_en": "Sleepless nights of longing — does the one I miss, miss me?",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "pGEikOuLWwQ",
+    "credit": "NSƯT Kiều Oanh"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Tương tư thức mấy đêm ròng, nhớ ai ai có nhớ mình hay không.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "NSƯT Kiều Oanh",
+   "youtube_id": "pGEikOuLWwQ"
   },
   {
    "id": "dc-14",
@@ -1168,11 +1212,15 @@
    "title": "Hò giã gạo",
    "content_text": "Hò giã gạo đêm trăng, tiếng chày đôi nhịp nhàng bên cối.",
    "content_en": "Pounding rice by moonlight, twin pestles in rhythm.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "4k_Lqh-TVqc",
+    "credit": "NS Hiển Lợi, NSƯT Thế Tuệ, NS Lệ Quyên, NS Như Quỳnh / Huế TV"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Hò giã gạo đêm trăng, tiếng chày đôi nhịp nhàng bên cối.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "NS Hiển Lợi, NSƯT Thế Tuệ, NS Lệ Quyên, NS Như Quỳnh / Huế TV",
+   "youtube_id": "4k_Lqh-TVqc"
   },
   {
    "id": "dc-15",
@@ -1250,11 +1298,15 @@
    "title": "Hò mái nhì",
    "content_text": "Hò mái nhì trên sông Hương, mái chèo khua nước trăng soi.",
    "content_en": "Rowing songs on the Perfume River under moonlight.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "IlZqerq_QDA",
+    "credit": "NNND Minh Mẫn"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Hò mái nhì trên sông Hương, mái chèo khua nước trăng soi.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "NNND Minh Mẫn",
+   "youtube_id": "IlZqerq_QDA"
   },
   {
    "id": "dc-19",
@@ -1269,11 +1321,15 @@
    "title": "Hò khoan Lệ Thủy",
    "content_text": "Hò khoan Lệ Thủy, hò khoan hò khoan, trai gái đối đáp trên sông Kiến Giang.",
    "content_en": "Call-and-response rowing songs on the Kiến Giang river.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "9xofN1xX_G0",
+    "credit": "CLB Nghệ nhân Hò khoan Lệ Thủy"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Hò khoan Lệ Thủy, hò khoan hò khoan, trai gái đối đáp trên sông Kiến Giang.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "CLB Nghệ nhân Hò khoan Lệ Thủy",
+   "youtube_id": "9xofN1xX_G0"
   },
   {
    "id": "dc-20",
@@ -1287,11 +1343,15 @@
    "title": "Bài chòi",
    "content_text": "Bài chòi ngày xuân, hô bài, đánh bài, vui hội làng.",
    "content_en": "Spring card-singing game of village festivals.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "Iew2UTUj2AY",
+    "credit": "NNƯT Thanh Châu, Huyền Tân"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Bài chòi ngày xuân, hô bài, đánh bài, vui hội làng.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "NNƯT Thanh Châu, Huyền Tân",
+   "youtube_id": "Iew2UTUj2AY"
   },
   {
    "id": "dc-21",
@@ -1306,11 +1366,15 @@
    "title": "Lý đất giồng",
    "content_text": "Lý đất giồng, đất giồng cao, trồng khoai trồng đậu.",
    "content_en": "Songs of the high sandy ridges, planting yam and bean.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "NW74h-JHalc",
+    "credit": "Kim Tử Long, Thùy Trang"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Lý đất giồng, đất giồng cao, trồng khoai trồng đậu.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Kim Tử Long, Thùy Trang",
+   "youtube_id": "NW74h-JHalc"
   },
   {
    "id": "dc-22",
@@ -1324,11 +1388,15 @@
    "title": "Lý kéo chài",
    "content_text": "Lý kéo chài, kéo chài trên sông, cá tôm đầy khoang.",
    "content_en": "Hauling the net on the river, hold full of fish and shrimp.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "-3XwoWbmyCQ",
+    "credit": "Nguyên Kỳ (đàn tranh)"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Lý kéo chài, kéo chài trên sông, cá tôm đầy khoang.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Nguyên Kỳ (đàn tranh)",
+   "youtube_id": "-3XwoWbmyCQ"
   },
   {
    "id": "dc-23",
@@ -1402,11 +1470,15 @@
    "title": "Hát ru Nam Bộ",
    "content_text": "Ầu ơ, ví dầu cầu ván đóng đinh, cầu tre lắt lẻo gập ghềnh khó đi.",
    "content_en": "Lullaby of the plank bridge and the swaying bamboo bridge.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "Gv6jR79-OI0",
+    "credit": "Cô Song Oanh / Cultura Fish"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Ầu ơ, ví dầu cầu ván đóng đinh, cầu tre lắt lẻo gập ghềnh khó đi.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Cô Song Oanh / Cultura Fish",
+   "youtube_id": "Gv6jR79-OI0"
   },
   {
    "id": "dc-27",
@@ -1421,11 +1493,15 @@
    "title": "Hò Đồng Tháp",
    "content_text": "Hò Đồng Tháp, hò trên đồng sen, mùa nước nổi cá tôm đầy đồng.",
    "content_en": "Singing over lotus fields in the floating-water season.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "m29pUOEsAgg",
+    "credit": "Cô Song Oanh / Cultura Fish"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Hò Đồng Tháp, hò trên đồng sen, mùa nước nổi cá tôm đầy đồng.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Cô Song Oanh / Cultura Fish",
+   "youtube_id": "m29pUOEsAgg"
   },
   {
    "id": "dc-28",
@@ -1439,11 +1515,15 @@
    "title": "Hò cấy",
    "content_text": "Hò cấy, tay cấy miệng hò, lúa xanh mơn mởn khắp đồng.",
    "content_en": "Transplanting rice, hands planting, voice singing.",
-   "audio_embed": null,
+   "audio_embed": {
+    "platform": "youtube",
+    "youtube_id": "_U-mk04Up5I",
+    "credit": "Nguyên Trường, Kim Thoa, Anh Đức, Kim Phượng, Phương Nhung, Trí Dũng (liên khúc Hò huê tình - Hò cấy - Hò Đồng Tháp)"
+   },
    "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
    "lyrics": "Hò cấy, tay cấy miệng hò, lúa xanh mơn mởn khắp đồng.",
-   "artist": "",
-   "youtube_id": null
+   "artist": "Nguyên Trường, Kim Thoa, Anh Đức, Kim Phượng, Phương Nhung, Trí Dũng (liên khúc Hò huê tình - Hò cấy - Hò Đồng Tháp)",
+   "youtube_id": "_U-mk04Up5I"
   },
   {
    "id": "dc-29",
