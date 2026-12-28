@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 254,
+  "count": 266,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2034,6 +2034,102 @@
       "title": "3 Doors Down - Kryptonite (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-3-doors-down-kryptonite/3%20Doors%20Down%20-%20Kryptonite%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
+    },
+    {
+      "id": "en-karaoke-4-non-blondes-what-s-up",
+      "song": "4 Non Blondes",
+      "singer": "What's Up",
+      "title": "4 Non Blondes - What's Up (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-4-non-blondes-what-s-up/4%20Non%20Blondes%20-%20What%27s%20Up%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-5-seconds-of-summer-youngblood",
+      "song": "5 Seconds of Summer",
+      "singer": "Youngblood",
+      "title": "5 Seconds of Summer - Youngblood (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-5-seconds-of-summer-youngblood/5%20Seconds%20of%20Summer%20-%20Youngblood%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-50-cent-featuring-olivia-candy-shop",
+      "song": "50 Cent featuring Olivia",
+      "singer": "Candy Shop",
+      "title": "50 Cent featuring Olivia - Candy Shop (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-50-cent-featuring-olivia-candy-shop/50%20Cent%20featuring%20Olivia%20-%20Candy%20Shop%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-50-cent-in-da-club",
+      "song": "50 Cent",
+      "singer": "In da Club",
+      "title": "50 Cent - In da Club (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-50-cent-in-da-club/50%20Cent%20-%20In%20da%20Club%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-abba-dancing-queen",
+      "song": "ABBA",
+      "singer": "Dancing Queen",
+      "title": "ABBA - Dancing Queen (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-abba-dancing-queen/ABBA%20-%20Dancing%20Queen%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-abba-fernando",
+      "song": "ABBA",
+      "singer": "Fernando",
+      "title": "ABBA - Fernando (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-abba-fernando/ABBA%20-%20Fernando%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-abba-gimme-gimme-gimme-a-man-after-midnight",
+      "song": "ABBA",
+      "singer": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "title": "ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-abba-gimme-gimme-gimme-a-man-after-midnight/ABBA%20-%20Gimme%21%20Gimme%21%20Gimme%21%20%28A%20Man%20After%20Midnight%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-abba-sos",
+      "song": "ABBA",
+      "singer": "SOS",
+      "title": "ABBA - SOS (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-abba-sos/ABBA%20-%20SOS%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-abba-take-a-chance-on-me",
+      "song": "ABBA",
+      "singer": "Take a Chance on Me",
+      "title": "ABBA - Take a Chance on Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-abba-take-a-chance-on-me/ABBA%20-%20Take%20a%20Chance%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-abba-waterloo",
+      "song": "ABBA",
+      "singer": "Waterloo",
+      "title": "ABBA - Waterloo (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-abba-waterloo/ABBA%20-%20Waterloo%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-acdc-highway-to-hell",
+      "song": "ACDC",
+      "singer": "Highway to Hell",
+      "title": "ACDC - Highway to Hell (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-acdc-highway-to-hell/ACDC%20-%20Highway%20to%20Hell%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-acdc-t-n-t",
+      "song": "ACDC",
+      "singer": "T.N.T.",
+      "title": "ACDC - T.N.T. (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-acdc-t-n-t/ACDC%20-%20T.N.T.%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
     }
   ]
 }
