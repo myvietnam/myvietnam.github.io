@@ -55,6 +55,18 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 .card.rose::before{inset:8px;border:1px dashed #c98a94;border-radius:14px}
 .card.rose::after{content:"🌹 ❀ 🌹";position:absolute;left:0;right:0;bottom:8px;text-align:center;letter-spacing:10px;opacity:.55;pointer-events:none}
 .card.rose .author-line{padding-bottom:26px}
+
+.card.coastal{background:linear-gradient(180deg,#dff1f4 0 55%,#f6e7c8 78%,#e8cf9f)}
+.card.coastal::after{content:"〰 〰 〰  🐚";position:absolute;left:0;right:0;bottom:10px;text-align:center;color:#2e7d8c;letter-spacing:8px}
+.card.underwater{background:linear-gradient(180deg,#bfe6ef,#6fb7cc 60%,#3d87a3);color:#12333f}
+.card.underwater::after{content:"○ ◌ ○  🐠  ◌ ○";position:absolute;left:0;right:0;bottom:10px;text-align:center;letter-spacing:8px;opacity:.8}
+.card.underwater .excerpt{color:#12333f}
+.card.hanoi{padding-top:86px;background:linear-gradient(180deg,#f3d9b8 0 64px,#faf3e3 65px)}
+.card.hanoi::after{content:"🏯  Hồ Gươm · Hà Nội  🌳";position:absolute;top:18px;left:0;right:0;text-align:center;font-family:"Dancing Script",cursive;font-size:24px;color:#7a4a21}
+.card.whale{background:linear-gradient(90deg,#2e6f8e 0 34%,#faf3e3 35%)}
+.card.whale::after{content:"🐋";position:absolute;left:18px;bottom:22px;font-size:64px;opacity:.9}
+.card.whale h2,.card.whale .excerpt,.card.whale .note,.card.whale details{margin-left:36%}
+.card.coastal .author-line,.card.underwater .author-line{padding-bottom:26px}
 </style></head>
 <body><a class="skip-link" href="#main">Chuyển đến nội dung</a><header class="site-header">
   <div class="wrap header-inner">
@@ -135,6 +147,6 @@ function render(){let needle=norm(q.value),list=DATA.filter(d=>(!era.value||d.er
 status.textContent='Hiển thị '+list.length+' / '+DATA.length+' thẻ thơ';document.getElementById('empty').hidden=list.length>0;
 const THEMES=[[/trăng|mộng|đêm|hồn/,'#e8e4f5','#c9c2e8','#4b3f72','☾'],[/biển|sông|nước|thuyền|phá/,'#e3f0f2','#bcd9de','#25636e','≈'],[/quê|tre|làng|đồng|vườn/,'#eef3df','#d3e2b8','#4d6b2f','❧'],[/thu|lá|chiều/,'#f7ecd7','#ecd3a8','#9a621f','🍂'],[/tình|yêu|phụ nữ|áo/,'#f9e8e4','#f0c9bd','#9c3d34','❀'],[/đô thị|hiện sinh|trẻ/,'#e9ebef','#c6ccd6','#46536b','✦'],[/thiền|tâm linh|an nhiên|triết/,'#e8efe7','#c4d6c2','#42634a','☸'],[/.*/,'#faf3e3','#efdfc2','#8c5a2b','🕊']];
 function theme(d){let t=norm(d.themes+' '+d.poem+' '+d.excerpt);for(let r of THEMES)if(r[0].test(t))return r;return THEMES.at(-1)}
-cards.innerHTML=list.map((d,i)=>{let th=theme(d),circle=i%3===1,rose=i%3===2;let inner='<h2>'+esc(d.poem)+'</h2><p class="excerpt">“'+esc(d.excerpt)+'”</p>';return '<article class="card poem'+(circle?' circle':rose?' rose':'')+'" style="--bg1:'+th[1]+';--bg2:'+th[2]+';--accent:'+th[3]+'"><span class="motif" aria-hidden="true">'+th[4]+'</span><span class="side-title" aria-hidden="true">'+esc(d.poem)+'</span><div class="badges"><span class="badge">'+esc(d.era)+'</span><span class="badge region">'+esc(d.years)+'</span></div>'+(circle?'<div class="ring">'+inner+'</div>':inner)+'<p class="note">'+esc(d.note)+'</p><details><summary>Về nhà thơ · chủ đề</summary><p>'+esc(d.bio)+'</p><p><b>Chủ đề:</b> '+esc(d.themes)+'</p></details><p class="author-line">— '+esc(d.author)+'<small>'+esc(d.years)+' · trích dẫn có ghi nguồn</small></p></article>'}).join('')}
+cards.innerHTML=list.map((d,i)=>{let th=theme(d),v=i%7,circle=v===1;let inner='<h2>'+esc(d.poem)+'</h2><p class="excerpt">“'+esc(d.excerpt)+'”</p>';return '<article class="card poem'+' '+['parchment','circle','rose','coastal','underwater','hanoi','whale'][v]+'" style="--bg1:'+th[1]+';--bg2:'+th[2]+';--accent:'+th[3]+'"><span class="motif" aria-hidden="true">'+th[4]+'</span><span class="side-title" aria-hidden="true">'+esc(d.poem)+'</span><div class="badges"><span class="badge">'+esc(d.era)+'</span><span class="badge region">'+esc(d.years)+'</span></div>'+(circle?'<div class="ring">'+inner+'</div>':inner)+'<p class="note">'+esc(d.note)+'</p><details><summary>Về nhà thơ · chủ đề</summary><p>'+esc(d.bio)+'</p><p><b>Chủ đề:</b> '+esc(d.themes)+'</p></details><p class="author-line">— '+esc(d.author)+'<small>'+esc(d.years)+' · trích dẫn có ghi nguồn</small></p></article>'}).join('')}
 [q,era,author].forEach(e=>e.addEventListener('input',render));document.getElementById('reset').onclick=()=>{q.value='';era.value='';author.value='';render()};render();
 </script></body></html>
