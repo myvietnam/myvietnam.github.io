@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 720,
+  "count": 729,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5028,6 +5028,46 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-bao-han-xuan-tinh-nong",
+      "song": "Bảo Hân",
+      "singer": "Xuân Tình Nồng",
+      "title": "Bảo Hân - Xuân Tình Nồng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bao-han-xuan-tinh-nong/B%E1%BA%A3o%20H%C3%A2n%20-%20Xu%C3%A2n%20T%C3%ACnh%20N%E1%BB%93ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-buc-tuong-hoang-hon",
+      "song": "Bức Tường",
+      "singer": "Hoàng Hôn",
+      "title": "Bức Tường - Hoàng Hôn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-buc-tuong-hoang-hon/B%E1%BB%A9c%20T%C6%B0%E1%BB%9Dng%20-%20Ho%C3%A0ng%20H%C3%B4n%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-buc-tuong-ly-cafe-khong-uong",
+      "song": "Bức Tường",
+      "singer": "Ly cafe không đường",
+      "title": "Bức Tường - Ly cafe không đường (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-buc-tuong-ly-cafe-khong-uong/B%E1%BB%A9c%20T%C6%B0%E1%BB%9Dng%20-%20Ly%20cafe%20kh%C3%B4ng%20%C4%91%C6%B0%E1%BB%9Dng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-buc-tuong-mua-ong-o-lai",
+      "song": "Bức Tường",
+      "singer": "Mùa Đông Ở Lại",
+      "title": "Bức Tường - Mùa Đông Ở Lại (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-buc-tuong-mua-ong-o-lai/B%E1%BB%A9c%20T%C6%B0%E1%BB%9Dng%20-%20M%C3%B9a%20%C4%90%C3%B4ng%20%E1%BB%9E%20L%E1%BA%A1i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-buc-tuong-uoc-va-mat",
+      "song": "Bức Tường",
+      "singer": "Được Và Mất",
+      "title": "Bức Tường - Được Và Mất (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-buc-tuong-uoc-va-mat/B%E1%BB%A9c%20T%C6%B0%E1%BB%9Dng%20-%20%C4%90%C6%B0%E1%BB%A3c%20V%C3%A0%20M%E1%BA%A5t%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-bui-anh-tuan-noi-tinh-yeu-bat-au",
       "song": "Bùi Anh Tuấn",
       "singer": "Nơi Tình Yêu Bắt Đầu",
@@ -5049,6 +5089,38 @@
       "singer": "Về Chưa Con",
       "title": "Bùi Công Nam - Về Chưa Con (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bui-cong-nam-ve-chua-con/B%C3%B9i%20C%C3%B4ng%20Nam%20-%20V%E1%BB%81%20Ch%C6%B0a%20Con%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ca-hoi-hoang-co-hoi-cuoi",
+      "song": "Cá Hồi Hoang",
+      "singer": "Cơ Hội Cuối",
+      "title": "Cá Hồi Hoang - Cơ Hội Cuối (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ca-hoi-hoang-co-hoi-cuoi/C%C3%A1%20H%E1%BB%93i%20Hoang%20-%20C%C6%A1%20H%E1%BB%99i%20Cu%E1%BB%91i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ca-hoi-hoang-cuoc-oi-con-bao-nhieu-ieu-minh-se-mai-chua-lam",
+      "song": "Cá Hồi Hoang",
+      "singer": "Cuộc Đời Còn Bao Nhiêu Điều Mình Sẽ Mãi Chưa Làm",
+      "title": "Cá Hồi Hoang - Cuộc Đời Còn Bao Nhiêu Điều Mình Sẽ Mãi Chưa Làm (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ca-hoi-hoang-cuoc-oi-con-bao-nhieu-ieu-minh-se-mai-chua-lam/C%C3%A1%20H%E1%BB%93i%20Hoang%20-%20Cu%E1%BB%99c%20%C4%90%E1%BB%9Di%20C%C3%B2n%20Bao%20Nhi%C3%AAu%20%C4%90i%E1%BB%81u%20M%C3%ACnh%20S%E1%BA%BD%20M%C3%A3i%20Ch%C6%B0a%20L%C3%A0m%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-chau-ang-khoa-yeu-phai-tinh",
+      "song": "Châu Đăng Khoa",
+      "singer": "Yêu Phải Tính",
+      "title": "Châu Đăng Khoa - Yêu Phải Tính (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chau-ang-khoa-yeu-phai-tinh/Ch%C3%A2u%20%C4%90%C4%83ng%20Khoa%20-%20Y%C3%AAu%20Ph%E1%BA%A3i%20T%C3%ADnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-chillies-neu-ngay-mai-khong-en",
+      "song": "Chillies",
+      "singer": "Nếu Ngày Mai Không Đến",
+      "title": "Chillies - Nếu Ngày Mai Không Đến (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chillies-neu-ngay-mai-khong-en/Chillies%20-%20N%E1%BA%BFu%20Ng%C3%A0y%20Mai%20Kh%C3%B4ng%20%C4%90%E1%BA%BFn%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
