@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 745,
+  "count": 750,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5204,6 +5204,14 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-ha-vy-anh-trang-le-loi",
+      "song": "Hạ Vy",
+      "singer": "Ánh trăng lẻ loi",
+      "title": "Hạ Vy - Ánh trăng lẻ loi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-vy-anh-trang-le-loi/H%E1%BA%A1%20Vy%20-%20%C3%81nh%20tr%C4%83ng%20l%E1%BA%BB%20loi%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-ha-vy-ruoc-en-ong-sao",
       "song": "Hạ Vy",
       "singer": "Rước đèn ông sao",
@@ -5217,6 +5225,22 @@
       "singer": "Trời Sáng Rồi, Ta Ngủ Đi Thôi",
       "title": "Hạ Vy - Trời Sáng Rồi, Ta Ngủ Đi Thôi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ha-vy-troi-sang-roi-ta-ngu-i-thoi/H%E1%BA%A1%20Vy%20-%20Tr%E1%BB%9Di%20S%C3%A1ng%20R%E1%BB%93i%2C%20Ta%20Ng%E1%BB%A7%20%C4%90i%20Th%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-hai-sam-em-co-oi-tin-nhan-toi-khong",
+      "song": "Hải Sâm",
+      "singer": "Em Có Đợi Tin Nhắn Tôi Không",
+      "title": "Hải Sâm - Em Có Đợi Tin Nhắn Tôi Không (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hai-sam-em-co-oi-tin-nhan-toi-khong/H%E1%BA%A3i%20S%C3%A2m%20-%20Em%20C%C3%B3%20%C4%90%E1%BB%A3i%20Tin%20Nh%E1%BA%AFn%20T%C3%B4i%20Kh%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-hai-sam-the-thoi",
+      "song": "Hải Sâm",
+      "singer": "Thế Thôi",
+      "title": "Hải Sâm - Thế Thôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hai-sam-the-thoi/H%E1%BA%A3i%20S%C3%A2m%20-%20Th%E1%BA%BF%20Th%C3%B4i%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
@@ -5241,6 +5265,22 @@
       "singer": "Hương Đêm Bay Xa",
       "title": "Hari Won - Hương Đêm Bay Xa (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hari-won-huong-em-bay-xa/Hari%20Won%20-%20H%C6%B0%C6%A1ng%20%C4%90%C3%AAm%20Bay%20Xa%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-ngoc-mot-thoang-huong-tinh",
+      "song": "Hồng Ngọc",
+      "singer": "Một thoáng hương tình",
+      "title": "Hồng Ngọc - Một thoáng hương tình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-ngoc-mot-thoang-huong-tinh/H%E1%BB%93ng%20Ng%E1%BB%8Dc%20-%20M%E1%BB%99t%20tho%C3%A1ng%20h%C6%B0%C6%A1ng%20t%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-hung-cao-chia-oi-con-uong",
+      "song": "Hưng Cao",
+      "singer": "Chia Đôi Con Đường",
+      "title": "Hưng Cao - Chia Đôi Con Đường (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hung-cao-chia-oi-con-uong/H%C6%B0ng%20Cao%20-%20Chia%20%C4%90%C3%B4i%20Con%20%C4%90%C6%B0%E1%BB%9Dng%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
