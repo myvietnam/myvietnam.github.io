@@ -12,7 +12,7 @@ body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:#faf6ec} h1,h2
 .frame{padding:10px;background:linear-gradient(145deg,#c9a24d,#8a6a2a 45%,#e8cf8f 70%,#8a6a2a);border-radius:4px;box-shadow:inset 0 0 0 2px #fff8e6}
 .canvas{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff8e6;text-align:center;padding:16px;position:relative;overflow:hidden}
 .canvas::after{content:"";position:absolute;inset:10px;border:1px solid rgba(255,248,230,.55);pointer-events:none}
-.motif{font-size:44px;opacity:.9} .work{font-family:"Dancing Script",cursive;font-size:30px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.canvas img{width:100%;height:100%;object-fit:cover;display:block}.credit{font-size:.72rem;color:#8a7a5c;margin:6px 0 0}.credit a{color:#8c2f27}.workcap{font-family:"Dancing Script",cursive;font-size:26px;color:#8c2f27;margin:10px 0 0;text-align:center} .work{font-family:"Dancing Script",cursive;font-size:30px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.45)}
 .meta{color:#8c2f27;font-weight:700;font-size:.85rem;letter-spacing:.04em;margin:16px 0 4px} .art-card h2{margin:0 0 8px;font-size:1.45rem} .art-card p{line-height:1.65;color:#4c4234}
 #status{color:#7a6a4d} @media(max-width:700px){.controls .wrap{grid-template-columns:1fr}}
 </style></head><body>
@@ -27,150 +27,221 @@ body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:#faf6ec} h1,h2
 <select id="medium" aria-label="Medium"><option value="">Mọi chất liệu / All media</option></select></div>
 <div class="wrap"><p id="status"></p></div></div>
 <main class="wrap"><div class="gallery" id="gallery"><article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="bùi xuân phái phố cổ hà nội sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e8d5a8 0 12%,transparent 13%),linear-gradient(160deg,#b98a3e,#6b4a2a 72%)"><span class="motif">❦</span><span class="work">Phố cổ Hà Nội</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/01.jpg" alt="Phố cổ Hà Nội — Bùi Xuân Phái" loading="lazy"></div></div>
+ <p class="workcap">Phố cổ Hà Nội</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://annexe.asia/uaevents/annexe-05/" rel="noopener" target="_blank">annexe.asia</a></p>
  <p class="meta">1920–1988 · Hiện đại · Sơn dầu</p><h2>Bùi Xuân Phái</h2>
  <p data-lang="vi">Những mái phố nghiêng, tường vôi vàng úa và nhịp sống phố phường Hà Nội trở thành dấu ấn không thể trộn lẫn — &#x27;phố Phái&#x27;.</p><p data-lang="en">Leaning old-quarter roofs and ochre walls made Hanoi&#x27;s streets his unmistakable signature — &#x27;Phái streets&#x27;.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Sơn dầu" data-search="trần văn cẩn em thúy sơn dầu đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e6e2cf 0 12%,transparent 13%),linear-gradient(160deg,#7a8b6f,#3f4a3a 72%)"><span class="motif">❦</span><span class="work">Em Thúy</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/02.jpg" alt="Em Thúy — Trần Văn Cẩn" loading="lazy"></div></div>
+ <p class="workcap">Em Thúy</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://mythuatbui.edu.vn/lich-su-cua-tranh-son-dau-viet-nam" rel="noopener" target="_blank">mythuatbui.edu.vn</a></p>
  <p class="meta">1910–1994 · Đông Dương · Sơn dầu</p><h2>Trần Văn Cẩn</h2>
  <p data-lang="vi">Danh họa Kiến An, Hải Phòng; bức Em Thúy (1943) là biểu tượng của hội họa hiện đại Việt Nam.</p><p data-lang="en">From Kiến An, Hải Phòng; Little Thúy (1943) is an icon of modern Vietnamese painting.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Sơn mài" data-search="nguyễn gia trí vườn xuân trung nam bắc sơn mài đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e8b36a 0 12%,transparent 13%),linear-gradient(160deg,#8c2f27,#2b1a12 72%)"><span class="motif">❦</span><span class="work">Vườn xuân Trung Nam Bắc</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/03.jpg" alt="Vườn xuân Trung Nam Bắc — Nguyễn Gia Trí" loading="lazy"></div></div>
+ <p class="workcap">Vườn xuân Trung Nam Bắc</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://saigoneer.com/vn/vietnam-music-art/18061-b%E1%BA%A3o-v%E1%BA%ADt-qu%E1%BB%91c-gia-b%E1%BB%8B-h%C6%B0-h%E1%BA%A1i-v%C3%A0-c%C3%A2u-chuy%E1%BB%87n-b%E1%BA%A3o-t%E1%BB%93n-di-s%E1%BA%A3n-gi%E1%BB%AFa-v%E1%BA%A5n-n%E1%BA%A1n-n%C3%A0ng-th%C6%A1" rel="noopener" target="_blank">saigoneer.com</a></p>
  <p class="meta">1908–1993 · Đông Dương · Sơn mài</p><h2>Nguyễn Gia Trí</h2>
  <p data-lang="vi">Người nâng sơn mài thành nghệ thuật hàn lâm với vàng, bạc, vỏ trứng và chiều sâu ánh sáng.</p><p data-lang="en">He raised lacquer to a fine art of gold, silver, eggshell and luminous depth.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Sơn dầu" data-search="tô ngọc vân thiếu nữ bên hoa huệ sơn dầu đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f7f1e3 0 12%,transparent 13%),linear-gradient(160deg,#d9c7a7,#8a6d4b 72%)"><span class="motif">❦</span><span class="work">Thiếu nữ bên hoa huệ</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/04.jpg" alt="Thiếu nữ bên hoa huệ — Tô Ngọc Vân" loading="lazy"></div></div>
+ <p class="workcap">Thiếu nữ bên hoa huệ</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://artnam.vn/buc-tranh-thieu-nu-ben-hoa-hue/" rel="noopener" target="_blank">artnam.vn</a></p>
  <p class="meta">1906–1954 · Đông Dương · Sơn dầu</p><h2>Tô Ngọc Vân</h2>
  <p data-lang="vi">Vẻ đẹp thiếu nữ Hà Nội trong ánh sáng dịu, lãng mạn và tinh tế.</p><p data-lang="en">Hanoi girlhood in soft, romantic, refined light.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Lụa" data-search="nguyễn phan chánh chơi ô ăn quan lụa đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#efe3cb 0 12%,transparent 13%),linear-gradient(160deg,#9a7b4f,#4a3826 72%)"><span class="motif">❦</span><span class="work">Chơi ô ăn quan</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/05.jpg" alt="Chơi ô ăn quan — Nguyễn Phan Chánh" loading="lazy"></div></div>
+ <p class="workcap">Chơi ô ăn quan</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://vnluxury.vn/cham-vao-ky-uc-viet-qua-tung-lop-mau-tranh-lua-nguyen-phan-chanh-48254.htm" rel="noopener" target="_blank">vnluxury.vn</a></p>
  <p class="meta">1892–1984 · Đông Dương · Lụa</p><h2>Nguyễn Phan Chánh</h2>
  <p data-lang="vi">Tranh lụa nâu trầm, đời sống làng quê Việt hiện lên mộc mạc mà sâu lắng.</p><p data-lang="en">Earth-brown silk paintings of village life, humble and profound.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Lụa" data-search="lê phổ thiếu nữ và hoa lụa đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f6ecec 0 12%,transparent 13%),linear-gradient(160deg,#c9a0a0,#6e4a4a 72%)"><span class="motif">❦</span><span class="work">Thiếu nữ và hoa</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/06.jpg" alt="Thiếu nữ và hoa — Lê Phổ" loading="lazy"></div></div>
+ <p class="workcap">Thiếu nữ và hoa</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://pxpuzzles.com/featured/14-le-pho-le-pho.html?product=puzzle" rel="noopener" target="_blank">pxpuzzles.com</a></p>
  <p class="meta">1907–2001 · Đông Dương · Lụa</p><h2>Lê Phổ</h2>
  <p data-lang="vi">Họa sĩ Việt thành danh ở Paris; lụa mỏng, màu trong, dáng thiếu nữ thanh thoát.</p><p data-lang="en">A Vietnamese master celebrated in Paris; sheer silk, clear colour, graceful figures.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Lụa" data-search="mai trung thứ thiếu nữ và trẻ em lụa đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#eef2e6 0 12%,transparent 13%),linear-gradient(160deg,#a8b8a0,#4c5c48 72%)"><span class="motif">❦</span><span class="work">Thiếu nữ và trẻ em</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/07.jpg" alt="Thiếu nữ và trẻ em — Mai Trung Thứ" loading="lazy"></div></div>
+ <p class="workcap">Thiếu nữ và trẻ em</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://www.pp-auction.fr/en-US/lot/mai-trung-thu-lenfant-sur-le-dos-gouache-et-encre-sur-soie-signee-datee-en-vietnamien-et-77120603" rel="noopener" target="_blank">www.pp-auction.fr</a></p>
  <p class="meta">1906–1980 · Đông Dương · Lụa</p><h2>Mai Trung Thứ</h2>
  <p data-lang="vi">Tranh lụa trữ tình về phụ nữ, trẻ thơ và gia đình Việt nơi đất khách.</p><p data-lang="en">Lyrical silk paintings of Vietnamese women, children and family abroad.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Sơn dầu" data-search="vũ cao đàm mẹ và con sơn dầu đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f3e2cf 0 12%,transparent 13%),linear-gradient(160deg,#c08552,#5c3a26 72%)"><span class="motif">❦</span><span class="work">Mẹ và con</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/08.jpg" alt="Mẹ và con — Vũ Cao Đàm" loading="lazy"></div></div>
+ <p class="workcap">Mẹ và con</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://vietartview.com.vn/tac-pham-me-va-con-cua-vu-cao-dam-trong-phien-dau-gia-hoa-si-chau-a-43-tai-aguttes/" rel="noopener" target="_blank">vietartview.com.vn</a></p>
  <p class="meta">1908–2000 · Đông Dương · Sơn dầu</p><h2>Vũ Cao Đàm</h2>
  <p data-lang="vi">Từ điêu khắc đến hội họa, ông vẽ tình mẫu tử và quê hương bằng màu ấm.</p><p data-lang="en">From sculpture to painting, he rendered motherhood and homeland in warm colour.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Lụa" data-search="lê thị lựu thiếu nữ lụa đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#efeaf6 0 12%,transparent 13%),linear-gradient(160deg,#b7a6c9,#574a6e 72%)"><span class="motif">❦</span><span class="work">Thiếu nữ</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/09.jpg" alt="Thiếu nữ — Lê Thị Lựu" loading="lazy"></div></div>
+ <p class="workcap">Thiếu nữ</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://mythuatbui.edu.vn/hoa-si-le-thi-luu" rel="noopener" target="_blank">mythuatbui.edu.vn</a></p>
  <p class="meta">1911–1988 · Đông Dương · Lụa</p><h2>Lê Thị Lựu</h2>
  <p data-lang="vi">Nữ họa sĩ tiên phong của trường Mỹ thuật Đông Dương, nét lụa mềm và thơ.</p><p data-lang="en">A pioneering woman of the Indochina school, soft poetic silk lines.</p></article>
-<article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="nguyễn sáng kết nạp đảng ở điện biên phủ sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#eed9c4 0 12%,transparent 13%),linear-gradient(160deg,#a33b2e,#40231c 72%)"><span class="motif">❦</span><span class="work">Kết nạp Đảng ở Điện Biên Phủ</span></div></div>
+<article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="nguyễn sáng chân dung sơn dầu hiện đại">
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/10.jpg" alt="Chân dung — Nguyễn Sáng" loading="lazy"></div></div>
+ <p class="workcap">Chân dung</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://vietartview.com.vn/en/the-portrait-paintings-of-nguyen-sang-1923-1988/" rel="noopener" target="_blank">vietartview.com.vn</a></p>
  <p class="meta">1923–1988 · Hiện đại · Sơn dầu</p><h2>Nguyễn Sáng</h2>
- <p data-lang="vi">Bút pháp khỏe, màu mạnh; lịch sử và con người lao động trong bố cục chặt chẽ.</p><p data-lang="en">Bold brushwork and strong colour; history and labour in taut compositions.</p></article>
-<article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="dương bích liên bác hồ ở chiến khu việt bắc sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e2ecd9 0 12%,transparent 13%),linear-gradient(160deg,#5f7a5a,#2e3d2c 72%)"><span class="motif">❦</span><span class="work">Bác Hồ ở chiến khu Việt Bắc</span></div></div>
+ <p data-lang="vi">Bút pháp khỏe, màu mạnh; chân dung và đời sống thường nhật trong bố cục chặt chẽ.</p><p data-lang="en">Bold brushwork and strong colour; portraits and everyday life in taut compositions.</p></article>
+<article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="dương bích liên thiếu nữ và phong cảnh sơn dầu hiện đại">
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/11.jpg" alt="Thiếu nữ và phong cảnh — Dương Bích Liên" loading="lazy"></div></div>
+ <p class="workcap">Thiếu nữ và phong cảnh</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://www.nguyenartgallery.com/artist-duong-bich-lien/" rel="noopener" target="_blank">www.nguyenartgallery.com</a></p>
  <p class="meta">1924–1988 · Hiện đại · Sơn dầu</p><h2>Dương Bích Liên</h2>
- <p data-lang="vi">Tranh sơn dầu giàu chất thơ, ánh sáng rừng núi và con người kháng chiến.</p><p data-lang="en">Poetic oils of mountain light and people in the resistance years.</p></article>
+ <p data-lang="vi">Tranh sơn dầu giàu chất thơ, ánh sáng dịu và vẻ đẹp thanh bình của con người, thiên nhiên.</p><p data-lang="en">Poetic oils of soft light and the peaceful beauty of people and nature.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Sơn mài" data-search="nguyễn tư nghiêm con nghé quả thực sơn mài hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f0ddc2 0 12%,transparent 13%),linear-gradient(160deg,#b3541e,#3d2415 72%)"><span class="motif">❦</span><span class="work">Con nghé quả thực</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/12.jpg" alt="Con nghé quả thực — Nguyễn Tư Nghiêm" loading="lazy"></div></div>
+ <p class="workcap">Con nghé quả thực</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://mungart.com/search/Ng%E1%BB%B1a%20C%E1%BB%A7a%20Nguy%E1%BB%85n%20T%C6%B0%20Nghi%C3%AAm" rel="noopener" target="_blank">mungart.com</a></p>
  <p class="meta">1922–2016 · Hiện đại · Sơn mài</p><h2>Nguyễn Tư Nghiêm</h2>
  <p data-lang="vi">Từ dân gian, đình làng đến trừu tượng hiện đại — một đời tìm bản sắc Việt.</p><p data-lang="en">From folk and communal-house art to modern abstraction — a life seeking Vietnamese identity.</p></article>
-<article class="art-card" data-era="Hiện đại" data-medium="Ký họa" data-search="phan kế an ký họa điện biên phủ ký họa hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e8e8da 0 12%,transparent 13%),linear-gradient(160deg,#8a8d7a,#3c3f33 72%)"><span class="motif">❦</span><span class="work">Ký họa Điện Biên Phủ</span></div></div>
- <p class="meta">1923–2018 · Hiện đại · Ký họa</p><h2>Phan Kế An</h2>
- <p data-lang="vi">Họa sĩ – nhà báo, ký họa chiến trường thành tư liệu lịch sử sống động.</p><p data-lang="en">Artist-journalist whose battlefield sketches became living historical documents.</p></article>
+<article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="phan kế an phố hà nội sơn dầu hiện đại">
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/13.jpg" alt="Phố Hà Nội — Phan Kế An" loading="lazy"></div></div>
+ <p class="workcap">Phố Hà Nội</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://www.nguyenartgallery.com/artist/pham-hoang-minh/" rel="noopener" target="_blank">www.nguyenartgallery.com</a></p>
+ <p class="meta">1923–2018 · Hiện đại · Sơn dầu</p><h2>Phan Kế An</h2>
+ <p data-lang="vi">Họa sĩ vẽ phố phường, con người và nhịp sống Hà Nội bằng nét bút phóng khoáng.</p><p data-lang="en">He painted Hanoi streets, people and daily rhythm with a free brush.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="huỳnh văn gấm chân dung sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e6efdf 0 12%,transparent 13%),linear-gradient(160deg,#7d9b76,#33482f 72%)"><span class="motif">❦</span><span class="work">Chân dung</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/14.jpg" alt="Chân dung — Huỳnh Văn Gấm" loading="lazy"></div></div>
+ <p class="workcap">Chân dung</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://arttimes.vn/my-thuat-dong-duong/dau-gia-tranh-hoa-si-huynh-van-gam-tai-duc-c71a30203.html" rel="noopener" target="_blank">arttimes.vn</a></p>
  <p class="meta">1922–1987 · Hiện đại · Sơn dầu</p><h2>Huỳnh Văn Gấm</h2>
  <p data-lang="vi">Màu sắc biểu cảm, chân dung và phong cảnh Nam Bộ giàu cảm xúc.</p><p data-lang="en">Expressive colour in portraits and southern landscapes.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Sơn mài" data-search="nguyễn khang mùa xuân sơn mài đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#d9c98a 0 12%,transparent 13%),linear-gradient(160deg,#2f5d50,#14261f 72%)"><span class="motif">❦</span><span class="work">Mùa xuân</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/15.jpg" alt="Mùa xuân — Nguyễn Khang" loading="lazy"></div></div>
+ <p class="workcap">Mùa xuân</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://vietmoonart.com/product-category/tranh-trien-lam/" rel="noopener" target="_blank">vietmoonart.com</a></p>
  <p class="meta">1911–1989 · Đông Dương · Sơn mài</p><h2>Nguyễn Khang</h2>
  <p data-lang="vi">Sơn mài phong cảnh đồng quê, vàng son và xanh thẳm hòa quyện.</p><p data-lang="en">Lacquer countryside where gold and deep green interweave.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Sơn mài" data-search="phạm hậu phong cảnh sơn mài sơn mài đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e5cfa8 0 12%,transparent 13%),linear-gradient(160deg,#6e3b2a,#2a1710 72%)"><span class="motif">❦</span><span class="work">Phong cảnh sơn mài</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/16.jpg" alt="Phong cảnh sơn mài — Phạm Hậu" loading="lazy"></div></div>
+ <p class="workcap">Phong cảnh sơn mài</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://luxuo.vn/culture/auctions/tranh-pham-hau-trieu-do.html" rel="noopener" target="_blank">luxuo.vn</a></p>
  <p class="meta">1903–1995 · Đông Dương · Sơn mài</p><h2>Phạm Hậu</h2>
  <p data-lang="vi">Bậc thầy sơn mài, người thầy của nhiều thế hệ họa sĩ Việt Nam.</p><p data-lang="en">A lacquer master and teacher of generations of Vietnamese painters.</p></article>
-<article class="art-card" data-era="Đông Dương" data-medium="Sơn dầu" data-search="nguyễn đỗ cung du kích tập bắn sơn dầu đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#eee0cb 0 12%,transparent 13%),linear-gradient(160deg,#94765a,#453526 72%)"><span class="motif">❦</span><span class="work">Du kích tập bắn</span></div></div>
+<article class="art-card" data-era="Đông Dương" data-medium="Sơn dầu" data-search="nguyễn đỗ cung phong cảnh sơn dầu đông dương">
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/17.jpg" alt="Phong cảnh — Nguyễn Đỗ Cung" loading="lazy"></div></div>
+ <p class="workcap">Phong cảnh</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://arttimes.vn/my-thuat/hanh-trinh-luu-giu-nhung-gia-tri-nghe-thuat-qua-trien-lam-nguyen-do-cung-mot-huyen-thoai-c15a65986.html" rel="noopener" target="_blank">arttimes.vn</a></p>
  <p class="meta">1912–1977 · Đông Dương · Sơn dầu</p><h2>Nguyễn Đỗ Cung</h2>
  <p data-lang="vi">Họa sĩ, nhà nghiên cứu mỹ thuật cổ, người đặt nền cho bảo tàng mỹ thuật.</p><p data-lang="en">Painter and scholar of ancient art who helped found the art museum.</p></article>
-<article class="art-card" data-era="Hiện đại" data-medium="Điêu khắc" data-search="diệp minh châu tượng bác hồ điêu khắc hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#efe6d2 0 12%,transparent 13%),linear-gradient(160deg,#a08c6a,#4a3d2a 72%)"><span class="motif">❦</span><span class="work">Tượng Bác Hồ</span></div></div>
+<article class="art-card" data-era="Hiện đại" data-medium="Điêu khắc" data-search="diệp minh châu mẹ và con điêu khắc hiện đại">
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/18.jpg" alt="Mẹ và con — Diệp Minh Châu" loading="lazy"></div></div>
+ <p class="workcap">Mẹ và con</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://vietmoonart.com/product-category/tranh-giao-luu/" rel="noopener" target="_blank">vietmoonart.com</a></p>
  <p class="meta">1919–2002 · Hiện đại · Điêu khắc</p><h2>Diệp Minh Châu</h2>
  <p data-lang="vi">Điêu khắc và hội họa Nam Bộ, hình tượng con người giản dị, gần gũi.</p><p data-lang="en">Southern sculpture and painting of simple, approachable humanity.</p></article>
 <article class="art-card" data-era="Đông Dương" data-medium="Sơn dầu" data-search="tôn thất đào phong cảnh huế sơn dầu đông dương">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#dde6ea 0 12%,transparent 13%),linear-gradient(160deg,#6a7f8c,#2f3f4a 72%)"><span class="motif">❦</span><span class="work">Phong cảnh Huế</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/19.jpg" alt="Phong cảnh Huế — Tôn Thất Đào" loading="lazy"></div></div>
+ <p class="workcap">Phong cảnh Huế</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://phatgiao.org.vn/buc-tranh-ve-phong-canh-chua-thien-mu-cua-co-hoa-si-ton-that-dao-bi-cuop-d34475.html" rel="noopener" target="_blank">phatgiao.org.vn</a></p>
  <p class="meta">1910–1979 · Đông Dương · Sơn dầu</p><h2>Tôn Thất Đào</h2>
  <p data-lang="vi">Sắc màu cố đô Huế trầm mặc, sông Hương và mái ngói rêu phong.</p><p data-lang="en">The muted colours of Huế, the Perfume River and mossy tile roofs.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="lưu công nhân phố hà nội sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f4e7cd 0 12%,transparent 13%),linear-gradient(160deg,#c19a5b,#5e4726 72%)"><span class="motif">❦</span><span class="work">Phố Hà Nội</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/20.jpg" alt="Phố Hà Nội — Lưu Công Nhân" loading="lazy"></div></div>
+ <p class="workcap">Phố Hà Nội</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://www.nguyenartgallery.com/artworks/oil-paintings/" rel="noopener" target="_blank">www.nguyenartgallery.com</a></p>
  <p class="meta">1931–2007 · Hiện đại · Sơn dầu</p><h2>Lưu Công Nhân</h2>
  <p data-lang="vi">Phố phường, chợ búa và đời sống thường nhật Hà Nội qua nét vẽ phóng khoáng.</p><p data-lang="en">Hanoi streets, markets and daily life in free, lively brushwork.</p></article>
-<article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="mai văn hiến gặp nhau sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#eae0c8 0 12%,transparent 13%),linear-gradient(160deg,#7c6a4f,#38301f 72%)"><span class="motif">❦</span><span class="work">Gặp nhau</span></div></div>
+<article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="mai văn hiến mùa gặt sơn dầu hiện đại">
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/21.jpg" alt="Mùa gặt — Mai Văn Hiến" loading="lazy"></div></div>
+ <p class="workcap">Mùa gặt</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://bantranh.com/cac-buc-tranh-ve-canh-dong-lua-chin-vang-dep/" rel="noopener" target="_blank">bantranh.com</a></p>
  <p class="meta">1923–2006 · Hiện đại · Sơn dầu</p><h2>Mai Văn Hiến</h2>
- <p data-lang="vi">Tranh về nông dân, bộ đội và tình người trong chiến tranh.</p><p data-lang="en">Paintings of farmers, soldiers and human bonds in wartime.</p></article>
+ <p data-lang="vi">Tranh về nông dân, đồng ruộng và tình người nơi làng quê.</p><p data-lang="en">Paintings of farmers, rice fields and human bonds in the village.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="trần lưu hậu trừu tượng sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f2d7da 0 12%,transparent 13%),linear-gradient(160deg,#b03a48,#4a1f2b 72%)"><span class="motif">❦</span><span class="work">Trừu tượng</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/22.jpg" alt="Trừu tượng — Trần Lưu Hậu" loading="lazy"></div></div>
+ <p class="workcap">Trừu tượng</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://greenpalmgallery.com/vi/tin-nghe-thuat/diem-ten-15-tranh-truu-tuong-noi-tieng" rel="noopener" target="_blank">greenpalmgallery.com</a></p>
  <p class="meta">1928–2020 · Hiện đại · Sơn dầu</p><h2>Trần Lưu Hậu</h2>
  <p data-lang="vi">Từ hiện thực đến trừu tượng, màu sắc bùng nổ ở tuổi ngoài tám mươi.</p><p data-lang="en">From realism to abstraction, colour exploding in his eighties.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Đồ họa" data-search="lê bá đảng tranh khắc giấy đồ họa hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#faf6ec 0 12%,transparent 13%),linear-gradient(160deg,#d8cfc0,#6b6152 72%)"><span class="motif">❦</span><span class="work">Tranh khắc giấy</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/23.jpg" alt="Tranh khắc giấy — Lê Bá Đảng" loading="lazy"></div></div>
+ <p class="workcap">Tranh khắc giấy</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://baomoi.flchat.vn/nghe-thuat-la-chiec-phao-cuu-sinh-c51376336.epi" rel="noopener" target="_blank">baomoi.flchat.vn</a></p>
  <p class="meta">1921–2015 · Hiện đại · Đồ họa</p><h2>Lê Bá Đảng</h2>
  <p data-lang="vi">Nghệ sĩ Việt ở Paris, sáng tạo kỹ thuật in và điêu khắc giấy độc đáo.</p><p data-lang="en">A Vietnamese artist in Paris, inventor of unique print and paper-sculpture techniques.</p></article>
 <article class="art-card" data-era="Đương đại" data-medium="Sơn dầu" data-search="đặng xuân hòa phố và người sơn dầu đương đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f6ddcb 0 12%,transparent 13%),linear-gradient(160deg,#c65d3a,#57291c 72%)"><span class="motif">❦</span><span class="work">Phố và người</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/24.jpg" alt="Phố và người — Đặng Xuân Hòa" loading="lazy"></div></div>
+ <p class="workcap">Phố và người</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://cdn.prod.website-files.com/6759b9bd7a01fdbac6ff983c/67a1a021a74a8c5995743cb5_Busy-morning-in-Spring-p-1080.jpg" rel="noopener" target="_blank">cdn.prod.website-files.com</a></p>
  <p class="meta">1959– · Đương đại · Sơn dầu</p><h2>Đặng Xuân Hòa</h2>
- <p data-lang="vi">Thế hệ Đổi Mới, phố thị và con người trong màu sắc rực rỡ, biểu cảm.</p><p data-lang="en">Đổi Mới generation: city streets and people in vivid expressive colour.</p></article>
+ <p data-lang="vi">Phố thị và con người đương đại trong màu sắc rực rỡ, biểu cảm.</p><p data-lang="en">Contemporary city streets and people in vivid expressive colour.</p></article>
 <article class="art-card" data-era="Đương đại" data-medium="Sơn dầu" data-search="hồng việt dũng phố đêm sơn dầu đương đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#cdd8ea 0 12%,transparent 13%),linear-gradient(160deg,#3a4a6b,#171f30 72%)"><span class="motif">❦</span><span class="work">Phố đêm</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/25.jpg" alt="Phố đêm — Hồng Việt Dũng" loading="lazy"></div></div>
+ <p class="workcap">Phố đêm</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://gallerynguyenthanh.com/artists/artist-giap-van-tuan.html" rel="noopener" target="_blank">gallerynguyenthanh.com</a></p>
  <p class="meta">1962– · Đương đại · Sơn dầu</p><h2>Hồng Việt Dũng</h2>
  <p data-lang="vi">Phố Hà Nội về đêm, ánh đèn và bóng người mơ màng.</p><p data-lang="en">Hanoi streets at night, lamplight and dreamlike figures.</p></article>
 <article class="art-card" data-era="Đương đại" data-medium="Sơn dầu" data-search="lê quảng hà hình thể sơn dầu đương đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#eedce6 0 12%,transparent 13%),linear-gradient(160deg,#8c4a6b,#3a2030 72%)"><span class="motif">❦</span><span class="work">Hình thể</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/26.jpg" alt="Hình thể — Lê Quảng Hà" loading="lazy"></div></div>
+ <p class="workcap">Hình thể</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://www.hs-collections.com/portfolio/le-quang-ha/" rel="noopener" target="_blank">www.hs-collections.com</a></p>
  <p class="meta">1963– · Đương đại · Sơn dầu</p><h2>Lê Quảng Hà</h2>
  <p data-lang="vi">Hình thể người mạnh mẽ, màu tương phản, tiếng nói đương đại thẳng thắn.</p><p data-lang="en">Powerful figures, contrasting colour, a frank contemporary voice.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="nguyễn trung trừu tượng sài gòn sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#dbe7ec 0 12%,transparent 13%),linear-gradient(160deg,#5a7a8c,#26363f 72%)"><span class="motif">❦</span><span class="work">Trừu tượng Sài Gòn</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/27.jpg" alt="Trừu tượng Sài Gòn — Nguyễn Trung" loading="lazy"></div></div>
+ <p class="workcap">Trừu tượng Sài Gòn</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://bantranh.com/pc/tranh-truu-tuong/page/2/?fbclid=IwZXh0bgNhZW0CMTEAAR4Svw7dF-WfQ1487XnBxU8CPN_tMSOqW45Sul1vj2KsY4jb0H7k9eAEXtUU3g_aem_p5IWruLYaFsdQOxt8PoJIQ" rel="noopener" target="_blank">bantranh.com</a></p>
  <p class="meta">1940– · Hiện đại · Sơn dầu</p><h2>Nguyễn Trung</h2>
  <p data-lang="vi">Họa sĩ Sài Gòn, trừu tượng và chân dung với bảng màu thanh lịch.</p><p data-lang="en">A Saigon painter of abstraction and portraiture in elegant palettes.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="đỗ quang em tĩnh vật sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f2ecdc 0 12%,transparent 13%),linear-gradient(160deg,#b8a888,#5c5240 72%)"><span class="motif">❦</span><span class="work">Tĩnh vật</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/28.jpg" alt="Tĩnh vật — Đỗ Quang Em" loading="lazy"></div></div>
+ <p class="workcap">Tĩnh vật</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://thethaovanhoa.vn/vinh-biet-hoa-si-do-quang-em-nguoi-tung-cheo-ghe-den-paris-20210805065208201.htm" rel="noopener" target="_blank">thethaovanhoa.vn</a></p>
  <p class="meta">1942–2021 · Hiện đại · Sơn dầu</p><h2>Đỗ Quang Em</h2>
  <p data-lang="vi">Tĩnh vật và chân dung tối giản, ánh sáng lặng như thiền.</p><p data-lang="en">Minimal still lifes and portraits, light quiet as meditation.</p></article>
 <article class="art-card" data-era="Đương đại" data-medium="Sơn dầu" data-search="nguyễn thanh bình thiếu nữ và hoa sen sơn dầu đương đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#fbf0f3 0 12%,transparent 13%),linear-gradient(160deg,#e3b7c4,#8c5a6b 72%)"><span class="motif">❦</span><span class="work">Thiếu nữ và hoa sen</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/29.jpg" alt="Thiếu nữ và hoa sen — Nguyễn Thanh Bình" loading="lazy"></div></div>
+ <p class="workcap">Thiếu nữ và hoa sen</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://phuongmaigallery.com/vi/painting/hht-06-2018-02-thieu-nu-va-hoa-sen-2004-oil-75x95cm-sold/" rel="noopener" target="_blank">phuongmaigallery.com</a></p>
  <p class="meta">1954– · Đương đại · Sơn dầu</p><h2>Nguyễn Thanh Bình</h2>
  <p data-lang="vi">Thiếu nữ áo dài, hoa sen và bảng màu pastel được yêu thích khắp thế giới.</p><p data-lang="en">Áo dài girls, lotus flowers and pastel palettes loved worldwide.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Sơn dầu" data-search="phạm lực phố cổ sơn dầu hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f7e8cc 0 12%,transparent 13%),linear-gradient(160deg,#d19a4a,#6b4a22 72%)"><span class="motif">❦</span><span class="work">Phố cổ</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/30.jpg" alt="Phố cổ — Phạm Lực" loading="lazy"></div></div>
+ <p class="workcap">Phố cổ</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://binhminh-artgallery.vn/en/ganh-con-pham-luc" rel="noopener" target="_blank">binhminh-artgallery.vn</a></p>
  <p class="meta">1943– · Hiện đại · Sơn dầu</p><h2>Phạm Lực</h2>
  <p data-lang="vi">Tranh phố và thiếu nữ, nét vẽ nhanh, màu tươi, giàu nhịp điệu.</p><p data-lang="en">Old streets and young women in swift strokes and fresh rhythmic colour.</p></article>
 <article class="art-card" data-era="Đương đại" data-medium="Sơn dầu" data-search="thành chương làng quê sơn dầu đương đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e6efdb 0 12%,transparent 13%),linear-gradient(160deg,#7a9b5a,#37492a 72%)"><span class="motif">❦</span><span class="work">Làng quê</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/31.jpg" alt="Làng quê — Thành Chương" loading="lazy"></div></div>
+ <p class="workcap">Làng quê</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://catphugia.com/tranh-lang-que-8218.html" rel="noopener" target="_blank">catphugia.com</a></p>
  <p class="meta">1949– · Đương đại · Sơn dầu</p><h2>Thành Chương</h2>
  <p data-lang="vi">Làng Việt, đình chùa, trâu bò trong bố cục dân gian hiện đại.</p><p data-lang="en">Vietnamese villages, pagodas and buffalo in modern folk composition.</p></article>
 <article class="art-card" data-era="Dân gian" data-medium="Khắc gỗ" data-search="tranh đông hồ đám cưới chuột khắc gỗ dân gian">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f6e3c8 0 12%,transparent 13%),linear-gradient(160deg,#c94f3d,#5e2a20 72%)"><span class="motif">❦</span><span class="work">Đám cưới chuột</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/32.jpg" alt="Đám cưới chuột — Tranh Đông Hồ" loading="lazy"></div></div>
+ <p class="workcap">Đám cưới chuột</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://bacninh.nssc.gov.vn/lang-tranh-dan-gian-dong-ho/" rel="noopener" target="_blank">bacninh.nssc.gov.vn</a></p>
  <p class="meta">Thế kỷ XVII– · Dân gian · Khắc gỗ</p><h2>Tranh Đông Hồ</h2>
  <p data-lang="vi">Tranh khắc gỗ dân gian Bắc Ninh: màu điệp, giấy dó, đề tài chúc tụng, châm biếm.</p><p data-lang="en">Folk woodcuts of Bắc Ninh: scallop-shell colour on dó paper, blessings and satire.</p></article>
 <article class="art-card" data-era="Dân gian" data-medium="Khắc gỗ" data-search="tranh hàng trống tứ bình khắc gỗ dân gian">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#d9ecef 0 12%,transparent 13%),linear-gradient(160deg,#3d7a8c,#1e3d47 72%)"><span class="motif">❦</span><span class="work">Tứ bình</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/33.jpg" alt="Tứ bình — Tranh Hàng Trống" loading="lazy"></div></div>
+ <p class="workcap">Tứ bình</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://mythuatbui.edu.vn/tranh-tu-binh" rel="noopener" target="_blank">mythuatbui.edu.vn</a></p>
  <p class="meta">Thế kỷ XIX– · Dân gian · Khắc gỗ</p><h2>Tranh Hàng Trống</h2>
  <p data-lang="vi">Tranh Tết Hà Nội vẽ tay trên nền in khắc, màu phẩm rực rỡ, nét thanh.</p><p data-lang="en">Hanoi Tết paintings hand-coloured over woodblock outlines, brilliant dyes.</p></article>
 <article class="art-card" data-era="Dân gian" data-medium="Khắc gỗ" data-search="tranh kim hoàng gà trống khắc gỗ dân gian">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f8ecc9 0 12%,transparent 13%),linear-gradient(160deg,#d4a03c,#6e4f1c 72%)"><span class="motif">❦</span><span class="work">Gà trống</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/34.jpg" alt="Gà trống — Tranh Kim Hoàng" loading="lazy"></div></div>
+ <p class="workcap">Gà trống</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://greenpalmgallery.com/vi/tin-nghe-thuat/tim-hieu-tranh-dan-gian-viet-nam-dong-tranh-noi-bat-dac-trung-va-gia-tri-van-hoa" rel="noopener" target="_blank">greenpalmgallery.com</a></p>
  <p class="meta">Thế kỷ XVIII– · Dân gian · Khắc gỗ</p><h2>Tranh Kim Hoàng</h2>
  <p data-lang="vi">Dòng tranh dân gian Hà Tây với nét khắc mộc mạc, màu đỏ vàng chủ đạo.</p><p data-lang="en">A Hà Tây folk line of rustic carving in dominant reds and yellows.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Sơn mài" data-search="sơn mài việt nam bình phong sơn mài sơn mài hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#e8b36a 0 12%,transparent 13%),linear-gradient(160deg,#2b1a12,#120b08 72%)"><span class="motif">❦</span><span class="work">Bình phong sơn mài</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/35.jpg" alt="Bình phong sơn mài — Sơn mài Việt Nam" loading="lazy"></div></div>
+ <p class="workcap">Bình phong sơn mài</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://vietnamfurniture.com/binh-phong-son-mai-4861" rel="noopener" target="_blank">vietnamfurniture.com</a></p>
  <p class="meta">Thế kỷ XX– · Hiện đại · Sơn mài</p><h2>Sơn mài Việt Nam</h2>
  <p data-lang="vi">Chất liệu nhựa cây sơn, vàng bạc vỏ trứng tạo chiều sâu ánh sáng độc nhất.</p><p data-lang="en">Tree-resin lacquer with gold, silver and eggshell creates unmatched luminous depth.</p></article>
 <article class="art-card" data-era="Hiện đại" data-medium="Lụa" data-search="tranh lụa việt nam thiếu nữ bên hoa lụa hiện đại">
- <div class="frame"><div class="canvas" style="background:radial-gradient(circle at 78% 18%,#f7efe2 0 12%,transparent 13%),linear-gradient(160deg,#cbb8a0,#6e5a44 72%)"><span class="motif">❦</span><span class="work">Thiếu nữ bên hoa</span></div></div>
+ <div class="frame"><div class="canvas"><img src="hoi-hoa-img/36.jpg" alt="Thiếu nữ bên hoa — Tranh lụa Việt Nam" loading="lazy"></div></div>
+ <p class="workcap">Thiếu nữ bên hoa</p>
+ <p class="credit">Ảnh tranh / Image: <a href="https://dodo.vn" rel="noopener" target="_blank">dodo.vn</a></p>
  <p class="meta">Thế kỷ XX– · Hiện đại · Lụa</p><h2>Tranh lụa Việt Nam</h2>
- <p data-lang="vi">Lụa tơ tằm nhuộm màu trong, nét vẽ thấm, vẻ đẹp mong manh mà bền bỉ.</p><p data-lang="en">Silk dyed in clear washes, ink soaking in — fragile yet enduring beauty.</p></article>
-</div></main>
+ <p data-lang="vi">Lụa tơ tằm nhuộm màu trong, nét vẽ thấm, vẻ đẹp mong manh mà bền bỉ.</p><p data-lang="en">Silk dyed in clear washes, ink soaking in — fragile yet enduring beauty.</p></article></div></main>
 <script>
 const cards=[...document.querySelectorAll('.art-card')];
 for(const [id,key] of [['era','era'],['medium','medium']]){const s=document.getElementById(id);[...new Set(cards.map(c=>c.dataset[key]))].forEach(v=>s.add(new Option(v,v)));}

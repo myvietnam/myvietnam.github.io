@@ -8,7 +8,10 @@
   "work": "Phố cổ Hà Nội",
   "vi": "Những mái phố nghiêng, tường vôi vàng úa và nhịp sống phố phường Hà Nội trở thành dấu ấn không thể trộn lẫn — 'phố Phái'.",
   "en": "Leaning old-quarter roofs and ochre walls made Hanoi's streets his unmistakable signature — 'Phái streets'.",
-  "palette": "#b98a3e,#6b4a2a,#e8d5a8"
+  "palette": "#b98a3e,#6b4a2a,#e8d5a8",
+  "img": "hoi-hoa-img/01.jpg",
+  "credit": "annexe.asia",
+  "source": "https://annexe.asia/uaevents/annexe-05/"
  },
  {
   "id": 2,
@@ -19,7 +22,10 @@
   "work": "Em Thúy",
   "vi": "Danh họa Kiến An, Hải Phòng; bức Em Thúy (1943) là biểu tượng của hội họa hiện đại Việt Nam.",
   "en": "From Kiến An, Hải Phòng; Little Thúy (1943) is an icon of modern Vietnamese painting.",
-  "palette": "#7a8b6f,#3f4a3a,#e6e2cf"
+  "palette": "#7a8b6f,#3f4a3a,#e6e2cf",
+  "img": "hoi-hoa-img/02.jpg",
+  "credit": "mythuatbui.edu.vn",
+  "source": "https://mythuatbui.edu.vn/lich-su-cua-tranh-son-dau-viet-nam"
  },
  {
   "id": 3,
@@ -30,7 +36,10 @@
   "work": "Vườn xuân Trung Nam Bắc",
   "vi": "Người nâng sơn mài thành nghệ thuật hàn lâm với vàng, bạc, vỏ trứng và chiều sâu ánh sáng.",
   "en": "He raised lacquer to a fine art of gold, silver, eggshell and luminous depth.",
-  "palette": "#8c2f27,#2b1a12,#e8b36a"
+  "palette": "#8c2f27,#2b1a12,#e8b36a",
+  "img": "hoi-hoa-img/03.jpg",
+  "credit": "saigoneer.com",
+  "source": "https://saigoneer.com/vn/vietnam-music-art/18061-b%E1%BA%A3o-v%E1%BA%ADt-qu%E1%BB%91c-gia-b%E1%BB%8B-h%C6%B0-h%E1%BA%A1i-v%C3%A0-c%C3%A2u-chuy%E1%BB%87n-b%E1%BA%A3o-t%E1%BB%93n-di-s%E1%BA%A3n-gi%E1%BB%AFa-v%E1%BA%A5n-n%E1%BA%A1n-n%C3%A0ng-th%C6%A1"
  },
  {
   "id": 4,
@@ -41,7 +50,10 @@
   "work": "Thiếu nữ bên hoa huệ",
   "vi": "Vẻ đẹp thiếu nữ Hà Nội trong ánh sáng dịu, lãng mạn và tinh tế.",
   "en": "Hanoi girlhood in soft, romantic, refined light.",
-  "palette": "#d9c7a7,#8a6d4b,#f7f1e3"
+  "palette": "#d9c7a7,#8a6d4b,#f7f1e3",
+  "img": "hoi-hoa-img/04.jpg",
+  "credit": "artnam.vn",
+  "source": "https://artnam.vn/buc-tranh-thieu-nu-ben-hoa-hue/"
  },
  {
   "id": 5,
@@ -52,7 +64,10 @@
   "work": "Chơi ô ăn quan",
   "vi": "Tranh lụa nâu trầm, đời sống làng quê Việt hiện lên mộc mạc mà sâu lắng.",
   "en": "Earth-brown silk paintings of village life, humble and profound.",
-  "palette": "#9a7b4f,#4a3826,#efe3cb"
+  "palette": "#9a7b4f,#4a3826,#efe3cb",
+  "img": "hoi-hoa-img/05.jpg",
+  "credit": "vnluxury.vn",
+  "source": "https://vnluxury.vn/cham-vao-ky-uc-viet-qua-tung-lop-mau-tranh-lua-nguyen-phan-chanh-48254.htm"
  },
  {
   "id": 6,
@@ -63,7 +78,10 @@
   "work": "Thiếu nữ và hoa",
   "vi": "Họa sĩ Việt thành danh ở Paris; lụa mỏng, màu trong, dáng thiếu nữ thanh thoát.",
   "en": "A Vietnamese master celebrated in Paris; sheer silk, clear colour, graceful figures.",
-  "palette": "#c9a0a0,#6e4a4a,#f6ecec"
+  "palette": "#c9a0a0,#6e4a4a,#f6ecec",
+  "img": "hoi-hoa-img/06.jpg",
+  "credit": "pxpuzzles.com",
+  "source": "https://pxpuzzles.com/featured/14-le-pho-le-pho.html?product=puzzle"
  },
  {
   "id": 7,
@@ -74,7 +92,10 @@
   "work": "Thiếu nữ và trẻ em",
   "vi": "Tranh lụa trữ tình về phụ nữ, trẻ thơ và gia đình Việt nơi đất khách.",
   "en": "Lyrical silk paintings of Vietnamese women, children and family abroad.",
-  "palette": "#a8b8a0,#4c5c48,#eef2e6"
+  "palette": "#a8b8a0,#4c5c48,#eef2e6",
+  "img": "hoi-hoa-img/07.jpg",
+  "credit": "www.pp-auction.fr",
+  "source": "https://www.pp-auction.fr/en-US/lot/mai-trung-thu-lenfant-sur-le-dos-gouache-et-encre-sur-soie-signee-datee-en-vietnamien-et-77120603"
  },
  {
   "id": 8,
@@ -85,7 +106,10 @@
   "work": "Mẹ và con",
   "vi": "Từ điêu khắc đến hội họa, ông vẽ tình mẫu tử và quê hương bằng màu ấm.",
   "en": "From sculpture to painting, he rendered motherhood and homeland in warm colour.",
-  "palette": "#c08552,#5c3a26,#f3e2cf"
+  "palette": "#c08552,#5c3a26,#f3e2cf",
+  "img": "hoi-hoa-img/08.jpg",
+  "credit": "vietartview.com.vn",
+  "source": "https://vietartview.com.vn/tac-pham-me-va-con-cua-vu-cao-dam-trong-phien-dau-gia-hoa-si-chau-a-43-tai-aguttes/"
  },
  {
   "id": 9,
@@ -96,7 +120,10 @@
   "work": "Thiếu nữ",
   "vi": "Nữ họa sĩ tiên phong của trường Mỹ thuật Đông Dương, nét lụa mềm và thơ.",
   "en": "A pioneering woman of the Indochina school, soft poetic silk lines.",
-  "palette": "#b7a6c9,#574a6e,#efeaf6"
+  "palette": "#b7a6c9,#574a6e,#efeaf6",
+  "img": "hoi-hoa-img/09.jpg",
+  "credit": "mythuatbui.edu.vn",
+  "source": "https://mythuatbui.edu.vn/hoa-si-le-thi-luu"
  },
  {
   "id": 10,
@@ -104,10 +131,13 @@
   "years": "1923–1988",
   "era": "Hiện đại",
   "medium": "Sơn dầu",
-  "work": "Kết nạp Đảng ở Điện Biên Phủ",
-  "vi": "Bút pháp khỏe, màu mạnh; lịch sử và con người lao động trong bố cục chặt chẽ.",
-  "en": "Bold brushwork and strong colour; history and labour in taut compositions.",
-  "palette": "#a33b2e,#40231c,#eed9c4"
+  "work": "Chân dung",
+  "vi": "Bút pháp khỏe, màu mạnh; chân dung và đời sống thường nhật trong bố cục chặt chẽ.",
+  "en": "Bold brushwork and strong colour; portraits and everyday life in taut compositions.",
+  "palette": "#a33b2e,#40231c,#eed9c4",
+  "img": "hoi-hoa-img/10.jpg",
+  "credit": "vietartview.com.vn",
+  "source": "https://vietartview.com.vn/en/the-portrait-paintings-of-nguyen-sang-1923-1988/"
  },
  {
   "id": 11,
@@ -115,10 +145,13 @@
   "years": "1924–1988",
   "era": "Hiện đại",
   "medium": "Sơn dầu",
-  "work": "Bác Hồ ở chiến khu Việt Bắc",
-  "vi": "Tranh sơn dầu giàu chất thơ, ánh sáng rừng núi và con người kháng chiến.",
-  "en": "Poetic oils of mountain light and people in the resistance years.",
-  "palette": "#5f7a5a,#2e3d2c,#e2ecd9"
+  "work": "Thiếu nữ và phong cảnh",
+  "vi": "Tranh sơn dầu giàu chất thơ, ánh sáng dịu và vẻ đẹp thanh bình của con người, thiên nhiên.",
+  "en": "Poetic oils of soft light and the peaceful beauty of people and nature.",
+  "palette": "#5f7a5a,#2e3d2c,#e2ecd9",
+  "img": "hoi-hoa-img/11.jpg",
+  "credit": "www.nguyenartgallery.com",
+  "source": "https://www.nguyenartgallery.com/artist-duong-bich-lien/"
  },
  {
   "id": 12,
@@ -129,18 +162,24 @@
   "work": "Con nghé quả thực",
   "vi": "Từ dân gian, đình làng đến trừu tượng hiện đại — một đời tìm bản sắc Việt.",
   "en": "From folk and communal-house art to modern abstraction — a life seeking Vietnamese identity.",
-  "palette": "#b3541e,#3d2415,#f0ddc2"
+  "palette": "#b3541e,#3d2415,#f0ddc2",
+  "img": "hoi-hoa-img/12.jpg",
+  "credit": "mungart.com",
+  "source": "https://mungart.com/search/Ng%E1%BB%B1a%20C%E1%BB%A7a%20Nguy%E1%BB%85n%20T%C6%B0%20Nghi%C3%AAm"
  },
  {
   "id": 13,
   "name": "Phan Kế An",
   "years": "1923–2018",
   "era": "Hiện đại",
-  "medium": "Ký họa",
-  "work": "Ký họa Điện Biên Phủ",
-  "vi": "Họa sĩ – nhà báo, ký họa chiến trường thành tư liệu lịch sử sống động.",
-  "en": "Artist-journalist whose battlefield sketches became living historical documents.",
-  "palette": "#8a8d7a,#3c3f33,#e8e8da"
+  "medium": "Sơn dầu",
+  "work": "Phố Hà Nội",
+  "vi": "Họa sĩ vẽ phố phường, con người và nhịp sống Hà Nội bằng nét bút phóng khoáng.",
+  "en": "He painted Hanoi streets, people and daily rhythm with a free brush.",
+  "palette": "#8a8d7a,#3c3f33,#e8e8da",
+  "img": "hoi-hoa-img/13.jpg",
+  "credit": "www.nguyenartgallery.com",
+  "source": "https://www.nguyenartgallery.com/artist/pham-hoang-minh/"
  },
  {
   "id": 14,
@@ -151,7 +190,10 @@
   "work": "Chân dung",
   "vi": "Màu sắc biểu cảm, chân dung và phong cảnh Nam Bộ giàu cảm xúc.",
   "en": "Expressive colour in portraits and southern landscapes.",
-  "palette": "#7d9b76,#33482f,#e6efdf"
+  "palette": "#7d9b76,#33482f,#e6efdf",
+  "img": "hoi-hoa-img/14.jpg",
+  "credit": "arttimes.vn",
+  "source": "https://arttimes.vn/my-thuat-dong-duong/dau-gia-tranh-hoa-si-huynh-van-gam-tai-duc-c71a30203.html"
  },
  {
   "id": 15,
@@ -162,7 +204,10 @@
   "work": "Mùa xuân",
   "vi": "Sơn mài phong cảnh đồng quê, vàng son và xanh thẳm hòa quyện.",
   "en": "Lacquer countryside where gold and deep green interweave.",
-  "palette": "#2f5d50,#14261f,#d9c98a"
+  "palette": "#2f5d50,#14261f,#d9c98a",
+  "img": "hoi-hoa-img/15.jpg",
+  "credit": "vietmoonart.com",
+  "source": "https://vietmoonart.com/product-category/tranh-trien-lam/"
  },
  {
   "id": 16,
@@ -173,7 +218,10 @@
   "work": "Phong cảnh sơn mài",
   "vi": "Bậc thầy sơn mài, người thầy của nhiều thế hệ họa sĩ Việt Nam.",
   "en": "A lacquer master and teacher of generations of Vietnamese painters.",
-  "palette": "#6e3b2a,#2a1710,#e5cfa8"
+  "palette": "#6e3b2a,#2a1710,#e5cfa8",
+  "img": "hoi-hoa-img/16.jpg",
+  "credit": "luxuo.vn",
+  "source": "https://luxuo.vn/culture/auctions/tranh-pham-hau-trieu-do.html"
  },
  {
   "id": 17,
@@ -181,10 +229,13 @@
   "years": "1912–1977",
   "era": "Đông Dương",
   "medium": "Sơn dầu",
-  "work": "Du kích tập bắn",
+  "work": "Phong cảnh",
   "vi": "Họa sĩ, nhà nghiên cứu mỹ thuật cổ, người đặt nền cho bảo tàng mỹ thuật.",
   "en": "Painter and scholar of ancient art who helped found the art museum.",
-  "palette": "#94765a,#453526,#eee0cb"
+  "palette": "#94765a,#453526,#eee0cb",
+  "img": "hoi-hoa-img/17.jpg",
+  "credit": "arttimes.vn",
+  "source": "https://arttimes.vn/my-thuat/hanh-trinh-luu-giu-nhung-gia-tri-nghe-thuat-qua-trien-lam-nguyen-do-cung-mot-huyen-thoai-c15a65986.html"
  },
  {
   "id": 18,
@@ -192,10 +243,13 @@
   "years": "1919–2002",
   "era": "Hiện đại",
   "medium": "Điêu khắc",
-  "work": "Tượng Bác Hồ",
+  "work": "Mẹ và con",
   "vi": "Điêu khắc và hội họa Nam Bộ, hình tượng con người giản dị, gần gũi.",
   "en": "Southern sculpture and painting of simple, approachable humanity.",
-  "palette": "#a08c6a,#4a3d2a,#efe6d2"
+  "palette": "#a08c6a,#4a3d2a,#efe6d2",
+  "img": "hoi-hoa-img/18.jpg",
+  "credit": "vietmoonart.com",
+  "source": "https://vietmoonart.com/product-category/tranh-giao-luu/"
  },
  {
   "id": 19,
@@ -206,7 +260,10 @@
   "work": "Phong cảnh Huế",
   "vi": "Sắc màu cố đô Huế trầm mặc, sông Hương và mái ngói rêu phong.",
   "en": "The muted colours of Huế, the Perfume River and mossy tile roofs.",
-  "palette": "#6a7f8c,#2f3f4a,#dde6ea"
+  "palette": "#6a7f8c,#2f3f4a,#dde6ea",
+  "img": "hoi-hoa-img/19.jpg",
+  "credit": "phatgiao.org.vn",
+  "source": "https://phatgiao.org.vn/buc-tranh-ve-phong-canh-chua-thien-mu-cua-co-hoa-si-ton-that-dao-bi-cuop-d34475.html"
  },
  {
   "id": 20,
@@ -217,7 +274,10 @@
   "work": "Phố Hà Nội",
   "vi": "Phố phường, chợ búa và đời sống thường nhật Hà Nội qua nét vẽ phóng khoáng.",
   "en": "Hanoi streets, markets and daily life in free, lively brushwork.",
-  "palette": "#c19a5b,#5e4726,#f4e7cd"
+  "palette": "#c19a5b,#5e4726,#f4e7cd",
+  "img": "hoi-hoa-img/20.jpg",
+  "credit": "www.nguyenartgallery.com",
+  "source": "https://www.nguyenartgallery.com/artworks/oil-paintings/"
  },
  {
   "id": 21,
@@ -225,10 +285,13 @@
   "years": "1923–2006",
   "era": "Hiện đại",
   "medium": "Sơn dầu",
-  "work": "Gặp nhau",
-  "vi": "Tranh về nông dân, bộ đội và tình người trong chiến tranh.",
-  "en": "Paintings of farmers, soldiers and human bonds in wartime.",
-  "palette": "#7c6a4f,#38301f,#eae0c8"
+  "work": "Mùa gặt",
+  "vi": "Tranh về nông dân, đồng ruộng và tình người nơi làng quê.",
+  "en": "Paintings of farmers, rice fields and human bonds in the village.",
+  "palette": "#7c6a4f,#38301f,#eae0c8",
+  "img": "hoi-hoa-img/21.jpg",
+  "credit": "bantranh.com",
+  "source": "https://bantranh.com/cac-buc-tranh-ve-canh-dong-lua-chin-vang-dep/"
  },
  {
   "id": 22,
@@ -239,7 +302,10 @@
   "work": "Trừu tượng",
   "vi": "Từ hiện thực đến trừu tượng, màu sắc bùng nổ ở tuổi ngoài tám mươi.",
   "en": "From realism to abstraction, colour exploding in his eighties.",
-  "palette": "#b03a48,#4a1f2b,#f2d7da"
+  "palette": "#b03a48,#4a1f2b,#f2d7da",
+  "img": "hoi-hoa-img/22.jpg",
+  "credit": "greenpalmgallery.com",
+  "source": "https://greenpalmgallery.com/vi/tin-nghe-thuat/diem-ten-15-tranh-truu-tuong-noi-tieng"
  },
  {
   "id": 23,
@@ -250,7 +316,10 @@
   "work": "Tranh khắc giấy",
   "vi": "Nghệ sĩ Việt ở Paris, sáng tạo kỹ thuật in và điêu khắc giấy độc đáo.",
   "en": "A Vietnamese artist in Paris, inventor of unique print and paper-sculpture techniques.",
-  "palette": "#d8cfc0,#6b6152,#faf6ec"
+  "palette": "#d8cfc0,#6b6152,#faf6ec",
+  "img": "hoi-hoa-img/23.jpg",
+  "credit": "baomoi.flchat.vn",
+  "source": "https://baomoi.flchat.vn/nghe-thuat-la-chiec-phao-cuu-sinh-c51376336.epi"
  },
  {
   "id": 24,
@@ -259,9 +328,12 @@
   "era": "Đương đại",
   "medium": "Sơn dầu",
   "work": "Phố và người",
-  "vi": "Thế hệ Đổi Mới, phố thị và con người trong màu sắc rực rỡ, biểu cảm.",
-  "en": "Đổi Mới generation: city streets and people in vivid expressive colour.",
-  "palette": "#c65d3a,#57291c,#f6ddcb"
+  "vi": "Phố thị và con người đương đại trong màu sắc rực rỡ, biểu cảm.",
+  "en": "Contemporary city streets and people in vivid expressive colour.",
+  "palette": "#c65d3a,#57291c,#f6ddcb",
+  "img": "hoi-hoa-img/24.jpg",
+  "credit": "cdn.prod.website-files.com",
+  "source": "https://cdn.prod.website-files.com/6759b9bd7a01fdbac6ff983c/67a1a021a74a8c5995743cb5_Busy-morning-in-Spring-p-1080.jpg"
  },
  {
   "id": 25,
@@ -272,7 +344,10 @@
   "work": "Phố đêm",
   "vi": "Phố Hà Nội về đêm, ánh đèn và bóng người mơ màng.",
   "en": "Hanoi streets at night, lamplight and dreamlike figures.",
-  "palette": "#3a4a6b,#171f30,#cdd8ea"
+  "palette": "#3a4a6b,#171f30,#cdd8ea",
+  "img": "hoi-hoa-img/25.jpg",
+  "credit": "gallerynguyenthanh.com",
+  "source": "https://gallerynguyenthanh.com/artists/artist-giap-van-tuan.html"
  },
  {
   "id": 26,
@@ -283,7 +358,10 @@
   "work": "Hình thể",
   "vi": "Hình thể người mạnh mẽ, màu tương phản, tiếng nói đương đại thẳng thắn.",
   "en": "Powerful figures, contrasting colour, a frank contemporary voice.",
-  "palette": "#8c4a6b,#3a2030,#eedce6"
+  "palette": "#8c4a6b,#3a2030,#eedce6",
+  "img": "hoi-hoa-img/26.jpg",
+  "credit": "www.hs-collections.com",
+  "source": "https://www.hs-collections.com/portfolio/le-quang-ha/"
  },
  {
   "id": 27,
@@ -294,7 +372,10 @@
   "work": "Trừu tượng Sài Gòn",
   "vi": "Họa sĩ Sài Gòn, trừu tượng và chân dung với bảng màu thanh lịch.",
   "en": "A Saigon painter of abstraction and portraiture in elegant palettes.",
-  "palette": "#5a7a8c,#26363f,#dbe7ec"
+  "palette": "#5a7a8c,#26363f,#dbe7ec",
+  "img": "hoi-hoa-img/27.jpg",
+  "credit": "bantranh.com",
+  "source": "https://bantranh.com/pc/tranh-truu-tuong/page/2/?fbclid=IwZXh0bgNhZW0CMTEAAR4Svw7dF-WfQ1487XnBxU8CPN_tMSOqW45Sul1vj2KsY4jb0H7k9eAEXtUU3g_aem_p5IWruLYaFsdQOxt8PoJIQ"
  },
  {
   "id": 28,
@@ -305,7 +386,10 @@
   "work": "Tĩnh vật",
   "vi": "Tĩnh vật và chân dung tối giản, ánh sáng lặng như thiền.",
   "en": "Minimal still lifes and portraits, light quiet as meditation.",
-  "palette": "#b8a888,#5c5240,#f2ecdc"
+  "palette": "#b8a888,#5c5240,#f2ecdc",
+  "img": "hoi-hoa-img/28.jpg",
+  "credit": "thethaovanhoa.vn",
+  "source": "https://thethaovanhoa.vn/vinh-biet-hoa-si-do-quang-em-nguoi-tung-cheo-ghe-den-paris-20210805065208201.htm"
  },
  {
   "id": 29,
@@ -316,7 +400,10 @@
   "work": "Thiếu nữ và hoa sen",
   "vi": "Thiếu nữ áo dài, hoa sen và bảng màu pastel được yêu thích khắp thế giới.",
   "en": "Áo dài girls, lotus flowers and pastel palettes loved worldwide.",
-  "palette": "#e3b7c4,#8c5a6b,#fbf0f3"
+  "palette": "#e3b7c4,#8c5a6b,#fbf0f3",
+  "img": "hoi-hoa-img/29.jpg",
+  "credit": "phuongmaigallery.com",
+  "source": "https://phuongmaigallery.com/vi/painting/hht-06-2018-02-thieu-nu-va-hoa-sen-2004-oil-75x95cm-sold/"
  },
  {
   "id": 30,
@@ -327,7 +414,10 @@
   "work": "Phố cổ",
   "vi": "Tranh phố và thiếu nữ, nét vẽ nhanh, màu tươi, giàu nhịp điệu.",
   "en": "Old streets and young women in swift strokes and fresh rhythmic colour.",
-  "palette": "#d19a4a,#6b4a22,#f7e8cc"
+  "palette": "#d19a4a,#6b4a22,#f7e8cc",
+  "img": "hoi-hoa-img/30.jpg",
+  "credit": "binhminh-artgallery.vn",
+  "source": "https://binhminh-artgallery.vn/en/ganh-con-pham-luc"
  },
  {
   "id": 31,
@@ -338,7 +428,10 @@
   "work": "Làng quê",
   "vi": "Làng Việt, đình chùa, trâu bò trong bố cục dân gian hiện đại.",
   "en": "Vietnamese villages, pagodas and buffalo in modern folk composition.",
-  "palette": "#7a9b5a,#37492a,#e6efdb"
+  "palette": "#7a9b5a,#37492a,#e6efdb",
+  "img": "hoi-hoa-img/31.jpg",
+  "credit": "catphugia.com",
+  "source": "https://catphugia.com/tranh-lang-que-8218.html"
  },
  {
   "id": 32,
@@ -349,7 +442,10 @@
   "work": "Đám cưới chuột",
   "vi": "Tranh khắc gỗ dân gian Bắc Ninh: màu điệp, giấy dó, đề tài chúc tụng, châm biếm.",
   "en": "Folk woodcuts of Bắc Ninh: scallop-shell colour on dó paper, blessings and satire.",
-  "palette": "#c94f3d,#5e2a20,#f6e3c8"
+  "palette": "#c94f3d,#5e2a20,#f6e3c8",
+  "img": "hoi-hoa-img/32.jpg",
+  "credit": "bacninh.nssc.gov.vn",
+  "source": "https://bacninh.nssc.gov.vn/lang-tranh-dan-gian-dong-ho/"
  },
  {
   "id": 33,
@@ -360,7 +456,10 @@
   "work": "Tứ bình",
   "vi": "Tranh Tết Hà Nội vẽ tay trên nền in khắc, màu phẩm rực rỡ, nét thanh.",
   "en": "Hanoi Tết paintings hand-coloured over woodblock outlines, brilliant dyes.",
-  "palette": "#3d7a8c,#1e3d47,#d9ecef"
+  "palette": "#3d7a8c,#1e3d47,#d9ecef",
+  "img": "hoi-hoa-img/33.jpg",
+  "credit": "mythuatbui.edu.vn",
+  "source": "https://mythuatbui.edu.vn/tranh-tu-binh"
  },
  {
   "id": 34,
@@ -371,7 +470,10 @@
   "work": "Gà trống",
   "vi": "Dòng tranh dân gian Hà Tây với nét khắc mộc mạc, màu đỏ vàng chủ đạo.",
   "en": "A Hà Tây folk line of rustic carving in dominant reds and yellows.",
-  "palette": "#d4a03c,#6e4f1c,#f8ecc9"
+  "palette": "#d4a03c,#6e4f1c,#f8ecc9",
+  "img": "hoi-hoa-img/34.jpg",
+  "credit": "greenpalmgallery.com",
+  "source": "https://greenpalmgallery.com/vi/tin-nghe-thuat/tim-hieu-tranh-dan-gian-viet-nam-dong-tranh-noi-bat-dac-trung-va-gia-tri-van-hoa"
  },
  {
   "id": 35,
@@ -382,7 +484,10 @@
   "work": "Bình phong sơn mài",
   "vi": "Chất liệu nhựa cây sơn, vàng bạc vỏ trứng tạo chiều sâu ánh sáng độc nhất.",
   "en": "Tree-resin lacquer with gold, silver and eggshell creates unmatched luminous depth.",
-  "palette": "#2b1a12,#120b08,#e8b36a"
+  "palette": "#2b1a12,#120b08,#e8b36a",
+  "img": "hoi-hoa-img/35.jpg",
+  "credit": "vietnamfurniture.com",
+  "source": "https://vietnamfurniture.com/binh-phong-son-mai-4861"
  },
  {
   "id": 36,
@@ -393,6 +498,9 @@
   "work": "Thiếu nữ bên hoa",
   "vi": "Lụa tơ tằm nhuộm màu trong, nét vẽ thấm, vẻ đẹp mong manh mà bền bỉ.",
   "en": "Silk dyed in clear washes, ink soaking in — fragile yet enduring beauty.",
-  "palette": "#cbb8a0,#6e5a44,#f7efe2"
+  "palette": "#cbb8a0,#6e5a44,#f7efe2",
+  "img": "hoi-hoa-img/36.jpg",
+  "credit": "dodo.vn",
+  "source": "https://dodo.vn"
  }
 ]
