@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 683,
+  "count": 693,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5020,6 +5020,22 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-tlinh-ghe-iu-dau-cua-em-oi",
+      "song": "tlinh",
+      "singer": "ghệ iu dấu của em ơi",
+      "title": "tlinh - ghệ iu dấu của em ơi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tlinh-ghe-iu-dau-cua-em-oi/tlinh%20-%20gh%E1%BB%87%20iu%20d%E1%BA%A5u%20c%E1%BB%A7a%20em%20%C6%A1i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-tlinh-nhung-om-sang",
+      "song": "tlinh",
+      "singer": "những đốm sáng",
+      "title": "tlinh - những đốm sáng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tlinh-nhung-om-sang/tlinh%20-%20nh%E1%BB%AFng%20%C4%91%E1%BB%91m%20s%C3%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-toc-tien-em-a-co-nguoi-moi",
       "song": "Tóc Tiên",
       "singer": "Em Đã Có Người Mới",
@@ -5465,6 +5481,70 @@
       "singer": "Wham",
       "title": "Wake Me Up Before You Go-Go - Wham (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-wake-me-up-before-you-go-go-wham/Wake%20Me%20Up%20Before%20You%20Go-Go%20-%20Wham%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-wannabe-spice-girls",
+      "song": "Wannabe",
+      "singer": "Spice Girls",
+      "title": "Wannabe - Spice Girls (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-wannabe-spice-girls/Wannabe%20-%20Spice%20Girls%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-wish-you-were-here-pink-floyd",
+      "song": "Wish You Were Here",
+      "singer": "Pink Floyd",
+      "title": "Wish You Were Here - Pink Floyd (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-wish-you-were-here-pink-floyd/Wish%20You%20Were%20Here%20-%20Pink%20Floyd%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-without-you-mariah-carey",
+      "song": "Without You",
+      "singer": "Mariah Carey",
+      "title": "Without You - Mariah Carey (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-without-you-mariah-carey/Without%20You%20-%20Mariah%20Carey%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-xom-dem-thai-thanh",
+      "song": "Xom Dem",
+      "singer": "Thai Thanh",
+      "title": "Xom Dem - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-xom-dem-thai-thanh/Xom%20Dem%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-yellow-coldplay",
+      "song": "Yellow",
+      "singer": "Coldplay",
+      "title": "Yellow - Coldplay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-yellow-coldplay/Yellow%20-%20Coldplay%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-yesterday-the-beatles",
+      "song": "Yesterday",
+      "singer": "The Beatles",
+      "title": "Yesterday - The Beatles (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-yesterday-the-beatles/Yesterday%20-%20The%20Beatles%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-you-make-me-feel-like-a-natural-woman-aretha-franklin",
+      "song": "You Make Me Feel Like A Natural Woman",
+      "singer": "Aretha Franklin",
+      "title": "You Make Me Feel Like A Natural Woman - Aretha Franklin (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-you-make-me-feel-like-a-natural-woman-aretha-franklin/You%20Make%20Me%20Feel%20Like%20A%20Natural%20Woman%20-%20Aretha%20Franklin%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-youre-so-vain-carly-simon",
+      "song": "Youre So Vain",
+      "singer": "Carly Simon",
+      "title": "Youre So Vain - Carly Simon (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-youre-so-vain-carly-simon/Youre%20So%20Vain%20-%20Carly%20Simon%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     }
   ]
