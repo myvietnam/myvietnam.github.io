@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 740,
+  "count": 745,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -785,6 +785,14 @@
       "singer": "Quang Le",
       "title": "Ve Dau Mai Toc Nguoi Thuong - Quang Le (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ve-dau-mai-toc-nguoi-thuong-quang-le/Ve%20Dau%20Mai%20Toc%20Nguoi%20Thuong%20-%20Quang%20Le%20%28Karaoke%29.mp4",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "vn-karaoke-b500-xin-anh-giu-tron-tinh-que-truong-vu",
+      "song": "Xin Anh Giu Tron Tinh Que",
+      "singer": "Truong Vu",
+      "title": "Xin Anh Giu Tron Tinh Que - Truong Vu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-xin-anh-giu-tron-tinh-que-truong-vu/Xin%20Anh%20Giu%20Tron%20Tinh%20Que%20-%20Truong%20Vu%20%28Karaoke%29.mp4",
       "added": "2026-12-11"
     },
     {
@@ -5196,6 +5204,22 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-ha-vy-ruoc-en-ong-sao",
+      "song": "Hạ Vy",
+      "singer": "Rước đèn ông sao",
+      "title": "Hạ Vy - Rước đèn ông sao (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-vy-ruoc-en-ong-sao/H%E1%BA%A1%20Vy%20-%20R%C6%B0%E1%BB%9Bc%20%C4%91%C3%A8n%20%C3%B4ng%20sao%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ha-vy-troi-sang-roi-ta-ngu-i-thoi",
+      "song": "Hạ Vy",
+      "singer": "Trời Sáng Rồi, Ta Ngủ Đi Thôi",
+      "title": "Hạ Vy - Trời Sáng Rồi, Ta Ngủ Đi Thôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-vy-troi-sang-roi-ta-ngu-i-thoi/H%E1%BA%A1%20Vy%20-%20Tr%E1%BB%9Di%20S%C3%A1ng%20R%E1%BB%93i%2C%20Ta%20Ng%E1%BB%A7%20%C4%90i%20Th%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-hari-won-anh-cu-i-i",
       "song": "Hari Won",
       "singer": "Anh Cứ Đi Đi",
@@ -5209,6 +5233,22 @@
       "singer": "Anh Hiểu Không",
       "title": "Hari Won - Anh Hiểu Không (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hari-won-anh-hieu-khong/Hari%20Won%20-%20Anh%20Hi%E1%BB%83u%20Kh%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-hari-won-huong-em-bay-xa",
+      "song": "Hari Won",
+      "singer": "Hương Đêm Bay Xa",
+      "title": "Hari Won - Hương Đêm Bay Xa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hari-won-huong-em-bay-xa/Hari%20Won%20-%20H%C6%B0%C6%A1ng%20%C4%90%C3%AAm%20Bay%20Xa%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-hung-cao-cuoc-chien-cua-toi",
+      "song": "Hưng Cao",
+      "singer": "Cuộc Chiến Của Tôi",
+      "title": "Hưng Cao - Cuộc Chiến Của Tôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hung-cao-cuoc-chien-cua-toi/H%C6%B0ng%20Cao%20-%20Cu%E1%BB%99c%20Chi%E1%BA%BFn%20C%E1%BB%A7a%20T%C3%B4i%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
