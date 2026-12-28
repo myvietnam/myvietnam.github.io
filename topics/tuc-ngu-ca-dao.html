@@ -95,10 +95,74 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 <div class="cards" id="cards"></div>
 <div class="empty" id="empty" hidden>Không có mục nào khớp. Hãy thử từ khóa ngắn hơn hoặc xóa bộ lọc.</div>
 <div class="error" id="error" hidden>Không tải được dữ liệu. Vui lòng tải lại trang.</div>
+</section>
 </main>
+<script>
+const TYPE={tuc_ngu:"Tục ngữ",ca_dao:"Ca dao",dan_ca:"Dân ca"};
+const $=id=>document.getElementById(id);
+let entries=[];
+const norm=s=>(s||"").toString().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase();
+const esc=s=>(s??"").toString().replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
+function card(e){
+  const themes=(e.themes||[]).join(", ");
+  const meta=[
+    e.melody?`<b>Làn điệu:</b> ${esc(e.melody)}`:"",
+    e.artist?`<b>Nghệ sĩ / nguồn video:</b> ${esc(e.artist)}`:"",
+    themes?`<b>Chủ đề:</b> ${esc(themes)}`:"",
+    e.sub_region?`<b>Địa phương:</b> ${esc(e.sub_region)}`:""
+  ].filter(Boolean).join("<br>");
+  const flag="";
+  const vid=/^[A-Za-z0-9_-]{11}$/.test(e.youtube_id||"")
+    ?`<div class="video"><button type="button" data-yt="${esc(e.youtube_id)}" aria-label="Xem video ${esc(e.title)}">▶ Xem video</button></div>`:"";
+  return `<article class="card">
+    <div class="badges"><span class="badge">${esc(TYPE[e.type]||e.type)}</span><span class="badge region">${esc(e.region)}</span></div>
+    <h2>${esc(e.title)}</h2>
+    <p class="content" lang="vi">${esc(e.content_text||e.lyrics||"")}</p>
+    ${e.content_en?`<p class="en" lang="en">${esc(e.content_en)}</p>`:""}
+    ${e.note_vi?`<p class="note" lang="vi">${esc(e.note_vi)}${e.note_en?`<br><span lang="en">${esc(e.note_en)}</span>`:""}</p>`:""}
+    ${meta?`<p class="meta">${meta}</p>`:""}
+    ${flag}${vid}
+  </article>`;
+}
 
-</main>
+function render(){
+  const q=norm($("q").value.trim()),t=$("type").value,r=$("region").value;
+  const list=entries.filter(e=>(!t||e.type===t)&&(!r||e.region===r)&&(!q||norm([e.title,e.content_text,e.content_en,e.note_vi,e.note_en,e.melody,e.artist,(e.themes||[]).join(" "),e.region,e.sub_region].join(" ")).includes(q)));
+  $("cards").innerHTML=list.map(card).join("");
+  $("empty").hidden=list.length>0;
+  $("status").textContent=`Hiển thị ${list.length} / ${entries.length} mục`+(t?` · ${TYPE[t]}`:"")+(r?` · ${r}`:"")+(q?` · “${$("q").value.trim()}”`:"");
+}
+
+fetch("tuc-ngu-ca-dao-data.json?v="+Date.now(),{cache:"no-store"})
+.then(res=>{if(!res.ok)throw new Error(res.status);return res.json();})
+.then(data=>{
+  entries=data.entries||data.items||[];
+  const count=(key,val)=>entries.filter(e=>e[key]===val).length;
+  $("stats").innerHTML=
+    `<li><b>${entries.length}</b> mục</li>`+
+    `<li><b>${count("type","tuc_ngu")}</b> tục ngữ</li>`+
+    `<li><b>${count("type","ca_dao")}</b> ca dao</li>`+
+    `<li><b>${count("type","dan_ca")}</b> dân ca</li>`+
+    `<li><b>${entries.filter(e=>e.youtube_id).length}</b> video</li>`;
+  [...new Set(entries.map(e=>e.region).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"vi"))
+    .forEach(r=>{const o=document.createElement("option");o.value=r;o.textContent=`${r} (${count("region",r)})`; $("region").appendChild(o);});
+  render();
+})
+.catch(()=>{$("status").textContent="Không tải được dữ liệu.";$("error").hidden=false;});
+
+["q","type","region"].forEach(id=>$(id).addEventListener("input",render));
+$("reset").addEventListener("click",()=>{$("q").value="";$("type").value="";$("region").value="";render();$("q").focus();});
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest("[data-yt]"); if(!b)return;
+  const f=document.createElement("iframe");
+  f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&playsinline=1&rel=0`;
+  f.title=b.getAttribute("aria-label")||"Video";
+  f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture";
+  f.allowFullscreen=true; f.loading="lazy";
+  b.replaceWith(f);
+});
+</script>
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
