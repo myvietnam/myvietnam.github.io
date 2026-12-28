@@ -1879,9 +1879,24 @@
     "VietJack / Loigiaihay — chú giải học đường (tham khảo)",
     "Nguyễn Lân — Từ điển thành ngữ và tục ngữ Việt Nam",
     "Kho tàng ca dao người Việt — Nguyễn Xuân Kính (chủ biên)",
-    "Thư viện Quốc gia Việt Nam (NLV) / Viện Hán Nôm — tra cứu bản cổ"
+    "Thư viện Quốc gia Việt Nam (NLV) / Viện Hán Nôm — tra cứu bản cổ",
+    "Phong Dao (phongdao.com) — 16.461 mục; CC BY 4.0 chỉ cho phần dự án tự viết"
   ],
   "research_sources": [
+    {
+      "name": "Phong Dao — Thư viện Văn học Dân gian Việt Nam",
+      "url": "https://phongdao.com/",
+      "note": "16.461 mục (ca dao 11.764; tục ngữ–thành ngữ 3.492; đồng dao 298; vè 138; câu đố 769), có dị bản và chú thích. Chỉ phần dự án tự viết theo CC BY 4.0; nội dung từ nguồn khác theo giấy phép tương ứng, không mặc định tái sử dụng toàn bộ.",
+      "items_total": 16461,
+      "counts": {
+        "ca_dao": 11764,
+        "tuc_ngu_thanh_ngu": 3492,
+        "dong_dao": 298,
+        "ve": 138,
+        "cau_do": 769
+      },
+      "license": "CC BY 4.0 for project-written content only; other-source content under its respective license"
+    },
     {
       "name": "Wikiquote — Ca dao tục ngữ Việt Nam",
       "url": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
@@ -1905,12 +1920,17 @@
     {
       "name": "Kho tàng ca dao người Việt — Nguyễn Xuân Kính, Phan Đăng Nhật (chủ biên, 1995)",
       "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-Ia1000016685",
-      "note": "Kho tư liệu lớn, có bảng tra chủ đề và chú dẫn nguồn."
+      "note": "Ấn phẩm in để tra cứu/đối chiếu; không có giấy phép mở được ghi nhận cho việc sao chép toàn văn."
     },
     {
       "name": "Digitizing Việt Nam — NLV Hán Nôm collections",
       "url": "https://www.digitizingvietnam.com/en/online-resources/digital-collections",
       "note": "Thư viện Quốc gia Việt Nam / Hán Nôm: hướng tra cứu bản cổ."
+    },
+    {
+      "name": "Vũ Ngọc Phan — Tục ngữ ca dao dân ca Việt Nam (1956)",
+      "url": "",
+      "note": "Ấn phẩm in để tra cứu/đối chiếu; không có giấy phép mở được ghi nhận cho việc sao chép toàn văn."
     }
   ]
 }
