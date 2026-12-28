@@ -1,6 +1,60 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "x-fade-give-me-more-of-your-love-cdm-1994-dst-1257-8",
+      "title": "X-Fade — Give Me More Of Your Love (CDM) 1994 (DST 1257-8)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-x-fade-give-me-more-of-your-love-cdm-1994-dst-1257-8/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-x-fade-give-me-more-of-your-love-cdm-1994-dst-1257-8",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-x-fade-give-me-more-of-your-love-cdm-1994-dst-1257-8/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-x-fade-give-me-more-of-your-love-cdm-1994-dst-1257-8/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-x-fade-give-me-more-of-your-love-cdm-1994-dst-1257-8/track-03.flac"
+        }
+      ],
+      "originalTitle": "X-Fade — Give Me More Of Your Love (CDM) 1994 (DST 1257-8)"
+    },
+    {
+      "id": "whitney-houston-my-name-is-not-susan-cds-1991-ascd-2269",
+      "title": "Whitney Houston — My Name Is Not Susan (CDS) 1991 (ASCD-2269)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-cds-1991-ascd-2269/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whitney-houston-my-name-is-not-susan-cds-1991-ascd-2269",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-cds-1991-ascd-2269/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-cds-1991-ascd-2269/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-cds-1991-ascd-2269/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-cds-1991-ascd-2269/track-04.flac"
+        }
+      ],
+      "originalTitle": "Whitney Houston — My Name Is Not Susan (CDS) 1991 (ASCD-2269)"
+    },
+    {
       "id": "whigfield-no-tears-to-cry-cdm-1997-orcdm-53416",
       "title": "Whigfield — No Tears To Cry (CDM) 1997 (ORCDM 53416)",
       "creator": "Various Artists",
