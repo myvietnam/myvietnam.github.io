@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 621,
+  "count": 635,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4852,6 +4852,14 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-thanh-lam-khong-the-va-co-the",
+      "song": "Thanh Lam",
+      "singer": "Không Thể Và Có Thể",
+      "title": "Thanh Lam - Không Thể Và Có Thể (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thanh-lam-khong-the-va-co-the/Thanh%20Lam%20-%20Kh%C3%B4ng%20Th%E1%BB%83%20V%C3%A0%20C%C3%B3%20Th%E1%BB%83%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-thanh-thuy-ngan-cach",
       "song": "Thanh Thúy",
       "singer": "Ngăn Cách",
@@ -4905,6 +4913,14 @@
       "singer": "The Carpenters",
       "title": "They Long to Be Close to You - The Carpenters (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-they-long-to-be-close-to-you-the-carpenters/They%20Long%20to%20Be%20Close%20to%20You%20-%20The%20Carpenters%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-thinking-out-loud-ed-sheeran",
+      "song": "Thinking Out Loud",
+      "singer": "Ed Sheeran",
+      "title": "Thinking Out Loud - Ed Sheeran (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thinking-out-loud-ed-sheeran/Thinking%20Out%20Loud%20-%20Ed%20Sheeran%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     },
     {
@@ -4969,6 +4985,102 @@
       "singer": "Le Uyen Phuong",
       "title": "Tinh Khuc Cho Em - Le Uyen Phuong (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-khuc-cho-em-le-uyen-phuong/Tinh%20Khuc%20Cho%20Em%20-%20Le%20Uyen%20Phuong%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-tinh-lo-che-linh",
+      "song": "Tinh Lo",
+      "singer": "Che Linh",
+      "title": "Tinh Lo - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-lo-che-linh/Tinh%20Lo%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-tinh-nho-mau-quen-che-linh",
+      "song": "Tinh Nho Mau Quen",
+      "singer": "Che Linh",
+      "title": "Tinh Nho Mau Quen - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-nho-mau-quen-che-linh/Tinh%20Nho%20Mau%20Quen%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-tinh-thoi-xot-xa-lam-truong",
+      "song": "Tinh Thoi Xot Xa",
+      "singer": "Lam Truong",
+      "title": "Tinh Thoi Xot Xa - Lam Truong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-thoi-xot-xa-lam-truong/Tinh%20Thoi%20Xot%20Xa%20-%20Lam%20Truong%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-tinh-tu-mua-xuan-tuan-ngoc",
+      "song": "Tinh Tu Mua Xuan",
+      "singer": "Tuan Ngoc",
+      "title": "Tinh Tu Mua Xuan - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-tu-mua-xuan-tuan-ngoc/Tinh%20Tu%20Mua%20Xuan%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-top-of-the-world-the-carpenters",
+      "song": "Top of the World",
+      "singer": "The Carpenters",
+      "title": "Top of the World - The Carpenters (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-top-of-the-world-the-carpenters/Top%20of%20the%20World%20-%20The%20Carpenters%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-total-eclipse-of-the-heart-bonnie-tyler",
+      "song": "Total Eclipse of the Heart",
+      "singer": "Bonnie Tyler",
+      "title": "Total Eclipse of the Heart - Bonnie Tyler (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-total-eclipse-of-the-heart-bonnie-tyler/Total%20Eclipse%20of%20the%20Heart%20-%20Bonnie%20Tyler%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trai-tim-khong-ngu-yen-bang-kieu",
+      "song": "Trai Tim Khong Ngu Yen",
+      "singer": "Bang Kieu",
+      "title": "Trai Tim Khong Ngu Yen - Bang Kieu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trai-tim-khong-ngu-yen-bang-kieu/Trai%20Tim%20Khong%20Ngu%20Yen%20-%20Bang%20Kieu%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trang-tan-tren-he-pho-che-linh",
+      "song": "Trang Tan Tren He Pho",
+      "singer": "Che Linh",
+      "title": "Trang Tan Tren He Pho - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trang-tan-tren-he-pho-che-linh/Trang%20Tan%20Tren%20He%20Pho%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-tren-ngon-tinh-sau-tuan-ngoc",
+      "song": "Tren Ngon Tinh Sau",
+      "singer": "Tuan Ngoc",
+      "title": "Tren Ngon Tinh Sau - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tren-ngon-tinh-sau-tuan-ngoc/Tren%20Ngon%20Tinh%20Sau%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trung-quan-anh-chi-quan-tam-em",
+      "song": "Trung Quân",
+      "singer": "Anh Chỉ Quan Tâm Em",
+      "title": "Trung Quân - Anh Chỉ Quan Tâm Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trung-quan-anh-chi-quan-tam-em/Trung%20Qu%C3%A2n%20-%20Anh%20Ch%E1%BB%89%20Quan%20T%C3%A2m%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trung-quan-chua-bao-gio",
+      "song": "Trung Quân",
+      "singer": "Chưa Bao Giờ",
+      "title": "Trung Quân - Chưa Bao Giờ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trung-quan-chua-bao-gio/Trung%20Qu%C3%A2n%20-%20Ch%C6%B0a%20Bao%20Gi%E1%BB%9D%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trung-quan-chuyen-mua",
+      "song": "Trung Quân",
+      "singer": "Chuyện Mưa",
+      "title": "Trung Quân - Chuyện Mưa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trung-quan-chuyen-mua/Trung%20Qu%C3%A2n%20-%20Chuy%E1%BB%87n%20M%C6%B0a%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     }
   ]
