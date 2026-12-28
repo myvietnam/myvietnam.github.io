@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 275,
+  "count": 282,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2201,6 +2201,62 @@
       "singer": "Skyfall",
       "title": "Adele - Skyfall (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-adele-skyfall/Adele%20-%20Skyfall%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-adele-someone-like-you",
+      "song": "Adele",
+      "singer": "Someone Like You",
+      "title": "Adele - Someone Like You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-adele-someone-like-you/Adele%20-%20Someone%20Like%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-akon-featuring-eminem-smack-that",
+      "song": "Akon featuring Eminem",
+      "singer": "Smack That",
+      "title": "Akon featuring Eminem - Smack That (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-akon-featuring-eminem-smack-that/Akon%20featuring%20Eminem%20-%20Smack%20That%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-al-green-take-me-to-the-river",
+      "song": "Al Green",
+      "singer": "Take Me to the River",
+      "title": "Al Green - Take Me to the River (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-al-green-take-me-to-the-river/Al%20Green%20-%20Take%20Me%20to%20the%20River%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-alanis-morissette-ironic",
+      "song": "Alanis Morissette",
+      "singer": "Ironic",
+      "title": "Alanis Morissette - Ironic (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-alanis-morissette-ironic/Alanis%20Morissette%20-%20Ironic%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-alanis-morissette-you-oughta-know",
+      "song": "Alanis Morissette",
+      "singer": "You Oughta Know",
+      "title": "Alanis Morissette - You Oughta Know (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-alanis-morissette-you-oughta-know/Alanis%20Morissette%20-%20You%20Oughta%20Know%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-alex-warren-ordinary",
+      "song": "Alex Warren",
+      "singer": "Ordinary",
+      "title": "Alex Warren - Ordinary (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-alex-warren-ordinary/Alex%20Warren%20-%20Ordinary%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-alicia-keys-fallin",
+      "song": "Alicia Keys",
+      "singer": "Fallin'",
+      "title": "Alicia Keys - Fallin' (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-alicia-keys-fallin/Alicia%20Keys%20-%20Fallin%27%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     }
   ]
