@@ -1,6 +1,81 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "whigfield-no-tears-to-cry-cdm-1997-orcdm-53416",
+      "title": "Whigfield — No Tears To Cry (CDM) 1997 (ORCDM 53416)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-whigfield-no-tears-to-cry-cdm-1997-orcdm-53416",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-no-tears-to-cry-cdm-1997-orcdm-53416/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whigfield-no-tears-to-cry-cdm-1997-orcdm-53416/track-02.flac"
+        }
+      ],
+      "originalTitle": "Whigfield — No Tears To Cry (CDM) 1997 (ORCDM 53416)"
+    },
+    {
+      "id": "wendy-phillips-whatever-it-takes-cdm-2003-zyx-9672-8",
+      "title": "Wendy Phillips — Whatever It Takes (CDM) 2003 (ZYX 9672-8)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-wendy-phillips-whatever-it-takes-cdm-2003-zyx-9672-8/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-wendy-phillips-whatever-it-takes-cdm-2003-zyx-9672-8",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-wendy-phillips-whatever-it-takes-cdm-2003-zyx-9672-8/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-wendy-phillips-whatever-it-takes-cdm-2003-zyx-9672-8/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-wendy-phillips-whatever-it-takes-cdm-2003-zyx-9672-8/track-03.flac"
+        }
+      ],
+      "originalTitle": "Wendy Phillips — Whatever It Takes (CDM) 2003 (ZYX 9672-8)"
+    },
+    {
+      "id": "watergate-heart-of-asia-cdm-1999-dad-668109-2",
+      "title": "Watergate — Heart Of Asia (CDM) 1999 (DAD 668109 2)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-watergate-heart-of-asia-cdm-1999-dad-668109-2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-watergate-heart-of-asia-cdm-1999-dad-668109-2",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-watergate-heart-of-asia-cdm-1999-dad-668109-2/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-watergate-heart-of-asia-cdm-1999-dad-668109-2/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-watergate-heart-of-asia-cdm-1999-dad-668109-2/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-watergate-heart-of-asia-cdm-1999-dad-668109-2/track-04.flac"
+        }
+      ],
+      "originalTitle": "Watergate — Heart Of Asia (CDM) 1999 (DAD 668109 2)"
+    },
+    {
       "id": "la-esperanza-everybody-dance-cdm-1995-dan-662121-2",
       "title": "La Esperanza — Everybody Dance (CDM) 1995 (DAN 662121 2)",
       "creator": "Various Artists",
