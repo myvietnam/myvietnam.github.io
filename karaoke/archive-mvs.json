@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 785,
+  "count": 788,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2105,6 +2105,14 @@
       "singer": "",
       "title": "Ban Toi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ban-toi-quang-linh-quang-linh/Ban%20Toi%20%28Quang%20Linh%29%20-%20Quang%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "vn-karaoke-b500-bang-khuang-anh-khoa",
+      "song": "Bang Khuang",
+      "singer": "",
+      "title": "Bang Khuang (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bang-khuang-anh-khoa/Bang%20Khuang%20-%20Anh%20Khoa%20%28Karaoke%29.mp4",
       "added": "2026-12-15"
     },
     {
@@ -5548,6 +5556,14 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-le-bao-binh-yeu-voi-vang",
+      "song": "Lê Bảo Bình",
+      "singer": "Yêu Vội Vàng",
+      "title": "Lê Bảo Bình - Yêu Vội Vàng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-bao-binh-yeu-voi-vang/L%C3%AA%20B%E1%BA%A3o%20B%C3%ACnh%20-%20Y%C3%AAu%20V%E1%BB%99i%20V%C3%A0ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-long-cao-em-cua-anh-ung-cua-ai",
       "song": "Long Cao",
       "singer": "EM CỦA ANH ĐỪNG CỦA AI",
@@ -5569,6 +5585,14 @@
       "singer": "Anh Đừng Đi",
       "title": "Lyly - Anh Đừng Đi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-lyly-anh-ung-i/Lyly%20-%20Anh%20%C4%90%E1%BB%ABng%20%C4%90i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-mck-ao-cua-anh-vua",
+      "song": "MCK",
+      "singer": "Đao Của Anh Vừa",
+      "title": "MCK - Đao Của Anh Vừa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mck-ao-cua-anh-vua/MCK%20-%20%C4%90ao%20C%E1%BB%A7a%20Anh%20V%E1%BB%ABa%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
