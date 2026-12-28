@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 266,
+  "count": 275,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2068,6 +2068,14 @@
       "added": "2026-12-28"
     },
     {
+      "id": "en-karaoke-aaliyah-try-again",
+      "song": "Aaliyah",
+      "singer": "Try Again",
+      "title": "Aaliyah - Try Again (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-aaliyah-try-again/Aaliyah%20-%20Try%20Again%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "en-karaoke-abba-dancing-queen",
       "song": "ABBA",
       "singer": "Dancing Queen",
@@ -2116,6 +2124,14 @@
       "added": "2026-12-28"
     },
     {
+      "id": "en-karaoke-acdc-back-in-black",
+      "song": "ACDC",
+      "singer": "Back in Black",
+      "title": "ACDC - Back in Black (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-acdc-back-in-black/ACDC%20-%20Back%20in%20Black%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "en-karaoke-acdc-highway-to-hell",
       "song": "ACDC",
       "singer": "Highway to Hell",
@@ -2129,6 +2145,62 @@
       "singer": "T.N.T.",
       "title": "ACDC - T.N.T. (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-acdc-t-n-t/ACDC%20-%20T.N.T.%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-ace-of-base-don-t-turn-around",
+      "song": "Ace of Base",
+      "singer": "Don't Turn Around",
+      "title": "Ace of Base - Don't Turn Around (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ace-of-base-don-t-turn-around/Ace%20of%20Base%20-%20Don%27t%20Turn%20Around%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-ace-of-base-the-sign",
+      "song": "Ace of Base",
+      "singer": "The Sign",
+      "title": "Ace of Base - The Sign (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ace-of-base-the-sign/Ace%20of%20Base%20-%20The%20Sign%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-adele-easy-on-me",
+      "song": "Adele",
+      "singer": "Easy on Me",
+      "title": "Adele - Easy on Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-adele-easy-on-me/Adele%20-%20Easy%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-adele-hello",
+      "song": "Adele",
+      "singer": "Hello",
+      "title": "Adele - Hello (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-adele-hello/Adele%20-%20Hello%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-adele-rolling-in-the-deep",
+      "song": "Adele",
+      "singer": "Rolling in the Deep",
+      "title": "Adele - Rolling in the Deep (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-adele-rolling-in-the-deep/Adele%20-%20Rolling%20in%20the%20Deep%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-adele-set-fire-to-the-rain",
+      "song": "Adele",
+      "singer": "Set Fire to the Rain",
+      "title": "Adele - Set Fire to the Rain (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-adele-set-fire-to-the-rain/Adele%20-%20Set%20Fire%20to%20the%20Rain%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-adele-skyfall",
+      "song": "Adele",
+      "singer": "Skyfall",
+      "title": "Adele - Skyfall (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-adele-skyfall/Adele%20-%20Skyfall%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     }
   ]
