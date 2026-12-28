@@ -60,3 +60,20 @@ sources/           Source notes and reading log
 7. *An Nam Chí Lược* — Lê Tắc (1335)
 8. *Đại Việt Sử Ký Toàn Thư* — Lê Văn Hưu, Phan Phu Tiên, Ngô Sĩ Liên và các sử giả (1697)
 9. *Việt Nam Sử Lược* — Trần Trọng Kim
+
+## Tục ngữ · Ca dao · Dân ca data
+
+Section page: `topics/tuc-ngu-ca-dao.html`; database: `topics/tuc-ngu-ca-dao-data.json`
+(72 entries: 42 tục ngữ/ca dao + 30 dân ca ba miền). Each entry:
+`id, type (tuc_ngu|ca_dao|dan_ca), region (Bắc|Trung|Nam|toàn quốc), sub_region,
+melody, themes[], title, lyrics/content_text, content_en, artist, youtube_id,
+audio_embed{platform,youtube_id,credit}|null, source_book`.
+Sources: Vũ Ngọc Phan (NXB Văn Học, 1956) and *Dân ca Việt Nam: Những làn điệu
+dân ca phổ biến* (NXB Âm nhạc, 2006, archive.org). Audio is embedded YouTube
+only (youtube-nocookie), credited per recording; nothing self-hosted.
+
+Contribute: add an entry to the JSON, then validate before pushing:
+`python3 scripts/validate-tuc-ngu-ca-dao.py --check-youtube topics/tuc-ngu-ca-dao-data.json`
+CI (`.github/workflows/validate-tuc-ngu-ca-dao.yml`) runs the same strict
+validation on push/PR touching the data. It is validation-only — deployment
+stays on the existing GitHub Pages branch deploy; do not switch Pages to Actions.
