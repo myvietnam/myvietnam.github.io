@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 729,
+  "count": 738,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5100,11 +5100,35 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-ca-hoi-hoang-cu-e-ngay-mai",
+      "song": "Cá Hồi Hoang",
+      "singer": "Cứ Để Ngày Mai",
+      "title": "Cá Hồi Hoang - Cứ Để Ngày Mai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ca-hoi-hoang-cu-e-ngay-mai/C%C3%A1%20H%E1%BB%93i%20Hoang%20-%20C%E1%BB%A9%20%C4%90%E1%BB%83%20Ng%C3%A0y%20Mai%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-ca-hoi-hoang-cuoc-oi-con-bao-nhieu-ieu-minh-se-mai-chua-lam",
       "song": "Cá Hồi Hoang",
       "singer": "Cuộc Đời Còn Bao Nhiêu Điều Mình Sẽ Mãi Chưa Làm",
       "title": "Cá Hồi Hoang - Cuộc Đời Còn Bao Nhiêu Điều Mình Sẽ Mãi Chưa Làm (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ca-hoi-hoang-cuoc-oi-con-bao-nhieu-ieu-minh-se-mai-chua-lam/C%C3%A1%20H%E1%BB%93i%20Hoang%20-%20Cu%E1%BB%99c%20%C4%90%E1%BB%9Di%20C%C3%B2n%20Bao%20Nhi%C3%AAu%20%C4%90i%E1%BB%81u%20M%C3%ACnh%20S%E1%BA%BD%20M%C3%A3i%20Ch%C6%B0a%20L%C3%A0m%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ca-hoi-hoang-khong-ieu-kien",
+      "song": "Cá Hồi Hoang",
+      "singer": "Không Điều Kiện",
+      "title": "Cá Hồi Hoang - Không Điều Kiện (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ca-hoi-hoang-khong-ieu-kien/C%C3%A1%20H%E1%BB%93i%20Hoang%20-%20Kh%C3%B4ng%20%C4%90i%E1%BB%81u%20Ki%E1%BB%87n%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ca-hoi-hoang-tang-thuong-102",
+      "song": "Cá Hồi Hoang",
+      "singer": "Tầng Thượng 102",
+      "title": "Cá Hồi Hoang - Tầng Thượng 102 (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ca-hoi-hoang-tang-thuong-102/C%C3%A1%20H%E1%BB%93i%20Hoang%20-%20T%E1%BA%A7ng%20Th%C6%B0%E1%BB%A3ng%20102%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
@@ -5121,6 +5145,54 @@
       "singer": "Nếu Ngày Mai Không Đến",
       "title": "Chillies - Nếu Ngày Mai Không Đến (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-chillies-neu-ngay-mai-khong-en/Chillies%20-%20N%E1%BA%BFu%20Ng%C3%A0y%20Mai%20Kh%C3%B4ng%20%C4%90%E1%BA%BFn%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-da-lab-nuoc-mat-em-lau-bang-tinh-yeu-moi",
+      "song": "Da LAB",
+      "singer": "Nước Mắt Em Lau Bằng Tình Yêu Mới",
+      "title": "Da LAB - Nước Mắt Em Lau Bằng Tình Yêu Mới (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-da-lab-nuoc-mat-em-lau-bang-tinh-yeu-moi/Da%20LAB%20-%20N%C6%B0%E1%BB%9Bc%20M%E1%BA%AFt%20Em%20Lau%20B%E1%BA%B1ng%20T%C3%ACnh%20Y%C3%AAu%20M%E1%BB%9Bi%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-da-lab-tu-ngay-em-en",
+      "song": "Da LAB",
+      "singer": "Từ Ngày Em Đến",
+      "title": "Da LAB - Từ Ngày Em Đến (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-da-lab-tu-ngay-em-en/Da%20LAB%20-%20T%E1%BB%AB%20Ng%C3%A0y%20Em%20%C4%90%E1%BA%BFn%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-em-ellata-cho-hai-oi-tay",
+      "song": "Em Ellata",
+      "singer": "Cho Hai Đôi Tay",
+      "title": "Em Ellata - Cho Hai Đôi Tay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-ellata-cho-hai-oi-tay/Em%20Ellata%20-%20Cho%20Hai%20%C4%90%C3%B4i%20Tay%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-em-ellata-oan-ket",
+      "song": "Em Ellata",
+      "singer": "Đoạn kết",
+      "title": "Em Ellata - Đoạn kết (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-ellata-oan-ket/Em%20Ellata%20-%20%C4%90o%E1%BA%A1n%20k%E1%BA%BFt%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-g5rsquad-oan-tinh-phai",
+      "song": "G5RSquad",
+      "singer": "Đoạn Tình Phai",
+      "title": "G5RSquad - Đoạn Tình Phai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-g5rsquad-oan-tinh-phai/G5RSquad%20-%20%C4%90o%E1%BA%A1n%20T%C3%ACnh%20Phai%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-hari-won-anh-cu-i-i",
+      "song": "Hari Won",
+      "singer": "Anh Cứ Đi Đi",
+      "title": "Hari Won - Anh Cứ Đi Đi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hari-won-anh-cu-i-i/Hari%20Won%20-%20Anh%20C%E1%BB%A9%20%C4%90i%20%C4%90i%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
