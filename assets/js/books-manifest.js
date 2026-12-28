@@ -338,6 +338,13 @@ window.BOOK_LIBRARY = {
     bytes: 78954802,
     file: "pdfs/bang-luoc-do-van-hoc-viet-nam.pdf",
     download: "https://github.com/myvietnam/myvietnam.github.io/releases/download/tieulun-pdfs/bang-luoc-do-van-hoc-viet-nam.pdf",
-    downloadBytes: 279577726
+    downloadBytes: 279577726  },
+  "tuc-ngu-ca-dao-dan-ca-viet-nam": {
+    vi: "Tục ngữ ca dao dân ca Việt Nam",
+    en: "Vietnamese Proverbs, Ca Dao and Folk Songs",
+    pages: 590,
+    bytes: 5066551,
+    file: "pdfs/tuc-ngu-ca-dao-dan-ca-viet-nam.pdf",
+    download: "https://archive.org/download/tuc-ngu-ca-dao-dan-ca-viet-nam/tuc-ngu-ca-dao-dan-ca-viet-nam.pdf"
   }
 };

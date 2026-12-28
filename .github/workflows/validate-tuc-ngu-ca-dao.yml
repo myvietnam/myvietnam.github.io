@@ -1,0 +1,27 @@
+name: Validate Tục Ngữ Ca Dao Dân Ca data
+# Validation only. MyVietnam deploys via GitHub Pages branch deploy;
+# this workflow deliberately has NO deploy job and does not change the Pages source.
+on:
+  push:
+    paths:
+      - "topics/tuc-ngu-ca-dao-data.json"
+      - "topics/tuc-ngu-ca-dao.html"
+      - "scripts/validate-tuc-ngu-ca-dao.py"
+      - ".github/workflows/validate-tuc-ngu-ca-dao.yml"
+  pull_request:
+    paths:
+      - "topics/tuc-ngu-ca-dao-data.json"
+      - "topics/tuc-ngu-ca-dao.html"
+      - "scripts/validate-tuc-ngu-ca-dao.py"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data.json schema (strict)
+        run: python3 scripts/validate-tuc-ngu-ca-dao.py topics/tuc-ngu-ca-dao-data.json
+      - name: Check YouTube IDs (oEmbed)
+        run: python3 scripts/validate-tuc-ngu-ca-dao.py --check-youtube topics/tuc-ngu-ca-dao-data.json
