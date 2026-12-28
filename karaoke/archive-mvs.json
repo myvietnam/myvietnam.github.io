@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 710,
+  "count": 720,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4964,11 +4964,91 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-amee-noi-hoac-khong-noi",
+      "song": "Amee",
+      "singer": "Nói Hoặc Không Nói",
+      "title": "Amee - Nói Hoặc Không Nói (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-amee-noi-hoac-khong-noi/Amee%20-%20N%C3%B3i%20Ho%E1%BA%B7c%20Kh%C3%B4ng%20N%C3%B3i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-an-truong-nang-san-truong",
       "song": "Nắng Sân Trường",
       "singer": "Đan Trường",
       "title": "Nắng Sân Trường - Đan Trường (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-an-truong-nang-san-truong/%C4%90an%20Tr%C6%B0%E1%BB%9Dng%20-%20N%E1%BA%AFng%20S%C3%A2n%20Tr%C6%B0%E1%BB%9Dng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-bang-anh-ten-la",
+      "song": "Anh Bằng",
+      "singer": "Anh Tên Là",
+      "title": "Anh Bằng - Anh Tên Là (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-bang-anh-ten-la/Anh%20B%E1%BA%B1ng%20-%20Anh%20T%C3%AAn%20L%C3%A0%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-khang-anh-mo",
+      "song": "Anh Khang",
+      "singer": "Anh Mơ",
+      "title": "Anh Khang - Anh Mơ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-khang-anh-mo/Anh%20Khang%20-%20Anh%20M%C6%A1%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-khang-ngay-mai-nang-len-anh-se-ve",
+      "song": "Anh Khang",
+      "singer": "Ngày Mai Nắng Lên Anh Sẽ Về",
+      "title": "Anh Khang - Ngày Mai Nắng Lên Anh Sẽ Về (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-khang-ngay-mai-nang-len-anh-se-ve/Anh%20Khang%20-%20Ng%C3%A0y%20Mai%20N%E1%BA%AFng%20L%C3%AAn%20Anh%20S%E1%BA%BD%20V%E1%BB%81%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-bao-han-luan-vu-ngay-mua",
+      "song": "Bảo Hân",
+      "singer": "Luân Vũ Ngày Mưa",
+      "title": "Bảo Hân - Luân Vũ Ngày Mưa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bao-han-luan-vu-ngay-mua/B%E1%BA%A3o%20H%C3%A2n%20-%20Lu%C3%A2n%20V%C5%A9%20Ng%C3%A0y%20M%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-bao-han-quen-i-ngay-thang",
+      "song": "Bảo Hân",
+      "singer": "Quên Đi Ngày Tháng",
+      "title": "Bảo Hân - Quên Đi Ngày Tháng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bao-han-quen-i-ngay-thang/B%E1%BA%A3o%20H%C3%A2n%20-%20Qu%C3%AAn%20%C4%90i%20Ng%C3%A0y%20Th%C3%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-bao-han-thon-thuc-mot-tinh-yeu",
+      "song": "Bảo Hân",
+      "singer": "Thổn Thức Một Tình Yêu",
+      "title": "Bảo Hân - Thổn Thức Một Tình Yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bao-han-thon-thuc-mot-tinh-yeu/B%E1%BA%A3o%20H%C3%A2n%20-%20Th%E1%BB%95n%20Th%E1%BB%A9c%20M%E1%BB%99t%20T%C3%ACnh%20Y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-anh-tuan-noi-tinh-yeu-bat-au",
+      "song": "Bùi Anh Tuấn",
+      "singer": "Nơi Tình Yêu Bắt Đầu",
+      "title": "Bùi Anh Tuấn - Nơi Tình Yêu Bắt Đầu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-anh-tuan-noi-tinh-yeu-bat-au/B%C3%B9i%20Anh%20Tu%E1%BA%A5n%20-%20N%C6%A1i%20T%C3%ACnh%20Y%C3%AAu%20B%E1%BA%AFt%20%C4%90%E1%BA%A7u%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-cong-nam-ai-nao-tam-gioi",
+      "song": "Bùi Công Nam",
+      "singer": "Đại Náo Tam Giới",
+      "title": "Bùi Công Nam - Đại Náo Tam Giới (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-cong-nam-ai-nao-tam-gioi/B%C3%B9i%20C%C3%B4ng%20Nam%20-%20%C4%90%E1%BA%A1i%20N%C3%A1o%20Tam%20Gi%E1%BB%9Bi%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-cong-nam-ve-chua-con",
+      "song": "Bùi Công Nam",
+      "singer": "Về Chưa Con",
+      "title": "Bùi Công Nam - Về Chưa Con (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-cong-nam-ve-chua-con/B%C3%B9i%20C%C3%B4ng%20Nam%20-%20V%E1%BB%81%20Ch%C6%B0a%20Con%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
