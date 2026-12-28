@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tục ngữ · Ca dao · Dân ca Việt Nam — Vietnam Culture</title>
-<meta name="description" content="72 mục tục ngữ, ca dao và dân ca Việt Nam song ngữ, tìm kiếm và lọc theo thể loại, vùng miền, kèm video.">
+<meta name="description" content="84 mục tục ngữ, ca dao và dân ca Việt Nam song ngữ, tìm kiếm và lọc theo thể loại, vùng miền, kèm video.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
@@ -75,17 +75,24 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 <p class="eyebrow">13 · Văn học dân gian</p>
 <h1>Tục ngữ · Ca dao · Dân ca</h1>
 <p class="lede">Những câu nói, vần thơ và làn điệu đi cùng đời sống Việt — đạo lý làng quê, tình yêu, lao động và nỗi nhớ quê hương, trình bày song ngữ Việt–Anh.</p>
-<p class="hero-actions"><a class="btn btn-primary" href="#results">Khám phá 72 mục</a><a class="btn btn-ghost" href="../books.html">Xem sách nguồn</a></p>
+<p class="hero-actions"><a class="btn btn-primary" href="#results">Khám phá 84 mục</a><a class="btn btn-ghost" href="../books.html">Xem sách nguồn</a></p>
 <ul class="stats" id="stats" aria-label="Thống kê bộ sưu tập"></ul>
 </div>
 <img src="../assets/covers/tuc-ngu-ca-dao-dan-ca-viet-nam.jpg" alt="Bìa sách Tục ngữ ca dao dân ca Việt Nam" onerror="this.remove()">
 </div></section>
 
 
+<section class="wrap" aria-label="Giới thiệu và nguồn nghiên cứu"><h2>Đọc tục ngữ, ca dao như một kho kinh nghiệm sống</h2><p>Tục ngữ đúc kết kinh nghiệm và đạo lý trong câu ngắn; ca dao trữ tình theo thể lục bát, dễ nhớ dễ hát; dân ca gắn lời với làn điệu vùng miền. Vì truyền miệng, nhiều câu có <b>dị bản</b> theo địa phương — trang ghi dị bản và chú giải ở những mục đã đối chiếu, và phân biệt lời dân gian với diễn giải của người biên tập.</p><h3>Nguồn nghiên cứu để đối chiếu</h3><ul>
+<li><a href="https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam" rel="noopener">Wikiquote — Ca dao tục ngữ Việt Nam</a></li>
+<li><a href="https://vietjack.com/tai-lieu-tieng-viet/y-nghia-cau-loi-noi-chang-mat-tien-mua-a2026.jsp" rel="noopener">VietJack — chú giải “Lời nói chẳng mất tiền mua”</a> · <a href="https://loigiaihay.com/bai-tap-252831.html" rel="noopener">Loigiaihay — dị bản xứ Nghệ/xứ Huế</a></li>
+<li>Nguyễn Lân, <i>Từ điển thành ngữ và tục ngữ Việt Nam</i> (1989) — tra cứu, đối chiếu thêm nguồn khác.</li>
+<li><i>Kho tàng ca dao người Việt</i>, Nguyễn Xuân Kính &amp; Phan Đăng Nhật chủ biên (1995) — kho tư liệu và bảng tra chủ đề.</li>
+<li><a href="https://www.digitizingvietnam.com/en/online-resources/digital-collections" rel="noopener">Thư viện Quốc gia Việt Nam / Hán Nôm — bộ sưu tập số</a> cho hướng tra cứu bản cổ.</li></ul></section>
 <section class="controls" aria-label="Tìm kiếm và lọc">
 <div class="wrap"><div class="grid">
 <div class="search"><label for="q">Tìm kiếm</label><input id="q" type="search" placeholder="Ví dụ: gieo nhân, quan họ, quê hương…" autocomplete="off"></div>
 <div><label for="type">Thể loại</label><select id="type"><option value="">Tất cả thể loại</option><option value="tuc_ngu">Tục ngữ</option><option value="ca_dao">Ca dao</option><option value="dan_ca">Dân ca</option></select></div>
+<div><label for="theme">Chủ đề</label><select id="theme"><option value="">Tất cả chủ đề</option><option value="gia-dinh-hieu-dao">Gia đình · Hiếu đạo</option><option value="hoc-tap-y-chi">Học tập · Ý chí</option><option value="que-huong-thien-nhien">Quê hương · Thiên nhiên</option><option value="ung-xu-dao-ly">Ứng xử · Đạo lý</option></select></div>
 <div><label for="region">Vùng miền</label><select id="region"><option value="">Tất cả vùng</option></select></div>
 <button type="button" id="reset">Xóa lọc</button>
 </div><p id="status" role="status" aria-live="polite">Đang tải dữ liệu…</p></div>
@@ -105,7 +112,7 @@ const norm=s=>(s||"").toString().normalize("NFD").replace(/[\u0300-\u036f]/g,"")
 const esc=s=>(s??"").toString().replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 function card(e){
-  const themes=(e.themes||[]).join(", ");
+  const THEME={"gia-dinh-hieu-dao":"Gia đình · Hiếu đạo","hoc-tap-y-chi":"Học tập · Ý chí","que-huong-thien-nhien":"Quê hương · Thiên nhiên","ung-xu-dao-ly":"Ứng xử · Đạo lý","gia-dinh":"Cha mẹ · Gia đình","que-huong":"Quê hương","lao-dong":"Lao động","tinh-yeu":"Tình yêu","thien-nhien":"Thiên nhiên","nhan-qua":"Nhân quả","doi-nhan":"Đối nhân xử thế"}; const themes=(e.themes||[]).map(t=>THEME[t]||t).join(", ");
   const meta=[
     e.melody?`<b>Làn điệu:</b> ${esc(e.melody)}`:"",
     e.artist?`<b>Nghệ sĩ / nguồn video:</b> ${esc(e.artist)}`:"",
@@ -121,14 +128,14 @@ function card(e){
     <p class="content" lang="vi">${esc(e.content_text||e.lyrics||"")}</p>
     ${e.content_en?`<p class="en" lang="en">${esc(e.content_en)}</p>`:""}
     ${e.note_vi?`<p class="note" lang="vi">${esc(e.note_vi)}${e.note_en?`<br><span lang="en">${esc(e.note_en)}</span>`:""}</p>`:""}
-    ${meta?`<p class="meta">${meta}</p>`:""}
+    ${meta?`<p class="meta">${meta}</p>`:""}${(e.variants&&e.variants.length)?`<p class="note"><b>Dị bản:</b><br>${e.variants.map(esc).join("<br>")}</p>`:""}${e.annotation_vi?`<p class="note">${esc(e.annotation_vi)}</p>`:""}
     ${flag}${vid}
   </article>`;
 }
 
 function render(){
-  const q=norm($("q").value.trim()),t=$("type").value,r=$("region").value;
-  const list=entries.filter(e=>(!t||e.type===t)&&(!r||e.region===r)&&(!q||norm([e.title,e.content_text,e.content_en,e.note_vi,e.note_en,e.melody,e.artist,(e.themes||[]).join(" "),e.region,e.sub_region].join(" ")).includes(q)));
+  const q=norm($("q").value.trim()),t=$("type").value,r=$("region").value,th=$("theme").value;
+  const list=entries.filter(e=>(!t||e.type===t)&&(!r||e.region===r)&&(!th||(e.themes||[]).includes(th))&&(!q||norm([e.title,e.content_text,e.content_en,e.note_vi,e.note_en,e.melody,e.artist,(e.themes||[]).join(" "),e.region,e.sub_region,e.annotation_vi,(e.variants||[]).join(" ")].join(" ")).includes(q)));
   $("cards").innerHTML=list.map(card).join("");
   $("empty").hidden=list.length>0;
   $("status").textContent=`Hiển thị ${list.length} / ${entries.length} mục`+(t?` · ${TYPE[t]}`:"")+(r?` · ${r}`:"")+(q?` · “${$("q").value.trim()}”`:"");
@@ -151,8 +158,8 @@ fetch("tuc-ngu-ca-dao-data.json?v="+Date.now(),{cache:"no-store"})
 })
 .catch(()=>{$("status").textContent="Không tải được dữ liệu.";$("error").hidden=false;});
 
-["q","type","region"].forEach(id=>$(id).addEventListener("input",render));
-$("reset").addEventListener("click",()=>{$("q").value="";$("type").value="";$("region").value="";render();$("q").focus();});
+["q","type","region","theme"].forEach(id=>$(id).addEventListener("input",render));
+$("reset").addEventListener("click",()=>{$("q").value="";$("type").value="";$("region").value="";$("theme").value="";render();$("q").focus();});
 document.addEventListener("click",ev=>{
   const b=ev.target.closest("[data-yt]"); if(!b)return;
   const f=document.createElement("iframe");
