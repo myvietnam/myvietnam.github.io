@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 698,
+  "count": 705,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4924,6 +4924,46 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-am-vinh-hung-lau-ai-tinh-ai",
+      "song": "Lâu Đài Tình Ái",
+      "singer": "Đàm Vĩnh Hưng",
+      "title": "Lâu Đài Tình Ái - Đàm Vĩnh Hưng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-am-vinh-hung-lau-ai-tinh-ai/%C4%90%C3%A0m%20V%C4%A9nh%20H%C6%B0ng%20-%20L%C3%A2u%20%C4%90%C3%A0i%20T%C3%ACnh%20%C3%81i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-am-vinh-hung-tinh-oi-xin-ngu-yen",
+      "song": "Tình Ơi Xin Ngủ Yên",
+      "singer": "Đàm Vĩnh Hưng",
+      "title": "Tình Ơi Xin Ngủ Yên - Đàm Vĩnh Hưng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-am-vinh-hung-tinh-oi-xin-ngu-yen/%C4%90%C3%A0m%20V%C4%A9nh%20H%C6%B0ng%20-%20T%C3%ACnh%20%C6%A0i%20Xin%20Ng%E1%BB%A7%20Y%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-an-truong-nang-san-truong",
+      "song": "Nắng Sân Trường",
+      "singer": "Đan Trường",
+      "title": "Nắng Sân Trường - Đan Trường (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-an-truong-nang-san-truong/%C4%90an%20Tr%C6%B0%E1%BB%9Dng%20-%20N%E1%BA%AFng%20S%C3%A2n%20Tr%C6%B0%E1%BB%9Dng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ong-nhi-guong",
+      "song": "Gương",
+      "singer": "Đông Nhi",
+      "title": "Gương - Đông Nhi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ong-nhi-guong/%C4%90%C3%B4ng%20Nhi%20-%20G%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ong-nhi-nhung-ngay-xuan-ruc-ro",
+      "song": "Những Ngày Xuân Rực Rỡ",
+      "singer": "Đông Nhi",
+      "title": "Những Ngày Xuân Rực Rỡ - Đông Nhi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ong-nhi-nhung-ngay-xuan-ruc-ro/%C4%90%C3%B4ng%20Nhi%20-%20Nh%E1%BB%AFng%20Ng%C3%A0y%20Xu%C3%A2n%20R%E1%BB%B1c%20R%E1%BB%A1%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-thien-trang-oi-bao-lau-khong-ang-so",
       "song": "Thiên Trang",
       "singer": "Đợi Bao Lâu Không Đáng Sợ",
@@ -5292,6 +5332,14 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-ung-hoang-phuc-nguoi-ta-noi",
+      "song": "Người Ta Nói",
+      "singer": "Ưng Hoàng Phúc",
+      "title": "Người Ta Nói - Ưng Hoàng Phúc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ung-hoang-phuc-nguoi-ta-noi/%C6%AFng%20Ho%C3%A0ng%20Ph%C3%BAc%20-%20NG%C6%AF%E1%BB%9CI%20TA%20N%C3%93I%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-uyen-linh-giac-mo-toi",
       "song": "Uyên Linh",
       "singer": "Giấc Mơ Tôi",
@@ -5553,6 +5601,14 @@
       "singer": "Tóc Em Chưa Úa Nắng Hè",
       "title": "Ý Lan - Tóc Em Chưa Úa Nắng Hè (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-y-lan-toc-em-chua-ua-nang-he/%C3%9D%20Lan%20-%20T%C3%B3c%20Em%20Ch%C6%B0a%20%C3%9Aa%20N%E1%BA%AFng%20H%C3%A8%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-y-lan-tuong-tu-4",
+      "song": "Tương Tư 4",
+      "singer": "Ý Lan",
+      "title": "Tương Tư 4 - Ý Lan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-y-lan-tuong-tu-4/%C3%9D%20Lan%20-%20T%C6%B0%C6%A1ng%20T%C6%B0%204%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
