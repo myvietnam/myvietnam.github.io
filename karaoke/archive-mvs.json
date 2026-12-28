@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 792,
+  "count": 803,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -924,6 +924,14 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-canh-thiep-dau-xuan-huong-lan",
+      "song": "Canh Thiep Dau Xuan",
+      "singer": "Huong Lan",
+      "title": "Canh Thiep Dau Xuan - Huong Lan (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-canh-thiep-dau-xuan-huong-lan/Canh%20Thiep%20Dau%20Xuan%20-%20Huong%20Lan%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-chan-tinh-hoai-lam",
       "song": "Chan Tinh",
       "singer": "",
@@ -1332,11 +1340,27 @@
       "added": "2026-12-12"
     },
     {
+      "id": "vn-karaoke-b500-tinh-nho-khanh-ly",
+      "song": "Tinh Nho",
+      "singer": "Khanh Ly",
+      "title": "Tinh Nho - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-nho-khanh-ly/Tinh%20Nho%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
       "id": "vn-karaoke-b500-tinh-thu-cua-linh-che-linh",
       "song": "Tinh Thu Cua Linh",
       "singer": "Che Linh",
       "title": "Tinh Thu Cua Linh - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-thu-cua-linh-che-linh/Tinh%20Thu%20Cua%20Linh%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-tinh-xa-khanh-ly",
+      "song": "Tinh Xa",
+      "singer": "Khanh Ly",
+      "title": "Tinh Xa - Khanh Ly (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-xa-khanh-ly/Tinh%20Xa%20-%20Khanh%20Ly%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
@@ -1385,6 +1409,14 @@
       "singer": "",
       "title": "Xot Xa (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-xot-xa-le-quyen/Xot%20Xa%20-%20Le%20Quyen%20%28Karaoke%29.mp4",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "vn-karaoke-b500-yeu-nguoi-nhu-the-do-che-linh",
+      "song": "Yeu Nguoi Nhu The Do",
+      "singer": "Che Linh",
+      "title": "Yeu Nguoi Nhu The Do - Che Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-yeu-nguoi-nhu-the-do-che-linh/Yeu%20Nguoi%20Nhu%20The%20Do%20-%20Che%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-12"
     },
     {
@@ -2953,6 +2985,14 @@
       "singer": "Che Linh",
       "title": "Bai Huong Ca Vo Tan - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bai-huong-ca-vo-tan-che-linh/Bai%20Huong%20Ca%20Vo%20Tan%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-bai-khong-ten-so-7-tuan-ngoc",
+      "song": "Bai Khong Ten So 7",
+      "singer": "Tuan Ngoc",
+      "title": "Bai Khong Ten So 7 - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bai-khong-ten-so-7-tuan-ngoc/Bai%20Khong%20Ten%20So%207%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
     {
@@ -5625,6 +5665,54 @@
       "singer": "Microwave",
       "title": "Quên - Microwave (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-microwave-quen/Microwave%20-%20Qu%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-minh-inh-moi-khi-em-ve",
+      "song": "Minh Đinh",
+      "singer": "Mỗi Khi Đêm Về",
+      "title": "Minh Đinh - Mỗi Khi Đêm Về (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-minh-inh-moi-khi-em-ve/Minh%20%C4%90inh%20-%20M%E1%BB%97i%20Khi%20%C4%90%C3%AAm%20V%E1%BB%81%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-minh-inh-thien-than-ve-gioi",
+      "song": "Minh Đinh",
+      "singer": "Thiên Thần Về Giời",
+      "title": "Minh Đinh - Thiên Thần Về Giời (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-minh-inh-thien-than-ve-gioi/Minh%20%C4%90inh%20-%20Thi%C3%AAn%20Th%E1%BA%A7n%20V%E1%BB%81%20Gi%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-minh-tuyet-giua-oi-minh",
+      "song": "Minh Tuyết",
+      "singer": "Giữa Đôi Mình",
+      "title": "Minh Tuyết - Giữa Đôi Mình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-minh-tuyet-giua-oi-minh/Minh%20Tuy%E1%BA%BFt%20-%20Gi%E1%BB%AFa%20%C4%90%C3%B4i%20M%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-mr-siro-khong-muon-yeu-lai-cang-say-am",
+      "song": "Mr. Siro",
+      "singer": "Không Muốn Yêu Lại Càng Say Đắm",
+      "title": "Mr. Siro - Không Muốn Yêu Lại Càng Say Đắm (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mr-siro-khong-muon-yeu-lai-cang-say-am/Mr.%20Siro%20-%20Kh%C3%B4ng%20Mu%E1%BB%91n%20Y%C3%AAu%20L%E1%BA%A1i%20C%C3%A0ng%20Say%20%C4%90%E1%BA%AFm%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-mr-siro-lang-le-ton-thuong",
+      "song": "Mr. Siro",
+      "singer": "Lặng Lẽ Tổn Thương",
+      "title": "Mr. Siro - Lặng Lẽ Tổn Thương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mr-siro-lang-le-ton-thuong/Mr.%20Siro%20-%20L%E1%BA%B7ng%20L%E1%BA%BD%20T%E1%BB%95n%20Th%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-mr-siro-mot-buoc-yeu-van-dam-au",
+      "song": "Mr. Siro",
+      "singer": "Một Bước Yêu Vạn Dặm Đau",
+      "title": "Mr. Siro - Một Bước Yêu Vạn Dặm Đau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mr-siro-mot-buoc-yeu-van-dam-au/Mr.%20Siro%20-%20M%E1%BB%99t%20B%C6%B0%E1%BB%9Bc%20Y%C3%AAu%20V%E1%BA%A1n%20D%E1%BA%B7m%20%C4%90au%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
