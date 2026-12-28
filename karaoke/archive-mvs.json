@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 667,
+  "count": 675,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5324,6 +5324,14 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-van-mai-huong-neu-nhu-anh-en",
+      "song": "Văn Mai Hương",
+      "singer": "Nếu Như Anh Đến",
+      "title": "Văn Mai Hương - Nếu Như Anh Đến (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-van-mai-huong-neu-nhu-anh-en/V%C4%83n%20Mai%20H%C6%B0%C6%A1ng%20-%20N%E1%BA%BFu%20Nh%C6%B0%20Anh%20%C4%90%E1%BA%BFn%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-ve-day-nghe-em-thu-phuong",
       "song": "Ve Day Nghe Em",
       "singer": "Thu Phuong",
@@ -5337,6 +5345,62 @@
       "singer": "My Linh",
       "title": "Ve Que - My Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ve-que-my-linh/Ve%20Que%20-%20My%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-co-gai-ngay-hom-qua",
+      "song": "Vũ Cát Tường",
+      "singer": "Cô Gái Ngày Hôm Qua",
+      "title": "Vũ Cát Tường - Cô Gái Ngày Hôm Qua (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-co-gai-ngay-hom-qua/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20C%C3%B4%20G%C3%A1i%20Ng%C3%A0y%20H%C3%B4m%20Qua%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-co-nguoi",
+      "song": "Vũ Cát Tường",
+      "singer": "Có Người",
+      "title": "Vũ Cát Tường - Có Người (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-co-nguoi/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20C%C3%B3%20Ng%C6%B0%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-goc-a-hinh",
+      "song": "Vũ Cát Tường",
+      "singer": "Góc Đa Hình",
+      "title": "Vũ Cát Tường - Góc Đa Hình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-goc-a-hinh/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20G%C3%B3c%20%C4%90a%20H%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-goc-ban-cong",
+      "song": "Vũ Cát Tường",
+      "singer": "Góc Ban Công",
+      "title": "Vũ Cát Tường - Góc Ban Công (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-goc-ban-cong/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20G%C3%B3c%20Ban%20C%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-hu-vo",
+      "song": "Vũ Cát Tường",
+      "singer": "Hư Vô",
+      "title": "Vũ Cát Tường - Hư Vô (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-hu-vo/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20H%C6%B0%20V%C3%B4%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-mo",
+      "song": "Vũ Cát Tường",
+      "singer": "Mơ",
+      "title": "Vũ Cát Tường - Mơ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-mo/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20M%C6%A1%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-vai-phut-truoc",
+      "song": "Vũ Cát Tường",
+      "singer": "Vài Phút Trước",
+      "title": "Vũ Cát Tường - Vài Phút Trước (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-vai-phut-truoc/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20V%C3%A0i%20Ph%C3%BAt%20Tr%C6%B0%E1%BB%9Bc%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     }
   ]
