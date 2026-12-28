@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 788,
+  "count": 792,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5588,11 +5588,43 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-mai-tien-dung-nguoi-nhu-anh",
+      "song": "Người Như Anh",
+      "singer": "Mai Tiến Dũng",
+      "title": "Người Như Anh - Mai Tiến Dũng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mai-tien-dung-nguoi-nhu-anh/Mai%20Ti%E1%BA%BFn%20D%C5%A9ng%20-%20Ng%C6%B0%E1%BB%9Di%20Nh%C6%B0%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-mai-tien-dung-vi-sao-khong-the",
+      "song": "Vì Sao Không Thể",
+      "singer": "Mai Tiến Dũng",
+      "title": "Vì Sao Không Thể - Mai Tiến Dũng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mai-tien-dung-vi-sao-khong-the/Mai%20Ti%E1%BA%BFn%20D%C5%A9ng%20-%20V%C3%AC%20Sao%20Kh%C3%B4ng%20Th%E1%BB%83%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-mai-tien-dung-yeu-nhu-ngay-yeu-cuoi",
+      "song": "Yêu Như Ngày Yêu Cuối",
+      "singer": "Mai Tiến Dũng",
+      "title": "Yêu Như Ngày Yêu Cuối - Mai Tiến Dũng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-mai-tien-dung-yeu-nhu-ngay-yeu-cuoi/Mai%20Ti%E1%BA%BFn%20D%C5%A9ng%20-%20Y%C3%AAu%20Nh%C6%B0%20Ng%C3%A0y%20Y%C3%AAu%20Cu%E1%BB%91i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-mck-ao-cua-anh-vua",
       "song": "MCK",
       "singer": "Đao Của Anh Vừa",
       "title": "MCK - Đao Của Anh Vừa (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-mck-ao-cua-anh-vua/MCK%20-%20%C4%90ao%20C%E1%BB%A7a%20Anh%20V%E1%BB%ABa%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-microwave-quen",
+      "song": "Quên",
+      "singer": "Microwave",
+      "title": "Quên - Microwave (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-microwave-quen/Microwave%20-%20Qu%C3%AAn%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
