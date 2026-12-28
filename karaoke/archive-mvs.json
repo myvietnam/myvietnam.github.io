@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 675,
+  "count": 683,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5401,6 +5401,70 @@
       "singer": "Vài Phút Trước",
       "title": "Vũ Cát Tường - Vài Phút Trước (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-vai-phut-truoc/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20V%C3%A0i%20Ph%C3%BAt%20Tr%C6%B0%E1%BB%9Bc%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-vet-mua",
+      "song": "Vũ Cát Tường",
+      "singer": "Vết Mưa",
+      "title": "Vũ Cát Tường - Vết Mưa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-vet-mua/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20V%E1%BA%BFt%20M%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-vo-cuc",
+      "song": "Vũ Cát Tường",
+      "singer": "Vô Cực",
+      "title": "Vũ Cát Tường - Vô Cực (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-vo-cuc/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20V%C3%B4%20C%E1%BB%B1c%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-vo-vi",
+      "song": "Vũ Cát Tường",
+      "singer": "Vô Vi",
+      "title": "Vũ Cát Tường - Vô Vi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-vo-vi/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20V%C3%B4%20Vi%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-cat-tuong-yeu-xa",
+      "song": "Vũ Cát Tường",
+      "singer": "Yêu Xa",
+      "title": "Vũ Cát Tường - Yêu Xa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-cat-tuong-yeu-xa/V%C5%A9%20C%C3%A1t%20T%C6%B0%E1%BB%9Dng%20-%20Y%C3%AAu%20Xa%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-chuyen-nhung-nguoi-yeu-xa",
+      "song": "Vũ.",
+      "singer": "Chuyện những người yêu xa",
+      "title": "Vũ. - Chuyện những người yêu xa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-chuyen-nhung-nguoi-yeu-xa/V%C5%A9.%20-%20Chuy%E1%BB%87n%20nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20y%C3%AAu%20xa%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-danh-het-xuan-thi-e-cho-nhau",
+      "song": "Vũ.",
+      "singer": "Dành Hết Xuân Thì Để Chờ Nhau",
+      "title": "Vũ. - Dành Hết Xuân Thì Để Chờ Nhau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-danh-het-xuan-thi-e-cho-nhau/V%C5%A9.%20-%20D%C3%A0nh%20H%E1%BA%BFt%20Xu%C3%A2n%20Th%C3%AC%20%C4%90%E1%BB%83%20Ch%E1%BB%9D%20Nhau%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-nhung-loi-hua-bo-quen",
+      "song": "Vũ.",
+      "singer": "Những Lời Hứa Bỏ Quên",
+      "title": "Vũ. - Những Lời Hứa Bỏ Quên (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-nhung-loi-hua-bo-quen/V%C5%A9.%20-%20Nh%E1%BB%AFng%20L%E1%BB%9Di%20H%E1%BB%A9a%20B%E1%BB%8F%20Qu%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-wake-me-up-before-you-go-go-wham",
+      "song": "Wake Me Up Before You Go-Go",
+      "singer": "Wham",
+      "title": "Wake Me Up Before You Go-Go - Wham (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-wake-me-up-before-you-go-go-wham/Wake%20Me%20Up%20Before%20You%20Go-Go%20-%20Wham%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     }
   ]
