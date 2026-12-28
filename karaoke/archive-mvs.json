@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 660,
+  "count": 667,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5281,6 +5281,62 @@
       "singer": "Giấc Mơ Tôi",
       "title": "Uyên Linh - Giấc Mơ Tôi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-uyen-linh-giac-mo-toi/Uy%C3%AAn%20Linh%20-%20Gi%E1%BA%A5c%20M%C6%A1%20T%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-uyen-linh-khoang-lang-mua-ong",
+      "song": "Uyên Linh",
+      "singer": "Khoảng lặng mùa đông",
+      "title": "Uyên Linh - Khoảng lặng mùa đông (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-uyen-linh-khoang-lang-mua-ong/Uy%C3%AAn%20Linh%20-%20Kho%E1%BA%A3ng%20l%E1%BA%B7ng%20m%C3%B9a%20%C4%91%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-uyen-linh-mua-ong-chua-bao-gio-toi",
+      "song": "Uyên Linh",
+      "singer": "Mùa Đông Chưa Bao Giờ Tới",
+      "title": "Uyên Linh - Mùa Đông Chưa Bao Giờ Tới (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-uyen-linh-mua-ong-chua-bao-gio-toi/Uy%C3%AAn%20Linh%20-%20M%C3%B9a%20%C4%90%C3%B4ng%20Ch%C6%B0a%20Bao%20Gi%E1%BB%9D%20T%E1%BB%9Bi%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-van-mai-huong-cau-hon",
+      "song": "Văn Mai Hương",
+      "singer": "Cầu Hôn",
+      "title": "Văn Mai Hương - Cầu Hôn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-van-mai-huong-cau-hon/V%C4%83n%20Mai%20H%C6%B0%C6%A1ng%20-%20C%E1%BA%A7u%20H%C3%B4n%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-van-mai-huong-huong",
+      "song": "Văn Mai Hương",
+      "singer": "Hương",
+      "title": "Văn Mai Hương - Hương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-van-mai-huong-huong/V%C4%83n%20Mai%20H%C6%B0%C6%A1ng%20-%20H%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-van-mai-huong-mai-ay-em-thuong-mot-chang-trai",
+      "song": "Văn Mai Hương",
+      "singer": "Mai Đây Em Thương Một Chàng Trai",
+      "title": "Văn Mai Hương - Mai Đây Em Thương Một Chàng Trai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-van-mai-huong-mai-ay-em-thuong-mot-chang-trai/V%C4%83n%20Mai%20H%C6%B0%C6%A1ng%20-%20Mai%20%C4%90%C3%A2y%20Em%20Th%C6%B0%C6%A1ng%20M%E1%BB%99t%20Ch%C3%A0ng%20Trai%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ve-day-nghe-em-thu-phuong",
+      "song": "Ve Day Nghe Em",
+      "singer": "Thu Phuong",
+      "title": "Ve Day Nghe Em - Thu Phuong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ve-day-nghe-em-thu-phuong/Ve%20Day%20Nghe%20Em%20-%20Thu%20Phuong%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ve-que-my-linh",
+      "song": "Ve Que",
+      "singer": "My Linh",
+      "title": "Ve Que - My Linh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ve-que-my-linh/Ve%20Que%20-%20My%20Linh%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     }
   ]
