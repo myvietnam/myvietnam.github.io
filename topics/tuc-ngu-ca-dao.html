@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tục ngữ · Ca dao · Dân ca Việt Nam — Vietnam Culture</title>
-<meta name="description" content="83 mục tục ngữ, ca dao và dân ca Việt Nam song ngữ, tìm kiếm và lọc theo thể loại, vùng miền, kèm video.">
+<meta name="description" content="1.452 mục tục ngữ, ca dao và dân ca Việt Nam song ngữ, tìm kiếm và lọc theo thể loại, vùng miền, kèm video.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
@@ -75,7 +75,7 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 <p class="eyebrow">13 · Văn học dân gian</p>
 <h1>Tục ngữ · Ca dao · Dân ca</h1>
 <p class="lede">Những câu nói, vần thơ và làn điệu đi cùng đời sống Việt — đạo lý làng quê, tình yêu, lao động và nỗi nhớ quê hương, trình bày song ngữ Việt–Anh.</p>
-<p class="hero-actions"><a class="btn btn-primary" href="#results">Khám phá 83 mục</a><a class="btn btn-ghost" href="../books.html">Xem sách nguồn</a></p>
+<p class="hero-actions"><a class="btn btn-primary" href="#results">Khám phá 1.452 mục</a><a class="btn btn-ghost" href="../books.html">Xem sách nguồn</a></p>
 <ul class="stats" id="stats" aria-label="Thống kê bộ sưu tập"></ul>
 </div>
 <img src="../assets/covers/tuc-ngu-ca-dao-dan-ca-viet-nam.jpg" alt="Bìa sách Tục ngữ ca dao dân ca Việt Nam" onerror="this.remove()">
@@ -100,7 +100,7 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 </section>
 
 <section class="wrap" id="results" tabindex="-1">
-<div class="cards" id="cards"></div>
+<div class="cards" id="cards"></div><p style="text-align:center;margin:1.5rem 0"><button type="button" id="more" class="btn btn-primary">Xem thêm</button></p>
 <div class="empty" id="empty" hidden>Không có mục nào khớp. Hãy thử từ khóa ngắn hơn hoặc xóa bộ lọc.</div>
 <div class="error" id="error" hidden>Không tải được dữ liệu. Vui lòng tải lại trang.</div>
 </section>
@@ -108,7 +108,7 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 <script>
 const TYPE={tuc_ngu:"Tục ngữ",ca_dao:"Ca dao",dan_ca:"Dân ca"};
 const $=id=>document.getElementById(id);
-let entries=[];
+let entries=[]; let shown=60; let currentList=[];
 const norm=s=>(s||"").toString().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase();
 const esc=s=>(s??"").toString().replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -118,7 +118,8 @@ function card(e){
     e.melody?`<b>Làn điệu:</b> ${esc(e.melody)}`:"",
     e.artist?`<b>Nghệ sĩ / nguồn video:</b> ${esc(e.artist)}`:"",
     themes?`<b>Chủ đề:</b> ${esc(themes)}`:"",
-    e.sub_region?`<b>Địa phương:</b> ${esc(e.sub_region)}`:""
+    e.sub_region?`<b>Địa phương:</b> ${esc(e.sub_region)}`:"",
+    e.source_url?`<b>Nguồn:</b> <a href="${esc(e.source_url)}" rel="noopener">${esc(e.source_book||"Nguồn")}</a>`:(e.source_book?`<b>Nguồn:</b> ${esc(e.source_book)}`:"")
   ].filter(Boolean).join("<br>");
   const flag="";
   const vid=/^[A-Za-z0-9_-]{11}$/.test(e.youtube_id||"")
@@ -137,9 +138,12 @@ function card(e){
 function render(){
   const q=norm($("q").value.trim()),t=$("type").value,r=$("region").value,th=$("theme").value;
   const list=entries.filter(e=>(!t||e.type===t)&&(!r||e.region===r)&&(!th||(e.themes||[]).includes(th))&&(!q||norm([e.title,e.content_text,e.content_en,e.note_vi,e.note_en,e.melody,e.artist,(e.themes||[]).join(" "),e.region,e.sub_region,e.annotation_vi,(e.variants||[]).join(" ")].join(" ")).includes(q)));
-  $("cards").innerHTML=list.map(card).join("");
+  currentList=list;
+  $("cards").innerHTML=list.slice(0,shown).map(card).join("");
+  $("more").hidden=shown>=list.length;
+  $("more").textContent=`Xem thêm (${Math.min(shown,list.length)} / ${list.length})`;
   $("empty").hidden=list.length>0;
-  $("status").textContent=`Hiển thị ${list.length} / ${entries.length} mục`+(t?` · ${TYPE[t]}`:"")+(r?` · ${r}`:"")+(q?` · “${$("q").value.trim()}”`:"");
+  $("status").textContent=`Hiển thị ${Math.min(shown,list.length)} / ${list.length} mục khớp · tổng ${entries.length} mục`+(t?` · ${TYPE[t]}`:"")+(r?` · ${r}`:"")+(q?` · “${$("q").value.trim()}”`:"");
 }
 
 fetch("tuc-ngu-ca-dao-data.json?v="+Date.now(),{cache:"no-store"})
@@ -159,8 +163,9 @@ fetch("tuc-ngu-ca-dao-data.json?v="+Date.now(),{cache:"no-store"})
 })
 .catch(()=>{$("status").textContent="Không tải được dữ liệu.";$("error").hidden=false;});
 
-["q","type","region","theme"].forEach(id=>$(id).addEventListener("input",render));
-$("reset").addEventListener("click",()=>{$("q").value="";$("type").value="";$("region").value="";$("theme").value="";render();$("q").focus();});
+["q","type","region","theme"].forEach(id=>$(id).addEventListener("input",()=>{shown=60;render();}));
+$("more").addEventListener("click",()=>{shown+=60;render();});
+$("reset").addEventListener("click",()=>{shown=60;$("q").value="";$("type").value="";$("region").value="";$("theme").value="";render();$("q").focus();});
 document.addEventListener("click",ev=>{
   const b=ev.target.closest("[data-yt]"); if(!b)return;
   const f=document.createElement("iframe");
