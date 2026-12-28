@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 768,
+  "count": 779,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -1452,11 +1452,27 @@
       "added": "2026-12-13"
     },
     {
+      "id": "vn-karaoke-b500-dem-dong-le-thu",
+      "song": "Dem Dong",
+      "singer": "Le Thu",
+      "title": "Dem Dong - Le Thu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dem-dong-le-thu/Dem%20Dong%20-%20Le%20Thu%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
       "id": "vn-karaoke-b500-duong-tim-bang-lang-thien-quang",
       "song": "Duong Tim Bang Lang",
       "singer": "",
       "title": "Duong Tim Bang Lang (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-duong-tim-bang-lang-thien-quang/Duong%20Tim%20Bang%20Lang%20-%20Thien%20Quang%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-em-den-tham-anh-dem-30-tuan-ngoc",
+      "song": "Em Den Tham Anh Dem 30",
+      "singer": "Tuan Ngoc",
+      "title": "Em Den Tham Anh Dem 30 - Tuan Ngoc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-em-den-tham-anh-dem-30-tuan-ngoc/Em%20Den%20Tham%20Anh%20Dem%2030%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
@@ -1497,6 +1513,14 @@
       "singer": "",
       "title": "Long Me 2 (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-long-me-2-ngoc-son/Long%20Me%202%20-%20Ngoc%20Son%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-nhung-loi-nay-cho-em-thuy-ha",
+      "song": "Nhung Loi Nay Cho Em",
+      "singer": "",
+      "title": "Nhung Loi Nay Cho Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhung-loi-nay-cho-em-thuy-ha/Nhung%20Loi%20Nay%20Cho%20Em%20-%20Thuy%20Ha%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
@@ -1545,6 +1569,14 @@
       "singer": "",
       "title": "Tinh Ta Bien Bac Dong Xanh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tinh-ta-bien-bac-dong-xanh-tan-nhan/Tinh%20Ta%20Bien%20Bac%20Dong%20Xanh%20-%20Tan%20Nhan%20%28Karaoke%29.mp4",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "vn-karaoke-b500-truong-chi-thai-thanh",
+      "song": "Truong Chi",
+      "singer": "Thai Thanh",
+      "title": "Truong Chi - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-truong-chi-thai-thanh/Truong%20Chi%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
       "added": "2026-12-13"
     },
     {
@@ -1633,6 +1665,14 @@
       "singer": "Duy Khanh",
       "title": "Ai Ra Xu Hue - Duy Khanh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ai-ra-xu-hue-duy-khanh/Ai%20Ra%20Xu%20Hue%20-%20Duy%20Khanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "vn-karaoke-b500-ao-anh-le-thu",
+      "song": "Ao Anh",
+      "singer": "Le Thu",
+      "title": "Ao Anh - Le Thu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ao-anh-le-thu/Ao%20Anh%20-%20Le%20Thu%20%28Karaoke%29.mp4",
       "added": "2026-12-14"
     },
     {
@@ -5433,6 +5473,54 @@
       "singer": "Như Ngày Đó",
       "title": "Khói - Như Ngày Đó (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-khoi-nhu-ngay-o/Kh%C3%B3i%20-%20Nh%C6%B0%20Ng%C3%A0y%20%C4%90%C3%B3%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-khoi-thien-uong",
+      "song": "Khói",
+      "singer": "Thiên Đường",
+      "title": "Khói - Thiên Đường (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-khoi-thien-uong/Kh%C3%B3i%20-%20Thi%C3%AAn%20%C4%90%C6%B0%E1%BB%9Dng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-l-minh-buc-tuong-ngan-cach-hai-ta",
+      "song": "L Minh",
+      "singer": "Bức Tường Ngăn Cách Hai Ta",
+      "title": "L Minh - Bức Tường Ngăn Cách Hai Ta (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-l-minh-buc-tuong-ngan-cach-hai-ta/L%20Minh%20-%20B%E1%BB%A9c%20T%C6%B0%E1%BB%9Dng%20Ng%C4%83n%20C%C3%A1ch%20Hai%20Ta%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-lan-nha-moi-ngay-toi-chon-mot-niem-vui",
+      "song": "Lân Nhã",
+      "singer": "Mỗi Ngày Tôi Chọn Một Niềm Vui",
+      "title": "Lân Nhã - Mỗi Ngày Tôi Chọn Một Niềm Vui (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-lan-nha-moi-ngay-toi-chon-mot-niem-vui/L%C3%A2n%20Nh%C3%A3%20-%20M%E1%BB%97i%20Ng%C3%A0y%20T%C3%B4i%20Ch%E1%BB%8Dn%20M%E1%BB%99t%20Ni%E1%BB%81m%20Vui%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-long-cao-em-cua-anh-ung-cua-ai",
+      "song": "Long Cao",
+      "singer": "EM CỦA ANH ĐỪNG CỦA AI",
+      "title": "Long Cao - EM CỦA ANH ĐỪNG CỦA AI (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-long-cao-em-cua-anh-ung-cua-ai/Long%20Cao%20-%20EM%20C%E1%BB%A6A%20ANH%20%C4%90%E1%BB%AANG%20C%E1%BB%A6A%20AI%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-low-g-nhieu-hon",
+      "song": "Low G",
+      "singer": "Nhiều Hơn",
+      "title": "Low G - Nhiều Hơn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-low-g-nhieu-hon/Low%20G%20-%20Nhi%E1%BB%81u%20H%C6%A1n%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-lyly-anh-ung-i",
+      "song": "Lyly",
+      "singer": "Anh Đừng Đi",
+      "title": "Lyly - Anh Đừng Đi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-lyly-anh-ung-i/Lyly%20-%20Anh%20%C4%90%E1%BB%ABng%20%C4%90i%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
