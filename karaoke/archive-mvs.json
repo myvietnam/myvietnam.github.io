@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 738,
+  "count": 740,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -193,6 +193,14 @@
       "singer": "Le Trinh",
       "title": "Khuya nay anh di roi - Le Trinh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-wb-khuya-nay-anh-di-roi-le-trinh/Khuya%20nay%20anh%20di%20roi%20-%20Le%20Trinh%20%28Karaoke%29.mp4",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vn-karaoke-wb-mien-trung-thuong-nho-van-khanh",
+      "song": "Mien Trung thuong nho",
+      "singer": "Van Khanh",
+      "title": "Mien Trung thuong nho - Van Khanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-wb-mien-trung-thuong-nho-van-khanh/Mien%20Trung%20thuong%20nho%20-%20Van%20Khanh%20%28Karaoke%29.mp4",
       "added": "2026-12-10"
     },
     {
@@ -5193,6 +5201,14 @@
       "singer": "Anh Cứ Đi Đi",
       "title": "Hari Won - Anh Cứ Đi Đi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hari-won-anh-cu-i-i/Hari%20Won%20-%20Anh%20C%E1%BB%A9%20%C4%90i%20%C4%90i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-hari-won-anh-hieu-khong",
+      "song": "Hari Won",
+      "singer": "Anh Hiểu Không",
+      "title": "Hari Won - Anh Hiểu Không (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hari-won-anh-hieu-khong/Hari%20Won%20-%20Anh%20Hi%E1%BB%83u%20Kh%C3%B4ng%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
