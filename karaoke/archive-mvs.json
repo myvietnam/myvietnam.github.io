@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 605,
+  "count": 613,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -4812,6 +4812,14 @@
       "added": "2026-12-27"
     },
     {
+      "id": "vn-karaoke-b500-sugar-sugar-the-archies",
+      "song": "Sugar Sugar",
+      "singer": "The Archies",
+      "title": "Sugar Sugar - The Archies (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-sugar-sugar-the-archies/Sugar%20Sugar%20-%20The%20Archies%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
       "id": "vn-karaoke-b500-suong-lanh-chieu-dong-che-linh",
       "song": "Suong Lanh Chieu Dong",
       "singer": "Che Linh",
@@ -4841,6 +4849,62 @@
       "singer": "Eurythmics",
       "title": "Sweet Dreams Are Made of This - Eurythmics (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-sweet-dreams-are-made-of-this-eurythmics/Sweet%20Dreams%20Are%20Made%20of%20This%20-%20Eurythmics%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-thanh-thuy-ngan-cach",
+      "song": "Thanh Thúy",
+      "singer": "Ngăn Cách",
+      "title": "Thanh Thúy - Ngăn Cách (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thanh-thuy-ngan-cach/Thanh%20Th%C3%BAy%20-%20Ng%C4%83n%20C%C3%A1ch%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-thanh-tuyen-hoa-van-no-tren-uong-que-huong",
+      "song": "Thanh Tuyền",
+      "singer": "Hoa vẫn nở trên đường quê hương",
+      "title": "Thanh Tuyền - Hoa vẫn nở trên đường quê hương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thanh-tuyen-hoa-van-no-tren-uong-que-huong/Thanh%20Tuy%E1%BB%81n%20-%20Hoa%20v%E1%BA%ABn%20n%E1%BB%9F%20tr%C3%AAn%20%C4%91%C6%B0%E1%BB%9Dng%20qu%C3%AA%20h%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-the-final-countdown-europe",
+      "song": "The Final Countdown",
+      "singer": "Europe",
+      "title": "The Final Countdown - Europe (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-the-final-countdown-europe/The%20Final%20Countdown%20-%20Europe%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-the-scientist-coldplay",
+      "song": "The Scientist",
+      "singer": "Coldplay",
+      "title": "The Scientist - Coldplay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-the-scientist-coldplay/The%20Scientist%20-%20Coldplay%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-the-way-we-were-barbra-streisand",
+      "song": "The Way We Were",
+      "singer": "Barbra Streisand",
+      "title": "The Way We Were - Barbra Streisand (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-the-way-we-were-barbra-streisand/The%20Way%20We%20Were%20-%20Barbra%20Streisand%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-these-boots-are-made-for-walkin-nancy-sinatra",
+      "song": "These Boots Are Made for Walkin",
+      "singer": "Nancy Sinatra",
+      "title": "These Boots Are Made for Walkin - Nancy Sinatra (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-these-boots-are-made-for-walkin-nancy-sinatra/These%20Boots%20Are%20Made%20for%20Walkin%20-%20Nancy%20Sinatra%20%28Karaoke%29.mp4",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "vn-karaoke-b500-they-long-to-be-close-to-you-the-carpenters",
+      "song": "They Long to Be Close to You",
+      "singer": "The Carpenters",
+      "title": "They Long to Be Close to You - The Carpenters (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-they-long-to-be-close-to-you-the-carpenters/They%20Long%20to%20Be%20Close%20to%20You%20-%20The%20Carpenters%20%28Karaoke%29.mp4",
       "added": "2026-12-27"
     }
   ]
