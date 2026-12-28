@@ -1,1936 +1,1916 @@
 {
- "theme": "Tục ngữ · Ca dao · Dân ca Việt Nam",
- "source_book": {
-  "title": "Tục ngữ ca dao dân ca Việt Nam",
-  "author": "Vũ Ngọc Phan",
-  "publisher": "Nhà xuất bản Văn Học",
-  "first_published": 1956,
-  "pages": 590,
-  "archive_id": "tuc-ngu-ca-dao-dan-ca-viet-nam",
-  "pdf": "https://archive.org/download/tuc-ngu-ca-dao-dan-ca-viet-nam/tuc-ngu-ca-dao-dan-ca-viet-nam.pdf",
-  "text_layer": "scan only, no embedded text; full OCR extraction pending",
-  "tve4u_note": "digitized split volumes on TVE-4U per Henry source note"
- },
- "dan_ca_book": {
-  "title": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến",
-  "publisher": "NXB Âm nhạc",
-  "year": 2006,
-  "pages": 143,
-  "archive": "https://archive.org/details/stk.dancavnnhunglandieuphobien",
-  "regions": [
-   "vùng núi phía Bắc",
-   "đồng bằng Bắc Bộ",
-   "Trung Bộ",
-   "Tây Nguyên",
-   "Khơ Me Nam Bộ"
+  "theme": "Tục ngữ · Ca dao · Dân ca Việt Nam",
+  "source_book": {
+    "title": "Tục ngữ ca dao dân ca Việt Nam",
+    "author": "Vũ Ngọc Phan",
+    "publisher": "Nhà xuất bản Văn Học",
+    "first_published": 1956,
+    "pages": 590,
+    "archive_id": "tuc-ngu-ca-dao-dan-ca-viet-nam",
+    "pdf": "https://archive.org/download/tuc-ngu-ca-dao-dan-ca-viet-nam/tuc-ngu-ca-dao-dan-ca-viet-nam.pdf",
+    "text_layer": "scan only, no embedded text; full OCR extraction pending",
+    "tve4u_note": "digitized split volumes on TVE-4U per Henry source note"
+  },
+  "dan_ca_book": {
+    "title": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến",
+    "publisher": "NXB Âm nhạc",
+    "year": 2006,
+    "pages": 143,
+    "archive": "https://archive.org/details/stk.dancavnnhunglandieuphobien",
+    "regions": [
+      "vùng núi phía Bắc",
+      "đồng bằng Bắc Bộ",
+      "Trung Bộ",
+      "Tây Nguyên",
+      "Khơ Me Nam Bộ"
+    ]
+  },
+  "categories": [
+    {
+      "slug": "nhan-qua",
+      "vi": "Nhân quả · Tùy duyên",
+      "en": "Cause and effect · Letting things be"
+    },
+    {
+      "slug": "doi-nhan",
+      "vi": "Đối nhân xử thế",
+      "en": "How to treat people"
+    },
+    {
+      "slug": "gia-dinh",
+      "vi": "Cha mẹ · Gia đình",
+      "en": "Parents · Family"
+    },
+    {
+      "slug": "que-huong",
+      "vi": "Quê hương · Đất nước",
+      "en": "Homeland"
+    },
+    {
+      "slug": "lao-dong",
+      "vi": "Lao động · Mùa vụ",
+      "en": "Work · The farming year"
+    },
+    {
+      "slug": "tinh-yeu",
+      "vi": "Tình yêu · Vợ chồng",
+      "en": "Love · Marriage"
+    },
+    {
+      "slug": "thien-nhien",
+      "vi": "Thiên nhiên · Thời tiết",
+      "en": "Nature · Weather"
+    },
+    {
+      "slug": "gia-dinh-hieu-dao",
+      "vi": "Gia đình · Hiếu đạo",
+      "en": "Family · Filial piety"
+    },
+    {
+      "slug": "hoc-tap-y-chi",
+      "vi": "Học tập · Ý chí",
+      "en": "Learning · Perseverance"
+    },
+    {
+      "slug": "que-huong-thien-nhien",
+      "vi": "Quê hương · Thiên nhiên",
+      "en": "Homeland · Nature"
+    },
+    {
+      "slug": "ung-xu-dao-ly",
+      "vi": "Ứng xử · Đạo lý",
+      "en": "Conduct · Ethics"
+    }
+  ],
+  "entries": [
+    {
+      "id": "cd-01",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "nhan-qua"
+      ],
+      "title": "Gieo nhân nào, gặt quả nấy.",
+      "content_text": "Gieo nhân nào, gặt quả nấy.",
+      "content_en": "As you sow, so shall you reap.",
+      "note_vi": "Hành động hôm nay là hạt giống của kết quả ngày mai.",
+      "note_en": "Today's actions are the seeds of tomorrow's results.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Gieo nhân nào, gặt quả nấy.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-02",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "nhan-qua"
+      ],
+      "title": "Ở hiền gặp lành, ở ác gặp dữ.",
+      "content_text": "Ở hiền gặp lành, ở ác gặp dữ.",
+      "content_en": "Live kindly and meet kindness; live cruelly and meet harm.",
+      "note_vi": "Đạo lý căn bản nhất của làng quê Việt: thiện ác đều có hồi đáp.",
+      "note_en": "The village ethic in one line: good and ill both come back.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Ở hiền gặp lành, ở ác gặp dữ.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-03",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "nhan-qua"
+      ],
+      "title": "Gieo gió gặt bão.",
+      "content_text": "Gieo gió gặt bão.",
+      "content_en": "Sow the wind, reap the storm.",
+      "note_vi": "Gây họa nhỏ có thể chuốc lấy hậu quả lớn hơn nhiều.",
+      "note_en": "A small harm sown can return as a far greater storm.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Gieo gió gặt bão.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-04",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "nhan-qua"
+      ],
+      "title": "Cây xanh thì lá cũng xanh,",
+      "content_text": "Cây xanh thì lá cũng xanh, / Tu nhân tích đức để dành cho con.",
+      "content_en": "Green tree, green leaves — / cultivate virtue and save it for your children.",
+      "note_vi": "Phúc đức của cha mẹ là gia tài để lại cho con cháu.",
+      "note_en": "Parents' virtue is the inheritance they leave their children.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Cây xanh thì lá cũng xanh, / Tu nhân tích đức để dành cho con.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-05",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "nhan-qua"
+      ],
+      "title": "Có duyên ngàn dặm cũng đến tìm,",
+      "content_text": "Có duyên ngàn dặm cũng đến tìm, / Không duyên gặp hoài cũng chẳng quen.",
+      "content_en": "With fate, a thousand miles still finds you; / without it, daily meetings mean nothing.",
+      "note_vi": "Chữ duyên trong ca dao: gặp gỡ không chỉ do cố gắng mà còn do cơ duyên.",
+      "note_en": "Duyên — affinity — decides meetings as much as effort does.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Có duyên ngàn dặm cũng đến tìm, / Không duyên gặp hoài cũng chẳng quen.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-06",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "nhan-qua"
+      ],
+      "title": "Đời cha ăn mặn, đời con khát nước.",
+      "content_text": "Đời cha ăn mặn, đời con khát nước.",
+      "content_en": "The father eats salt; the son thirsts.",
+      "note_vi": "Việc làm của thế hệ trước để lại hệ quả cho thế hệ sau.",
+      "note_en": "One generation's deeds leave consequences for the next.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Đời cha ăn mặn, đời con khát nước.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-07",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "doi-nhan",
+        "ung-xu-dao-ly"
+      ],
+      "title": "Lá lành đùm lá rách.",
+      "content_text": "Lá lành đùm lá rách.",
+      "content_en": "The whole leaf wraps the torn leaf.",
+      "note_vi": "Người khá giả đùm bọc người khó khăn — tinh thần tương thân tương ái.",
+      "note_en": "Those who have enough shelter those who do not.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Lá lành đùm lá rách.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-08",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "doi-nhan",
+        "ung-xu-dao-ly"
+      ],
+      "title": "Bầu ơi thương lấy bí cùng,",
+      "content_text": "Bầu ơi thương lấy bí cùng, / Tuy rằng khác giống nhưng chung một giàn.",
+      "content_en": "Oh gourd, love the pumpkin — / different kinds, but sharing one trellis.",
+      "note_vi": "Khác nhau vẫn chung một mái nhà, một cộng đồng.",
+      "note_en": "Different, yet under one roof and one community.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Bầu ơi thương lấy bí cùng, / Tuy rằng khác giống nhưng chung một giàn.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-09",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "doi-nhan",
+        "ung-xu-dao-ly"
+      ],
+      "title": "Lời nói chẳng mất tiền mua,",
+      "content_text": "Lời nói chẳng mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau.",
+      "content_en": "Words cost nothing to buy, / so choose them to keep hearts at ease.",
+      "note_vi": "Nói năng khéo léo giữ hòa khí mà không tốn gì.",
+      "note_en": "Gentle speech keeps harmony and costs nothing.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Lời nói chẳng mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [
+        "Lời nói không mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau."
+      ],
+      "annotation_vi": "Chú giải: nghịch lý “không mất tiền” nhưng lời nói có sức nặng xã hội; gần nghĩa: “Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.”"
+    },
+    {
+      "id": "cd-10",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "doi-nhan",
+        "ung-xu-dao-ly"
+      ],
+      "title": "Một điều nhịn, chín điều lành.",
+      "content_text": "Một điều nhịn, chín điều lành.",
+      "content_en": "One moment of yielding, nine of peace.",
+      "note_vi": "Nhường nhịn một chút tránh được nhiều xung đột.",
+      "note_en": "Yield a little, and many quarrels never happen.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Một điều nhịn, chín điều lành.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-11",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "doi-nhan",
+        "ung-xu-dao-ly"
+      ],
+      "title": "Ăn quả nhớ kẻ trồng cây.",
+      "content_text": "Ăn quả nhớ kẻ trồng cây.",
+      "content_en": "Eating the fruit, remember who planted the tree.",
+      "note_vi": "Lòng biết ơn với người đi trước, người làm nên thành quả.",
+      "note_en": "Gratitude to those whose work made the harvest.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Ăn quả nhớ kẻ trồng cây.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-12",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "doi-nhan",
+        "hoc-tap-y-chi"
+      ],
+      "title": "Gần mực thì đen, gần đèn thì sáng.",
+      "content_text": "Gần mực thì đen, gần đèn thì sáng.",
+      "content_en": "Near ink you darken; near the lamp you brighten.",
+      "note_vi": "Môi trường và bạn bè ảnh hưởng sâu sắc đến con người.",
+      "note_en": "Company and surroundings shape who we become.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Gần mực thì đen, gần đèn thì sáng.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-13",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh",
+        "gia-dinh-hieu-dao"
+      ],
+      "title": "Công cha như núi Thái Sơn,",
+      "content_text": "Công cha như núi Thái Sơn, / Nghĩa mẹ như nước trong nguồn chảy ra.",
+      "content_en": "A father's merit is Mount Thái Sơn, / a mother's love, water flowing from the source.",
+      "note_vi": "Ơn cha mẹ lớn như núi cao, sâu như nguồn nước không cạn.",
+      "note_en": "Parents' care: high as a mountain, endless as a spring.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Công cha như núi Thái Sơn, / Nghĩa mẹ như nước trong nguồn chảy ra.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [
+        "Công cha như núi ngất trời, / Nghĩa mẹ như nước ở ngoài biển Đông.",
+        "Nghĩa mẹ như nước ngời ngời chảy ra (dị bản câu 2, lưu hành truyền miệng)."
+      ],
+      "annotation_vi": "Chú giải: núi Thái Sơn và nước nguồn là hình ảnh đối xứng — cha vững chãi, mẹ bền bỉ không cạn; hai câu sau chuyển từ ca ngợi sang bổn phận hiếu đạo. Khi trích nên ghi bản dùng."
+    },
+    {
+      "id": "cd-14",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh",
+        "gia-dinh-hieu-dao"
+      ],
+      "title": "Một lòng thờ mẹ kính cha,",
+      "content_text": "Một lòng thờ mẹ kính cha, / Cho tròn chữ hiếu mới là đạo con.",
+      "content_en": "Serve mother, honour father with one heart — / only then is a child's duty whole.",
+      "note_vi": "Chữ hiếu là gốc của đạo làm con trong gia đình Việt.",
+      "note_en": "Filial devotion is the root of a child's duty.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Một lòng thờ mẹ kính cha, / Cho tròn chữ hiếu mới là đạo con.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-15",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh",
+        "gia-dinh-hieu-dao"
+      ],
+      "title": "Anh em như thể tay chân,",
+      "content_text": "Anh em như thể tay chân, / Rách lành đùm bọc, dở hay đỡ đần.",
+      "content_en": "Siblings are like arms and legs — / torn or whole, they cover and carry each other.",
+      "note_vi": "Anh em ruột thịt phải nương tựa, che chở lẫn nhau.",
+      "note_en": "Brothers and sisters hold each other up, in good times and bad.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Anh em như thể tay chân, / Rách lành đùm bọc, dở hay đỡ đần.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-16",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh",
+        "gia-dinh-hieu-dao"
+      ],
+      "title": "Mẹ già như chuối chín cây,",
+      "content_text": "Mẹ già như chuối chín cây, / Gió lay mẹ rụng con phải mồ côi.",
+      "content_en": "An old mother is like a ripe banana on the tree — / one gust, she falls, and the child is orphaned.",
+      "note_vi": "Hình ảnh xót xa nhắc con chăm sóc mẹ khi mẹ đã già yếu.",
+      "note_en": "A tender warning: care for your mother while she is still here.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Mẹ già như chuối chín cây, / Gió lay mẹ rụng con phải mồ côi.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-17",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh"
+      ],
+      "title": "Đói lòng ăn nắm lá sung,",
+      "content_text": "Đói lòng ăn nắm lá sung, / Chồng một, vợ một, anh hùng mới nên.",
+      "content_en": "Hungry, eat a handful of fig leaves — / one husband, one wife, and heroes are made.",
+      "note_vi": "Nghèo mà thủy chung, vợ chồng một lòng thì nên nghiệp lớn.",
+      "note_en": "Poor but faithful: one heart between spouses builds a life.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Đói lòng ăn nắm lá sung, / Chồng một, vợ một, anh hùng mới nên.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-18",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh",
+        "gia-dinh-hieu-dao"
+      ],
+      "title": "Cá không ăn muối cá ươn,",
+      "content_text": "Cá không ăn muối cá ươn, / Con cãi cha mẹ trăm đường con hư.",
+      "content_en": "Fish without salt spoils; / a child who defies parents goes astray a hundred ways.",
+      "note_vi": "Lời răn dạy con nghe lời cha mẹ, giữ nề nếp gia đình.",
+      "note_en": "A stern old lesson: heed your parents, keep the family's ways.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Cá không ăn muối cá ươn, / Con cãi cha mẹ trăm đường con hư.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-19",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "que-huong",
+        "que-huong-thien-nhien"
+      ],
+      "title": "Quê hương là chùm khế ngọt,",
+      "content_text": "Quê hương là chùm khế ngọt, / Cho con trèo hái mỗi ngày.",
+      "content_en": "Homeland is a bunch of sweet starfruit / for a child to climb and pick each day.",
+      "note_vi": "Quê hương gắn với tuổi thơ, cây trái vườn nhà.",
+      "note_en": "Homeland tastes of childhood and the garden tree.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "uvaEIOCTlb0",
+        "credit": "Bùi Lê Mận"
+      },
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Quê hương là chùm khế ngọt, / Cho con trèo hái mỗi ngày.",
+      "artist": "Bùi Lê Mận",
+      "youtube_id": "uvaEIOCTlb0"
+    },
+    {
+      "id": "cd-20",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "que-huong"
+      ],
+      "title": "Anh đi anh nhớ quê nhà,",
+      "content_text": "Anh đi anh nhớ quê nhà, / Nhớ canh rau muống, nhớ cà dầm tương.",
+      "content_en": "Away, I miss home — / miss water-spinach soup and eggplant in bean sauce.",
+      "note_vi": "Nỗi nhớ quê gửi vào món ăn dân dã nhất.",
+      "note_en": "Homesickness, told through the humblest dishes.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Anh đi anh nhớ quê nhà, / Nhớ canh rau muống, nhớ cà dầm tương.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-21",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "que-huong",
+        "que-huong-thien-nhien"
+      ],
+      "title": "Đường vô xứ Nghệ quanh quanh,",
+      "content_text": "Đường vô xứ Nghệ quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
+      "content_en": "The road into Nghệ winds and winds, / green hills and blue water like a painting.",
+      "note_vi": "Ca dao địa danh: mỗi vùng đất có một bức tranh riêng.",
+      "note_en": "Place-name ca dao: every region has its own painting.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Đường vô xứ Nghệ quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [
+        "Đường vô xứ Huế quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
+        "Đường vô xứ Lạng quanh quanh, / Non xanh nước biếc như tranh họa đồ."
+      ],
+      "annotation_vi": "Chú giải: dị bản theo địa danh là dấu hiệu truyền miệng — cùng khuôn lục bát được địa phương hóa. Bản trang này là bản xứ Nghệ; bản xứ Huế gặp trong sách giáo khoa."
+    },
+    {
+      "id": "cd-22",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "que-huong",
+        "que-huong-thien-nhien"
+      ],
+      "title": "Gió đưa cành trúc la đà,",
+      "content_text": "Gió đưa cành trúc la đà, / Tiếng chuông Trấn Vũ, canh gà Thọ Xương.",
+      "content_en": "Wind sways the bamboo branches; / the bell of Trấn Vũ, the roosters of Thọ Xương.",
+      "note_vi": "Hà Nội xưa hiện lên qua tiếng chuông chùa và tiếng gà gáy.",
+      "note_en": "Old Hanoi, heard in a temple bell and crowing roosters.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Gió đưa cành trúc la đà, / Tiếng chuông Trấn Vũ, canh gà Thọ Xương.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-23",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "que-huong"
+      ],
+      "title": "Ai về Bình Định mà coi,",
+      "content_text": "Ai về Bình Định mà coi, / Con gái Bình Định cầm roi đi quyền.",
+      "content_en": "Come to Bình Định and see — / its daughters wield the staff in martial forms.",
+      "note_vi": "Niềm tự hào về đất võ Bình Định và người con gái nơi đây.",
+      "note_en": "Pride in Bình Định, land of martial arts and its daughters.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Ai về Bình Định mà coi, / Con gái Bình Định cầm roi đi quyền.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-25",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "lao-dong",
+        "hoc-tap-y-chi"
+      ],
+      "title": "Có công mài sắt, có ngày nên kim.",
+      "content_text": "Có công mài sắt, có ngày nên kim.",
+      "content_en": "Keep grinding iron, and one day it becomes a needle.",
+      "note_vi": "Kiên trì bền bỉ thì việc khó mấy cũng thành.",
+      "note_en": "Perseverance turns even iron into a needle.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Có công mài sắt, có ngày nên kim.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [
+        "Chí công mài sắt, chầy ngày nên kim."
+      ],
+      "annotation_vi": "Chú giải: “chầy ngày” nhấn thời gian dài; giai thoại Lý Bạch/bà lão mài sắt thường được liên hệ nhưng là giai thoại văn học, không phải bằng chứng lịch sử về nguồn gốc câu."
+    },
+    {
+      "id": "cd-26",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "lao-dong"
+      ],
+      "title": "Tấc đất tấc vàng.",
+      "content_text": "Tấc đất tấc vàng.",
+      "content_en": "An inch of land, an inch of gold.",
+      "note_vi": "Đất đai quý giá với người nông dân; phải biết quý trọng, canh tác.",
+      "note_en": "Land is gold to the farmer — treasure and tend it.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Tấc đất tấc vàng.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-27",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "lao-dong"
+      ],
+      "title": "Nhất nước, nhì phân, tam cần, tứ giống.",
+      "content_text": "Nhất nước, nhì phân, tam cần, tứ giống.",
+      "content_en": "First water, second manure, third diligence, fourth seed.",
+      "note_vi": "Bốn yếu tố quyết định mùa màng theo kinh nghiệm nhà nông.",
+      "note_en": "The farmer's four keys to a harvest, in order.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Nhất nước, nhì phân, tam cần, tứ giống.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-28",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "lao-dong"
+      ],
+      "title": "Tháng giêng là tháng ăn chơi,",
+      "content_text": "Tháng giêng là tháng ăn chơi, / Tháng hai cờ bạc, tháng ba rượu chè.",
+      "content_en": "The first month is for feasting, / the second for games, the third for wine.",
+      "note_vi": "Lịch sinh hoạt làng quê sau Tết, khi ruộng đồng còn thong thả.",
+      "note_en": "Village life after Tết, while the fields still rest.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Tháng giêng là tháng ăn chơi, / Tháng hai cờ bạc, tháng ba rượu chè.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-29",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "lao-dong"
+      ],
+      "title": "Ai ơi đừng bỏ ruộng hoang,",
+      "content_text": "Ai ơi đừng bỏ ruộng hoang, / Bao nhiêu tấc đất, tấc vàng bấy nhiêu.",
+      "content_en": "Don't leave fields fallow — / every inch of land is an inch of gold.",
+      "note_vi": "Khuyến nông: không để đất hoang phí.",
+      "note_en": "An old call to farm every plot, waste none.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Ai ơi đừng bỏ ruộng hoang, / Bao nhiêu tấc đất, tấc vàng bấy nhiêu.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-30",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "lao-dong"
+      ],
+      "title": "Cày đồng đang buổi ban trưa,",
+      "content_text": "Cày đồng đang buổi ban trưa, / Mồ hôi thánh thót như mưa ruộng cày.",
+      "content_en": "Ploughing at noon, / sweat falls like rain on the furrows.",
+      "note_vi": "Hình ảnh người nông dân vất vả giữa trưa hè.",
+      "note_en": "The farmer at noon, sweat raining into the furrows.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Cày đồng đang buổi ban trưa, / Mồ hôi thánh thót như mưa ruộng cày.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-31",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "tinh-yeu"
+      ],
+      "title": "Yêu nhau cau sáu bổ ba,",
+      "content_text": "Yêu nhau cau sáu bổ ba, / Ghét nhau cau sáu bổ ra làm mười.",
+      "content_en": "In love, an areca nut is cut in three; / in hate, cut into ten.",
+      "note_vi": "Yêu nhau thì chia sẻ ngọt bùi, ghét nhau thì tính toán chi li.",
+      "note_en": "Love shares generously; dislike counts every slice.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Yêu nhau cau sáu bổ ba, / Ghét nhau cau sáu bổ ra làm mười.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-32",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "tinh-yeu"
+      ],
+      "title": "Muối ba năm muối đang còn mặn,",
+      "content_text": "Muối ba năm muối đang còn mặn, / Gừng chín tháng gừng hãy còn cay.",
+      "content_en": "Salt stays salty for three years, / ginger stays hot for nine months.",
+      "note_vi": "Tình nghĩa vợ chồng bền chặt theo năm tháng.",
+      "note_en": "Marital love that keeps its savour through the years.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Muối ba năm muối đang còn mặn, / Gừng chín tháng gừng hãy còn cay.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-33",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "tinh-yeu"
+      ],
+      "title": "Chồng giận thì vợ làm lành,",
+      "content_text": "Chồng giận thì vợ làm lành, / Miệng cười hớn hở rằng anh giận gì.",
+      "content_en": "When the husband is angry, the wife makes peace, / smiling: what are you angry about?",
+      "note_vi": "Sự khéo léo, nhường nhịn giữ ấm mái nhà.",
+      "note_en": "A smile and a soft word keep the home warm.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Chồng giận thì vợ làm lành, / Miệng cười hớn hở rằng anh giận gì.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-34",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "tinh-yeu"
+      ],
+      "title": "Thương nhau mấy núi cũng trèo,",
+      "content_text": "Thương nhau mấy núi cũng trèo, / Mấy sông cũng lội, mấy đèo cũng qua.",
+      "content_en": "In love, any mountain can be climbed, / any river waded, any pass crossed.",
+      "note_vi": "Tình yêu vượt qua mọi khoảng cách, gian nan.",
+      "note_en": "Love crosses every mountain, river and pass.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Thương nhau mấy núi cũng trèo, / Mấy sông cũng lội, mấy đèo cũng qua.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-35",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "tinh-yeu"
+      ],
+      "title": "Đêm trăng thanh anh mới hỏi nàng,",
+      "content_text": "Đêm trăng thanh anh mới hỏi nàng, / Tre non đủ lá đan sàng nên chăng?",
+      "content_en": "On a clear moonlit night he asks her: / is the young bamboo leafy enough to weave a bed?",
+      "note_vi": "Lời tỏ tình mượn hình ảnh tre non — kín đáo mà tình tứ.",
+      "note_en": "A courtship spoken through young bamboo — shy and tender.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Đêm trăng thanh anh mới hỏi nàng, / Tre non đủ lá đan sàng nên chăng?",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-36",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "tinh-yeu"
+      ],
+      "title": "Tóc mai sợi vắn sợi dài,",
+      "content_text": "Tóc mai sợi vắn sợi dài, / Lấy nhau chẳng đặng thương hoài ngàn năm.",
+      "content_en": "Her hair, strands short and long — / if we cannot wed, I will love her a thousand years.",
+      "note_vi": "Tình yêu không thành vẫn thủy chung trong lòng.",
+      "note_en": "Love unfulfilled, yet faithful for a thousand years.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Tóc mai sợi vắn sợi dài, / Lấy nhau chẳng đặng thương hoài ngàn năm.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-37",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "thien-nhien",
+        "que-huong-thien-nhien"
+      ],
+      "title": "Chuồn chuồn bay thấp thì mưa,",
+      "content_text": "Chuồn chuồn bay thấp thì mưa, / Bay cao thì nắng, bay vừa thì râm.",
+      "content_en": "Dragonflies low: rain; / high: sun; midway: shade.",
+      "note_vi": "Dự báo thời tiết bằng quan sát côn trùng của nhà nông.",
+      "note_en": "Weather forecasting by watching dragonflies.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Chuồn chuồn bay thấp thì mưa, / Bay cao thì nắng, bay vừa thì râm.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-38",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "thien-nhien"
+      ],
+      "title": "Tháng bảy kiến bò, chỉ lo lại lụt.",
+      "content_text": "Tháng bảy kiến bò, chỉ lo lại lụt.",
+      "content_en": "Ants crawling in the seventh month — / beware another flood.",
+      "note_vi": "Kiến dời tổ báo hiệu nước lớn sắp về.",
+      "note_en": "Ants on the move warn of rising water.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Tháng bảy kiến bò, chỉ lo lại lụt.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-39",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "thien-nhien"
+      ],
+      "title": "Mưa tháng ba hoa đất,",
+      "content_text": "Mưa tháng ba hoa đất, / Mưa tháng tư hư đất.",
+      "content_en": "Third-month rain flowers the earth; / fourth-month rain spoils it.",
+      "note_vi": "Mưa đúng vụ thì tốt, trái vụ thì hại mùa màng.",
+      "note_en": "Rain in season blesses; out of season, harms.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Mưa tháng ba hoa đất, / Mưa tháng tư hư đất.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-40",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "thien-nhien"
+      ],
+      "title": "Đêm tháng năm chưa nằm đã sáng,",
+      "content_text": "Đêm tháng năm chưa nằm đã sáng, / Ngày tháng mười chưa cười đã tối.",
+      "content_en": "Fifth-month nights brighten before sleep; / tenth-month days darken before a smile.",
+      "note_vi": "Cảm nhận độ dài ngày đêm theo mùa của người xưa.",
+      "note_en": "The old feel for long summer nights and short winter days.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Đêm tháng năm chưa nằm đã sáng, / Ngày tháng mười chưa cười đã tối.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-41",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "thien-nhien"
+      ],
+      "title": "Ráng mỡ gà, có nhà thì giữ.",
+      "content_text": "Ráng mỡ gà, có nhà thì giữ.",
+      "content_en": "Chicken-fat sunset glow — / if you have a house, hold on to it.",
+      "note_vi": "Ráng vàng buổi chiều báo bão sắp đến.",
+      "note_en": "A yellow evening sky warns of coming storm.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Ráng mỡ gà, có nhà thì giữ.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "cd-42",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "thien-nhien"
+      ],
+      "title": "Ếch kêu uôm uôm, ao chuôm đầy nước.",
+      "content_text": "Ếch kêu uôm uôm, ao chuôm đầy nước.",
+      "content_en": "Frogs croak uôm uôm — / ponds and pools are full.",
+      "note_vi": "Tiếng ếch báo mùa mưa, nước đầy đồng ruộng.",
+      "note_en": "Frogs announce the rains and full ponds.",
+      "audio_embed": null,
+      "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
+      "lyrics": "Ếch kêu uôm uôm, ao chuôm đầy nước.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "dc-01",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Quan họ Bắc Ninh",
+      "melody": "Quan họ",
+      "themes": [
+        "tình yêu",
+        "quê hương"
+      ],
+      "title": "Cây trúc xinh",
+      "content_text": "Trúc xinh trúc mọc bờ ao, chị Hai xinh đứng nơi nào cũng xinh.",
+      "content_en": "Pretty bamboo grows by the pond; wherever she stands, she is lovely.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "n3ryVB_jKK8",
+        "credit": "NSND Thúy Hường"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Trúc xinh trúc mọc bờ ao, chị Hai xinh đứng nơi nào cũng xinh.",
+      "artist": "NSND Thúy Hường",
+      "youtube_id": "n3ryVB_jKK8"
+    },
+    {
+      "id": "dc-02",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Quan họ Bắc Ninh",
+      "melody": "Quan họ",
+      "themes": [
+        "tình yêu"
+      ],
+      "title": "Qua cầu gió bay",
+      "content_text": "Yêu nhau cởi áo cho nhau, về nhà mẹ hỏi qua cầu gió bay.",
+      "content_en": "Lovers exchange shirts; asked at home — the wind blew it off the bridge.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "B_xzpij8L1o",
+        "credit": "Đỗ Tố Hoa"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Yêu nhau cởi áo cho nhau, về nhà mẹ hỏi qua cầu gió bay.",
+      "artist": "Đỗ Tố Hoa",
+      "youtube_id": "B_xzpij8L1o"
+    },
+    {
+      "id": "dc-03",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Chèo / Quan họ",
+      "melody": "Chèo",
+      "themes": [
+        "tình yêu"
+      ],
+      "title": "Đào liễu",
+      "content_text": "Đào liễu có một mình, em đi đâu hỡi cô nàng ơi.",
+      "content_en": "Peach and willow stand alone — where are you going, maiden?",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "EpVaCergNsk",
+        "credit": "Thu Hòa"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Đào liễu có một mình, em đi đâu hỡi cô nàng ơi.",
+      "artist": "Thu Hòa",
+      "youtube_id": "EpVaCergNsk"
+    },
+    {
+      "id": "dc-04",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Quan họ Bắc Ninh",
+      "melody": "Quan họ",
+      "themes": [
+        "tình yêu",
+        "quê hương"
+      ],
+      "title": "Bèo dạt mây trôi",
+      "content_text": "Bèo dạt mây trôi, chốn xa xôi, anh ơi em vẫn đợi chờ.",
+      "content_en": "Duckweed drifts, clouds float far away; still I wait for you.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "xsmLhfvyDcI",
+        "credit": "Anh Thơ"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Bèo dạt mây trôi, chốn xa xôi, anh ơi em vẫn đợi chờ.",
+      "artist": "Anh Thơ",
+      "youtube_id": "xsmLhfvyDcI"
+    },
+    {
+      "id": "dc-05",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Quan họ Bắc Ninh",
+      "melody": "Quan họ",
+      "themes": [
+        "tình yêu",
+        "gia đình"
+      ],
+      "title": "Người ở đừng về",
+      "content_text": "Người ở đừng về, người về em vẫn khóc thầm.",
+      "content_en": "Stay, do not leave; if you go, I will weep in silence.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "0nB6unss85c",
+        "credit": "NS Thu Thủy"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Người ở đừng về, người về em vẫn khóc thầm.",
+      "artist": "NS Thu Thủy",
+      "youtube_id": "0nB6unss85c"
+    },
+    {
+      "id": "dc-06",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Đồng bằng Bắc Bộ",
+      "melody": "Dân ca Bắc Bộ",
+      "themes": [
+        "tình yêu",
+        "lao động"
+      ],
+      "title": "Trống cơm",
+      "content_text": "Tình bằng có cái trống cơm, khen ai khéo vỗ bông nên bông.",
+      "content_en": "Who so deftly beats the rice drum, bloom upon bloom?",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "NF4GbbLoc7k",
+        "credit": "Sáo trúc Hoàng Anh"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Tình bằng có cái trống cơm, khen ai khéo vỗ bông nên bông.",
+      "artist": "Sáo trúc Hoàng Anh",
+      "youtube_id": "NF4GbbLoc7k"
+    },
+    {
+      "id": "dc-07",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Đồng bằng Bắc Bộ",
+      "melody": "Hát ru",
+      "themes": [
+        "gia đình"
+      ],
+      "title": "Ru con Bắc Bộ",
+      "content_text": "Cái cò, cái vạc, cái nông, sao mày giẫm lúa nhà ông hỡi cò.",
+      "content_en": "Stork, heron, pelican — why trample the master's rice, oh stork?",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "us5q1QtgBL8",
+        "credit": "NSND Thu Hiền"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Cái cò, cái vạc, cái nông, sao mày giẫm lúa nhà ông hỡi cò.",
+      "artist": "NSND Thu Hiền",
+      "youtube_id": "us5q1QtgBL8"
+    },
+    {
+      "id": "dc-08",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Xẩm Hà Nội",
+      "melody": "Xẩm",
+      "themes": [
+        "gia đình",
+        "đối nhân xử thế"
+      ],
+      "title": "Xẩm thập ân",
+      "content_text": "Một ơn cha mẹ sinh thành, hai ơn thầy dạy, ba ơn bạn hiền.",
+      "content_en": "First gratitude to parents, then teachers, then true friends.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "lLU_G6fqaqY",
+        "credit": "NSND Minh Thu"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Một ơn cha mẹ sinh thành, hai ơn thầy dạy, ba ơn bạn hiền.",
+      "artist": "NSND Minh Thu",
+      "youtube_id": "lLU_G6fqaqY"
+    },
+    {
+      "id": "dc-09",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Phú Thọ",
+      "melody": "Xoan",
+      "themes": [
+        "quê hương"
+      ],
+      "title": "Hát Xoan Phú Thọ",
+      "content_text": "Đố hoa, mó cá — hát Xoan cửa đình mùa xuân đất Tổ.",
+      "content_en": "Flower riddles and fish-catching songs at the spring village gate.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "v9zQFUhtUew",
+        "credit": "Phường Xoan Kim Đới"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Đố hoa, mó cá — hát Xoan cửa đình mùa xuân đất Tổ.",
+      "artist": "Phường Xoan Kim Đới",
+      "youtube_id": "v9zQFUhtUew"
+    },
+    {
+      "id": "dc-10",
+      "type": "dan_ca",
+      "region": "Bắc",
+      "sub_region": "Đồng bằng Bắc Bộ",
+      "melody": "Trống quân",
+      "themes": [
+        "tình yêu",
+        "lao động"
+      ],
+      "title": "Trống quân",
+      "content_text": "Hát trống quân đối đáp nam nữ trong đêm hội làng.",
+      "content_en": "Antiphonal singing of young men and women at the village festival.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "34xlrakA97Q",
+        "credit": "CLB Trống Quân Dạ Trạch"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Hát trống quân đối đáp nam nữ trong đêm hội làng.",
+      "artist": "CLB Trống Quân Dạ Trạch",
+      "youtube_id": "34xlrakA97Q"
+    },
+    {
+      "id": "dc-11",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Ví Giặm Nghệ Tĩnh",
+      "melody": "Ví Giặm",
+      "themes": [
+        "tình yêu"
+      ],
+      "title": "Giận mà thương",
+      "content_text": "Giận thì giận mà thương thì thương, anh sai đường em không chịu nổi.",
+      "content_en": "Angry, yet loving still; you took the wrong road and I cannot bear it.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "Zu4myXxhQRk",
+        "credit": "Câu lạc bộ Dân ca Ví, Giặm Nghệ Tĩnh"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Giận thì giận mà thương thì thương, anh sai đường em không chịu nổi.",
+      "artist": "Câu lạc bộ Dân ca Ví, Giặm Nghệ Tĩnh",
+      "youtube_id": "Zu4myXxhQRk"
+    },
+    {
+      "id": "dc-12",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Huế",
+      "melody": "Lý Huế",
+      "themes": [
+        "tình yêu"
+      ],
+      "title": "Lý ngựa ô",
+      "content_text": "Lý ngựa ô, ngựa ô anh thắng, anh thắng cái kiệu vàng.",
+      "content_en": "The black horse, harnessed to a golden palanquin.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "WMEeRacys7s",
+        "credit": "NNND Thanh Hương"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Lý ngựa ô, ngựa ô anh thắng, anh thắng cái kiệu vàng.",
+      "artist": "NNND Thanh Hương",
+      "youtube_id": "WMEeRacys7s"
+    },
+    {
+      "id": "dc-13",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Ca Huế",
+      "melody": "Ca Huế",
+      "themes": [
+        "tình yêu"
+      ],
+      "title": "Tương tư",
+      "content_text": "Tương tư thức mấy đêm ròng, nhớ ai ai có nhớ mình hay không.",
+      "content_en": "Sleepless nights of longing — does the one I miss, miss me?",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "pGEikOuLWwQ",
+        "credit": "NSƯT Kiều Oanh"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Tương tư thức mấy đêm ròng, nhớ ai ai có nhớ mình hay không.",
+      "artist": "NSƯT Kiều Oanh",
+      "youtube_id": "pGEikOuLWwQ"
+    },
+    {
+      "id": "dc-14",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Ví Giặm Nghệ Tĩnh",
+      "melody": "Hò",
+      "themes": [
+        "lao động",
+        "tình yêu"
+      ],
+      "title": "Hò giã gạo",
+      "content_text": "Hò giã gạo đêm trăng, tiếng chày đôi nhịp nhàng bên cối.",
+      "content_en": "Pounding rice by moonlight, twin pestles in rhythm.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "4k_Lqh-TVqc",
+        "credit": "NS Hiển Lợi, NSƯT Thế Tuệ, NS Lệ Quyên, NS Như Quỳnh / Huế TV"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Hò giã gạo đêm trăng, tiếng chày đôi nhịp nhàng bên cối.",
+      "artist": "NS Hiển Lợi, NSƯT Thế Tuệ, NS Lệ Quyên, NS Như Quỳnh / Huế TV",
+      "youtube_id": "4k_Lqh-TVqc"
+    },
+    {
+      "id": "dc-15",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Quảng Nam",
+      "melody": "Lý",
+      "themes": [
+        "tình yêu"
+      ],
+      "title": "Lý thương nhau",
+      "content_text": "Lý thương nhau, thương nhau thì về cùng nhau.",
+      "content_en": "If we love each other, let us come home together.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "ixFwmQIk38c",
+        "credit": "NSND Thu Hiền"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Lý thương nhau, thương nhau thì về cùng nhau.",
+      "artist": "NSND Thu Hiền",
+      "youtube_id": "ixFwmQIk38c"
+    },
+    {
+      "id": "dc-16",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Huế / Nghệ Tĩnh",
+      "melody": "Hát ru",
+      "themes": [
+        "gia đình"
+      ],
+      "title": "Hát ru Trung Bộ",
+      "content_text": "À ơi, con ngủ cho ngoan, mẹ còn đi cấy đồng xa chưa về.",
+      "content_en": "Sleep well, my child; mother is still transplanting in far fields.",
+      "audio_embed": null,
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "À ơi, con ngủ cho ngoan, mẹ còn đi cấy đồng xa chưa về.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "dc-17",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Nghệ Tĩnh",
+      "melody": "Ví phường vải",
+      "themes": [
+        "lao động",
+        "tình yêu"
+      ],
+      "title": "Ví phường vải",
+      "content_text": "Ví phường vải Trường Lưu, tiếng thoi đưa dệt nên câu hát.",
+      "content_en": "Weavers' singing of Trường Lưu, shuttle keeping time.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "UYb2cHqVzuw",
+        "credit": "Nhà hát Nghệ thuật Truyền thống Hà Tĩnh / Nghệ An TV"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Ví phường vải Trường Lưu, tiếng thoi đưa dệt nên câu hát.",
+      "artist": "Nhà hát Nghệ thuật Truyền thống Hà Tĩnh / Nghệ An TV",
+      "youtube_id": "UYb2cHqVzuw"
+    },
+    {
+      "id": "dc-18",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Huế",
+      "melody": "Hò mái nhì",
+      "themes": [
+        "quê hương",
+        "lao động"
+      ],
+      "title": "Hò mái nhì",
+      "content_text": "Hò mái nhì trên sông Hương, mái chèo khua nước trăng soi.",
+      "content_en": "Rowing songs on the Perfume River under moonlight.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "IlZqerq_QDA",
+        "credit": "NNND Minh Mẫn"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Hò mái nhì trên sông Hương, mái chèo khua nước trăng soi.",
+      "artist": "NNND Minh Mẫn",
+      "youtube_id": "IlZqerq_QDA"
+    },
+    {
+      "id": "dc-19",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Quảng Bình",
+      "melody": "Hò khoan",
+      "themes": [
+        "lao động",
+        "quê hương"
+      ],
+      "title": "Hò khoan Lệ Thủy",
+      "content_text": "Hò khoan Lệ Thủy, hò khoan hò khoan, trai gái đối đáp trên sông Kiến Giang.",
+      "content_en": "Call-and-response rowing songs on the Kiến Giang river.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "9xofN1xX_G0",
+        "credit": "CLB Nghệ nhân Hò khoan Lệ Thủy"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Hò khoan Lệ Thủy, hò khoan hò khoan, trai gái đối đáp trên sông Kiến Giang.",
+      "artist": "CLB Nghệ nhân Hò khoan Lệ Thủy",
+      "youtube_id": "9xofN1xX_G0"
+    },
+    {
+      "id": "dc-20",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Quảng Nam / Bình Định",
+      "melody": "Bài chòi",
+      "themes": [
+        "quê hương"
+      ],
+      "title": "Bài chòi",
+      "content_text": "Bài chòi ngày xuân, hô bài, đánh bài, vui hội làng.",
+      "content_en": "Spring card-singing game of village festivals.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "Iew2UTUj2AY",
+        "credit": "NNƯT Thanh Châu, Huyền Tân"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Bài chòi ngày xuân, hô bài, đánh bài, vui hội làng.",
+      "artist": "NNƯT Thanh Châu, Huyền Tân",
+      "youtube_id": "Iew2UTUj2AY"
+    },
+    {
+      "id": "dc-21",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Nam Bộ",
+      "melody": "Lý",
+      "themes": [
+        "quê hương",
+        "lao động"
+      ],
+      "title": "Lý đất giồng",
+      "content_text": "Lý đất giồng, đất giồng cao, trồng khoai trồng đậu.",
+      "content_en": "Songs of the high sandy ridges, planting yam and bean.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "NW74h-JHalc",
+        "credit": "Kim Tử Long, Thùy Trang"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Lý đất giồng, đất giồng cao, trồng khoai trồng đậu.",
+      "artist": "Kim Tử Long, Thùy Trang",
+      "youtube_id": "NW74h-JHalc"
+    },
+    {
+      "id": "dc-22",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Nam Bộ",
+      "melody": "Lý",
+      "themes": [
+        "lao động"
+      ],
+      "title": "Lý kéo chài",
+      "content_text": "Lý kéo chài, kéo chài trên sông, cá tôm đầy khoang.",
+      "content_en": "Hauling the net on the river, hold full of fish and shrimp.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "-3XwoWbmyCQ",
+        "credit": "Nguyên Kỳ (đàn tranh)"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Lý kéo chài, kéo chài trên sông, cá tôm đầy khoang.",
+      "artist": "Nguyên Kỳ (đàn tranh)",
+      "youtube_id": "-3XwoWbmyCQ"
+    },
+    {
+      "id": "dc-23",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Nam Bộ",
+      "melody": "Lý",
+      "themes": [
+        "tình yêu",
+        "gia đình"
+      ],
+      "title": "Lý con sáo",
+      "content_text": "Lý con sáo sang sông, sáo sang sông sáo đậu cành đa.",
+      "content_en": "The myna crosses the river and perches on the banyan.",
+      "audio_embed": null,
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Lý con sáo sang sông, sáo sang sông sáo đậu cành đa.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "dc-24",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Bến Tre",
+      "melody": "Lý",
+      "themes": [
+        "quê hương"
+      ],
+      "title": "Lý bông dừa",
+      "content_text": "Lý bông dừa, bông dừa trắng muốt quê hương Bến Tre.",
+      "content_en": "White coconut blossoms of Bến Tre homeland.",
+      "audio_embed": null,
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Lý bông dừa, bông dừa trắng muốt quê hương Bến Tre.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "dc-25",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Bạc Liêu",
+      "melody": "Đờn ca tài tử",
+      "themes": [
+        "tình yêu",
+        "gia đình"
+      ],
+      "title": "Dạ cổ hoài lang",
+      "content_text": "Dạ cổ hoài lang, đêm khuya nghe trống điểm canh, nhớ người xưa.",
+      "content_en": "Night drumbeats, longing for the one far away. By Cao Văn Lầu, 1919.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "ZGYnjTeNQKw",
+        "credit": "NSƯT Thành Lộc, Phương Mỹ Chi, Lamoon, Muộii, Orange, Ali Hoàng Dương, Vương Bình, Sơn.K, HURRYKNG / Vie Channel - MUSIC (SAY HI 2027)"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Dạ cổ hoài lang, đêm khuya nghe trống điểm canh, nhớ người xưa.",
+      "artist": "NSƯT Thành Lộc, Phương Mỹ Chi, Lamoon, Muộii, Orange, Ali Hoàng Dương, Vương Bình, Sơn.K, HURRYKNG / Vie Channel - MUSIC (SAY HI 2027)",
+      "youtube_id": "ZGYnjTeNQKw"
+    },
+    {
+      "id": "dc-26",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Nam Bộ",
+      "melody": "Hát ru",
+      "themes": [
+        "gia đình"
+      ],
+      "title": "Hát ru Nam Bộ",
+      "content_text": "Ầu ơ, ví dầu cầu ván đóng đinh, cầu tre lắt lẻo gập ghềnh khó đi.",
+      "content_en": "Lullaby of the plank bridge and the swaying bamboo bridge.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "Gv6jR79-OI0",
+        "credit": "Cô Song Oanh / Cultura Fish"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Ầu ơ, ví dầu cầu ván đóng đinh, cầu tre lắt lẻo gập ghềnh khó đi.",
+      "artist": "Cô Song Oanh / Cultura Fish",
+      "youtube_id": "Gv6jR79-OI0"
+    },
+    {
+      "id": "dc-27",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Đồng Tháp",
+      "melody": "Hò",
+      "themes": [
+        "lao động",
+        "quê hương"
+      ],
+      "title": "Hò Đồng Tháp",
+      "content_text": "Hò Đồng Tháp, hò trên đồng sen, mùa nước nổi cá tôm đầy đồng.",
+      "content_en": "Singing over lotus fields in the floating-water season.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "m29pUOEsAgg",
+        "credit": "Cô Song Oanh / Cultura Fish"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Hò Đồng Tháp, hò trên đồng sen, mùa nước nổi cá tôm đầy đồng.",
+      "artist": "Cô Song Oanh / Cultura Fish",
+      "youtube_id": "m29pUOEsAgg"
+    },
+    {
+      "id": "dc-28",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Nam Bộ",
+      "melody": "Hò",
+      "themes": [
+        "lao động"
+      ],
+      "title": "Hò cấy",
+      "content_text": "Hò cấy, tay cấy miệng hò, lúa xanh mơn mởn khắp đồng.",
+      "content_en": "Transplanting rice, hands planting, voice singing.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "_U-mk04Up5I",
+        "credit": "Nguyên Trường, Kim Thoa, Anh Đức, Kim Phượng, Phương Nhung, Trí Dũng (liên khúc Hò huê tình - Hò cấy - Hò Đồng Tháp)"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Hò cấy, tay cấy miệng hò, lúa xanh mơn mởn khắp đồng.",
+      "artist": "Nguyên Trường, Kim Thoa, Anh Đức, Kim Phượng, Phương Nhung, Trí Dũng (liên khúc Hò huê tình - Hò cấy - Hò Đồng Tháp)",
+      "youtube_id": "_U-mk04Up5I"
+    },
+    {
+      "id": "dc-29",
+      "type": "dan_ca",
+      "region": "Nam",
+      "sub_region": "Nam Bộ",
+      "melody": "Đờn ca tài tử",
+      "themes": [
+        "đối nhân xử thế",
+        "gia đình"
+      ],
+      "title": "Vân Tiên",
+      "content_text": "Lục Vân Tiên cứu Kiều Nguyệt Nga, truyện thơ Nguyễn Đình Chiểu thành lời ca tài tử.",
+      "content_en": "Lục Vân Tiên rescues Kiều Nguyệt Nga — Nguyễn Đình Chiểu's verse tale in song.",
+      "audio_embed": null,
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Lục Vân Tiên cứu Kiều Nguyệt Nga, truyện thơ Nguyễn Đình Chiểu thành lời ca tài tử.",
+      "artist": "",
+      "youtube_id": null
+    },
+    {
+      "id": "dc-30",
+      "type": "dan_ca",
+      "region": "Trung",
+      "sub_region": "Huế",
+      "melody": "Lý Huế",
+      "themes": [
+        "tình yêu"
+      ],
+      "title": "Lý mười thương",
+      "content_text": "Lý mười thương, mười thương anh thương em mười điều.",
+      "content_en": "Ten loves — ten ways I love you.",
+      "audio_embed": {
+        "platform": "youtube",
+        "youtube_id": "F6xIjRZENk8",
+        "credit": "NSƯT Vân Khánh"
+      },
+      "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
+      "lyrics": "Lý mười thương, mười thương anh thương em mười điều.",
+      "artist": "NSƯT Vân Khánh",
+      "youtube_id": "F6xIjRZENk8"
+    },
+    {
+      "id": "cd-43",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh-hieu-dao"
+      ],
+      "title": "Uống nước nhớ nguồn.",
+      "content_text": "Uống nước nhớ nguồn.",
+      "content_en": "When you drink water, remember its source.",
+      "note_vi": "Biết ơn người đi trước và cội nguồn nuôi dưỡng mình.",
+      "note_en": "Gratitude to those who came before.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Uống nước nhớ nguồn.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-44",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh-hieu-dao"
+      ],
+      "title": "Con có cha như nhà có nóc.",
+      "content_text": "Con có cha như nhà có nóc, / Con không cha như nòng nọc đứt đuôi.",
+      "content_en": "A child with a father is a house with a roof.",
+      "note_vi": "Cha là chỗ dựa, mái che cho con.",
+      "note_en": "A father as shelter and support.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Con có cha như nhà có nóc, / Con không cha như nòng nọc đứt đuôi.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-45",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "gia-dinh-hieu-dao"
+      ],
+      "title": "Chị ngã em nâng.",
+      "content_text": "Chị ngã em nâng.",
+      "content_en": "When a sister falls, her sibling lifts her.",
+      "note_vi": "Anh chị em đùm bọc nhau lúc khó khăn.",
+      "note_en": "Siblings support one another.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Chị ngã em nâng.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-46",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "hoc-tap-y-chi"
+      ],
+      "title": "Đi một ngày đàng, học một sàng khôn.",
+      "content_text": "Đi một ngày đàng, học một sàng khôn.",
+      "content_en": "A day on the road teaches a basket of wisdom.",
+      "note_vi": "Trải nghiệm thực tế dạy điều sách vở chưa dạy.",
+      "note_en": "Experience teaches what books cannot.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Đi một ngày đàng, học một sàng khôn.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-47",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "hoc-tap-y-chi"
+      ],
+      "title": "Học thầy không tày học bạn.",
+      "content_text": "Học thầy không tày học bạn.",
+      "content_en": "Learning from friends can rival learning from teachers.",
+      "note_vi": "Bạn bè là nguồn học hỏi ngang thầy trong đời sống.",
+      "note_en": "Peers teach as much as teachers.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Học thầy không tày học bạn.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-48",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "hoc-tap-y-chi"
+      ],
+      "title": "Muốn biết phải hỏi, muốn giỏi phải học.",
+      "content_text": "Muốn biết phải hỏi, muốn giỏi phải học.",
+      "content_en": "To know, ask; to excel, learn.",
+      "note_vi": "Chủ động hỏi và học là đường tới hiểu biết.",
+      "note_en": "Asking and learning lead to mastery.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Muốn biết phải hỏi, muốn giỏi phải học.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-49",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "que-huong-thien-nhien"
+      ],
+      "title": "Đồng Đăng có phố Kỳ Lừa,",
+      "content_text": "Đồng Đăng có phố Kỳ Lừa, / Có nàng Tô Thị, có chùa Tam Thanh.",
+      "content_en": "Đồng Đăng has Kỳ Lừa street, Lady Tô Thị, Tam Thanh pagoda.",
+      "note_vi": "Ca dao địa danh Lạng Sơn, gắn cảnh với tích truyện.",
+      "note_en": "Place ca dao of Lạng Sơn.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Đồng Đăng có phố Kỳ Lừa, / Có nàng Tô Thị, có chùa Tam Thanh.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-50",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "que-huong-thien-nhien"
+      ],
+      "title": "Gió đưa cây cải về trời,",
+      "content_text": "Gió đưa cây cải về trời, / Rau răm ở lại chịu lời đắng cay.",
+      "content_en": "Wind carries the mustard plant to the sky; smartweed stays with bitter words.",
+      "note_vi": "Hình ảnh thiên nhiên nói nỗi chia lìa, ở lại.",
+      "note_en": "Nature imagery of parting and remaining.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Gió đưa cây cải về trời, / Rau răm ở lại chịu lời đắng cay.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-51",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "que-huong-thien-nhien"
+      ],
+      "title": "Đất lành chim đậu.",
+      "content_text": "Đất lành chim đậu.",
+      "content_en": "Birds settle on good land.",
+      "note_vi": "Nơi yên ổn, nhân hậu thì người tìm đến ở.",
+      "note_en": "Good land draws settlers.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Đất lành chim đậu.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-52",
+      "type": "ca_dao",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "ung-xu-dao-ly"
+      ],
+      "title": "Chim khôn kêu tiếng rảnh rang,",
+      "content_text": "Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.",
+      "content_en": "A wise bird sings clearly; a wise person speaks gently.",
+      "note_vi": "Lời nói dịu dàng là dấu hiệu người khôn.",
+      "note_en": "Gentle speech marks wisdom.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-53",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "ung-xu-dao-ly"
+      ],
+      "title": "Kính trên nhường dưới.",
+      "content_text": "Kính trên nhường dưới.",
+      "content_en": "Respect elders, yield to juniors.",
+      "note_vi": "Ứng xử có trên có dưới, giữ hòa khí.",
+      "note_en": "Respect and forbearance keep harmony.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Kính trên nhường dưới.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    },
+    {
+      "id": "cd-54",
+      "type": "tuc_ngu",
+      "region": "toàn quốc",
+      "sub_region": "",
+      "melody": "",
+      "themes": [
+        "ung-xu-dao-ly"
+      ],
+      "title": "Ăn trông nồi, ngồi trông hướng.",
+      "content_text": "Ăn trông nồi, ngồi trông hướng.",
+      "content_en": "At meals watch the pot; sitting, mind your place.",
+      "note_vi": "Biết ý, biết chừng mực trong sinh hoạt chung.",
+      "note_en": "Consideration in shared life.",
+      "audio_embed": null,
+      "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
+      "lyrics": "Ăn trông nồi, ngồi trông hướng.",
+      "artist": "",
+      "youtube_id": null,
+      "variants": [],
+      "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
+    }
+  ],
+  "schema": "id,type(tuc_ngu|ca_dao|dan_ca),region,sub_region,melody,themes[],title,content_text,content_en,note_vi,note_en,variants[],annotation_vi,audio_embed{platform,youtube_id,credit}|null,source_book",
+  "sources": [
+    "Vũ Ngọc Phan — Tục ngữ ca dao dân ca Việt Nam (NXB Văn Học, 1956; bản scan 590 trang, TVE-4U chia tập)",
+    "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc 2006, archive.org/details/stk.dancavnnhunglandieuphobien",
+    "VOH / VOH360 — ca dao tục ngữ",
+    "Loigiaihay — tuyển tập ca dao tục ngữ",
+    "VnDoc — ca dao tục ngữ theo chủ đề",
+    "Thư Viện Pháp Luật — ca dao tục ngữ",
+    "Văn Học Dân Gian (YouTube) — 280 câu đối nhân xử thế",
+    "NSND Thúy Hường, NSND Thu Hiền, NSƯT Vân Khánh — kênh/bản ghi YouTube có ghi nguồn",
+    "Wikiquote — Ca dao tục ngữ Việt Nam",
+    "VietJack / Loigiaihay — chú giải học đường (tham khảo)",
+    "Nguyễn Lân — Từ điển thành ngữ và tục ngữ Việt Nam",
+    "Kho tàng ca dao người Việt — Nguyễn Xuân Kính (chủ biên)",
+    "Thư viện Quốc gia Việt Nam (NLV) / Viện Hán Nôm — tra cứu bản cổ"
+  ],
+  "research_sources": [
+    {
+      "name": "Wikiquote — Ca dao tục ngữ Việt Nam",
+      "url": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "note": "Đối chiếu lời và dị bản phổ biến."
+    },
+    {
+      "name": "VietJack — Ý nghĩa Lời nói chẳng mất tiền mua",
+      "url": "https://vietjack.com/tai-lieu-tieng-viet/y-nghia-cau-loi-noi-chang-mat-tien-mua-a2026.jsp",
+      "note": "Chú giải học đường, chỉ tham khảo diễn giải."
+    },
+    {
+      "name": "Loigiaihay — dị bản Đường vô xứ Nghệ/Huế",
+      "url": "https://loigiaihay.com/bai-tap-252831.html",
+      "note": "Dị bản địa danh trong chương trình Ngữ văn."
+    },
+    {
+      "name": "Nguyễn Lân — Từ điển thành ngữ và tục ngữ Việt Nam (1989)",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000013632",
+      "note": "Tra cứu thư mục; dùng thận trọng, đối chiếu thêm nguồn khác."
+    },
+    {
+      "name": "Kho tàng ca dao người Việt — Nguyễn Xuân Kính, Phan Đăng Nhật (chủ biên, 1995)",
+      "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-Ia1000016685",
+      "note": "Kho tư liệu lớn, có bảng tra chủ đề và chú dẫn nguồn."
+    },
+    {
+      "name": "Digitizing Việt Nam — NLV Hán Nôm collections",
+      "url": "https://www.digitizingvietnam.com/en/online-resources/digital-collections",
+      "note": "Thư viện Quốc gia Việt Nam / Hán Nôm: hướng tra cứu bản cổ."
+    }
   ]
- },
- "categories": [
-  {
-   "slug": "nhan-qua",
-   "vi": "Nhân quả · Tùy duyên",
-   "en": "Cause and effect · Letting things be"
-  },
-  {
-   "slug": "doi-nhan",
-   "vi": "Đối nhân xử thế",
-   "en": "How to treat people"
-  },
-  {
-   "slug": "gia-dinh",
-   "vi": "Cha mẹ · Gia đình",
-   "en": "Parents · Family"
-  },
-  {
-   "slug": "que-huong",
-   "vi": "Quê hương · Đất nước",
-   "en": "Homeland"
-  },
-  {
-   "slug": "lao-dong",
-   "vi": "Lao động · Mùa vụ",
-   "en": "Work · The farming year"
-  },
-  {
-   "slug": "tinh-yeu",
-   "vi": "Tình yêu · Vợ chồng",
-   "en": "Love · Marriage"
-  },
-  {
-   "slug": "thien-nhien",
-   "vi": "Thiên nhiên · Thời tiết",
-   "en": "Nature · Weather"
-  },
-  {
-   "slug": "gia-dinh-hieu-dao",
-   "vi": "Gia đình · Hiếu đạo",
-   "en": "Family · Filial piety"
-  },
-  {
-   "slug": "hoc-tap-y-chi",
-   "vi": "Học tập · Ý chí",
-   "en": "Learning · Perseverance"
-  },
-  {
-   "slug": "que-huong-thien-nhien",
-   "vi": "Quê hương · Thiên nhiên",
-   "en": "Homeland · Nature"
-  },
-  {
-   "slug": "ung-xu-dao-ly",
-   "vi": "Ứng xử · Đạo lý",
-   "en": "Conduct · Ethics"
-  }
- ],
- "entries": [
-  {
-   "id": "cd-01",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "nhan-qua"
-   ],
-   "title": "Gieo nhân nào, gặt quả nấy.",
-   "content_text": "Gieo nhân nào, gặt quả nấy.",
-   "content_en": "As you sow, so shall you reap.",
-   "note_vi": "Hành động hôm nay là hạt giống của kết quả ngày mai.",
-   "note_en": "Today's actions are the seeds of tomorrow's results.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Gieo nhân nào, gặt quả nấy.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-02",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "nhan-qua"
-   ],
-   "title": "Ở hiền gặp lành, ở ác gặp dữ.",
-   "content_text": "Ở hiền gặp lành, ở ác gặp dữ.",
-   "content_en": "Live kindly and meet kindness; live cruelly and meet harm.",
-   "note_vi": "Đạo lý căn bản nhất của làng quê Việt: thiện ác đều có hồi đáp.",
-   "note_en": "The village ethic in one line: good and ill both come back.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Ở hiền gặp lành, ở ác gặp dữ.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-03",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "nhan-qua"
-   ],
-   "title": "Gieo gió gặt bão.",
-   "content_text": "Gieo gió gặt bão.",
-   "content_en": "Sow the wind, reap the storm.",
-   "note_vi": "Gây họa nhỏ có thể chuốc lấy hậu quả lớn hơn nhiều.",
-   "note_en": "A small harm sown can return as a far greater storm.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Gieo gió gặt bão.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-04",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "nhan-qua"
-   ],
-   "title": "Cây xanh thì lá cũng xanh,",
-   "content_text": "Cây xanh thì lá cũng xanh, / Tu nhân tích đức để dành cho con.",
-   "content_en": "Green tree, green leaves — / cultivate virtue and save it for your children.",
-   "note_vi": "Phúc đức của cha mẹ là gia tài để lại cho con cháu.",
-   "note_en": "Parents' virtue is the inheritance they leave their children.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Cây xanh thì lá cũng xanh, / Tu nhân tích đức để dành cho con.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-05",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "nhan-qua"
-   ],
-   "title": "Có duyên ngàn dặm cũng đến tìm,",
-   "content_text": "Có duyên ngàn dặm cũng đến tìm, / Không duyên gặp hoài cũng chẳng quen.",
-   "content_en": "With fate, a thousand miles still finds you; / without it, daily meetings mean nothing.",
-   "note_vi": "Chữ duyên trong ca dao: gặp gỡ không chỉ do cố gắng mà còn do cơ duyên.",
-   "note_en": "Duyên — affinity — decides meetings as much as effort does.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Có duyên ngàn dặm cũng đến tìm, / Không duyên gặp hoài cũng chẳng quen.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-06",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "nhan-qua"
-   ],
-   "title": "Đời cha ăn mặn, đời con khát nước.",
-   "content_text": "Đời cha ăn mặn, đời con khát nước.",
-   "content_en": "The father eats salt; the son thirsts.",
-   "note_vi": "Việc làm của thế hệ trước để lại hệ quả cho thế hệ sau.",
-   "note_en": "One generation's deeds leave consequences for the next.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Đời cha ăn mặn, đời con khát nước.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-07",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "doi-nhan",
-    "ung-xu-dao-ly"
-   ],
-   "title": "Lá lành đùm lá rách.",
-   "content_text": "Lá lành đùm lá rách.",
-   "content_en": "The whole leaf wraps the torn leaf.",
-   "note_vi": "Người khá giả đùm bọc người khó khăn — tinh thần tương thân tương ái.",
-   "note_en": "Those who have enough shelter those who do not.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Lá lành đùm lá rách.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-08",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "doi-nhan",
-    "ung-xu-dao-ly"
-   ],
-   "title": "Bầu ơi thương lấy bí cùng,",
-   "content_text": "Bầu ơi thương lấy bí cùng, / Tuy rằng khác giống nhưng chung một giàn.",
-   "content_en": "Oh gourd, love the pumpkin — / different kinds, but sharing one trellis.",
-   "note_vi": "Khác nhau vẫn chung một mái nhà, một cộng đồng.",
-   "note_en": "Different, yet under one roof and one community.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Bầu ơi thương lấy bí cùng, / Tuy rằng khác giống nhưng chung một giàn.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-09",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "doi-nhan",
-    "ung-xu-dao-ly"
-   ],
-   "title": "Lời nói chẳng mất tiền mua,",
-   "content_text": "Lời nói chẳng mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau.",
-   "content_en": "Words cost nothing to buy, / so choose them to keep hearts at ease.",
-   "note_vi": "Nói năng khéo léo giữ hòa khí mà không tốn gì.",
-   "note_en": "Gentle speech keeps harmony and costs nothing.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Lời nói chẳng mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [
-    "Lời nói không mất tiền mua, / Lựa lời mà nói cho vừa lòng nhau."
-   ],
-   "annotation_vi": "Chú giải: nghịch lý “không mất tiền” nhưng lời nói có sức nặng xã hội; gần nghĩa: “Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.”"
-  },
-  {
-   "id": "cd-10",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "doi-nhan",
-    "ung-xu-dao-ly"
-   ],
-   "title": "Một điều nhịn, chín điều lành.",
-   "content_text": "Một điều nhịn, chín điều lành.",
-   "content_en": "One moment of yielding, nine of peace.",
-   "note_vi": "Nhường nhịn một chút tránh được nhiều xung đột.",
-   "note_en": "Yield a little, and many quarrels never happen.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Một điều nhịn, chín điều lành.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-11",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "doi-nhan",
-    "ung-xu-dao-ly"
-   ],
-   "title": "Ăn quả nhớ kẻ trồng cây.",
-   "content_text": "Ăn quả nhớ kẻ trồng cây.",
-   "content_en": "Eating the fruit, remember who planted the tree.",
-   "note_vi": "Lòng biết ơn với người đi trước, người làm nên thành quả.",
-   "note_en": "Gratitude to those whose work made the harvest.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Ăn quả nhớ kẻ trồng cây.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-12",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "doi-nhan",
-    "hoc-tap-y-chi"
-   ],
-   "title": "Gần mực thì đen, gần đèn thì sáng.",
-   "content_text": "Gần mực thì đen, gần đèn thì sáng.",
-   "content_en": "Near ink you darken; near the lamp you brighten.",
-   "note_vi": "Môi trường và bạn bè ảnh hưởng sâu sắc đến con người.",
-   "note_en": "Company and surroundings shape who we become.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Gần mực thì đen, gần đèn thì sáng.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-13",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh",
-    "gia-dinh-hieu-dao"
-   ],
-   "title": "Công cha như núi Thái Sơn,",
-   "content_text": "Công cha như núi Thái Sơn, / Nghĩa mẹ như nước trong nguồn chảy ra.",
-   "content_en": "A father's merit is Mount Thái Sơn, / a mother's love, water flowing from the source.",
-   "note_vi": "Ơn cha mẹ lớn như núi cao, sâu như nguồn nước không cạn.",
-   "note_en": "Parents' care: high as a mountain, endless as a spring.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Công cha như núi Thái Sơn, / Nghĩa mẹ như nước trong nguồn chảy ra.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [
-    "Công cha như núi ngất trời, / Nghĩa mẹ như nước ở ngoài biển Đông.",
-    "Nghĩa mẹ như nước ngời ngời chảy ra (dị bản câu 2, lưu hành truyền miệng)."
-   ],
-   "annotation_vi": "Chú giải: núi Thái Sơn và nước nguồn là hình ảnh đối xứng — cha vững chãi, mẹ bền bỉ không cạn; hai câu sau chuyển từ ca ngợi sang bổn phận hiếu đạo. Khi trích nên ghi bản dùng."
-  },
-  {
-   "id": "cd-14",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh",
-    "gia-dinh-hieu-dao"
-   ],
-   "title": "Một lòng thờ mẹ kính cha,",
-   "content_text": "Một lòng thờ mẹ kính cha, / Cho tròn chữ hiếu mới là đạo con.",
-   "content_en": "Serve mother, honour father with one heart — / only then is a child's duty whole.",
-   "note_vi": "Chữ hiếu là gốc của đạo làm con trong gia đình Việt.",
-   "note_en": "Filial devotion is the root of a child's duty.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Một lòng thờ mẹ kính cha, / Cho tròn chữ hiếu mới là đạo con.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-15",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh",
-    "gia-dinh-hieu-dao"
-   ],
-   "title": "Anh em như thể tay chân,",
-   "content_text": "Anh em như thể tay chân, / Rách lành đùm bọc, dở hay đỡ đần.",
-   "content_en": "Siblings are like arms and legs — / torn or whole, they cover and carry each other.",
-   "note_vi": "Anh em ruột thịt phải nương tựa, che chở lẫn nhau.",
-   "note_en": "Brothers and sisters hold each other up, in good times and bad.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Anh em như thể tay chân, / Rách lành đùm bọc, dở hay đỡ đần.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-16",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh",
-    "gia-dinh-hieu-dao"
-   ],
-   "title": "Mẹ già như chuối chín cây,",
-   "content_text": "Mẹ già như chuối chín cây, / Gió lay mẹ rụng con phải mồ côi.",
-   "content_en": "An old mother is like a ripe banana on the tree — / one gust, she falls, and the child is orphaned.",
-   "note_vi": "Hình ảnh xót xa nhắc con chăm sóc mẹ khi mẹ đã già yếu.",
-   "note_en": "A tender warning: care for your mother while she is still here.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Mẹ già như chuối chín cây, / Gió lay mẹ rụng con phải mồ côi.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-17",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh"
-   ],
-   "title": "Đói lòng ăn nắm lá sung,",
-   "content_text": "Đói lòng ăn nắm lá sung, / Chồng một, vợ một, anh hùng mới nên.",
-   "content_en": "Hungry, eat a handful of fig leaves — / one husband, one wife, and heroes are made.",
-   "note_vi": "Nghèo mà thủy chung, vợ chồng một lòng thì nên nghiệp lớn.",
-   "note_en": "Poor but faithful: one heart between spouses builds a life.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Đói lòng ăn nắm lá sung, / Chồng một, vợ một, anh hùng mới nên.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-18",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh",
-    "gia-dinh-hieu-dao"
-   ],
-   "title": "Cá không ăn muối cá ươn,",
-   "content_text": "Cá không ăn muối cá ươn, / Con cãi cha mẹ trăm đường con hư.",
-   "content_en": "Fish without salt spoils; / a child who defies parents goes astray a hundred ways.",
-   "note_vi": "Lời răn dạy con nghe lời cha mẹ, giữ nề nếp gia đình.",
-   "note_en": "A stern old lesson: heed your parents, keep the family's ways.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Cá không ăn muối cá ươn, / Con cãi cha mẹ trăm đường con hư.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-19",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong",
-    "que-huong-thien-nhien"
-   ],
-   "title": "Quê hương là chùm khế ngọt,",
-   "content_text": "Quê hương là chùm khế ngọt, / Cho con trèo hái mỗi ngày.",
-   "content_en": "Homeland is a bunch of sweet starfruit / for a child to climb and pick each day.",
-   "note_vi": "Quê hương gắn với tuổi thơ, cây trái vườn nhà.",
-   "note_en": "Homeland tastes of childhood and the garden tree.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "uvaEIOCTlb0",
-    "credit": "Bùi Lê Mận"
-   },
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Quê hương là chùm khế ngọt, / Cho con trèo hái mỗi ngày.",
-   "artist": "Bùi Lê Mận",
-   "youtube_id": "uvaEIOCTlb0"
-  },
-  {
-   "id": "cd-20",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong"
-   ],
-   "title": "Anh đi anh nhớ quê nhà,",
-   "content_text": "Anh đi anh nhớ quê nhà, / Nhớ canh rau muống, nhớ cà dầm tương.",
-   "content_en": "Away, I miss home — / miss water-spinach soup and eggplant in bean sauce.",
-   "note_vi": "Nỗi nhớ quê gửi vào món ăn dân dã nhất.",
-   "note_en": "Homesickness, told through the humblest dishes.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Anh đi anh nhớ quê nhà, / Nhớ canh rau muống, nhớ cà dầm tương.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-21",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong",
-    "que-huong-thien-nhien"
-   ],
-   "title": "Đường vô xứ Nghệ quanh quanh,",
-   "content_text": "Đường vô xứ Nghệ quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
-   "content_en": "The road into Nghệ winds and winds, / green hills and blue water like a painting.",
-   "note_vi": "Ca dao địa danh: mỗi vùng đất có một bức tranh riêng.",
-   "note_en": "Place-name ca dao: every region has its own painting.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Đường vô xứ Nghệ quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [
-    "Đường vô xứ Huế quanh quanh, / Non xanh nước biếc như tranh họa đồ.",
-    "Đường vô xứ Lạng quanh quanh, / Non xanh nước biếc như tranh họa đồ."
-   ],
-   "annotation_vi": "Chú giải: dị bản theo địa danh là dấu hiệu truyền miệng — cùng khuôn lục bát được địa phương hóa. Bản trang này là bản xứ Nghệ; bản xứ Huế gặp trong sách giáo khoa."
-  },
-  {
-   "id": "cd-22",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong",
-    "que-huong-thien-nhien"
-   ],
-   "title": "Gió đưa cành trúc la đà,",
-   "content_text": "Gió đưa cành trúc la đà, / Tiếng chuông Trấn Vũ, canh gà Thọ Xương.",
-   "content_en": "Wind sways the bamboo branches; / the bell of Trấn Vũ, the roosters of Thọ Xương.",
-   "note_vi": "Hà Nội xưa hiện lên qua tiếng chuông chùa và tiếng gà gáy.",
-   "note_en": "Old Hanoi, heard in a temple bell and crowing roosters.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Gió đưa cành trúc la đà, / Tiếng chuông Trấn Vũ, canh gà Thọ Xương.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-23",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong"
-   ],
-   "title": "Ai về Bình Định mà coi,",
-   "content_text": "Ai về Bình Định mà coi, / Con gái Bình Định cầm roi đi quyền.",
-   "content_en": "Come to Bình Định and see — / its daughters wield the staff in martial forms.",
-   "note_vi": "Niềm tự hào về đất võ Bình Định và người con gái nơi đây.",
-   "note_en": "Pride in Bình Định, land of martial arts and its daughters.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Ai về Bình Định mà coi, / Con gái Bình Định cầm roi đi quyền.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-24",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong"
-   ],
-   "title": "Tháp Mười đẹp nhất bông sen,",
-   "content_text": "Tháp Mười đẹp nhất bông sen, / Việt Nam đẹp nhất có tên Bác Hồ.",
-   "content_en": "In Tháp Mười the lotus is fairest; / in Vietnam, the name of Uncle Hồ.",
-   "note_vi": "Câu ca dao hiện đại gắn hoa sen Đồng Tháp với niềm kính yêu chung.",
-   "note_en": "A modern verse linking the Đồng Tháp lotus to shared reverence.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Tháp Mười đẹp nhất bông sen, / Việt Nam đẹp nhất có tên Bác Hồ.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-25",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "lao-dong",
-    "hoc-tap-y-chi"
-   ],
-   "title": "Có công mài sắt, có ngày nên kim.",
-   "content_text": "Có công mài sắt, có ngày nên kim.",
-   "content_en": "Keep grinding iron, and one day it becomes a needle.",
-   "note_vi": "Kiên trì bền bỉ thì việc khó mấy cũng thành.",
-   "note_en": "Perseverance turns even iron into a needle.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Có công mài sắt, có ngày nên kim.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [
-    "Chí công mài sắt, chầy ngày nên kim."
-   ],
-   "annotation_vi": "Chú giải: “chầy ngày” nhấn thời gian dài; giai thoại Lý Bạch/bà lão mài sắt thường được liên hệ nhưng là giai thoại văn học, không phải bằng chứng lịch sử về nguồn gốc câu."
-  },
-  {
-   "id": "cd-26",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "lao-dong"
-   ],
-   "title": "Tấc đất tấc vàng.",
-   "content_text": "Tấc đất tấc vàng.",
-   "content_en": "An inch of land, an inch of gold.",
-   "note_vi": "Đất đai quý giá với người nông dân; phải biết quý trọng, canh tác.",
-   "note_en": "Land is gold to the farmer — treasure and tend it.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Tấc đất tấc vàng.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-27",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "lao-dong"
-   ],
-   "title": "Nhất nước, nhì phân, tam cần, tứ giống.",
-   "content_text": "Nhất nước, nhì phân, tam cần, tứ giống.",
-   "content_en": "First water, second manure, third diligence, fourth seed.",
-   "note_vi": "Bốn yếu tố quyết định mùa màng theo kinh nghiệm nhà nông.",
-   "note_en": "The farmer's four keys to a harvest, in order.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Nhất nước, nhì phân, tam cần, tứ giống.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-28",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "lao-dong"
-   ],
-   "title": "Tháng giêng là tháng ăn chơi,",
-   "content_text": "Tháng giêng là tháng ăn chơi, / Tháng hai cờ bạc, tháng ba rượu chè.",
-   "content_en": "The first month is for feasting, / the second for games, the third for wine.",
-   "note_vi": "Lịch sinh hoạt làng quê sau Tết, khi ruộng đồng còn thong thả.",
-   "note_en": "Village life after Tết, while the fields still rest.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Tháng giêng là tháng ăn chơi, / Tháng hai cờ bạc, tháng ba rượu chè.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-29",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "lao-dong"
-   ],
-   "title": "Ai ơi đừng bỏ ruộng hoang,",
-   "content_text": "Ai ơi đừng bỏ ruộng hoang, / Bao nhiêu tấc đất, tấc vàng bấy nhiêu.",
-   "content_en": "Don't leave fields fallow — / every inch of land is an inch of gold.",
-   "note_vi": "Khuyến nông: không để đất hoang phí.",
-   "note_en": "An old call to farm every plot, waste none.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Ai ơi đừng bỏ ruộng hoang, / Bao nhiêu tấc đất, tấc vàng bấy nhiêu.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-30",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "lao-dong"
-   ],
-   "title": "Cày đồng đang buổi ban trưa,",
-   "content_text": "Cày đồng đang buổi ban trưa, / Mồ hôi thánh thót như mưa ruộng cày.",
-   "content_en": "Ploughing at noon, / sweat falls like rain on the furrows.",
-   "note_vi": "Hình ảnh người nông dân vất vả giữa trưa hè.",
-   "note_en": "The farmer at noon, sweat raining into the furrows.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Cày đồng đang buổi ban trưa, / Mồ hôi thánh thót như mưa ruộng cày.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-31",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "tinh-yeu"
-   ],
-   "title": "Yêu nhau cau sáu bổ ba,",
-   "content_text": "Yêu nhau cau sáu bổ ba, / Ghét nhau cau sáu bổ ra làm mười.",
-   "content_en": "In love, an areca nut is cut in three; / in hate, cut into ten.",
-   "note_vi": "Yêu nhau thì chia sẻ ngọt bùi, ghét nhau thì tính toán chi li.",
-   "note_en": "Love shares generously; dislike counts every slice.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Yêu nhau cau sáu bổ ba, / Ghét nhau cau sáu bổ ra làm mười.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-32",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "tinh-yeu"
-   ],
-   "title": "Muối ba năm muối đang còn mặn,",
-   "content_text": "Muối ba năm muối đang còn mặn, / Gừng chín tháng gừng hãy còn cay.",
-   "content_en": "Salt stays salty for three years, / ginger stays hot for nine months.",
-   "note_vi": "Tình nghĩa vợ chồng bền chặt theo năm tháng.",
-   "note_en": "Marital love that keeps its savour through the years.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Muối ba năm muối đang còn mặn, / Gừng chín tháng gừng hãy còn cay.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-33",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "tinh-yeu"
-   ],
-   "title": "Chồng giận thì vợ làm lành,",
-   "content_text": "Chồng giận thì vợ làm lành, / Miệng cười hớn hở rằng anh giận gì.",
-   "content_en": "When the husband is angry, the wife makes peace, / smiling: what are you angry about?",
-   "note_vi": "Sự khéo léo, nhường nhịn giữ ấm mái nhà.",
-   "note_en": "A smile and a soft word keep the home warm.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Chồng giận thì vợ làm lành, / Miệng cười hớn hở rằng anh giận gì.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-34",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "tinh-yeu"
-   ],
-   "title": "Thương nhau mấy núi cũng trèo,",
-   "content_text": "Thương nhau mấy núi cũng trèo, / Mấy sông cũng lội, mấy đèo cũng qua.",
-   "content_en": "In love, any mountain can be climbed, / any river waded, any pass crossed.",
-   "note_vi": "Tình yêu vượt qua mọi khoảng cách, gian nan.",
-   "note_en": "Love crosses every mountain, river and pass.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Thương nhau mấy núi cũng trèo, / Mấy sông cũng lội, mấy đèo cũng qua.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-35",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "tinh-yeu"
-   ],
-   "title": "Đêm trăng thanh anh mới hỏi nàng,",
-   "content_text": "Đêm trăng thanh anh mới hỏi nàng, / Tre non đủ lá đan sàng nên chăng?",
-   "content_en": "On a clear moonlit night he asks her: / is the young bamboo leafy enough to weave a bed?",
-   "note_vi": "Lời tỏ tình mượn hình ảnh tre non — kín đáo mà tình tứ.",
-   "note_en": "A courtship spoken through young bamboo — shy and tender.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Đêm trăng thanh anh mới hỏi nàng, / Tre non đủ lá đan sàng nên chăng?",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-36",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "tinh-yeu"
-   ],
-   "title": "Tóc mai sợi vắn sợi dài,",
-   "content_text": "Tóc mai sợi vắn sợi dài, / Lấy nhau chẳng đặng thương hoài ngàn năm.",
-   "content_en": "Her hair, strands short and long — / if we cannot wed, I will love her a thousand years.",
-   "note_vi": "Tình yêu không thành vẫn thủy chung trong lòng.",
-   "note_en": "Love unfulfilled, yet faithful for a thousand years.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Tóc mai sợi vắn sợi dài, / Lấy nhau chẳng đặng thương hoài ngàn năm.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-37",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "thien-nhien",
-    "que-huong-thien-nhien"
-   ],
-   "title": "Chuồn chuồn bay thấp thì mưa,",
-   "content_text": "Chuồn chuồn bay thấp thì mưa, / Bay cao thì nắng, bay vừa thì râm.",
-   "content_en": "Dragonflies low: rain; / high: sun; midway: shade.",
-   "note_vi": "Dự báo thời tiết bằng quan sát côn trùng của nhà nông.",
-   "note_en": "Weather forecasting by watching dragonflies.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Chuồn chuồn bay thấp thì mưa, / Bay cao thì nắng, bay vừa thì râm.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-38",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "thien-nhien"
-   ],
-   "title": "Tháng bảy kiến bò, chỉ lo lại lụt.",
-   "content_text": "Tháng bảy kiến bò, chỉ lo lại lụt.",
-   "content_en": "Ants crawling in the seventh month — / beware another flood.",
-   "note_vi": "Kiến dời tổ báo hiệu nước lớn sắp về.",
-   "note_en": "Ants on the move warn of rising water.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Tháng bảy kiến bò, chỉ lo lại lụt.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-39",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "thien-nhien"
-   ],
-   "title": "Mưa tháng ba hoa đất,",
-   "content_text": "Mưa tháng ba hoa đất, / Mưa tháng tư hư đất.",
-   "content_en": "Third-month rain flowers the earth; / fourth-month rain spoils it.",
-   "note_vi": "Mưa đúng vụ thì tốt, trái vụ thì hại mùa màng.",
-   "note_en": "Rain in season blesses; out of season, harms.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Mưa tháng ba hoa đất, / Mưa tháng tư hư đất.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-40",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "thien-nhien"
-   ],
-   "title": "Đêm tháng năm chưa nằm đã sáng,",
-   "content_text": "Đêm tháng năm chưa nằm đã sáng, / Ngày tháng mười chưa cười đã tối.",
-   "content_en": "Fifth-month nights brighten before sleep; / tenth-month days darken before a smile.",
-   "note_vi": "Cảm nhận độ dài ngày đêm theo mùa của người xưa.",
-   "note_en": "The old feel for long summer nights and short winter days.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Đêm tháng năm chưa nằm đã sáng, / Ngày tháng mười chưa cười đã tối.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-41",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "thien-nhien"
-   ],
-   "title": "Ráng mỡ gà, có nhà thì giữ.",
-   "content_text": "Ráng mỡ gà, có nhà thì giữ.",
-   "content_en": "Chicken-fat sunset glow — / if you have a house, hold on to it.",
-   "note_vi": "Ráng vàng buổi chiều báo bão sắp đến.",
-   "note_en": "A yellow evening sky warns of coming storm.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Ráng mỡ gà, có nhà thì giữ.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "cd-42",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "thien-nhien"
-   ],
-   "title": "Ếch kêu uôm uôm, ao chuôm đầy nước.",
-   "content_text": "Ếch kêu uôm uôm, ao chuôm đầy nước.",
-   "content_en": "Frogs croak uôm uôm — / ponds and pools are full.",
-   "note_vi": "Tiếng ếch báo mùa mưa, nước đầy đồng ruộng.",
-   "note_en": "Frogs announce the rains and full ponds.",
-   "audio_embed": null,
-   "source_book": "Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan",
-   "lyrics": "Ếch kêu uôm uôm, ao chuôm đầy nước.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "dc-01",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Quan họ Bắc Ninh",
-   "melody": "Quan họ",
-   "themes": [
-    "tình yêu",
-    "quê hương"
-   ],
-   "title": "Cây trúc xinh",
-   "content_text": "Trúc xinh trúc mọc bờ ao, chị Hai xinh đứng nơi nào cũng xinh.",
-   "content_en": "Pretty bamboo grows by the pond; wherever she stands, she is lovely.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "n3ryVB_jKK8",
-    "credit": "NSND Thúy Hường"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Trúc xinh trúc mọc bờ ao, chị Hai xinh đứng nơi nào cũng xinh.",
-   "artist": "NSND Thúy Hường",
-   "youtube_id": "n3ryVB_jKK8"
-  },
-  {
-   "id": "dc-02",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Quan họ Bắc Ninh",
-   "melody": "Quan họ",
-   "themes": [
-    "tình yêu"
-   ],
-   "title": "Qua cầu gió bay",
-   "content_text": "Yêu nhau cởi áo cho nhau, về nhà mẹ hỏi qua cầu gió bay.",
-   "content_en": "Lovers exchange shirts; asked at home — the wind blew it off the bridge.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "B_xzpij8L1o",
-    "credit": "Đỗ Tố Hoa"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Yêu nhau cởi áo cho nhau, về nhà mẹ hỏi qua cầu gió bay.",
-   "artist": "Đỗ Tố Hoa",
-   "youtube_id": "B_xzpij8L1o"
-  },
-  {
-   "id": "dc-03",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Chèo / Quan họ",
-   "melody": "Chèo",
-   "themes": [
-    "tình yêu"
-   ],
-   "title": "Đào liễu",
-   "content_text": "Đào liễu có một mình, em đi đâu hỡi cô nàng ơi.",
-   "content_en": "Peach and willow stand alone — where are you going, maiden?",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "EpVaCergNsk",
-    "credit": "Thu Hòa"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Đào liễu có một mình, em đi đâu hỡi cô nàng ơi.",
-   "artist": "Thu Hòa",
-   "youtube_id": "EpVaCergNsk"
-  },
-  {
-   "id": "dc-04",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Quan họ Bắc Ninh",
-   "melody": "Quan họ",
-   "themes": [
-    "tình yêu",
-    "quê hương"
-   ],
-   "title": "Bèo dạt mây trôi",
-   "content_text": "Bèo dạt mây trôi, chốn xa xôi, anh ơi em vẫn đợi chờ.",
-   "content_en": "Duckweed drifts, clouds float far away; still I wait for you.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "xsmLhfvyDcI",
-    "credit": "Anh Thơ"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Bèo dạt mây trôi, chốn xa xôi, anh ơi em vẫn đợi chờ.",
-   "artist": "Anh Thơ",
-   "youtube_id": "xsmLhfvyDcI"
-  },
-  {
-   "id": "dc-05",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Quan họ Bắc Ninh",
-   "melody": "Quan họ",
-   "themes": [
-    "tình yêu",
-    "gia đình"
-   ],
-   "title": "Người ở đừng về",
-   "content_text": "Người ở đừng về, người về em vẫn khóc thầm.",
-   "content_en": "Stay, do not leave; if you go, I will weep in silence.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "0nB6unss85c",
-    "credit": "NS Thu Thủy"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Người ở đừng về, người về em vẫn khóc thầm.",
-   "artist": "NS Thu Thủy",
-   "youtube_id": "0nB6unss85c"
-  },
-  {
-   "id": "dc-06",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Đồng bằng Bắc Bộ",
-   "melody": "Dân ca Bắc Bộ",
-   "themes": [
-    "tình yêu",
-    "lao động"
-   ],
-   "title": "Trống cơm",
-   "content_text": "Tình bằng có cái trống cơm, khen ai khéo vỗ bông nên bông.",
-   "content_en": "Who so deftly beats the rice drum, bloom upon bloom?",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "NF4GbbLoc7k",
-    "credit": "Sáo trúc Hoàng Anh"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Tình bằng có cái trống cơm, khen ai khéo vỗ bông nên bông.",
-   "artist": "Sáo trúc Hoàng Anh",
-   "youtube_id": "NF4GbbLoc7k"
-  },
-  {
-   "id": "dc-07",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Đồng bằng Bắc Bộ",
-   "melody": "Hát ru",
-   "themes": [
-    "gia đình"
-   ],
-   "title": "Ru con Bắc Bộ",
-   "content_text": "Cái cò, cái vạc, cái nông, sao mày giẫm lúa nhà ông hỡi cò.",
-   "content_en": "Stork, heron, pelican — why trample the master's rice, oh stork?",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "us5q1QtgBL8",
-    "credit": "NSND Thu Hiền"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Cái cò, cái vạc, cái nông, sao mày giẫm lúa nhà ông hỡi cò.",
-   "artist": "NSND Thu Hiền",
-   "youtube_id": "us5q1QtgBL8"
-  },
-  {
-   "id": "dc-08",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Xẩm Hà Nội",
-   "melody": "Xẩm",
-   "themes": [
-    "gia đình",
-    "đối nhân xử thế"
-   ],
-   "title": "Xẩm thập ân",
-   "content_text": "Một ơn cha mẹ sinh thành, hai ơn thầy dạy, ba ơn bạn hiền.",
-   "content_en": "First gratitude to parents, then teachers, then true friends.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "lLU_G6fqaqY",
-    "credit": "NSND Minh Thu"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Một ơn cha mẹ sinh thành, hai ơn thầy dạy, ba ơn bạn hiền.",
-   "artist": "NSND Minh Thu",
-   "youtube_id": "lLU_G6fqaqY"
-  },
-  {
-   "id": "dc-09",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Phú Thọ",
-   "melody": "Xoan",
-   "themes": [
-    "quê hương"
-   ],
-   "title": "Hát Xoan Phú Thọ",
-   "content_text": "Đố hoa, mó cá — hát Xoan cửa đình mùa xuân đất Tổ.",
-   "content_en": "Flower riddles and fish-catching songs at the spring village gate.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "v9zQFUhtUew",
-    "credit": "Phường Xoan Kim Đới"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Đố hoa, mó cá — hát Xoan cửa đình mùa xuân đất Tổ.",
-   "artist": "Phường Xoan Kim Đới",
-   "youtube_id": "v9zQFUhtUew"
-  },
-  {
-   "id": "dc-10",
-   "type": "dan_ca",
-   "region": "Bắc",
-   "sub_region": "Đồng bằng Bắc Bộ",
-   "melody": "Trống quân",
-   "themes": [
-    "tình yêu",
-    "lao động"
-   ],
-   "title": "Trống quân",
-   "content_text": "Hát trống quân đối đáp nam nữ trong đêm hội làng.",
-   "content_en": "Antiphonal singing of young men and women at the village festival.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "34xlrakA97Q",
-    "credit": "CLB Trống Quân Dạ Trạch"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Hát trống quân đối đáp nam nữ trong đêm hội làng.",
-   "artist": "CLB Trống Quân Dạ Trạch",
-   "youtube_id": "34xlrakA97Q"
-  },
-  {
-   "id": "dc-11",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Ví Giặm Nghệ Tĩnh",
-   "melody": "Ví Giặm",
-   "themes": [
-    "tình yêu"
-   ],
-   "title": "Giận mà thương",
-   "content_text": "Giận thì giận mà thương thì thương, anh sai đường em không chịu nổi.",
-   "content_en": "Angry, yet loving still; you took the wrong road and I cannot bear it.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "Zu4myXxhQRk",
-    "credit": "Câu lạc bộ Dân ca Ví, Giặm Nghệ Tĩnh"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Giận thì giận mà thương thì thương, anh sai đường em không chịu nổi.",
-   "artist": "Câu lạc bộ Dân ca Ví, Giặm Nghệ Tĩnh",
-   "youtube_id": "Zu4myXxhQRk"
-  },
-  {
-   "id": "dc-12",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Huế",
-   "melody": "Lý Huế",
-   "themes": [
-    "tình yêu"
-   ],
-   "title": "Lý ngựa ô",
-   "content_text": "Lý ngựa ô, ngựa ô anh thắng, anh thắng cái kiệu vàng.",
-   "content_en": "The black horse, harnessed to a golden palanquin.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "WMEeRacys7s",
-    "credit": "NNND Thanh Hương"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Lý ngựa ô, ngựa ô anh thắng, anh thắng cái kiệu vàng.",
-   "artist": "NNND Thanh Hương",
-   "youtube_id": "WMEeRacys7s"
-  },
-  {
-   "id": "dc-13",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Ca Huế",
-   "melody": "Ca Huế",
-   "themes": [
-    "tình yêu"
-   ],
-   "title": "Tương tư",
-   "content_text": "Tương tư thức mấy đêm ròng, nhớ ai ai có nhớ mình hay không.",
-   "content_en": "Sleepless nights of longing — does the one I miss, miss me?",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "pGEikOuLWwQ",
-    "credit": "NSƯT Kiều Oanh"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Tương tư thức mấy đêm ròng, nhớ ai ai có nhớ mình hay không.",
-   "artist": "NSƯT Kiều Oanh",
-   "youtube_id": "pGEikOuLWwQ"
-  },
-  {
-   "id": "dc-14",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Ví Giặm Nghệ Tĩnh",
-   "melody": "Hò",
-   "themes": [
-    "lao động",
-    "tình yêu"
-   ],
-   "title": "Hò giã gạo",
-   "content_text": "Hò giã gạo đêm trăng, tiếng chày đôi nhịp nhàng bên cối.",
-   "content_en": "Pounding rice by moonlight, twin pestles in rhythm.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "4k_Lqh-TVqc",
-    "credit": "NS Hiển Lợi, NSƯT Thế Tuệ, NS Lệ Quyên, NS Như Quỳnh / Huế TV"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Hò giã gạo đêm trăng, tiếng chày đôi nhịp nhàng bên cối.",
-   "artist": "NS Hiển Lợi, NSƯT Thế Tuệ, NS Lệ Quyên, NS Như Quỳnh / Huế TV",
-   "youtube_id": "4k_Lqh-TVqc"
-  },
-  {
-   "id": "dc-15",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Quảng Nam",
-   "melody": "Lý",
-   "themes": [
-    "tình yêu"
-   ],
-   "title": "Lý thương nhau",
-   "content_text": "Lý thương nhau, thương nhau thì về cùng nhau.",
-   "content_en": "If we love each other, let us come home together.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "ixFwmQIk38c",
-    "credit": "NSND Thu Hiền"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Lý thương nhau, thương nhau thì về cùng nhau.",
-   "artist": "NSND Thu Hiền",
-   "youtube_id": "ixFwmQIk38c"
-  },
-  {
-   "id": "dc-16",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Huế / Nghệ Tĩnh",
-   "melody": "Hát ru",
-   "themes": [
-    "gia đình"
-   ],
-   "title": "Hát ru Trung Bộ",
-   "content_text": "À ơi, con ngủ cho ngoan, mẹ còn đi cấy đồng xa chưa về.",
-   "content_en": "Sleep well, my child; mother is still transplanting in far fields.",
-   "audio_embed": null,
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "À ơi, con ngủ cho ngoan, mẹ còn đi cấy đồng xa chưa về.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "dc-17",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Nghệ Tĩnh",
-   "melody": "Ví phường vải",
-   "themes": [
-    "lao động",
-    "tình yêu"
-   ],
-   "title": "Ví phường vải",
-   "content_text": "Ví phường vải Trường Lưu, tiếng thoi đưa dệt nên câu hát.",
-   "content_en": "Weavers' singing of Trường Lưu, shuttle keeping time.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "UYb2cHqVzuw",
-    "credit": "Nhà hát Nghệ thuật Truyền thống Hà Tĩnh / Nghệ An TV"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Ví phường vải Trường Lưu, tiếng thoi đưa dệt nên câu hát.",
-   "artist": "Nhà hát Nghệ thuật Truyền thống Hà Tĩnh / Nghệ An TV",
-   "youtube_id": "UYb2cHqVzuw"
-  },
-  {
-   "id": "dc-18",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Huế",
-   "melody": "Hò mái nhì",
-   "themes": [
-    "quê hương",
-    "lao động"
-   ],
-   "title": "Hò mái nhì",
-   "content_text": "Hò mái nhì trên sông Hương, mái chèo khua nước trăng soi.",
-   "content_en": "Rowing songs on the Perfume River under moonlight.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "IlZqerq_QDA",
-    "credit": "NNND Minh Mẫn"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Hò mái nhì trên sông Hương, mái chèo khua nước trăng soi.",
-   "artist": "NNND Minh Mẫn",
-   "youtube_id": "IlZqerq_QDA"
-  },
-  {
-   "id": "dc-19",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Quảng Bình",
-   "melody": "Hò khoan",
-   "themes": [
-    "lao động",
-    "quê hương"
-   ],
-   "title": "Hò khoan Lệ Thủy",
-   "content_text": "Hò khoan Lệ Thủy, hò khoan hò khoan, trai gái đối đáp trên sông Kiến Giang.",
-   "content_en": "Call-and-response rowing songs on the Kiến Giang river.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "9xofN1xX_G0",
-    "credit": "CLB Nghệ nhân Hò khoan Lệ Thủy"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Hò khoan Lệ Thủy, hò khoan hò khoan, trai gái đối đáp trên sông Kiến Giang.",
-   "artist": "CLB Nghệ nhân Hò khoan Lệ Thủy",
-   "youtube_id": "9xofN1xX_G0"
-  },
-  {
-   "id": "dc-20",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Quảng Nam / Bình Định",
-   "melody": "Bài chòi",
-   "themes": [
-    "quê hương"
-   ],
-   "title": "Bài chòi",
-   "content_text": "Bài chòi ngày xuân, hô bài, đánh bài, vui hội làng.",
-   "content_en": "Spring card-singing game of village festivals.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "Iew2UTUj2AY",
-    "credit": "NNƯT Thanh Châu, Huyền Tân"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Bài chòi ngày xuân, hô bài, đánh bài, vui hội làng.",
-   "artist": "NNƯT Thanh Châu, Huyền Tân",
-   "youtube_id": "Iew2UTUj2AY"
-  },
-  {
-   "id": "dc-21",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Nam Bộ",
-   "melody": "Lý",
-   "themes": [
-    "quê hương",
-    "lao động"
-   ],
-   "title": "Lý đất giồng",
-   "content_text": "Lý đất giồng, đất giồng cao, trồng khoai trồng đậu.",
-   "content_en": "Songs of the high sandy ridges, planting yam and bean.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "NW74h-JHalc",
-    "credit": "Kim Tử Long, Thùy Trang"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Lý đất giồng, đất giồng cao, trồng khoai trồng đậu.",
-   "artist": "Kim Tử Long, Thùy Trang",
-   "youtube_id": "NW74h-JHalc"
-  },
-  {
-   "id": "dc-22",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Nam Bộ",
-   "melody": "Lý",
-   "themes": [
-    "lao động"
-   ],
-   "title": "Lý kéo chài",
-   "content_text": "Lý kéo chài, kéo chài trên sông, cá tôm đầy khoang.",
-   "content_en": "Hauling the net on the river, hold full of fish and shrimp.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "-3XwoWbmyCQ",
-    "credit": "Nguyên Kỳ (đàn tranh)"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Lý kéo chài, kéo chài trên sông, cá tôm đầy khoang.",
-   "artist": "Nguyên Kỳ (đàn tranh)",
-   "youtube_id": "-3XwoWbmyCQ"
-  },
-  {
-   "id": "dc-23",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Nam Bộ",
-   "melody": "Lý",
-   "themes": [
-    "tình yêu",
-    "gia đình"
-   ],
-   "title": "Lý con sáo",
-   "content_text": "Lý con sáo sang sông, sáo sang sông sáo đậu cành đa.",
-   "content_en": "The myna crosses the river and perches on the banyan.",
-   "audio_embed": null,
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Lý con sáo sang sông, sáo sang sông sáo đậu cành đa.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "dc-24",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Bến Tre",
-   "melody": "Lý",
-   "themes": [
-    "quê hương"
-   ],
-   "title": "Lý bông dừa",
-   "content_text": "Lý bông dừa, bông dừa trắng muốt quê hương Bến Tre.",
-   "content_en": "White coconut blossoms of Bến Tre homeland.",
-   "audio_embed": null,
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Lý bông dừa, bông dừa trắng muốt quê hương Bến Tre.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "dc-25",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Bạc Liêu",
-   "melody": "Đờn ca tài tử",
-   "themes": [
-    "tình yêu",
-    "gia đình"
-   ],
-   "title": "Dạ cổ hoài lang",
-   "content_text": "Dạ cổ hoài lang, đêm khuya nghe trống điểm canh, nhớ người xưa.",
-   "content_en": "Night drumbeats, longing for the one far away. By Cao Văn Lầu, 1919.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "ZGYnjTeNQKw",
-    "credit": "NSƯT Thành Lộc, Phương Mỹ Chi, Lamoon, Muộii, Orange, Ali Hoàng Dương, Vương Bình, Sơn.K, HURRYKNG / Vie Channel - MUSIC (SAY HI 2027)"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Dạ cổ hoài lang, đêm khuya nghe trống điểm canh, nhớ người xưa.",
-   "artist": "NSƯT Thành Lộc, Phương Mỹ Chi, Lamoon, Muộii, Orange, Ali Hoàng Dương, Vương Bình, Sơn.K, HURRYKNG / Vie Channel - MUSIC (SAY HI 2027)",
-   "youtube_id": "ZGYnjTeNQKw"
-  },
-  {
-   "id": "dc-26",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Nam Bộ",
-   "melody": "Hát ru",
-   "themes": [
-    "gia đình"
-   ],
-   "title": "Hát ru Nam Bộ",
-   "content_text": "Ầu ơ, ví dầu cầu ván đóng đinh, cầu tre lắt lẻo gập ghềnh khó đi.",
-   "content_en": "Lullaby of the plank bridge and the swaying bamboo bridge.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "Gv6jR79-OI0",
-    "credit": "Cô Song Oanh / Cultura Fish"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Ầu ơ, ví dầu cầu ván đóng đinh, cầu tre lắt lẻo gập ghềnh khó đi.",
-   "artist": "Cô Song Oanh / Cultura Fish",
-   "youtube_id": "Gv6jR79-OI0"
-  },
-  {
-   "id": "dc-27",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Đồng Tháp",
-   "melody": "Hò",
-   "themes": [
-    "lao động",
-    "quê hương"
-   ],
-   "title": "Hò Đồng Tháp",
-   "content_text": "Hò Đồng Tháp, hò trên đồng sen, mùa nước nổi cá tôm đầy đồng.",
-   "content_en": "Singing over lotus fields in the floating-water season.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "m29pUOEsAgg",
-    "credit": "Cô Song Oanh / Cultura Fish"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Hò Đồng Tháp, hò trên đồng sen, mùa nước nổi cá tôm đầy đồng.",
-   "artist": "Cô Song Oanh / Cultura Fish",
-   "youtube_id": "m29pUOEsAgg"
-  },
-  {
-   "id": "dc-28",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Nam Bộ",
-   "melody": "Hò",
-   "themes": [
-    "lao động"
-   ],
-   "title": "Hò cấy",
-   "content_text": "Hò cấy, tay cấy miệng hò, lúa xanh mơn mởn khắp đồng.",
-   "content_en": "Transplanting rice, hands planting, voice singing.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "_U-mk04Up5I",
-    "credit": "Nguyên Trường, Kim Thoa, Anh Đức, Kim Phượng, Phương Nhung, Trí Dũng (liên khúc Hò huê tình - Hò cấy - Hò Đồng Tháp)"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Hò cấy, tay cấy miệng hò, lúa xanh mơn mởn khắp đồng.",
-   "artist": "Nguyên Trường, Kim Thoa, Anh Đức, Kim Phượng, Phương Nhung, Trí Dũng (liên khúc Hò huê tình - Hò cấy - Hò Đồng Tháp)",
-   "youtube_id": "_U-mk04Up5I"
-  },
-  {
-   "id": "dc-29",
-   "type": "dan_ca",
-   "region": "Nam",
-   "sub_region": "Nam Bộ",
-   "melody": "Đờn ca tài tử",
-   "themes": [
-    "đối nhân xử thế",
-    "gia đình"
-   ],
-   "title": "Vân Tiên",
-   "content_text": "Lục Vân Tiên cứu Kiều Nguyệt Nga, truyện thơ Nguyễn Đình Chiểu thành lời ca tài tử.",
-   "content_en": "Lục Vân Tiên rescues Kiều Nguyệt Nga — Nguyễn Đình Chiểu's verse tale in song.",
-   "audio_embed": null,
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Lục Vân Tiên cứu Kiều Nguyệt Nga, truyện thơ Nguyễn Đình Chiểu thành lời ca tài tử.",
-   "artist": "",
-   "youtube_id": null
-  },
-  {
-   "id": "dc-30",
-   "type": "dan_ca",
-   "region": "Trung",
-   "sub_region": "Huế",
-   "melody": "Lý Huế",
-   "themes": [
-    "tình yêu"
-   ],
-   "title": "Lý mười thương",
-   "content_text": "Lý mười thương, mười thương anh thương em mười điều.",
-   "content_en": "Ten loves — ten ways I love you.",
-   "audio_embed": {
-    "platform": "youtube",
-    "youtube_id": "F6xIjRZENk8",
-    "credit": "NSƯT Vân Khánh"
-   },
-   "source_book": "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc (2006)",
-   "lyrics": "Lý mười thương, mười thương anh thương em mười điều.",
-   "artist": "NSƯT Vân Khánh",
-   "youtube_id": "F6xIjRZENk8"
-  },
-  {
-   "id": "cd-43",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh-hieu-dao"
-   ],
-   "title": "Uống nước nhớ nguồn.",
-   "content_text": "Uống nước nhớ nguồn.",
-   "content_en": "When you drink water, remember its source.",
-   "note_vi": "Biết ơn người đi trước và cội nguồn nuôi dưỡng mình.",
-   "note_en": "Gratitude to those who came before.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Uống nước nhớ nguồn.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-44",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh-hieu-dao"
-   ],
-   "title": "Con có cha như nhà có nóc.",
-   "content_text": "Con có cha như nhà có nóc, / Con không cha như nòng nọc đứt đuôi.",
-   "content_en": "A child with a father is a house with a roof.",
-   "note_vi": "Cha là chỗ dựa, mái che cho con.",
-   "note_en": "A father as shelter and support.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Con có cha như nhà có nóc, / Con không cha như nòng nọc đứt đuôi.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-45",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "gia-dinh-hieu-dao"
-   ],
-   "title": "Chị ngã em nâng.",
-   "content_text": "Chị ngã em nâng.",
-   "content_en": "When a sister falls, her sibling lifts her.",
-   "note_vi": "Anh chị em đùm bọc nhau lúc khó khăn.",
-   "note_en": "Siblings support one another.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Chị ngã em nâng.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-46",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "hoc-tap-y-chi"
-   ],
-   "title": "Đi một ngày đàng, học một sàng khôn.",
-   "content_text": "Đi một ngày đàng, học một sàng khôn.",
-   "content_en": "A day on the road teaches a basket of wisdom.",
-   "note_vi": "Trải nghiệm thực tế dạy điều sách vở chưa dạy.",
-   "note_en": "Experience teaches what books cannot.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Đi một ngày đàng, học một sàng khôn.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-47",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "hoc-tap-y-chi"
-   ],
-   "title": "Học thầy không tày học bạn.",
-   "content_text": "Học thầy không tày học bạn.",
-   "content_en": "Learning from friends can rival learning from teachers.",
-   "note_vi": "Bạn bè là nguồn học hỏi ngang thầy trong đời sống.",
-   "note_en": "Peers teach as much as teachers.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Học thầy không tày học bạn.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-48",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "hoc-tap-y-chi"
-   ],
-   "title": "Muốn biết phải hỏi, muốn giỏi phải học.",
-   "content_text": "Muốn biết phải hỏi, muốn giỏi phải học.",
-   "content_en": "To know, ask; to excel, learn.",
-   "note_vi": "Chủ động hỏi và học là đường tới hiểu biết.",
-   "note_en": "Asking and learning lead to mastery.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Muốn biết phải hỏi, muốn giỏi phải học.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-49",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong-thien-nhien"
-   ],
-   "title": "Đồng Đăng có phố Kỳ Lừa,",
-   "content_text": "Đồng Đăng có phố Kỳ Lừa, / Có nàng Tô Thị, có chùa Tam Thanh.",
-   "content_en": "Đồng Đăng has Kỳ Lừa street, Lady Tô Thị, Tam Thanh pagoda.",
-   "note_vi": "Ca dao địa danh Lạng Sơn, gắn cảnh với tích truyện.",
-   "note_en": "Place ca dao of Lạng Sơn.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Đồng Đăng có phố Kỳ Lừa, / Có nàng Tô Thị, có chùa Tam Thanh.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-50",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong-thien-nhien"
-   ],
-   "title": "Gió đưa cây cải về trời,",
-   "content_text": "Gió đưa cây cải về trời, / Rau răm ở lại chịu lời đắng cay.",
-   "content_en": "Wind carries the mustard plant to the sky; smartweed stays with bitter words.",
-   "note_vi": "Hình ảnh thiên nhiên nói nỗi chia lìa, ở lại.",
-   "note_en": "Nature imagery of parting and remaining.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Gió đưa cây cải về trời, / Rau răm ở lại chịu lời đắng cay.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-51",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "que-huong-thien-nhien"
-   ],
-   "title": "Đất lành chim đậu.",
-   "content_text": "Đất lành chim đậu.",
-   "content_en": "Birds settle on good land.",
-   "note_vi": "Nơi yên ổn, nhân hậu thì người tìm đến ở.",
-   "note_en": "Good land draws settlers.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Đất lành chim đậu.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-52",
-   "type": "ca_dao",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "ung-xu-dao-ly"
-   ],
-   "title": "Chim khôn kêu tiếng rảnh rang,",
-   "content_text": "Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.",
-   "content_en": "A wise bird sings clearly; a wise person speaks gently.",
-   "note_vi": "Lời nói dịu dàng là dấu hiệu người khôn.",
-   "note_en": "Gentle speech marks wisdom.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Chim khôn kêu tiếng rảnh rang, / Người khôn nói tiếng dịu dàng dễ nghe.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-53",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "ung-xu-dao-ly"
-   ],
-   "title": "Kính trên nhường dưới.",
-   "content_text": "Kính trên nhường dưới.",
-   "content_en": "Respect elders, yield to juniors.",
-   "note_vi": "Ứng xử có trên có dưới, giữ hòa khí.",
-   "note_en": "Respect and forbearance keep harmony.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Kính trên nhường dưới.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  },
-  {
-   "id": "cd-54",
-   "type": "tuc_ngu",
-   "region": "toàn quốc",
-   "sub_region": "",
-   "melody": "",
-   "themes": [
-    "ung-xu-dao-ly"
-   ],
-   "title": "Ăn trông nồi, ngồi trông hướng.",
-   "content_text": "Ăn trông nồi, ngồi trông hướng.",
-   "content_en": "At meals watch the pot; sitting, mind your place.",
-   "note_vi": "Biết ý, biết chừng mực trong sinh hoạt chung.",
-   "note_en": "Consideration in shared life.",
-   "audio_embed": null,
-   "source_book": "Ca dao tục ngữ dân gian (khuyết danh, truyền miệng) — đối chiếu Wikiquote/Loigiaihay/VietJack",
-   "lyrics": "Ăn trông nồi, ngồi trông hướng.",
-   "artist": "",
-   "youtube_id": null,
-   "variants": [],
-   "annotation_vi": "Mục bổ sung biên tập: lời dân gian khuyết danh, có thể có dị bản theo vùng; chú giải là diễn giải của trang, không phải lời gốc."
-  }
- ],
- "schema": "id,type(tuc_ngu|ca_dao|dan_ca),region,sub_region,melody,themes[],title,content_text,content_en,note_vi,note_en,variants[],annotation_vi,audio_embed{platform,youtube_id,credit}|null,source_book",
- "sources": [
-  "Vũ Ngọc Phan — Tục ngữ ca dao dân ca Việt Nam (NXB Văn Học, 1956; bản scan 590 trang, TVE-4U chia tập)",
-  "Dân ca Việt Nam: Những làn điệu dân ca phổ biến — NXB Âm nhạc 2006, archive.org/details/stk.dancavnnhunglandieuphobien",
-  "VOH / VOH360 — ca dao tục ngữ",
-  "Loigiaihay — tuyển tập ca dao tục ngữ",
-  "VnDoc — ca dao tục ngữ theo chủ đề",
-  "Thư Viện Pháp Luật — ca dao tục ngữ",
-  "Văn Học Dân Gian (YouTube) — 280 câu đối nhân xử thế",
-  "NSND Thúy Hường, NSND Thu Hiền, NSƯT Vân Khánh — kênh/bản ghi YouTube có ghi nguồn",
-  "Wikiquote — Ca dao tục ngữ Việt Nam",
-  "VietJack / Loigiaihay — chú giải học đường (tham khảo)",
-  "Nguyễn Lân — Từ điển thành ngữ và tục ngữ Việt Nam",
-  "Kho tàng ca dao người Việt — Nguyễn Xuân Kính (chủ biên)",
-  "Thư viện Quốc gia Việt Nam (NLV) / Viện Hán Nôm — tra cứu bản cổ"
- ],
- "research_sources": [
-  {
-   "name": "Wikiquote — Ca dao tục ngữ Việt Nam",
-   "url": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-   "note": "Đối chiếu lời và dị bản phổ biến."
-  },
-  {
-   "name": "VietJack — Ý nghĩa Lời nói chẳng mất tiền mua",
-   "url": "https://vietjack.com/tai-lieu-tieng-viet/y-nghia-cau-loi-noi-chang-mat-tien-mua-a2026.jsp",
-   "note": "Chú giải học đường, chỉ tham khảo diễn giải."
-  },
-  {
-   "name": "Loigiaihay — dị bản Đường vô xứ Nghệ/Huế",
-   "url": "https://loigiaihay.com/bai-tap-252831.html",
-   "note": "Dị bản địa danh trong chương trình Ngữ văn."
-  },
-  {
-   "name": "Nguyễn Lân — Từ điển thành ngữ và tục ngữ Việt Nam (1989)",
-   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia1000013632",
-   "note": "Tra cứu thư mục; dùng thận trọng, đối chiếu thêm nguồn khác."
-  },
-  {
-   "name": "Kho tàng ca dao người Việt — Nguyễn Xuân Kính, Phan Đăng Nhật (chủ biên, 1995)",
-   "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-Ia1000016685",
-   "note": "Kho tư liệu lớn, có bảng tra chủ đề và chú dẫn nguồn."
-  },
-  {
-   "name": "Digitizing Việt Nam — NLV Hán Nôm collections",
-   "url": "https://www.digitizingvietnam.com/en/online-resources/digital-collections",
-   "note": "Thư viện Quốc gia Việt Nam / Hán Nôm: hướng tra cứu bản cổ."
-  }
- ]
 }
