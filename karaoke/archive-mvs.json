@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 644,
+  "count": 651,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5044,6 +5044,22 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-tran-thu-ha-nhang-nho",
+      "song": "Trần Thu Hà",
+      "singer": "Nhăng Nhố",
+      "title": "Trần Thu Hà - Nhăng Nhố (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tran-thu-ha-nhang-nho/Tr%E1%BA%A7n%20Thu%20H%C3%A0%20-%20Nh%C4%83ng%20Nh%E1%BB%91%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-tran-thu-ha-toc-gio-thoi-bay",
+      "song": "Trần Thu Hà",
+      "singer": "Tóc Gió Thôi Bay",
+      "title": "Trần Thu Hà - Tóc Gió Thôi Bay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-tran-thu-ha-toc-gio-thoi-bay/Tr%E1%BA%A7n%20Thu%20H%C3%A0%20-%20T%C3%B3c%20Gi%C3%B3%20Th%C3%B4i%20Bay%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-trang-tan-tren-he-pho-che-linh",
       "song": "Trang Tan Tren He Pho",
       "singer": "Che Linh",
@@ -5057,6 +5073,46 @@
       "singer": "Tuan Ngoc",
       "title": "Tren Ngon Tinh Sau - Tuan Ngoc (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tren-ngon-tinh-sau-tuan-ngoc/Tren%20Ngon%20Tinh%20Sau%20-%20Tuan%20Ngoc%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trinh-thang-binh-a-co-ket-thuc-vui-hon",
+      "song": "Trịnh Thăng Bình",
+      "singer": "Đã Có Kết Thúc Vui Hơn",
+      "title": "Trịnh Thăng Bình - Đã Có Kết Thúc Vui Hơn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trinh-thang-binh-a-co-ket-thuc-vui-hon/Tr%E1%BB%8Bnh%20Th%C4%83ng%20B%C3%ACnh%20-%20%C4%90%C3%A3%20C%C3%B3%20K%E1%BA%BFt%20Th%C3%BAc%20Vui%20H%C6%A1n%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trinh-thang-binh-mot-minh-toi",
+      "song": "Trịnh Thăng Bình",
+      "singer": "Một Mình Tôi",
+      "title": "Trịnh Thăng Bình - Một Mình Tôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trinh-thang-binh-mot-minh-toi/Tr%E1%BB%8Bnh%20Th%C4%83ng%20B%C3%ACnh%20-%20M%E1%BB%99t%20M%C3%ACnh%20T%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trinh-thang-binh-ta-a-roi-xa-nhau",
+      "song": "Trịnh Thăng Bình",
+      "singer": "Ta Đã Rời Xa Nhau",
+      "title": "Trịnh Thăng Bình - Ta Đã Rời Xa Nhau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trinh-thang-binh-ta-a-roi-xa-nhau/Tr%E1%BB%8Bnh%20Th%C4%83ng%20B%C3%ACnh%20-%20Ta%20%C4%90%C3%A3%20R%E1%BB%9Di%20Xa%20Nhau%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trong-tan-ha-tay-que-lua",
+      "song": "Trọng Tấn",
+      "singer": "Hà Tây quê lụa",
+      "title": "Trọng Tấn - Hà Tây quê lụa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trong-tan-ha-tay-que-lua/Tr%E1%BB%8Dng%20T%E1%BA%A5n%20-%20H%C3%A0%20T%C3%A2y%20qu%C3%AA%20l%E1%BB%A5a%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trong-tan-hay-yen-long-me-oi",
+      "song": "Trọng Tấn",
+      "singer": "Hãy yên lòng mẹ ơi",
+      "title": "Trọng Tấn - Hãy yên lòng mẹ ơi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trong-tan-hay-yen-long-me-oi/Tr%E1%BB%8Dng%20T%E1%BA%A5n%20-%20H%C3%A3y%20y%C3%AAn%20l%C3%B2ng%20m%E1%BA%B9%20%C6%A1i%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
