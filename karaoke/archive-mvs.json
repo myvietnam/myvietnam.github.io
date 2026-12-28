@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 635,
+  "count": 644,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5060,6 +5060,30 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-truc-nhan-co-khong-giu-mat-ung-tim",
+      "song": "Trúc Nhân",
+      "singer": "Có Không Giữ Mất Đừng Tìm",
+      "title": "Trúc Nhân - Có Không Giữ Mất Đừng Tìm (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-truc-nhan-co-khong-giu-mat-ung-tim/Tr%C3%BAc%20Nh%C3%A2n%20-%20C%C3%B3%20Kh%C3%B4ng%20Gi%E1%BB%AF%20M%E1%BA%A5t%20%C4%90%E1%BB%ABng%20T%C3%ACm%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-truc-nhan-ong",
+      "song": "Trúc Nhân",
+      "singer": "Đông",
+      "title": "Trúc Nhân - Đông (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-truc-nhan-ong/Tr%C3%BAc%20Nh%C3%A2n%20-%20%C4%90%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-truc-nhan-ve-uong-cong",
+      "song": "Trúc Nhân",
+      "singer": "Vẽ Đường Cong",
+      "title": "Trúc Nhân - Vẽ Đường Cong (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-truc-nhan-ve-uong-cong/Tr%C3%BAc%20Nh%C3%A2n%20-%20V%E1%BA%BD%20%C4%90%C6%B0%E1%BB%9Dng%20Cong%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-trung-quan-anh-chi-quan-tam-em",
       "song": "Trung Quân",
       "singer": "Anh Chỉ Quan Tâm Em",
@@ -5081,6 +5105,54 @@
       "singer": "Chuyện Mưa",
       "title": "Trung Quân - Chuyện Mưa (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-trung-quan-chuyen-mua/Trung%20Qu%C3%A2n%20-%20Chuy%E1%BB%87n%20M%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trung-quan-nguoi-ta-thuong-noi",
+      "song": "Trung Quân",
+      "singer": "Người Ta Thường Nói",
+      "title": "Trung Quân - Người Ta Thường Nói (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trung-quan-nguoi-ta-thuong-noi/Trung%20Qu%C3%A2n%20-%20Ng%C6%B0%E1%BB%9Di%20Ta%20Th%C6%B0%E1%BB%9Dng%20N%C3%B3i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trung-quan-va-ngay-nao-o",
+      "song": "Trung Quân",
+      "singer": "Và Ngày Nào Đó",
+      "title": "Trung Quân - Và Ngày Nào Đó (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trung-quan-va-ngay-nao-o/Trung%20Qu%C3%A2n%20-%20V%C3%A0%20Ng%C3%A0y%20N%C3%A0o%20%C4%90%C3%B3%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-trung-quan-vi-mat-i-anh-mat-troi",
+      "song": "Trung Quân",
+      "singer": "Vì Mất Đi Ánh Mặt Trời",
+      "title": "Trung Quân - Vì Mất Đi Ánh Mặt Trời (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-trung-quan-vi-mat-i-anh-mat-troi/Trung%20Qu%C3%A2n%20-%20V%C3%AC%20M%E1%BA%A5t%20%C4%90i%20%C3%81nh%20M%E1%BA%B7t%20Tr%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-truong-vu-chuyen-nguoi-con-gai-ao-sen",
+      "song": "Trường Vũ",
+      "singer": "Chuyện người con gái ao sen",
+      "title": "Trường Vũ - Chuyện người con gái ao sen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-truong-vu-chuyen-nguoi-con-gai-ao-sen/Tr%C6%B0%E1%BB%9Dng%20V%C5%A9%20-%20Chuy%E1%BB%87n%20ng%C6%B0%E1%BB%9Di%20con%20g%C3%A1i%20ao%20sen%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-truong-vu-tam-su-nguoi-thuong-binh",
+      "song": "Trường Vũ",
+      "singer": "Tâm Sự Người Thương Binh",
+      "title": "Trường Vũ - Tâm Sự Người Thương Binh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-truong-vu-tam-su-nguoi-thuong-binh/Tr%C6%B0%E1%BB%9Dng%20V%C5%A9%20-%20T%C3%A2m%20S%E1%BB%B1%20Ng%C6%B0%E1%BB%9Di%20Th%C6%B0%C6%A1ng%20Binh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-truong-vu-thu-ve-em-gai-thanh-o",
+      "song": "Trường Vũ",
+      "singer": "Thư Về Em Gái Thành Đô",
+      "title": "Trường Vũ - Thư Về Em Gái Thành Đô (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-truong-vu-thu-ve-em-gai-thanh-o/Tr%C6%B0%E1%BB%9Dng%20V%C5%A9%20-%20Th%C6%B0%20V%E1%BB%81%20Em%20G%C3%A1i%20Th%C3%A0nh%20%C4%90%C3%B4%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     }
   ]
