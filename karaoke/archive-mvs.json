@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-28",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 780,
+  "count": 785,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -2452,6 +2452,14 @@
       "added": "2026-12-15"
     },
     {
+      "id": "vn-karaoke-b500-thoi-le-thu",
+      "song": "Thoi",
+      "singer": "Le Thu",
+      "title": "Thoi - Le Thu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thoi-le-thu/Thoi%20-%20Le%20Thu%20%28Karaoke%29.mp4",
+      "added": "2026-12-15"
+    },
+    {
       "id": "vn-karaoke-b500-tieng-mua-dem-duc-huy",
       "song": "Tieng Mua Dem",
       "singer": "Duc Huy",
@@ -3100,6 +3108,14 @@
       "added": "2026-12-24"
     },
     {
+      "id": "vn-karaoke-b500-chieu-thai-thanh",
+      "song": "Chieu",
+      "singer": "Thai Thanh",
+      "title": "Chieu - Thai Thanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-chieu-thai-thanh/Chieu%20-%20Thai%20Thanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
       "id": "vn-karaoke-b500-cho-lan-cuoi-le-uyen-phuong",
       "song": "Cho Lan Cuoi",
       "singer": "Le Uyen Phuong",
@@ -3537,6 +3553,14 @@
       "singer": "Che Linh",
       "title": "May Lang Thang - Che Linh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-may-lang-thang-che-linh/May%20Lang%20Thang%20-%20Che%20Linh%20%28Karaoke%29.mp4",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "vn-karaoke-b500-me-toi-tran-tien",
+      "song": "Me Toi",
+      "singer": "Tran Tien",
+      "title": "Me Toi - Tran Tien (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-me-toi-tran-tien/Me%20Toi%20-%20Tran%20Tien%20%28Karaoke%29.mp4",
       "added": "2026-12-24"
     },
     {
@@ -5505,6 +5529,22 @@
       "singer": "Nỗi Đau Ngọt Ngào",
       "title": "Lân Nhã - Nỗi Đau Ngọt Ngào (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-lan-nha-noi-au-ngot-ngao/L%C3%A2n%20Nh%C3%A3%20-%20N%E1%BB%97i%20%C4%90au%20Ng%E1%BB%8Dt%20Ng%C3%A0o%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-lan-nha-phong-thu-mua-ong",
+      "song": "Lân Nhã",
+      "singer": "Phong Thư Mùa Đông",
+      "title": "Lân Nhã - Phong Thư Mùa Đông (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-lan-nha-phong-thu-mua-ong/L%C3%A2n%20Nh%C3%A3%20-%20Phong%20Th%C6%B0%20M%C3%B9a%20%C4%90%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-le-bao-binh-hoi-tham-nhau",
+      "song": "Lê Bảo Bình",
+      "singer": "Hỏi Thăm Nhau",
+      "title": "Lê Bảo Bình - Hỏi Thăm Nhau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-le-bao-binh-hoi-tham-nhau/L%C3%AA%20B%E1%BA%A3o%20B%C3%ACnh%20-%20H%E1%BB%8Fi%20Th%C4%83m%20Nhau%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
