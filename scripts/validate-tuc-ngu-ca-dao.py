@@ -2,7 +2,7 @@
 """Strict validator for topics/tuc-ngu-ca-dao-data.json + YouTube ID checker.
 Usage: validate-tuc-ngu-ca-dao.py [--check-youtube] [path]
 """
-import json, re, sys, urllib.request
+import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 path = next((a for a in sys.argv[1:] if not a.startswith("-")),
             "topics/tuc-ngu-ca-dao-data.json")
@@ -32,14 +32,26 @@ for i, e in enumerate(entries):
     yt = e.get("youtube_id")
     if yt is not None and not re.fullmatch(r"[A-Za-z0-9_-]{11}", yt or ""):
         errors.append(f"{e.get('id')}: malformed youtube_id {yt!r}")
-    if check_yt and yt:
-        url = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={yt}&format=json"
-        try:
-            with urllib.request.urlopen(url, timeout=15) as r:
-                if r.status != 200:
-                    errors.append(f"{e.get('id')}: youtube {yt} oEmbed HTTP {r.status}")
-        except Exception as ex:
-            errors.append(f"{e.get('id')}: youtube {yt} oEmbed failed: {ex}")
+    if check_yt and yt and re.fullmatch(r"[A-Za-z0-9_-]{11}", yt):
+        watch = "https://www.youtube.com/watch?v=" + urllib.parse.quote(yt, safe="")
+        url = "https://www.youtube.com/oembed?url=" + urllib.parse.quote(watch, safe="") + "&format=json"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        for attempt in range(3):  # network errors: retry, never crash the run
+            try:
+                with urllib.request.urlopen(req, timeout=15) as r:
+                    if r.status != 200:
+                        errors.append(f"{e.get('id')} ({e.get('title')!r}): youtube {yt} oEmbed HTTP {r.status}")
+                    else:
+                        print(f"  OK {e.get('id')}: {json.load(r).get('title','')}")
+                break
+            except urllib.error.HTTPError as ex:  # 401/403/404 = deleted/private
+                errors.append(f"{e.get('id')} ({e.get('title')!r}): youtube {yt} oEmbed HTTP {ex.code}")
+                break
+            except Exception as ex:  # URLError/timeout/reset: transient
+                if attempt == 2:
+                    errors.append(f"{e.get('id')} ({e.get('title')!r}): youtube {yt} oEmbed network error after 3 tries: {ex}")
+                else:
+                    time.sleep(2 * (attempt + 1))
 if errors:
     print("INVALID:\n" + "\n".join(errors)); sys.exit(1)
 print(f"VALID: {len(entries)} entries, {sum(1 for e in entries if e.get('youtube_id'))} YouTube embeds")
