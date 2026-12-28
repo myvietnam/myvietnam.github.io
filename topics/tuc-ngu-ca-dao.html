@@ -3,486 +3,126 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tục ngữ · Ca dao · Dân ca Việt Nam — Vietnam Culture</title>
-<meta name="description" content="42 câu tục ngữ, ca dao chọn lọc theo 7 chủ đề: nhân quả, đối nhân xử thế, gia đình, quê hương, lao động, tình yêu, thiên nhiên — kèm sách Vũ Ngọc Phan và video nghe ca dao.">
+<meta name="description" content="72 mục tục ngữ, ca dao và dân ca Việt Nam song ngữ, tìm kiếm và lọc theo thể loại, vùng miền, kèm video.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
 <script src="../assets/js/main.js" defer></script>
 <style>
-.cd-hero{background:#faf7f2;border-bottom:1px solid var(--line);padding:56px 0 40px}
-.cd-hero h1{font-family:var(--serif);font-size:clamp(32px,5vw,52px);font-weight:500;margin:8px 0 14px}
-.cd-filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.cd-filter{border:1px solid var(--line);background:var(--card,#fff);border-radius:999px;padding:8px 14px;cursor:pointer;font:inherit;font-size:14px}
-.cd-filter[aria-pressed="true"]{background:#8c2f27;color:#fff;border-color:#8c2f27}
-.cd-verse{font-family:var(--serif);font-size:19px;line-height:1.55;margin:0 0 12px;border-left:3px solid var(--gold,#b98a2f);padding-left:14px}
-.cd-book{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:start}
-.cd-book img{width:100%;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.cd-video{aspect-ratio:16/9;width:100%;border:0;border-radius:12px}
-@media(max-width:640px){.cd-book{grid-template-columns:120px 1fr}}
-.cd-song,.cd-card{background:#fffdf8;border-top:3px solid #8c2f27}.cd-controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.cd-controls select,.cd-controls input{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:#fff}.cd-tag{display:inline-block;background:#f3e2c7;color:#8c2f27;border-radius:999px;padding:2px 10px;font-size:12px;margin:2px}</style>
+:root{--serif:"Noto Serif",Georgia,"Times New Roman",serif;--sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body{font-family:var(--sans)} .brand-text strong,.hero h1,.card h2{font-family:var(--serif)}
+.cd-hero{padding:64px 0 48px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.cd-hero::after{content:"";position:absolute;right:-110px;top:-130px;width:440px;height:440px;border-radius:50%;border:1px solid rgba(155,47,40,.14);box-shadow:0 0 0 38px rgba(179,133,63,.055),0 0 0 78px rgba(155,47,40,.035);pointer-events:none}
+.cd-hero .hero{display:grid;grid-template-columns:1.5fr .8fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.cd-hero h1{font-size:clamp(40px,6.5vw,68px);font-weight:500;line-height:1.08;letter-spacing:-.02em;margin:0 0 20px}
+.cd-hero .lede{color:var(--muted);font-size:18px;max-width:650px}
+.cd-hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.stats{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 0;padding:0;list-style:none}.stats li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.55rem .9rem;color:var(--muted)}.stats b{color:var(--red-dark);font-size:1.15rem}
+.controls{position:sticky;top:72px;z-index:5;background:rgba(247,243,234,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 0}
+.controls .grid{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:.8rem;align-items:end}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.3rem;color:var(--red-dark)}
+input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:.65rem .8rem;font:inherit}
+.controls button,.video button{min-height:48px;border:1px solid var(--red);border-radius:10px;background:var(--red);color:#fff;font:inherit;font-weight:700;padding:.65rem 1.1rem;cursor:pointer}
+.controls button:hover,.video button:hover{background:var(--red-dark)}
+#status{color:var(--muted);margin:.7rem 0 0} main .wrap{padding-top:1.8rem;padding-bottom:3rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:.65rem}.card:hover{transform:translateY(-3px)}
+.badges{display:flex;flex-wrap:wrap;gap:.45rem}.badge{font-size:.8rem;font-weight:700;border:1px solid var(--gold);color:var(--red-dark);border-radius:999px;padding:.12rem .6rem;background:var(--paper-deep)}.badge.region{border-color:var(--line);color:var(--muted);background:var(--card)}
+.card h2{font-size:22px;font-weight:500;line-height:1.3;margin:0}.content{font-size:1.05rem;margin:0;white-space:pre-line;color:var(--ink)}.en{color:var(--muted);margin:0}.note{border-left:3px solid var(--gold);padding-left:.8rem;color:var(--muted);margin:0}.meta{color:var(--muted);font-size:.92rem;margin:0}.meta b{color:var(--ink)}
+.video{margin-top:auto}.video button{width:100%}.video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
+.empty,.error{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem;color:var(--muted)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:820px){.cd-hero .hero{grid-template-columns:1fr}.controls{top:0}.controls .grid{grid-template-columns:1fr 1fr}.controls .search{grid-column:1/-1}}
+@media(max-width:520px){.controls .grid{grid-template-columns:1fr}.cd-hero{padding:40px 0 32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" data-lang-ui data-lang-ui-vi="Chuyển đến nội dung" data-lang-ui-en="Skip to content">Chuyển đến nội dung</a>
-<header class="site-header"><div class="wrap header-inner">
-<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">❋</span><span class="brand-text"><strong data-lang="vi">Văn hóa Việt</strong><strong data-lang="en">Vietnam Culture</strong><small data-lang="vi">Thư viện song ngữ</small><small data-lang="en">Bilingual library</small></span></a>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="../index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a>
-<a href="../index.html#topics"><span data-lang="vi">Chủ đề</span><span data-lang="en">Themes</span></a>
-<a href="tuc-ngu-ca-dao.html" aria-current="page"><span data-lang="vi">Ca dao</span><span data-lang="en">Folk Verse</span></a>
-<a href="../history.html"><span data-lang="vi">Lịch sử</span><span data-lang="en">History</span></a>
-<a href="../library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a>
-<a href="../music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a>
-<a href="../audiobooks.html"><span data-lang="vi">Sách nói</span><span data-lang="en">Audiobooks</span></a>
-<a href="../books.html"><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a>
-<a href="../about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a>
-</nav>
-<div class="lang-toggle" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-lang-choice="vi" aria-pressed="true">VI</button><button type="button" data-lang-choice="en" aria-pressed="false">EN</button></div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">☰</button>
-</div></header>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">❋</span>
+      <span class="brand-text">
+        <strong data-lang="vi">Văn hóa Việt</strong><strong data-lang="en">Vietnam Culture</strong>
+        <small data-lang="vi">Thư viện song ngữ</small><small data-lang="en">Bilingual library</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a>
+      <a href="../index.html#topics" aria-current="page"><span data-lang="vi">Chủ đề</span><span data-lang="en">Themes</span></a>
+      <a href="../history.html"><span data-lang="vi">Lịch sử</span><span data-lang="en">History</span></a>
+      <a href="../library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a>
+      <a href="../music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a>
+      <a href="../music-trends-figures/"><span data-lang="vi">Xu Hướng &amp; Nhân Vật</span><span data-lang="en">Music Trends &amp; Figures</span></a>
+      <a href="../audiobooks.html"><span data-lang="vi">Sách nói</span><span data-lang="en">Audiobooks</span></a>
+      <a href="../audiophile.html"><span data-lang="vi">Audiophile</span><span data-lang="en">Audiophile</span></a>
+      <a href="../musicvideo/"><span data-lang="vi">Music Video</span><span data-lang="en">Music Video</span></a>
+      <a href="../apps/"><span data-lang="vi">Ứng dụng</span><span data-lang="en">Apps</span></a>
+      <a href="../books.html"><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a>
+      <a href="../about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language / Ngôn ngữ">
+      <button type="button" data-lang-choice="vi" aria-pressed="true">VI</button>
+      <button type="button" data-lang-choice="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+  </div>
+</header>
 <main id="main">
-<section class="cd-hero"><div class="wrap">
-<div class="breadcrumb"><a href="../index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a> / <a href="../index.html#topics"><span data-lang="vi">Chủ đề</span><span data-lang="en">Themes</span></a> / <span data-lang="vi">Văn học dân gian</span><span data-lang="en">Folk literature</span></div>
-<p class="eyebrow" data-lang="vi">13 · Văn học dân gian</p><p class="eyebrow" data-lang="en">13 · Folk literature</p>
-<h1 data-lang="vi">Tục ngữ · Ca dao · Dân ca Việt Nam</h1><h1 data-lang="en">Vietnamese Proverbs, Folk Verse and Song</h1>
-<p class="dek" data-lang="vi">Kho tàng lời ăn tiếng nói của ông bà: tục ngữ đúc kết kinh nghiệm sống trong một câu ngắn, ca dao gửi tình cảm vào thể thơ lục bát, dân ca đưa những câu thơ ấy thành tiếng hát ru, hát đối, hát lao động. Trang này tuyển 42 câu tiêu biểu theo bảy chủ đề — từ nhân quả, đối nhân xử thế đến quê hương, mùa vụ và thời tiết — mỗi câu kèm lời giải thích ngắn.</p>
-<p class="dek" data-lang="en">The treasury of our grandparents' speech: proverbs distil life experience into a single short sentence, ca dao pours feeling into six-eight verse, and folk song carries those verses into lullabies, antiphonal singing and work songs. This page gathers 42 representative pieces across seven themes — from cause and effect and how to treat people, to homeland, the farming year and the weather — each with a short note.</p>
-<p data-lang="vi"><strong>42 câu tục ngữ ca dao · 30 làn điệu dân ca ba miền · 72 mục dữ liệu · 2 cuốn sách nền</strong></p>
-<p data-lang="en"><strong>42 proverbs and verses · 30 folk melodies of three regions · 72 database entries · 2 source books</strong></p>
-</div></section>
-
-<section class="section-tight"><div class="wrap">
-<h2 data-lang="vi">Ba thể loại, một kho tàng</h2><h2 data-lang="en">Three forms, one treasury</h2>
-<div class="grid grid-3">
-<article class="card"><span class="card-index" data-lang="vi">TỤC NGỮ</span><span class="card-index" data-lang="en">PROVERBS</span>
-<h3 data-lang="vi">Kinh nghiệm đúc kết</h3><h3 data-lang="en">Distilled experience</h3>
-<p data-lang="vi">Câu nói ngắn, có vần, dễ nhớ: kinh nghiệm sản xuất, dự báo thời tiết và đạo lý làm người được nén vào vài chữ như “Tấc đất tấc vàng”.</p>
-<p data-lang="en">Short, rhymed, memorable sayings: farming know-how, weather lore and moral teaching compressed into a few words, like “an inch of land, an inch of gold”.</p></article>
-<article class="card"><span class="card-index" data-lang="vi">CA DAO</span><span class="card-index" data-lang="en">FOLK VERSE</span>
-<h3 data-lang="vi">Tiếng lòng lục bát</h3><h3 data-lang="en">The heart in six-eight verse</h3>
-<p data-lang="vi">Thơ dân gian chủ yếu theo thể lục bát, mượn hình ảnh cây tre, con cò, dòng sông để nói chuyện tình yêu, gia đình và quê hương.</p>
-<p data-lang="en">Folk poetry mostly in six-eight metre, borrowing bamboo, stork and river to speak of love, family and homeland.</p></article>
-<article class="card"><span class="card-index" data-lang="vi">DÂN CA</span><span class="card-index" data-lang="en">FOLK SONG</span>
-<h3 data-lang="vi">Ca dao thành tiếng hát</h3><h3 data-lang="en">Verse become song</h3>
-<p data-lang="vi">Khi ca dao được hát lên theo làn điệu vùng miền — quan họ, ví giặm, hò, ru con — nó trở thành dân ca, gắn với lao động và lễ hội.</p>
-<p data-lang="en">When ca dao is sung to regional melodies — quan họ, ví giặm, hò, lullabies — it becomes folk song, bound to work and festival.</p></article>
-</div></div></section>
-
-<section class="section-tight" id="tuyen-chon"><div class="wrap">
-<h2 data-lang="vi">Tuyển chọn 42 câu</h2><h2 data-lang="en">A selection of 42</h2>
-<label class="searchbar" for="cd-search"><span aria-hidden="true">⌕</span><input id="cd-search" type="search" autocomplete="off" placeholder="Tìm câu / Search verses…" aria-label="Search verses"></label>
-<div class="cd-filters" role="group" aria-label="Filter"><button type="button" class="cd-filter" data-filter="all" aria-pressed="true"><span data-lang="vi">Tất cả (42)</span><span data-lang="en">All (42)</span></button><button type="button" class="cd-filter" data-filter="nhan-qua" aria-pressed="false"><span data-lang="vi">Nhân quả · Tùy duyên (6)</span><span data-lang="en">Cause and effect · Letting things be (6)</span></button><button type="button" class="cd-filter" data-filter="doi-nhan" aria-pressed="false"><span data-lang="vi">Đối nhân xử thế (6)</span><span data-lang="en">How to treat people (6)</span></button><button type="button" class="cd-filter" data-filter="gia-dinh" aria-pressed="false"><span data-lang="vi">Cha mẹ · Gia đình (6)</span><span data-lang="en">Parents · Family (6)</span></button><button type="button" class="cd-filter" data-filter="que-huong" aria-pressed="false"><span data-lang="vi">Quê hương · Đất nước (6)</span><span data-lang="en">Homeland (6)</span></button><button type="button" class="cd-filter" data-filter="lao-dong" aria-pressed="false"><span data-lang="vi">Lao động · Mùa vụ (6)</span><span data-lang="en">Work · The farming year (6)</span></button><button type="button" class="cd-filter" data-filter="tinh-yeu" aria-pressed="false"><span data-lang="vi">Tình yêu · Vợ chồng (6)</span><span data-lang="en">Love · Marriage (6)</span></button><button type="button" class="cd-filter" data-filter="thien-nhien" aria-pressed="false"><span data-lang="vi">Thiên nhiên · Thời tiết (6)</span><span data-lang="en">Nature · Weather (6)</span></button></div>
-<p id="cd-count" aria-live="polite"></p>
-<div class="grid grid-3" id="cd-grid"><article class="card cd-card" data-cat="nhan-qua" data-searchable="gieo nhân nào, gặt quả nấy. as you sow, so shall you reap. nhân quả · tùy duyên cause and effect · letting things be">
-<span class="card-index"><span data-lang="vi">01 · NHÂN QUẢ · TÙY DUYÊN</span><span data-lang="en">01 · CAUSE AND EFFECT · LETTING THINGS BE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Gieo nhân nào, gặt quả nấy.</blockquote>
-<blockquote class="cd-verse" data-lang="en">As you sow, so shall you reap.</blockquote>
-<p data-lang="vi">Hành động hôm nay là hạt giống của kết quả ngày mai.</p><p data-lang="en">Today's actions are the seeds of tomorrow's results.</p></article>
-<article class="card cd-card" data-cat="nhan-qua" data-searchable="ở hiền gặp lành, ở ác gặp dữ. live kindly and meet kindness; live cruelly and meet harm. nhân quả · tùy duyên cause and effect · letting things be">
-<span class="card-index"><span data-lang="vi">02 · NHÂN QUẢ · TÙY DUYÊN</span><span data-lang="en">02 · CAUSE AND EFFECT · LETTING THINGS BE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Ở hiền gặp lành, ở ác gặp dữ.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Live kindly and meet kindness; live cruelly and meet harm.</blockquote>
-<p data-lang="vi">Đạo lý căn bản nhất của làng quê Việt: thiện ác đều có hồi đáp.</p><p data-lang="en">The village ethic in one line: good and ill both come back.</p></article>
-<article class="card cd-card" data-cat="nhan-qua" data-searchable="gieo gió gặt bão. sow the wind, reap the storm. nhân quả · tùy duyên cause and effect · letting things be">
-<span class="card-index"><span data-lang="vi">03 · NHÂN QUẢ · TÙY DUYÊN</span><span data-lang="en">03 · CAUSE AND EFFECT · LETTING THINGS BE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Gieo gió gặt bão.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Sow the wind, reap the storm.</blockquote>
-<p data-lang="vi">Gây họa nhỏ có thể chuốc lấy hậu quả lớn hơn nhiều.</p><p data-lang="en">A small harm sown can return as a far greater storm.</p></article>
-<article class="card cd-card" data-cat="nhan-qua" data-searchable="cây xanh thì lá cũng xanh, / tu nhân tích đức để dành cho con. green tree, green leaves — / cultivate virtue and save it for your children. nhân quả · tùy duyên cause and effect · letting things be">
-<span class="card-index"><span data-lang="vi">04 · NHÂN QUẢ · TÙY DUYÊN</span><span data-lang="en">04 · CAUSE AND EFFECT · LETTING THINGS BE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Cây xanh thì lá cũng xanh,<br>Tu nhân tích đức để dành cho con.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Green tree, green leaves —<br>cultivate virtue and save it for your children.</blockquote>
-<p data-lang="vi">Phúc đức của cha mẹ là gia tài để lại cho con cháu.</p><p data-lang="en">Parents' virtue is the inheritance they leave their children.</p></article>
-<article class="card cd-card" data-cat="nhan-qua" data-searchable="có duyên ngàn dặm cũng đến tìm, / không duyên gặp hoài cũng chẳng quen. with fate, a thousand miles still finds you; / without it, daily meetings mean nothing. nhân quả · tùy duyên cause and effect · letting things be">
-<span class="card-index"><span data-lang="vi">05 · NHÂN QUẢ · TÙY DUYÊN</span><span data-lang="en">05 · CAUSE AND EFFECT · LETTING THINGS BE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Có duyên ngàn dặm cũng đến tìm,<br>Không duyên gặp hoài cũng chẳng quen.</blockquote>
-<blockquote class="cd-verse" data-lang="en">With fate, a thousand miles still finds you;<br>without it, daily meetings mean nothing.</blockquote>
-<p data-lang="vi">Chữ duyên trong ca dao: gặp gỡ không chỉ do cố gắng mà còn do cơ duyên.</p><p data-lang="en">Duyên — affinity — decides meetings as much as effort does.</p></article>
-<article class="card cd-card" data-cat="nhan-qua" data-searchable="đời cha ăn mặn, đời con khát nước. the father eats salt; the son thirsts. nhân quả · tùy duyên cause and effect · letting things be">
-<span class="card-index"><span data-lang="vi">06 · NHÂN QUẢ · TÙY DUYÊN</span><span data-lang="en">06 · CAUSE AND EFFECT · LETTING THINGS BE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Đời cha ăn mặn, đời con khát nước.</blockquote>
-<blockquote class="cd-verse" data-lang="en">The father eats salt; the son thirsts.</blockquote>
-<p data-lang="vi">Việc làm của thế hệ trước để lại hệ quả cho thế hệ sau.</p><p data-lang="en">One generation's deeds leave consequences for the next.</p></article>
-<article class="card cd-card" data-cat="doi-nhan" data-searchable="lá lành đùm lá rách. the whole leaf wraps the torn leaf. đối nhân xử thế how to treat people">
-<span class="card-index"><span data-lang="vi">07 · ĐỐI NHÂN XỬ THẾ</span><span data-lang="en">07 · HOW TO TREAT PEOPLE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Lá lành đùm lá rách.</blockquote>
-<blockquote class="cd-verse" data-lang="en">The whole leaf wraps the torn leaf.</blockquote>
-<p data-lang="vi">Người khá giả đùm bọc người khó khăn — tinh thần tương thân tương ái.</p><p data-lang="en">Those who have enough shelter those who do not.</p></article>
-<article class="card cd-card" data-cat="doi-nhan" data-searchable="bầu ơi thương lấy bí cùng, / tuy rằng khác giống nhưng chung một giàn. oh gourd, love the pumpkin — / different kinds, but sharing one trellis. đối nhân xử thế how to treat people">
-<span class="card-index"><span data-lang="vi">08 · ĐỐI NHÂN XỬ THẾ</span><span data-lang="en">08 · HOW TO TREAT PEOPLE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Bầu ơi thương lấy bí cùng,<br>Tuy rằng khác giống nhưng chung một giàn.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Oh gourd, love the pumpkin —<br>different kinds, but sharing one trellis.</blockquote>
-<p data-lang="vi">Khác nhau vẫn chung một mái nhà, một cộng đồng.</p><p data-lang="en">Different, yet under one roof and one community.</p></article>
-<article class="card cd-card" data-cat="doi-nhan" data-searchable="lời nói chẳng mất tiền mua, / lựa lời mà nói cho vừa lòng nhau. words cost nothing to buy, / so choose them to keep hearts at ease. đối nhân xử thế how to treat people">
-<span class="card-index"><span data-lang="vi">09 · ĐỐI NHÂN XỬ THẾ</span><span data-lang="en">09 · HOW TO TREAT PEOPLE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Lời nói chẳng mất tiền mua,<br>Lựa lời mà nói cho vừa lòng nhau.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Words cost nothing to buy,<br>so choose them to keep hearts at ease.</blockquote>
-<p data-lang="vi">Nói năng khéo léo giữ hòa khí mà không tốn gì.</p><p data-lang="en">Gentle speech keeps harmony and costs nothing.</p></article>
-<article class="card cd-card" data-cat="doi-nhan" data-searchable="một điều nhịn, chín điều lành. one moment of yielding, nine of peace. đối nhân xử thế how to treat people">
-<span class="card-index"><span data-lang="vi">10 · ĐỐI NHÂN XỬ THẾ</span><span data-lang="en">10 · HOW TO TREAT PEOPLE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Một điều nhịn, chín điều lành.</blockquote>
-<blockquote class="cd-verse" data-lang="en">One moment of yielding, nine of peace.</blockquote>
-<p data-lang="vi">Nhường nhịn một chút tránh được nhiều xung đột.</p><p data-lang="en">Yield a little, and many quarrels never happen.</p></article>
-<article class="card cd-card" data-cat="doi-nhan" data-searchable="ăn quả nhớ kẻ trồng cây. eating the fruit, remember who planted the tree. đối nhân xử thế how to treat people">
-<span class="card-index"><span data-lang="vi">11 · ĐỐI NHÂN XỬ THẾ</span><span data-lang="en">11 · HOW TO TREAT PEOPLE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Ăn quả nhớ kẻ trồng cây.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Eating the fruit, remember who planted the tree.</blockquote>
-<p data-lang="vi">Lòng biết ơn với người đi trước, người làm nên thành quả.</p><p data-lang="en">Gratitude to those whose work made the harvest.</p></article>
-<article class="card cd-card" data-cat="doi-nhan" data-searchable="gần mực thì đen, gần đèn thì sáng. near ink you darken; near the lamp you brighten. đối nhân xử thế how to treat people">
-<span class="card-index"><span data-lang="vi">12 · ĐỐI NHÂN XỬ THẾ</span><span data-lang="en">12 · HOW TO TREAT PEOPLE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Gần mực thì đen, gần đèn thì sáng.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Near ink you darken; near the lamp you brighten.</blockquote>
-<p data-lang="vi">Môi trường và bạn bè ảnh hưởng sâu sắc đến con người.</p><p data-lang="en">Company and surroundings shape who we become.</p></article>
-<article class="card cd-card" data-cat="gia-dinh" data-searchable="công cha như núi thái sơn, / nghĩa mẹ như nước trong nguồn chảy ra. a father&#x27;s merit is mount thái sơn, / a mother&#x27;s love, water flowing from the source. cha mẹ · gia đình parents · family">
-<span class="card-index"><span data-lang="vi">13 · CHA MẸ · GIA ĐÌNH</span><span data-lang="en">13 · PARENTS · FAMILY</span></span>
-<blockquote class="cd-verse" data-lang="vi">Công cha như núi Thái Sơn,<br>Nghĩa mẹ như nước trong nguồn chảy ra.</blockquote>
-<blockquote class="cd-verse" data-lang="en">A father's merit is Mount Thái Sơn,<br>a mother's love, water flowing from the source.</blockquote>
-<p data-lang="vi">Ơn cha mẹ lớn như núi cao, sâu như nguồn nước không cạn.</p><p data-lang="en">Parents' care: high as a mountain, endless as a spring.</p></article>
-<article class="card cd-card" data-cat="gia-dinh" data-searchable="một lòng thờ mẹ kính cha, / cho tròn chữ hiếu mới là đạo con. serve mother, honour father with one heart — / only then is a child&#x27;s duty whole. cha mẹ · gia đình parents · family">
-<span class="card-index"><span data-lang="vi">14 · CHA MẸ · GIA ĐÌNH</span><span data-lang="en">14 · PARENTS · FAMILY</span></span>
-<blockquote class="cd-verse" data-lang="vi">Một lòng thờ mẹ kính cha,<br>Cho tròn chữ hiếu mới là đạo con.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Serve mother, honour father with one heart —<br>only then is a child's duty whole.</blockquote>
-<p data-lang="vi">Chữ hiếu là gốc của đạo làm con trong gia đình Việt.</p><p data-lang="en">Filial devotion is the root of a child's duty.</p></article>
-<article class="card cd-card" data-cat="gia-dinh" data-searchable="anh em như thể tay chân, / rách lành đùm bọc, dở hay đỡ đần. siblings are like arms and legs — / torn or whole, they cover and carry each other. cha mẹ · gia đình parents · family">
-<span class="card-index"><span data-lang="vi">15 · CHA MẸ · GIA ĐÌNH</span><span data-lang="en">15 · PARENTS · FAMILY</span></span>
-<blockquote class="cd-verse" data-lang="vi">Anh em như thể tay chân,<br>Rách lành đùm bọc, dở hay đỡ đần.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Siblings are like arms and legs —<br>torn or whole, they cover and carry each other.</blockquote>
-<p data-lang="vi">Anh em ruột thịt phải nương tựa, che chở lẫn nhau.</p><p data-lang="en">Brothers and sisters hold each other up, in good times and bad.</p></article>
-<article class="card cd-card" data-cat="gia-dinh" data-searchable="mẹ già như chuối chín cây, / gió lay mẹ rụng con phải mồ côi. an old mother is like a ripe banana on the tree — / one gust, she falls, and the child is orphaned. cha mẹ · gia đình parents · family">
-<span class="card-index"><span data-lang="vi">16 · CHA MẸ · GIA ĐÌNH</span><span data-lang="en">16 · PARENTS · FAMILY</span></span>
-<blockquote class="cd-verse" data-lang="vi">Mẹ già như chuối chín cây,<br>Gió lay mẹ rụng con phải mồ côi.</blockquote>
-<blockquote class="cd-verse" data-lang="en">An old mother is like a ripe banana on the tree —<br>one gust, she falls, and the child is orphaned.</blockquote>
-<p data-lang="vi">Hình ảnh xót xa nhắc con chăm sóc mẹ khi mẹ đã già yếu.</p><p data-lang="en">A tender warning: care for your mother while she is still here.</p></article>
-<article class="card cd-card" data-cat="gia-dinh" data-searchable="đói lòng ăn nắm lá sung, / chồng một, vợ một, anh hùng mới nên. hungry, eat a handful of fig leaves — / one husband, one wife, and heroes are made. cha mẹ · gia đình parents · family">
-<span class="card-index"><span data-lang="vi">17 · CHA MẸ · GIA ĐÌNH</span><span data-lang="en">17 · PARENTS · FAMILY</span></span>
-<blockquote class="cd-verse" data-lang="vi">Đói lòng ăn nắm lá sung,<br>Chồng một, vợ một, anh hùng mới nên.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Hungry, eat a handful of fig leaves —<br>one husband, one wife, and heroes are made.</blockquote>
-<p data-lang="vi">Nghèo mà thủy chung, vợ chồng một lòng thì nên nghiệp lớn.</p><p data-lang="en">Poor but faithful: one heart between spouses builds a life.</p></article>
-<article class="card cd-card" data-cat="gia-dinh" data-searchable="cá không ăn muối cá ươn, / con cãi cha mẹ trăm đường con hư. fish without salt spoils; / a child who defies parents goes astray a hundred ways. cha mẹ · gia đình parents · family">
-<span class="card-index"><span data-lang="vi">18 · CHA MẸ · GIA ĐÌNH</span><span data-lang="en">18 · PARENTS · FAMILY</span></span>
-<blockquote class="cd-verse" data-lang="vi">Cá không ăn muối cá ươn,<br>Con cãi cha mẹ trăm đường con hư.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Fish without salt spoils;<br>a child who defies parents goes astray a hundred ways.</blockquote>
-<p data-lang="vi">Lời răn dạy con nghe lời cha mẹ, giữ nề nếp gia đình.</p><p data-lang="en">A stern old lesson: heed your parents, keep the family's ways.</p></article>
-<article class="card cd-card" data-cat="que-huong" data-searchable="quê hương là chùm khế ngọt, / cho con trèo hái mỗi ngày. homeland is a bunch of sweet starfruit / for a child to climb and pick each day. quê hương · đất nước homeland">
-<span class="card-index"><span data-lang="vi">19 · QUÊ HƯƠNG · ĐẤT NƯỚC</span><span data-lang="en">19 · HOMELAND</span></span>
-<blockquote class="cd-verse" data-lang="vi">Quê hương là chùm khế ngọt,<br>Cho con trèo hái mỗi ngày.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Homeland is a bunch of sweet starfruit<br>for a child to climb and pick each day.</blockquote>
-<p data-lang="vi">Quê hương gắn với tuổi thơ, cây trái vườn nhà.</p><p data-lang="en">Homeland tastes of childhood and the garden tree.</p></article>
-<article class="card cd-card" data-cat="que-huong" data-searchable="anh đi anh nhớ quê nhà, / nhớ canh rau muống, nhớ cà dầm tương. away, i miss home — / miss water-spinach soup and eggplant in bean sauce. quê hương · đất nước homeland">
-<span class="card-index"><span data-lang="vi">20 · QUÊ HƯƠNG · ĐẤT NƯỚC</span><span data-lang="en">20 · HOMELAND</span></span>
-<blockquote class="cd-verse" data-lang="vi">Anh đi anh nhớ quê nhà,<br>Nhớ canh rau muống, nhớ cà dầm tương.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Away, I miss home —<br>miss water-spinach soup and eggplant in bean sauce.</blockquote>
-<p data-lang="vi">Nỗi nhớ quê gửi vào món ăn dân dã nhất.</p><p data-lang="en">Homesickness, told through the humblest dishes.</p></article>
-<article class="card cd-card" data-cat="que-huong" data-searchable="đường vô xứ nghệ quanh quanh, / non xanh nước biếc như tranh họa đồ. the road into nghệ winds and winds, / green hills and blue water like a painting. quê hương · đất nước homeland">
-<span class="card-index"><span data-lang="vi">21 · QUÊ HƯƠNG · ĐẤT NƯỚC</span><span data-lang="en">21 · HOMELAND</span></span>
-<blockquote class="cd-verse" data-lang="vi">Đường vô xứ Nghệ quanh quanh,<br>Non xanh nước biếc như tranh họa đồ.</blockquote>
-<blockquote class="cd-verse" data-lang="en">The road into Nghệ winds and winds,<br>green hills and blue water like a painting.</blockquote>
-<p data-lang="vi">Ca dao địa danh: mỗi vùng đất có một bức tranh riêng.</p><p data-lang="en">Place-name ca dao: every region has its own painting.</p></article>
-<article class="card cd-card" data-cat="que-huong" data-searchable="gió đưa cành trúc la đà, / tiếng chuông trấn vũ, canh gà thọ xương. wind sways the bamboo branches; / the bell of trấn vũ, the roosters of thọ xương. quê hương · đất nước homeland">
-<span class="card-index"><span data-lang="vi">22 · QUÊ HƯƠNG · ĐẤT NƯỚC</span><span data-lang="en">22 · HOMELAND</span></span>
-<blockquote class="cd-verse" data-lang="vi">Gió đưa cành trúc la đà,<br>Tiếng chuông Trấn Vũ, canh gà Thọ Xương.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Wind sways the bamboo branches;<br>the bell of Trấn Vũ, the roosters of Thọ Xương.</blockquote>
-<p data-lang="vi">Hà Nội xưa hiện lên qua tiếng chuông chùa và tiếng gà gáy.</p><p data-lang="en">Old Hanoi, heard in a temple bell and crowing roosters.</p></article>
-<article class="card cd-card" data-cat="que-huong" data-searchable="ai về bình định mà coi, / con gái bình định cầm roi đi quyền. come to bình định and see — / its daughters wield the staff in martial forms. quê hương · đất nước homeland">
-<span class="card-index"><span data-lang="vi">23 · QUÊ HƯƠNG · ĐẤT NƯỚC</span><span data-lang="en">23 · HOMELAND</span></span>
-<blockquote class="cd-verse" data-lang="vi">Ai về Bình Định mà coi,<br>Con gái Bình Định cầm roi đi quyền.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Come to Bình Định and see —<br>its daughters wield the staff in martial forms.</blockquote>
-<p data-lang="vi">Niềm tự hào về đất võ Bình Định và người con gái nơi đây.</p><p data-lang="en">Pride in Bình Định, land of martial arts and its daughters.</p></article>
-<article class="card cd-card" data-cat="que-huong" data-searchable="tháp mười đẹp nhất bông sen, / việt nam đẹp nhất có tên bác hồ. in tháp mười the lotus is fairest; / in vietnam, the name of uncle hồ. quê hương · đất nước homeland">
-<span class="card-index"><span data-lang="vi">24 · QUÊ HƯƠNG · ĐẤT NƯỚC</span><span data-lang="en">24 · HOMELAND</span></span>
-<blockquote class="cd-verse" data-lang="vi">Tháp Mười đẹp nhất bông sen,<br>Việt Nam đẹp nhất có tên Bác Hồ.</blockquote>
-<blockquote class="cd-verse" data-lang="en">In Tháp Mười the lotus is fairest;<br>in Vietnam, the name of Uncle Hồ.</blockquote>
-<p data-lang="vi">Câu ca dao hiện đại gắn hoa sen Đồng Tháp với niềm kính yêu chung.</p><p data-lang="en">A modern verse linking the Đồng Tháp lotus to shared reverence.</p></article>
-<article class="card cd-card" data-cat="lao-dong" data-searchable="có công mài sắt, có ngày nên kim. keep grinding iron, and one day it becomes a needle. lao động · mùa vụ work · the farming year">
-<span class="card-index"><span data-lang="vi">25 · LAO ĐỘNG · MÙA VỤ</span><span data-lang="en">25 · WORK · THE FARMING YEAR</span></span>
-<blockquote class="cd-verse" data-lang="vi">Có công mài sắt, có ngày nên kim.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Keep grinding iron, and one day it becomes a needle.</blockquote>
-<p data-lang="vi">Kiên trì bền bỉ thì việc khó mấy cũng thành.</p><p data-lang="en">Perseverance turns even iron into a needle.</p></article>
-<article class="card cd-card" data-cat="lao-dong" data-searchable="tấc đất tấc vàng. an inch of land, an inch of gold. lao động · mùa vụ work · the farming year">
-<span class="card-index"><span data-lang="vi">26 · LAO ĐỘNG · MÙA VỤ</span><span data-lang="en">26 · WORK · THE FARMING YEAR</span></span>
-<blockquote class="cd-verse" data-lang="vi">Tấc đất tấc vàng.</blockquote>
-<blockquote class="cd-verse" data-lang="en">An inch of land, an inch of gold.</blockquote>
-<p data-lang="vi">Đất đai quý giá với người nông dân; phải biết quý trọng, canh tác.</p><p data-lang="en">Land is gold to the farmer — treasure and tend it.</p></article>
-<article class="card cd-card" data-cat="lao-dong" data-searchable="nhất nước, nhì phân, tam cần, tứ giống. first water, second manure, third diligence, fourth seed. lao động · mùa vụ work · the farming year">
-<span class="card-index"><span data-lang="vi">27 · LAO ĐỘNG · MÙA VỤ</span><span data-lang="en">27 · WORK · THE FARMING YEAR</span></span>
-<blockquote class="cd-verse" data-lang="vi">Nhất nước, nhì phân, tam cần, tứ giống.</blockquote>
-<blockquote class="cd-verse" data-lang="en">First water, second manure, third diligence, fourth seed.</blockquote>
-<p data-lang="vi">Bốn yếu tố quyết định mùa màng theo kinh nghiệm nhà nông.</p><p data-lang="en">The farmer's four keys to a harvest, in order.</p></article>
-<article class="card cd-card" data-cat="lao-dong" data-searchable="tháng giêng là tháng ăn chơi, / tháng hai cờ bạc, tháng ba rượu chè. the first month is for feasting, / the second for games, the third for wine. lao động · mùa vụ work · the farming year">
-<span class="card-index"><span data-lang="vi">28 · LAO ĐỘNG · MÙA VỤ</span><span data-lang="en">28 · WORK · THE FARMING YEAR</span></span>
-<blockquote class="cd-verse" data-lang="vi">Tháng giêng là tháng ăn chơi,<br>Tháng hai cờ bạc, tháng ba rượu chè.</blockquote>
-<blockquote class="cd-verse" data-lang="en">The first month is for feasting,<br>the second for games, the third for wine.</blockquote>
-<p data-lang="vi">Lịch sinh hoạt làng quê sau Tết, khi ruộng đồng còn thong thả.</p><p data-lang="en">Village life after Tết, while the fields still rest.</p></article>
-<article class="card cd-card" data-cat="lao-dong" data-searchable="ai ơi đừng bỏ ruộng hoang, / bao nhiêu tấc đất, tấc vàng bấy nhiêu. don&#x27;t leave fields fallow — / every inch of land is an inch of gold. lao động · mùa vụ work · the farming year">
-<span class="card-index"><span data-lang="vi">29 · LAO ĐỘNG · MÙA VỤ</span><span data-lang="en">29 · WORK · THE FARMING YEAR</span></span>
-<blockquote class="cd-verse" data-lang="vi">Ai ơi đừng bỏ ruộng hoang,<br>Bao nhiêu tấc đất, tấc vàng bấy nhiêu.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Don't leave fields fallow —<br>every inch of land is an inch of gold.</blockquote>
-<p data-lang="vi">Khuyến nông: không để đất hoang phí.</p><p data-lang="en">An old call to farm every plot, waste none.</p></article>
-<article class="card cd-card" data-cat="lao-dong" data-searchable="cày đồng đang buổi ban trưa, / mồ hôi thánh thót như mưa ruộng cày. ploughing at noon, / sweat falls like rain on the furrows. lao động · mùa vụ work · the farming year">
-<span class="card-index"><span data-lang="vi">30 · LAO ĐỘNG · MÙA VỤ</span><span data-lang="en">30 · WORK · THE FARMING YEAR</span></span>
-<blockquote class="cd-verse" data-lang="vi">Cày đồng đang buổi ban trưa,<br>Mồ hôi thánh thót như mưa ruộng cày.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Ploughing at noon,<br>sweat falls like rain on the furrows.</blockquote>
-<p data-lang="vi">Hình ảnh người nông dân vất vả giữa trưa hè.</p><p data-lang="en">The farmer at noon, sweat raining into the furrows.</p></article>
-<article class="card cd-card" data-cat="tinh-yeu" data-searchable="yêu nhau cau sáu bổ ba, / ghét nhau cau sáu bổ ra làm mười. in love, an areca nut is cut in three; / in hate, cut into ten. tình yêu · vợ chồng love · marriage">
-<span class="card-index"><span data-lang="vi">31 · TÌNH YÊU · VỢ CHỒNG</span><span data-lang="en">31 · LOVE · MARRIAGE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Yêu nhau cau sáu bổ ba,<br>Ghét nhau cau sáu bổ ra làm mười.</blockquote>
-<blockquote class="cd-verse" data-lang="en">In love, an areca nut is cut in three;<br>in hate, cut into ten.</blockquote>
-<p data-lang="vi">Yêu nhau thì chia sẻ ngọt bùi, ghét nhau thì tính toán chi li.</p><p data-lang="en">Love shares generously; dislike counts every slice.</p></article>
-<article class="card cd-card" data-cat="tinh-yeu" data-searchable="muối ba năm muối đang còn mặn, / gừng chín tháng gừng hãy còn cay. salt stays salty for three years, / ginger stays hot for nine months. tình yêu · vợ chồng love · marriage">
-<span class="card-index"><span data-lang="vi">32 · TÌNH YÊU · VỢ CHỒNG</span><span data-lang="en">32 · LOVE · MARRIAGE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Muối ba năm muối đang còn mặn,<br>Gừng chín tháng gừng hãy còn cay.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Salt stays salty for three years,<br>ginger stays hot for nine months.</blockquote>
-<p data-lang="vi">Tình nghĩa vợ chồng bền chặt theo năm tháng.</p><p data-lang="en">Marital love that keeps its savour through the years.</p></article>
-<article class="card cd-card" data-cat="tinh-yeu" data-searchable="chồng giận thì vợ làm lành, / miệng cười hớn hở rằng anh giận gì. when the husband is angry, the wife makes peace, / smiling: what are you angry about? tình yêu · vợ chồng love · marriage">
-<span class="card-index"><span data-lang="vi">33 · TÌNH YÊU · VỢ CHỒNG</span><span data-lang="en">33 · LOVE · MARRIAGE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Chồng giận thì vợ làm lành,<br>Miệng cười hớn hở rằng anh giận gì.</blockquote>
-<blockquote class="cd-verse" data-lang="en">When the husband is angry, the wife makes peace,<br>smiling: what are you angry about?</blockquote>
-<p data-lang="vi">Sự khéo léo, nhường nhịn giữ ấm mái nhà.</p><p data-lang="en">A smile and a soft word keep the home warm.</p></article>
-<article class="card cd-card" data-cat="tinh-yeu" data-searchable="thương nhau mấy núi cũng trèo, / mấy sông cũng lội, mấy đèo cũng qua. in love, any mountain can be climbed, / any river waded, any pass crossed. tình yêu · vợ chồng love · marriage">
-<span class="card-index"><span data-lang="vi">34 · TÌNH YÊU · VỢ CHỒNG</span><span data-lang="en">34 · LOVE · MARRIAGE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Thương nhau mấy núi cũng trèo,<br>Mấy sông cũng lội, mấy đèo cũng qua.</blockquote>
-<blockquote class="cd-verse" data-lang="en">In love, any mountain can be climbed,<br>any river waded, any pass crossed.</blockquote>
-<p data-lang="vi">Tình yêu vượt qua mọi khoảng cách, gian nan.</p><p data-lang="en">Love crosses every mountain, river and pass.</p></article>
-<article class="card cd-card" data-cat="tinh-yeu" data-searchable="đêm trăng thanh anh mới hỏi nàng, / tre non đủ lá đan sàng nên chăng? on a clear moonlit night he asks her: / is the young bamboo leafy enough to weave a bed? tình yêu · vợ chồng love · marriage">
-<span class="card-index"><span data-lang="vi">35 · TÌNH YÊU · VỢ CHỒNG</span><span data-lang="en">35 · LOVE · MARRIAGE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Đêm trăng thanh anh mới hỏi nàng,<br>Tre non đủ lá đan sàng nên chăng?</blockquote>
-<blockquote class="cd-verse" data-lang="en">On a clear moonlit night he asks her:<br>is the young bamboo leafy enough to weave a bed?</blockquote>
-<p data-lang="vi">Lời tỏ tình mượn hình ảnh tre non — kín đáo mà tình tứ.</p><p data-lang="en">A courtship spoken through young bamboo — shy and tender.</p></article>
-<article class="card cd-card" data-cat="tinh-yeu" data-searchable="tóc mai sợi vắn sợi dài, / lấy nhau chẳng đặng thương hoài ngàn năm. her hair, strands short and long — / if we cannot wed, i will love her a thousand years. tình yêu · vợ chồng love · marriage">
-<span class="card-index"><span data-lang="vi">36 · TÌNH YÊU · VỢ CHỒNG</span><span data-lang="en">36 · LOVE · MARRIAGE</span></span>
-<blockquote class="cd-verse" data-lang="vi">Tóc mai sợi vắn sợi dài,<br>Lấy nhau chẳng đặng thương hoài ngàn năm.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Her hair, strands short and long —<br>if we cannot wed, I will love her a thousand years.</blockquote>
-<p data-lang="vi">Tình yêu không thành vẫn thủy chung trong lòng.</p><p data-lang="en">Love unfulfilled, yet faithful for a thousand years.</p></article>
-<article class="card cd-card" data-cat="thien-nhien" data-searchable="chuồn chuồn bay thấp thì mưa, / bay cao thì nắng, bay vừa thì râm. dragonflies low: rain; / high: sun; midway: shade. thiên nhiên · thời tiết nature · weather">
-<span class="card-index"><span data-lang="vi">37 · THIÊN NHIÊN · THỜI TIẾT</span><span data-lang="en">37 · NATURE · WEATHER</span></span>
-<blockquote class="cd-verse" data-lang="vi">Chuồn chuồn bay thấp thì mưa,<br>Bay cao thì nắng, bay vừa thì râm.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Dragonflies low: rain;<br>high: sun; midway: shade.</blockquote>
-<p data-lang="vi">Dự báo thời tiết bằng quan sát côn trùng của nhà nông.</p><p data-lang="en">Weather forecasting by watching dragonflies.</p></article>
-<article class="card cd-card" data-cat="thien-nhien" data-searchable="tháng bảy kiến bò, chỉ lo lại lụt. ants crawling in the seventh month — / beware another flood. thiên nhiên · thời tiết nature · weather">
-<span class="card-index"><span data-lang="vi">38 · THIÊN NHIÊN · THỜI TIẾT</span><span data-lang="en">38 · NATURE · WEATHER</span></span>
-<blockquote class="cd-verse" data-lang="vi">Tháng bảy kiến bò, chỉ lo lại lụt.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Ants crawling in the seventh month —<br>beware another flood.</blockquote>
-<p data-lang="vi">Kiến dời tổ báo hiệu nước lớn sắp về.</p><p data-lang="en">Ants on the move warn of rising water.</p></article>
-<article class="card cd-card" data-cat="thien-nhien" data-searchable="mưa tháng ba hoa đất, / mưa tháng tư hư đất. third-month rain flowers the earth; / fourth-month rain spoils it. thiên nhiên · thời tiết nature · weather">
-<span class="card-index"><span data-lang="vi">39 · THIÊN NHIÊN · THỜI TIẾT</span><span data-lang="en">39 · NATURE · WEATHER</span></span>
-<blockquote class="cd-verse" data-lang="vi">Mưa tháng ba hoa đất,<br>Mưa tháng tư hư đất.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Third-month rain flowers the earth;<br>fourth-month rain spoils it.</blockquote>
-<p data-lang="vi">Mưa đúng vụ thì tốt, trái vụ thì hại mùa màng.</p><p data-lang="en">Rain in season blesses; out of season, harms.</p></article>
-<article class="card cd-card" data-cat="thien-nhien" data-searchable="đêm tháng năm chưa nằm đã sáng, / ngày tháng mười chưa cười đã tối. fifth-month nights brighten before sleep; / tenth-month days darken before a smile. thiên nhiên · thời tiết nature · weather">
-<span class="card-index"><span data-lang="vi">40 · THIÊN NHIÊN · THỜI TIẾT</span><span data-lang="en">40 · NATURE · WEATHER</span></span>
-<blockquote class="cd-verse" data-lang="vi">Đêm tháng năm chưa nằm đã sáng,<br>Ngày tháng mười chưa cười đã tối.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Fifth-month nights brighten before sleep;<br>tenth-month days darken before a smile.</blockquote>
-<p data-lang="vi">Cảm nhận độ dài ngày đêm theo mùa của người xưa.</p><p data-lang="en">The old feel for long summer nights and short winter days.</p></article>
-<article class="card cd-card" data-cat="thien-nhien" data-searchable="ráng mỡ gà, có nhà thì giữ. chicken-fat sunset glow — / if you have a house, hold on to it. thiên nhiên · thời tiết nature · weather">
-<span class="card-index"><span data-lang="vi">41 · THIÊN NHIÊN · THỜI TIẾT</span><span data-lang="en">41 · NATURE · WEATHER</span></span>
-<blockquote class="cd-verse" data-lang="vi">Ráng mỡ gà, có nhà thì giữ.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Chicken-fat sunset glow —<br>if you have a house, hold on to it.</blockquote>
-<p data-lang="vi">Ráng vàng buổi chiều báo bão sắp đến.</p><p data-lang="en">A yellow evening sky warns of coming storm.</p></article>
-<article class="card cd-card" data-cat="thien-nhien" data-searchable="ếch kêu uôm uôm, ao chuôm đầy nước. frogs croak uôm uôm — / ponds and pools are full. thiên nhiên · thời tiết nature · weather">
-<span class="card-index"><span data-lang="vi">42 · THIÊN NHIÊN · THỜI TIẾT</span><span data-lang="en">42 · NATURE · WEATHER</span></span>
-<blockquote class="cd-verse" data-lang="vi">Ếch kêu uôm uôm, ao chuôm đầy nước.</blockquote>
-<blockquote class="cd-verse" data-lang="en">Frogs croak uôm uôm —<br>ponds and pools are full.</blockquote>
-<p data-lang="vi">Tiếng ếch báo mùa mưa, nước đầy đồng ruộng.</p><p data-lang="en">Frogs announce the rains and full ponds.</p></article>
-</div>
-</div></section>
-
-<section class="section-tight" id="sach"><div class="wrap">
-<h2 data-lang="vi">Sách nền của chủ đề</h2><h2 data-lang="en">The theme's source book</h2>
-<article class="card cd-book">
-<img src="../assets/covers/tuc-ngu-ca-dao-dan-ca-viet-nam.jpg" alt="Bìa sách Tục ngữ ca dao dân ca Việt Nam — Vũ Ngọc Phan" loading="lazy">
+<section class="cd-hero"><div class="wrap hero">
 <div>
-<span class="card-index" data-lang="vi">SÁCH · VŨ NGỌC PHAN</span><span class="card-index" data-lang="en">BOOK · VŨ NGỌC PHAN</span>
-<h3 data-lang="vi">Tục ngữ, ca dao, dân ca Việt Nam</h3><h3 data-lang="en">Vietnamese Proverbs, Folk Verse and Folk Song</h3>
-<p data-lang="vi">Công trình sưu tầm và nghiên cứu kinh điển của Vũ Ngọc Phan về văn học dân gian Việt Nam — nguồn tham khảo chính cho chủ đề này: xuất bản lần đầu năm 1956, bản scan 590 trang gồm tục ngữ, ca dao và dân ca các miền.</p>
-<p data-lang="en">Vũ Ngọc Phan's classic collection and study of Vietnamese folk literature — the main reference for this theme: first published in 1956, this 590-page scan gathers proverbs, ca dao and folk songs from every region.</p>
-<p><a class="btn btn-primary" href="../reader.html?book=tuc-ngu-ca-dao-dan-ca-viet-nam"><span data-lang="vi">Đọc online (590 trang) →</span><span data-lang="en">Read online (590 pages) →</span></a> <a class="btn btn-ghost" href="https://archive.org/download/tuc-ngu-ca-dao-dan-ca-viet-nam/tuc-ngu-ca-dao-dan-ca-viet-nam.pdf"><span data-lang="vi">Tải PDF</span><span data-lang="en">Download PDF</span></a> <a class="btn btn-ghost" href="../books.html"><span data-lang="vi">Mục Sách</span><span data-lang="en">Books section</span></a></p>
-</div></article>
-</div></section>
-
-<section class="section-tight" id="nghe"><div class="wrap">
-<h2 data-lang="vi">Nghe ca dao tục ngữ</h2><h2 data-lang="en">Listen: ca dao and proverbs</h2>
-<p data-lang="vi">280 câu ca dao tục ngữ hay về đối nhân xử thế — kênh Văn Học Dân Gian. Nghe để cảm nhận nhịp lục bát và cách ông bà dạy cách làm người.</p>
-<p data-lang="en">280 beloved ca dao and proverbs on how to treat people, from the Văn Học Dân Gian channel — listen for the six-eight rhythm and the old teaching on being human.</p>
-<iframe class="cd-video" src="https://www.youtube-nocookie.com/embed/en4f1tKQpyY" title="280 câu ca dao tục ngữ hay về đối nhân xử thế — Văn Học Dân Gian" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-<p><a href="https://www.youtube.com/watch?v=en4f1tKQpyY" rel="noopener"><span data-lang="vi">Xem trên YouTube →</span><span data-lang="en">Watch on YouTube →</span></a></p>
-</div></section>
-
-<section class="section-tight" id="dan-ca"><div class="wrap">
-<h2 data-lang="vi">Dân ca ba miền — 30 làn điệu</h2><h2 data-lang="en">Folk song of three regions — 30 melodies</h2>
-<p data-lang="vi">Bắc: Quan họ, Xoan, Chèo, Trống quân, Xẩm. Trung: Ví Giặm, Ca Huế, Hò mái nhì, Hò khoan, Bài chòi. Nam: Lý, Hò, Đờn ca tài tử. Lời ca và nhạc phổ đối chiếu sách <em>Dân ca Việt Nam: Những làn điệu dân ca phổ biến</em> (NXB Âm nhạc, 2006) trên archive.org; bản nghe nhúng YouTube có ghi nguồn nghệ sĩ.</p>
-<p data-lang="en">North: Quan họ, Xoan, Chèo, Trống quân, Xẩm. Centre: Ví Giặm, Ca Huế, Hò mái nhì, Hò khoan, Bài chòi. South: Lý, Hò, Đờn ca tài tử. Lyrics and scores follow <em>Vietnamese Folk Song: Popular Melodies</em> (Music Publishing House, 2006) on archive.org; listening embeds are credited YouTube recordings.</p>
-<div class="cd-filters" role="group" aria-label="Region filter">
-<button type="button" class="cd-filter cd-region" data-region="all" aria-pressed="true"><span data-lang="vi">Ba miền (30)</span><span data-lang="en">All regions (30)</span></button>
-<button type="button" class="cd-filter cd-region" data-region="Bắc" aria-pressed="false"><span data-lang="vi">Miền Bắc (10)</span><span data-lang="en">North (10)</span></button>
-<button type="button" class="cd-filter cd-region" data-region="Trung" aria-pressed="false"><span data-lang="vi">Miền Trung (11)</span><span data-lang="en">Centre (11)</span></button>
-<button type="button" class="cd-filter cd-region" data-region="Nam" aria-pressed="false"><span data-lang="vi">Miền Nam (9)</span><span data-lang="en">South (9)</span></button></div>
-<div class="cd-controls" role="group" aria-label="Filters">
-<input id="dc-q" type="search" placeholder="Tìm bài / nghệ sĩ… Search song / artist…" aria-label="Search songs">
-<select id="dc-region" aria-label="Region"><option value="all">Ba miền / All regions</option><option value="Bắc">Miền Bắc / North</option><option value="Trung">Miền Trung / Centre</option><option value="Nam">Miền Nam / South</option></select>
-<select id="dc-theme" aria-label="Theme"><option value="all">Mọi chủ đề / All themes</option><option value="quê hương">Quê hương / Homeland</option><option value="tình yêu">Tình yêu / Love</option><option value="gia đình">Gia đình / Family</option><option value="lao động">Lao động / Work</option><option value="đối nhân xử thế">Đối nhân xử thế / Conduct</option></select>
-<select id="dc-melody" aria-label="Melody"><option value="all">Mọi làn điệu / All melodies</option></select>
-<select id="dc-type" aria-label="Type"><option value="all">Mọi thể loại / All types</option><option value="dan_ca">Dân ca / Folk song</option><option value="ca_dao">Ca dao / Folk verse</option><option value="tuc_ngu">Tục ngữ / Proverb</option></select>
-<span id="dc-count" aria-live="polite"></span></div>
-<div class="grid grid-3" id="cd-songs"><article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="tình yêu,quê hương" data-melody="Quan họ" data-artist="NSND Thúy Hường" data-searchable="cây trúc xinh quan họ bắc ninh quan họ tình yêu quê hương nsnd thúy hường">
-<span class="card-index">01 · BẮC · QUAN HỌ</span>
-<h3>Cây trúc xinh</h3><p class="card-note">Quan họ Bắc Ninh · tình yêu, quê hương</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">quê hương</span><span class="cd-tag">Quan họ</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Trúc xinh trúc mọc bờ ao, chị Hai xinh đứng nơi nào cũng xinh.</blockquote><blockquote class="cd-verse" data-lang="en">Pretty bamboo grows by the pond; wherever she stands, she is lovely.</blockquote><p><button type="button" class="cd-filter cd-play" data-yt="n3ryVB_jKK8"><span data-lang="vi">▶ Nghe — NSND Thúy Hường</span><span data-lang="en">▶ Listen — NSND Thúy Hường</span></button></p><div class="cd-player"></div></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="tình yêu" data-melody="Quan họ" data-artist="" data-searchable="qua cầu gió bay quan họ bắc ninh quan họ tình yêu ">
-<span class="card-index">02 · BẮC · QUAN HỌ</span>
-<h3>Qua cầu gió bay</h3><p class="card-note">Quan họ Bắc Ninh · tình yêu</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">Quan họ</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Yêu nhau cởi áo cho nhau, về nhà mẹ hỏi qua cầu gió bay.</blockquote><blockquote class="cd-verse" data-lang="en">Lovers exchange shirts; asked at home — the wind blew it off the bridge.</blockquote></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="tình yêu" data-melody="Chèo" data-artist="" data-searchable="đào liễu chèo / quan họ chèo tình yêu ">
-<span class="card-index">03 · BẮC · CHÈO</span>
-<h3>Đào liễu</h3><p class="card-note">Chèo / Quan họ · tình yêu</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">Chèo</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Đào liễu có một mình, em đi đâu hỡi cô nàng ơi.</blockquote><blockquote class="cd-verse" data-lang="en">Peach and willow stand alone — where are you going, maiden?</blockquote></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="tình yêu,quê hương" data-melody="Quan họ" data-artist="" data-searchable="bèo dạt mây trôi quan họ bắc ninh quan họ tình yêu quê hương ">
-<span class="card-index">04 · BẮC · QUAN HỌ</span>
-<h3>Bèo dạt mây trôi</h3><p class="card-note">Quan họ Bắc Ninh · tình yêu, quê hương</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">quê hương</span><span class="cd-tag">Quan họ</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Bèo dạt mây trôi, chốn xa xôi, anh ơi em vẫn đợi chờ.</blockquote><blockquote class="cd-verse" data-lang="en">Duckweed drifts, clouds float far away; still I wait for you.</blockquote></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="tình yêu,gia đình" data-melody="Quan họ" data-artist="" data-searchable="người ở đừng về quan họ bắc ninh quan họ tình yêu gia đình ">
-<span class="card-index">05 · BẮC · QUAN HỌ</span>
-<h3>Người ở đừng về</h3><p class="card-note">Quan họ Bắc Ninh · tình yêu, gia đình</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">gia đình</span><span class="cd-tag">Quan họ</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Người ở đừng về, người về em vẫn khóc thầm.</blockquote><blockquote class="cd-verse" data-lang="en">Stay, do not leave; if you go, I will weep in silence.</blockquote></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="tình yêu,lao động" data-melody="Dân ca Bắc Bộ" data-artist="Sáo trúc Hoàng Anh" data-searchable="trống cơm đồng bằng bắc bộ dân ca bắc bộ tình yêu lao động sáo trúc hoàng anh">
-<span class="card-index">06 · BẮC · DÂN CA BẮC BỘ</span>
-<h3>Trống cơm</h3><p class="card-note">Đồng bằng Bắc Bộ · tình yêu, lao động</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">lao động</span><span class="cd-tag">Dân ca Bắc Bộ</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Tình bằng có cái trống cơm, khen ai khéo vỗ bông nên bông.</blockquote><blockquote class="cd-verse" data-lang="en">Who so deftly beats the rice drum, bloom upon bloom?</blockquote><p><button type="button" class="cd-filter cd-play" data-yt="NF4GbbLoc7k"><span data-lang="vi">▶ Nghe — Sáo trúc Hoàng Anh</span><span data-lang="en">▶ Listen — Sáo trúc Hoàng Anh</span></button></p><div class="cd-player"></div></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="gia đình" data-melody="Hát ru" data-artist="" data-searchable="ru con bắc bộ đồng bằng bắc bộ hát ru gia đình ">
-<span class="card-index">07 · BẮC · HÁT RU</span>
-<h3>Ru con Bắc Bộ</h3><p class="card-note">Đồng bằng Bắc Bộ · gia đình</p>
-<p><span class="cd-tag">gia đình</span><span class="cd-tag">Hát ru</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Cái cò, cái vạc, cái nông, sao mày giẫm lúa nhà ông hỡi cò.</blockquote><blockquote class="cd-verse" data-lang="en">Stork, heron, pelican — why trample the master's rice, oh stork?</blockquote></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="gia đình,đối nhân xử thế" data-melody="Xẩm" data-artist="" data-searchable="xẩm thập ân xẩm hà nội xẩm gia đình đối nhân xử thế ">
-<span class="card-index">08 · BẮC · XẨM</span>
-<h3>Xẩm thập ân</h3><p class="card-note">Xẩm Hà Nội · gia đình, đối nhân xử thế</p>
-<p><span class="cd-tag">gia đình</span><span class="cd-tag">đối nhân xử thế</span><span class="cd-tag">Xẩm</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Một ơn cha mẹ sinh thành, hai ơn thầy dạy, ba ơn bạn hiền.</blockquote><blockquote class="cd-verse" data-lang="en">First gratitude to parents, then teachers, then true friends.</blockquote></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="quê hương" data-melody="Xoan" data-artist="" data-searchable="hát xoan phú thọ phú thọ xoan quê hương ">
-<span class="card-index">09 · BẮC · XOAN</span>
-<h3>Hát Xoan Phú Thọ</h3><p class="card-note">Phú Thọ · quê hương</p>
-<p><span class="cd-tag">quê hương</span><span class="cd-tag">Xoan</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Đố hoa, mó cá — hát Xoan cửa đình mùa xuân đất Tổ.</blockquote><blockquote class="cd-verse" data-lang="en">Flower riddles and fish-catching songs at the spring village gate.</blockquote></article>
-<article class="card cd-song" data-region="Bắc" data-type="dan_ca" data-theme="tình yêu,lao động" data-melody="Trống quân" data-artist="" data-searchable="trống quân đồng bằng bắc bộ trống quân tình yêu lao động ">
-<span class="card-index">10 · BẮC · TRỐNG QUÂN</span>
-<h3>Trống quân</h3><p class="card-note">Đồng bằng Bắc Bộ · tình yêu, lao động</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">lao động</span><span class="cd-tag">Trống quân</span><span class="cd-tag">Bắc</span></p><blockquote class="cd-verse" data-lang="vi">Hát trống quân đối đáp nam nữ trong đêm hội làng.</blockquote><blockquote class="cd-verse" data-lang="en">Antiphonal singing of young men and women at the village festival.</blockquote></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="tình yêu" data-melody="Ví Giặm" data-artist="Câu lạc bộ Dân ca Ví, Giặm Nghệ Tĩnh" data-searchable="giận mà thương ví giặm nghệ tĩnh ví giặm tình yêu câu lạc bộ dân ca ví, giặm nghệ tĩnh">
-<span class="card-index">11 · TRUNG · VÍ GIẶM</span>
-<h3>Giận mà thương</h3><p class="card-note">Ví Giặm Nghệ Tĩnh · tình yêu</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">Ví Giặm</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Giận thì giận mà thương thì thương, anh sai đường em không chịu nổi.</blockquote><blockquote class="cd-verse" data-lang="en">Angry, yet loving still; you took the wrong road and I cannot bear it.</blockquote><p><button type="button" class="cd-filter cd-play" data-yt="Zu4myXxhQRk"><span data-lang="vi">▶ Nghe — Câu lạc bộ Dân ca Ví, Giặm Nghệ Tĩnh</span><span data-lang="en">▶ Listen — Câu lạc bộ Dân ca Ví, Giặm Nghệ Tĩnh</span></button></p><div class="cd-player"></div></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="tình yêu" data-melody="Lý Huế" data-artist="" data-searchable="lý ngựa ô huế lý huế tình yêu ">
-<span class="card-index">12 · TRUNG · LÝ HUẾ</span>
-<h3>Lý ngựa ô</h3><p class="card-note">Huế · tình yêu</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">Lý Huế</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Lý ngựa ô, ngựa ô anh thắng, anh thắng cái kiệu vàng.</blockquote><blockquote class="cd-verse" data-lang="en">The black horse, harnessed to a golden palanquin.</blockquote></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="tình yêu" data-melody="Ca Huế" data-artist="" data-searchable="tương tư ca huế ca huế tình yêu ">
-<span class="card-index">13 · TRUNG · CA HUẾ</span>
-<h3>Tương tư</h3><p class="card-note">Ca Huế · tình yêu</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">Ca Huế</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Tương tư thức mấy đêm ròng, nhớ ai ai có nhớ mình hay không.</blockquote><blockquote class="cd-verse" data-lang="en">Sleepless nights of longing — does the one I miss, miss me?</blockquote></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="lao động,tình yêu" data-melody="Hò" data-artist="" data-searchable="hò giã gạo ví giặm nghệ tĩnh hò lao động tình yêu ">
-<span class="card-index">14 · TRUNG · HÒ</span>
-<h3>Hò giã gạo</h3><p class="card-note">Ví Giặm Nghệ Tĩnh · lao động, tình yêu</p>
-<p><span class="cd-tag">lao động</span><span class="cd-tag">tình yêu</span><span class="cd-tag">Hò</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Hò giã gạo đêm trăng, tiếng chày đôi nhịp nhàng bên cối.</blockquote><blockquote class="cd-verse" data-lang="en">Pounding rice by moonlight, twin pestles in rhythm.</blockquote></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="tình yêu" data-melody="Lý" data-artist="NSND Thu Hiền" data-searchable="lý thương nhau quảng nam lý tình yêu nsnd thu hiền">
-<span class="card-index">15 · TRUNG · LÝ</span>
-<h3>Lý thương nhau</h3><p class="card-note">Quảng Nam · tình yêu</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">Lý</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Lý thương nhau, thương nhau thì về cùng nhau.</blockquote><blockquote class="cd-verse" data-lang="en">If we love each other, let us come home together.</blockquote><p><button type="button" class="cd-filter cd-play" data-yt="ixFwmQIk38c"><span data-lang="vi">▶ Nghe — NSND Thu Hiền</span><span data-lang="en">▶ Listen — NSND Thu Hiền</span></button></p><div class="cd-player"></div></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="gia đình" data-melody="Hát ru" data-artist="" data-searchable="hát ru trung bộ huế / nghệ tĩnh hát ru gia đình ">
-<span class="card-index">16 · TRUNG · HÁT RU</span>
-<h3>Hát ru Trung Bộ</h3><p class="card-note">Huế / Nghệ Tĩnh · gia đình</p>
-<p><span class="cd-tag">gia đình</span><span class="cd-tag">Hát ru</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">À ơi, con ngủ cho ngoan, mẹ còn đi cấy đồng xa chưa về.</blockquote><blockquote class="cd-verse" data-lang="en">Sleep well, my child; mother is still transplanting in far fields.</blockquote></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="lao động,tình yêu" data-melody="Ví phường vải" data-artist="Nhà hát Nghệ thuật Truyền thống Hà Tĩnh / Nghệ An TV" data-searchable="ví phường vải nghệ tĩnh ví phường vải lao động tình yêu nhà hát nghệ thuật truyền thống hà tĩnh / nghệ an tv">
-<span class="card-index">17 · TRUNG · VÍ PHƯỜNG VẢI</span>
-<h3>Ví phường vải</h3><p class="card-note">Nghệ Tĩnh · lao động, tình yêu</p>
-<p><span class="cd-tag">lao động</span><span class="cd-tag">tình yêu</span><span class="cd-tag">Ví phường vải</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Ví phường vải Trường Lưu, tiếng thoi đưa dệt nên câu hát.</blockquote><blockquote class="cd-verse" data-lang="en">Weavers' singing of Trường Lưu, shuttle keeping time.</blockquote><p><button type="button" class="cd-filter cd-play" data-yt="UYb2cHqVzuw"><span data-lang="vi">▶ Nghe — Nhà hát Nghệ thuật Truyền thống Hà Tĩnh / Nghệ An TV</span><span data-lang="en">▶ Listen — Nhà hát Nghệ thuật Truyền thống Hà Tĩnh / Nghệ An TV</span></button></p><div class="cd-player"></div></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="quê hương,lao động" data-melody="Hò mái nhì" data-artist="" data-searchable="hò mái nhì huế hò mái nhì quê hương lao động ">
-<span class="card-index">18 · TRUNG · HÒ MÁI NHÌ</span>
-<h3>Hò mái nhì</h3><p class="card-note">Huế · quê hương, lao động</p>
-<p><span class="cd-tag">quê hương</span><span class="cd-tag">lao động</span><span class="cd-tag">Hò mái nhì</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Hò mái nhì trên sông Hương, mái chèo khua nước trăng soi.</blockquote><blockquote class="cd-verse" data-lang="en">Rowing songs on the Perfume River under moonlight.</blockquote></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="lao động,quê hương" data-melody="Hò khoan" data-artist="" data-searchable="hò khoan lệ thủy quảng bình hò khoan lao động quê hương ">
-<span class="card-index">19 · TRUNG · HÒ KHOAN</span>
-<h3>Hò khoan Lệ Thủy</h3><p class="card-note">Quảng Bình · lao động, quê hương</p>
-<p><span class="cd-tag">lao động</span><span class="cd-tag">quê hương</span><span class="cd-tag">Hò khoan</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Hò khoan Lệ Thủy, hò khoan hò khoan, trai gái đối đáp trên sông Kiến Giang.</blockquote><blockquote class="cd-verse" data-lang="en">Call-and-response rowing songs on the Kiến Giang river.</blockquote></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="quê hương" data-melody="Bài chòi" data-artist="" data-searchable="bài chòi quảng nam / bình định bài chòi quê hương ">
-<span class="card-index">20 · TRUNG · BÀI CHÒI</span>
-<h3>Bài chòi</h3><p class="card-note">Quảng Nam / Bình Định · quê hương</p>
-<p><span class="cd-tag">quê hương</span><span class="cd-tag">Bài chòi</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Bài chòi ngày xuân, hô bài, đánh bài, vui hội làng.</blockquote><blockquote class="cd-verse" data-lang="en">Spring card-singing game of village festivals.</blockquote></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="quê hương,lao động" data-melody="Lý" data-artist="" data-searchable="lý đất giồng nam bộ lý quê hương lao động ">
-<span class="card-index">21 · NAM · LÝ</span>
-<h3>Lý đất giồng</h3><p class="card-note">Nam Bộ · quê hương, lao động</p>
-<p><span class="cd-tag">quê hương</span><span class="cd-tag">lao động</span><span class="cd-tag">Lý</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Lý đất giồng, đất giồng cao, trồng khoai trồng đậu.</blockquote><blockquote class="cd-verse" data-lang="en">Songs of the high sandy ridges, planting yam and bean.</blockquote></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="lao động" data-melody="Lý" data-artist="" data-searchable="lý kéo chài nam bộ lý lao động ">
-<span class="card-index">22 · NAM · LÝ</span>
-<h3>Lý kéo chài</h3><p class="card-note">Nam Bộ · lao động</p>
-<p><span class="cd-tag">lao động</span><span class="cd-tag">Lý</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Lý kéo chài, kéo chài trên sông, cá tôm đầy khoang.</blockquote><blockquote class="cd-verse" data-lang="en">Hauling the net on the river, hold full of fish and shrimp.</blockquote></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="tình yêu,gia đình" data-melody="Lý" data-artist="" data-searchable="lý con sáo nam bộ lý tình yêu gia đình ">
-<span class="card-index">23 · NAM · LÝ</span>
-<h3>Lý con sáo</h3><p class="card-note">Nam Bộ · tình yêu, gia đình</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">gia đình</span><span class="cd-tag">Lý</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Lý con sáo sang sông, sáo sang sông sáo đậu cành đa.</blockquote><blockquote class="cd-verse" data-lang="en">The myna crosses the river and perches on the banyan.</blockquote></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="quê hương" data-melody="Lý" data-artist="" data-searchable="lý bông dừa bến tre lý quê hương ">
-<span class="card-index">24 · NAM · LÝ</span>
-<h3>Lý bông dừa</h3><p class="card-note">Bến Tre · quê hương</p>
-<p><span class="cd-tag">quê hương</span><span class="cd-tag">Lý</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Lý bông dừa, bông dừa trắng muốt quê hương Bến Tre.</blockquote><blockquote class="cd-verse" data-lang="en">White coconut blossoms of Bến Tre homeland.</blockquote></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="tình yêu,gia đình" data-melody="Đờn ca tài tử" data-artist="YUME kể chuyện cải lương / NSND Bạch Tuyết" data-searchable="dạ cổ hoài lang bạc liêu đờn ca tài tử tình yêu gia đình yume kể chuyện cải lương / nsnd bạch tuyết">
-<span class="card-index">25 · NAM · ĐỜN CA TÀI TỬ</span>
-<h3>Dạ cổ hoài lang</h3><p class="card-note">Bạc Liêu · tình yêu, gia đình</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">gia đình</span><span class="cd-tag">Đờn ca tài tử</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Dạ cổ hoài lang, đêm khuya nghe trống điểm canh, nhớ người xưa.</blockquote><blockquote class="cd-verse" data-lang="en">Night drumbeats, longing for the one far away. By Cao Văn Lầu, 1919.</blockquote><p><button type="button" class="cd-filter cd-play" data-yt="tA05H_sxFWE"><span data-lang="vi">▶ Nghe — YUME kể chuyện cải lương / NSND Bạch Tuyết</span><span data-lang="en">▶ Listen — YUME kể chuyện cải lương / NSND Bạch Tuyết</span></button></p><div class="cd-player"></div></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="gia đình" data-melody="Hát ru" data-artist="" data-searchable="hát ru nam bộ nam bộ hát ru gia đình ">
-<span class="card-index">26 · NAM · HÁT RU</span>
-<h3>Hát ru Nam Bộ</h3><p class="card-note">Nam Bộ · gia đình</p>
-<p><span class="cd-tag">gia đình</span><span class="cd-tag">Hát ru</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Ầu ơ, ví dầu cầu ván đóng đinh, cầu tre lắt lẻo gập ghềnh khó đi.</blockquote><blockquote class="cd-verse" data-lang="en">Lullaby of the plank bridge and the swaying bamboo bridge.</blockquote></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="lao động,quê hương" data-melody="Hò" data-artist="" data-searchable="hò đồng tháp đồng tháp hò lao động quê hương ">
-<span class="card-index">27 · NAM · HÒ</span>
-<h3>Hò Đồng Tháp</h3><p class="card-note">Đồng Tháp · lao động, quê hương</p>
-<p><span class="cd-tag">lao động</span><span class="cd-tag">quê hương</span><span class="cd-tag">Hò</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Hò Đồng Tháp, hò trên đồng sen, mùa nước nổi cá tôm đầy đồng.</blockquote><blockquote class="cd-verse" data-lang="en">Singing over lotus fields in the floating-water season.</blockquote></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="lao động" data-melody="Hò" data-artist="" data-searchable="hò cấy nam bộ hò lao động ">
-<span class="card-index">28 · NAM · HÒ</span>
-<h3>Hò cấy</h3><p class="card-note">Nam Bộ · lao động</p>
-<p><span class="cd-tag">lao động</span><span class="cd-tag">Hò</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Hò cấy, tay cấy miệng hò, lúa xanh mơn mởn khắp đồng.</blockquote><blockquote class="cd-verse" data-lang="en">Transplanting rice, hands planting, voice singing.</blockquote></article>
-<article class="card cd-song" data-region="Nam" data-type="dan_ca" data-theme="đối nhân xử thế,gia đình" data-melody="Đờn ca tài tử" data-artist="" data-searchable="vân tiên nam bộ đờn ca tài tử đối nhân xử thế gia đình ">
-<span class="card-index">29 · NAM · ĐỜN CA TÀI TỬ</span>
-<h3>Vân Tiên</h3><p class="card-note">Nam Bộ · đối nhân xử thế, gia đình</p>
-<p><span class="cd-tag">đối nhân xử thế</span><span class="cd-tag">gia đình</span><span class="cd-tag">Đờn ca tài tử</span><span class="cd-tag">Nam</span></p><blockquote class="cd-verse" data-lang="vi">Lục Vân Tiên cứu Kiều Nguyệt Nga, truyện thơ Nguyễn Đình Chiểu thành lời ca tài tử.</blockquote><blockquote class="cd-verse" data-lang="en">Lục Vân Tiên rescues Kiều Nguyệt Nga — Nguyễn Đình Chiểu's verse tale in song.</blockquote></article>
-<article class="card cd-song" data-region="Trung" data-type="dan_ca" data-theme="tình yêu" data-melody="Lý Huế" data-artist="NSƯT Vân Khánh" data-searchable="lý mười thương huế lý huế tình yêu nsưt vân khánh">
-<span class="card-index">30 · TRUNG · LÝ HUẾ</span>
-<h3>Lý mười thương</h3><p class="card-note">Huế · tình yêu</p>
-<p><span class="cd-tag">tình yêu</span><span class="cd-tag">Lý Huế</span><span class="cd-tag">Trung</span></p><blockquote class="cd-verse" data-lang="vi">Lý mười thương, mười thương anh thương em mười điều.</blockquote><blockquote class="cd-verse" data-lang="en">Ten loves — ten ways I love you.</blockquote><p><button type="button" class="cd-filter cd-play" data-yt="F6xIjRZENk8"><span data-lang="vi">▶ Nghe — NSƯT Vân Khánh</span><span data-lang="en">▶ Listen — NSƯT Vân Khánh</span></button></p><div class="cd-player"></div></article>
+<p class="eyebrow">13 · Văn học dân gian</p>
+<h1>Tục ngữ · Ca dao · Dân ca</h1>
+<p class="lede">Những câu nói, vần thơ và làn điệu đi cùng đời sống Việt — đạo lý làng quê, tình yêu, lao động và nỗi nhớ quê hương, trình bày song ngữ Việt–Anh.</p>
+<p class="hero-actions"><a class="btn btn-primary" href="#results">Khám phá 72 mục</a><a class="btn btn-ghost" href="../books.html">Xem sách nguồn</a></p>
+<ul class="stats" id="stats" aria-label="Thống kê bộ sưu tập"></ul>
 </div>
-<p><a class="btn btn-ghost" href="https://archive.org/details/stk.dancavnnhunglandieuphobien"><span data-lang="vi">Sách dân ca NXB Âm nhạc trên archive.org →</span><span data-lang="en">The Music Publishing House folk-song book on archive.org →</span></a>
-<a class="btn btn-ghost" href="tuc-ngu-ca-dao-data.json"><span data-lang="vi">Dữ liệu JSON (72 mục) →</span><span data-lang="en">JSON database (72 entries) →</span></a></p>
+<img src="../assets/covers/tuc-ngu-ca-dao-dan-ca-viet-nam.jpg" alt="Bìa sách Tục ngữ ca dao dân ca Việt Nam" onerror="this.remove()">
 </div></section>
-<section class="section-tight" id="nguon"><div class="wrap">
-<h2 data-lang="vi">Nguồn tư liệu</h2><h2 data-lang="en">Sources</h2>
-<ul>
-<li data-lang="vi">Vũ Ngọc Phan, <em>Tục ngữ ca dao dân ca Việt Nam</em>, NXB Văn Học (1956) — bản scan 590 trang ở mục Sách; bản số hóa chia tập trên TVE-4U.</li>
-<li data-lang="en">Vũ Ngọc Phan, <em>Vietnamese Proverbs, Folk Verse and Folk Song</em>, Văn Học Publishing House (1956) — 590-page scan in Books; digitised split volumes on TVE-4U.</li>
-<li data-lang="vi"><em>Dân ca Việt Nam: Những làn điệu dân ca phổ biến</em>, NXB Âm nhạc (2006), 143 trang nhạc — archive.org.</li>
-<li data-lang="en"><em>Vietnamese Folk Song: Popular Melodies</em>, Music Publishing House (2006), 143 pages of scores — archive.org.</li>
-<li data-lang="vi">VOH360, Loigiaihay, VnDoc, Thư Viện Pháp Luật — tuyển tập ca dao tục ngữ theo chủ đề để đối chiếu lời.</li>
-<li data-lang="en">VOH360, Loigiaihay, VnDoc, Thư Viện Pháp Luật — themed ca dao and proverb collections used to cross-check wording.</li>
-<li data-lang="vi">Bản nghe: Văn Học Dân Gian, NSND Thúy Hường, NSND Thu Hiền, NSƯT Vân Khánh và các kênh dân ca trên YouTube, ghi nguồn từng bản.</li>
-<li data-lang="en">Recordings: Văn Học Dân Gian, NSND Thúy Hường, NSND Thu Hiền, NSƯT Vân Khánh and folk-song channels on YouTube, credited per recording.</li>
-</ul></div></section>
-<script>
-(function(){var btns=[].slice.call(document.querySelectorAll('.cd-region')),songs=[].slice.call(document.querySelectorAll('.cd-song'));
-btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
-songs.forEach(function(s){s.hidden=!(b.dataset.region==='all'||s.dataset.region===b.dataset.region)})})});
-[].slice.call(document.querySelectorAll('.cd-play')).forEach(function(b){b.addEventListener('click',function(){
-b.parentNode.nextElementSibling.innerHTML='<iframe class="cd-video" src="https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';b.hidden=true})});})();
-</script>
+
+
+<section class="controls" aria-label="Tìm kiếm và lọc">
+<div class="wrap"><div class="grid">
+<div class="search"><label for="q">Tìm kiếm</label><input id="q" type="search" placeholder="Ví dụ: gieo nhân, quan họ, quê hương…" autocomplete="off"></div>
+<div><label for="type">Thể loại</label><select id="type"><option value="">Tất cả thể loại</option><option value="tuc_ngu">Tục ngữ</option><option value="ca_dao">Ca dao</option><option value="dan_ca">Dân ca</option></select></div>
+<div><label for="region">Vùng miền</label><select id="region"><option value="">Tất cả vùng</option></select></div>
+<button type="button" id="reset">Xóa lọc</button>
+</div><p id="status" role="status" aria-live="polite">Đang tải dữ liệu…</p></div>
+</section>
+
+<section class="wrap" id="results" tabindex="-1">
+<div class="cards" id="cards"></div>
+<div class="empty" id="empty" hidden>Không có mục nào khớp. Hãy thử từ khóa ngắn hơn hoặc xóa bộ lọc.</div>
+<div class="error" id="error" hidden>Không tải được dữ liệu. Vui lòng tải lại trang.</div>
 </main>
-<footer class="site-footer"><div class="wrap">
-<p data-lang="vi">Văn hóa Việt — thư viện song ngữ. <a href="../index.html#topics">Tất cả chủ đề</a> · <a href="../books.html">Sách</a> · <a href="../music.html">Âm nhạc</a></p>
-<p data-lang="en">Vietnam Culture — a bilingual library. <a href="../index.html#topics">All themes</a> · <a href="../books.html">Books</a> · <a href="../music.html">Music</a></p>
-</div></footer>
-<script>
-(function(){var q=document.getElementById('cd-search'),cards=[].slice.call(document.querySelectorAll('.cd-card')),btns=[].slice.call(document.querySelectorAll('.cd-filter')),count=document.getElementById('cd-count'),cat='all';
-function fold(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')}
-function apply(){var term=fold(q.value.trim()),n=0;cards.forEach(function(c){var ok=(cat==='all'||c.dataset.cat===cat)&&(!term||fold(c.dataset.searchable).indexOf(term)>-1);c.hidden=!ok;if(ok)n++});
-count.textContent=document.documentElement.dataset.lang==='en'?('Showing '+n+' of 42'):('Đang hiện '+n+' / 42 câu');}
-btns.forEach(function(b){b.addEventListener('click',function(){cat=b.dataset.filter;btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});apply()})});
-q.addEventListener('input',apply);apply();})();
-</script>
-<script>
-(function(){var songs=[].slice.call(document.querySelectorAll('.cd-song')),mel=document.getElementById('dc-melody');
-[...new Set(songs.map(function(x){return x.dataset.melody}))].sort().forEach(function(m){var o=document.createElement('option');o.value=m;o.textContent=m;mel.appendChild(o)});
-function fold(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')}
-function apply(){var q=fold(document.getElementById('dc-q').value.trim()),r=document.getElementById('dc-region').value,t=document.getElementById('dc-theme').value,m=mel.value,ty=document.getElementById('dc-type').value,n=0;
-songs.forEach(function(x){var ok=(r==='all'||x.dataset.region===r)&&(t==='all'||x.dataset.theme.split(',').indexOf(t)>-1)&&(m==='all'||x.dataset.melody===m)&&(ty==='all'||x.dataset.type===ty)&&(!q||fold(x.dataset.searchable).indexOf(q)>-1);x.hidden=!ok;if(ok)n++});
-document.getElementById('dc-count').textContent=n+' / 30';}
-['dc-q','dc-region','dc-theme','dc-melody','dc-type'].forEach(function(id){document.getElementById(id).addEventListener('input',apply)});apply();})();
-</script>
+
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="footer-brand" data-lang="vi">Văn hóa Việt · Thư viện song ngữ</div>
+      <div class="footer-brand" data-lang="en">Vietnam Culture · Bilingual library</div>
+      <p data-lang="vi">Biên soạn từ bốn mươi chín đầu sách. Trích dẫn ngắn, có nguồn.</p>
+      <p data-lang="en">Built from forty-nine titles. Short, attributed excerpts only.</p>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a>
+      <a href="../index.html#topics" aria-current="page"><span data-lang="vi">Chủ đề</span><span data-lang="en">Themes</span></a>
+      <a href="../history.html"><span data-lang="vi">Lịch sử</span><span data-lang="en">History</span></a>
+      <a href="../library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a>
+      <a href="../music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a>
+      <a href="../audiobooks.html"><span data-lang="vi">Sách nói</span><span data-lang="en">Audiobooks</span></a>
+      <a href="../audiophile.html"><span data-lang="vi">Audiophile</span><span data-lang="en">Audiophile</span></a>
+      <a href="../musicvideo/"><span data-lang="vi">Music Video</span><span data-lang="en">Music Video</span></a>
+      <a href="../books.html"><span data-lang="vi">Sách</span><span data-lang="en">Books</span></a>
+      <a href="../about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a>
+    </div>
+  </div>
+  <div class="wrap footer-credit">
+    <p data-lang="vi">Trang web này được xây dựng với ❤️ cho người Việt Nam by Henry Phạm</p>
+    <p data-lang="en">This website was built with ❤️ for Vietnamese people by Henry Phạm</p>
+  </div>
+</footer>
 </body></html>
