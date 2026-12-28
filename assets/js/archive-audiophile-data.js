@@ -1,6 +1,31 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "la-esperanza-everybody-dance-cdm-1995-dan-662121-2",
+      "title": "La Esperanza — Everybody Dance (CDM) 1995 (DAN 662121 2)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-la-esperanza-everybody-dance-cdm-1995-dan-662121-2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-la-esperanza-everybody-dance-cdm-1995-dan-662121-2",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-la-esperanza-everybody-dance-cdm-1995-dan-662121-2/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-la-esperanza-everybody-dance-cdm-1995-dan-662121-2/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-la-esperanza-everybody-dance-cdm-1995-dan-662121-2/track-03.flac"
+        }
+      ],
+      "originalTitle": "La Esperanza — Everybody Dance (CDM) 1995 (DAN 662121 2)"
+    },
+    {
       "id": "gaia",
       "title": "Album: Gaia",
       "creator": "Various Artists",
