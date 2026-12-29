@@ -82,6 +82,8 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 .pager span{color:var(--muted)}
 .controls .grid{grid-template-columns:2fr 1fr 1fr 1fr auto}
 @media(max-width:820px){.controls .grid{grid-template-columns:1fr 1fr}}
+.filter-toggle{display:none}
+@media(max-width:820px){.controls{top:0;padding:.55rem 0}.filter-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;gap:.6rem;min-height:48px}.filter-toggle .chev{transition:transform .2s}.controls.open .chev{transform:rotate(180deg)}.active-dot{display:none;background:#fff;color:var(--red-dark);border-radius:999px;padding:.05rem .55rem;font-size:.8rem;font-weight:800}.has-active .active-dot{display:inline-block}.controls .grid{display:none;margin-top:.7rem;grid-template-columns:1fr 1fr;gap:.6rem}.controls.open .grid{display:grid}.controls .search{grid-column:1/-1}.controls #reset{grid-column:1/-1}#status{margin:.45rem 0 0;font-size:.92rem}}
 </style></head>
 <body><a class="skip-link" href="#main">Chuyển đến nội dung</a><header class="site-header">
   <div class="wrap header-inner">
@@ -120,7 +122,7 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 <ul class="stats"><li><b>1000</b> thẻ thơ</li><li><b>89</b> nhà thơ</li><li><b>966</b> cổ điển</li><li><b>19</b> lãng mạn</li><li><b>15</b> đương đại</li></ul></div>
 <img src="../assets/covers/tuyen-tap-tho-ca.webp" alt="Tuyển tập thơ ca — Những áng thơ đi cùng năm tháng" onerror="this.remove()"></div></section>
 <section class="wrap"><h2>Ba dòng chảy của thơ Việt</h2><p><b>Cổ điển:</b> thơ Đường luật, thơ Nôm, lục bát — Nguyễn Trãi, Hồ Xuân Hương, Bà Huyện Thanh Quan, Nguyễn Du, Tú Xương. <b>Thơ mới lãng mạn:</b> cái tôi, tình yêu, mộng và nhạc điệu — Thế Lữ, Xuân Diệu, Huy Cận, Hàn Mặc Tử, Nguyễn Bính. <b>Đương đại:</b> đời thường, đô thị, phụ nữ, thiền và ngôn ngữ trẻ — Xuân Quỳnh, Ý Nhi, Vi Thùy Linh, Nguyễn Phong Việt. Thơ xưa trích từ tác phẩm thuộc phạm vi công cộng (nguồn văn bản: Lối Nhạt — Thơ Nôm cổ, loinhat.com/tho-nom-co/); thơ còn bản quyền chỉ trích ngắn kèm ghi nguồn tác giả, không đăng toàn văn. Mỗi thẻ một bài thơ, chủ đề và nền thay đổi theo nội dung.</p></section>
-<section class="controls"><div class="wrap"><div class="grid"><div class="search"><label for="q">Tìm kiếm</label><input id="q" type="search" placeholder="Ví dụ: Xuân Diệu, trăng, quê hương…" autocomplete="off"></div>
+<section class="controls" id="controls"><div class="wrap"><button type="button" class="filter-toggle" id="filter-toggle" aria-expanded="false" aria-controls="filter-grid"><span>🔍 Tìm kiếm &amp; lọc <span class="active-dot">đang lọc</span></span><span class="chev">▾</span></button><div class="grid" id="filter-grid"><div class="search"><label for="q">Tìm kiếm</label><input id="q" type="search" placeholder="Ví dụ: Xuân Diệu, trăng, quê hương…" autocomplete="off"></div>
 <div><label for="era">Thời kỳ</label><select id="era"><option value="">Tất cả thời kỳ</option><option>Cổ điển</option><option>Thơ mới · Lãng mạn</option><option>Đương đại</option></select></div>
 <div><label for="author">Nhà thơ</label><select id="author"><option value="">Tất cả nhà thơ</option></select></div>
 <div><label for="theme">Chủ đề</label><select id="theme"><option value="">Tất cả chủ đề</option></select></div><button id="reset" type="button">Xóa lọc</button></div><p id="status" role="status" aria-live="polite"></p></div></section>
@@ -171,12 +173,12 @@ function renderMore(){let next=list.slice(shown,shown+PAGE);shown+=next.length;
 cards.insertAdjacentHTML('beforeend',next.map(cardHTML).join(''));
 status.textContent='Hiển thị '+shown+' / '+list.length+' thẻ thơ khớp (tổng '+DATA.length+')';
 pageinfo.textContent=list.length?('Trang '+Math.ceil(shown/PAGE)+' / '+Math.ceil(list.length/PAGE)):'';
-more.disabled=shown>=list.length;more.textContent=shown>=list.length?'Đã hiển thị hết':'Xem thêm thơ ('+(list.length-shown)+' thẻ còn lại)'}
+document.getElementById('filter-toggle').classList.toggle('has-active',!!(q.value||era.value||author.value||themeSel.value));more.disabled=shown>=list.length;more.textContent=shown>=list.length?'Đã hiển thị hết':'Xem thêm thơ ('+(list.length-shown)+' thẻ còn lại)'}
 more.addEventListener('click',renderMore);
 new IntersectionObserver(es=>{if(es[0].isIntersecting&&shown<list.length)renderMore()},{rootMargin:'600px'}).observe(document.getElementById('sentinel'));
 [q,era,author,themeSel].forEach(e=>e.addEventListener('input',applyFilter));
 document.getElementById('reset').onclick=()=>{q.value='';era.value='';author.value='';themeSel.value='';applyFilter()};
-status.textContent='Đang tải 1000 thẻ thơ…';
+document.getElementById('filter-toggle').onclick=()=>{let o=document.getElementById('controls').classList.toggle('open');document.getElementById('filter-toggle').setAttribute('aria-expanded',o);if(o)q.focus({preventScroll:true})};status.textContent='Đang tải 1000 thẻ thơ…';
 fetch('tho-data.json').then(r=>r.json()).then(data=>{DATA=data;
 [...new Set(DATA.map(d=>d.author))].sort((a,b)=>a.localeCompare(b,'vi')).forEach(a=>{let o=document.createElement('option');o.textContent=a;author.appendChild(o)});
 [...new Set(DATA.flatMap(d=>d.themes.split(',').map(s=>s.trim())))].sort((a,b)=>a.localeCompare(b,'vi')).forEach(t=>{let o=document.createElement('option');o.textContent=t;themeSel.appendChild(o)});
