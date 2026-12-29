@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 831,
+  "count": 840,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -6620,6 +6620,38 @@
       "added": "2026-12-29"
     },
     {
+      "id": "vn-karaoke-b500-pham-nguyen-ngoc-au-hon-chu-au",
+      "song": "Phạm Nguyên Ngọc",
+      "singer": "Đau Hơn Chữ Đau",
+      "title": "Phạm Nguyên Ngọc - Đau Hơn Chữ Đau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-nguyen-ngoc-au-hon-chu-au/Ph%E1%BA%A1m%20Nguy%C3%AAn%20Ng%E1%BB%8Dc%20-%20%C4%90au%20H%C6%A1n%20Ch%E1%BB%AF%20%C4%90au%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-nguyen-ngoc-chuyen-nguoi-anh-thuong",
+      "song": "Phạm Nguyên Ngọc",
+      "singer": "Chuyện Người Anh Thương",
+      "title": "Phạm Nguyên Ngọc - Chuyện Người Anh Thương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-nguyen-ngoc-chuyen-nguoi-anh-thuong/Ph%E1%BA%A1m%20Nguy%C3%AAn%20Ng%E1%BB%8Dc%20-%20Chuy%E1%BB%87n%20Ng%C6%B0%E1%BB%9Di%20Anh%20Th%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-nguyen-ngoc-i-ngang-ngay-buon",
+      "song": "Phạm Nguyên Ngọc",
+      "singer": "Đi Ngang Ngày Buồn",
+      "title": "Phạm Nguyên Ngọc - Đi Ngang Ngày Buồn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-nguyen-ngoc-i-ngang-ngay-buon/Ph%E1%BA%A1m%20Nguy%C3%AAn%20Ng%E1%BB%8Dc%20-%20%C4%90i%20Ngang%20Ng%C3%A0y%20Bu%E1%BB%93n%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-nguyen-ngoc-nguoi-cu",
+      "song": "Phạm Nguyên Ngọc",
+      "singer": "Người Cũ",
+      "title": "Phạm Nguyên Ngọc - Người Cũ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-nguyen-ngoc-nguoi-cu/Ph%E1%BA%A1m%20Nguy%C3%AAn%20Ng%E1%BB%8Dc%20-%20Ng%C6%B0%E1%BB%9Di%20C%C5%A9%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
       "id": "vn-karaoke-b500-pham-truong-chiec-la-kho",
       "song": "Pham Truong",
       "singer": "Chiếc Lá Khô",
@@ -6649,6 +6681,46 @@
       "singer": "Ngày đó",
       "title": "Pham Truong - Ngày đó (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-pham-truong-ngay-o/Pham%20Truong%20-%20Ng%C3%A0y%20%C4%91%C3%B3%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-truong-oi-cua-no",
+      "song": "Pham Truong",
+      "singer": "Đời Của Nó",
+      "title": "Pham Truong - Đời Của Nó (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-truong-oi-cua-no/Pham%20Truong%20-%20%C4%90%E1%BB%9Di%20C%E1%BB%A7a%20N%C3%B3%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-phao-su-nghiep-chuong",
+      "song": "Pháo",
+      "singer": "SỰ NGHIỆP CHƯỚNG",
+      "title": "Pháo - SỰ NGHIỆP CHƯỚNG (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-phao-su-nghiep-chuong/Ph%C3%A1o%20-%20S%E1%BB%B0%20NGHI%E1%BB%86P%20CH%C6%AF%E1%BB%9ANG%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-phuong-anh-nguoi-thuong-ke-nho",
+      "song": "Phương Anh",
+      "singer": "Người Thương Kẻ Nhớ",
+      "title": "Phương Anh - Người Thương Kẻ Nhớ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-phuong-anh-nguoi-thuong-ke-nho/Ph%C6%B0%C6%A1ng%20Anh%20-%20Ng%C6%B0%E1%BB%9Di%20Th%C6%B0%C6%A1ng%20K%E1%BA%BB%20Nh%E1%BB%9B%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-phuong-anh-yeu-anh-dai-lau",
+      "song": "Phương Anh",
+      "singer": "Yêu Anh Dài Lâu",
+      "title": "Phương Anh - Yêu Anh Dài Lâu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-phuong-anh-yeu-anh-dai-lau/Ph%C6%B0%C6%A1ng%20Anh%20-%20Y%C3%AAu%20Anh%20D%C3%A0i%20L%C3%A2u%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-quang-anh-rhyder-yeu-anh-i",
+      "song": "Quang Anh Rhyder",
+      "singer": "Yêu Anh Đi",
+      "title": "Quang Anh Rhyder - Yêu Anh Đi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-quang-anh-rhyder-yeu-anh-i/Quang%20Anh%20Rhyder%20-%20Y%C3%AAu%20Anh%20%C4%90i%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
