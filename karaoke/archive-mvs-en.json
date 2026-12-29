@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 390,
+  "count": 405,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -3100,6 +3100,22 @@
       "added": "2026-12-29"
     },
     {
+      "id": "en-karaoke-bryan-adams-everything-i-do-i-do-it-for-you",
+      "song": "Bryan Adams",
+      "singer": "(Everything I Do) I Do It for You",
+      "title": "Bryan Adams - (Everything I Do) I Do It for You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bryan-adams-everything-i-do-i-do-it-for-you/Bryan%20Adams%20-%20%28Everything%20I%20Do%29%20I%20Do%20It%20for%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bryan-adams-heaven",
+      "song": "Bryan Adams",
+      "singer": "Heaven",
+      "title": "Bryan Adams - Heaven (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bryan-adams-heaven/Bryan%20Adams%20-%20Heaven%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
       "id": "en-karaoke-bts-butter",
       "song": "BTS",
       "singer": "Butter",
@@ -3121,6 +3137,110 @@
       "singer": "Swim",
       "title": "BTS - Swim (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-bts-swim/BTS%20-%20Swim%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-buffalo-springfield-for-what-it-s-worth",
+      "song": "Buffalo Springfield",
+      "singer": "For What It's Worth",
+      "title": "Buffalo Springfield - For What It's Worth (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-buffalo-springfield-for-what-it-s-worth/Buffalo%20Springfield%20-%20For%20What%20It%27s%20Worth%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-c-c-music-factory-gonna-make-you-sweat-everybody-dance-now",
+      "song": "C+C Music Factory",
+      "singer": "Gonna Make You Sweat (Everybody Dance Now)",
+      "title": "C+C Music Factory - Gonna Make You Sweat (Everybody Dance Now) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-c-c-music-factory-gonna-make-you-sweat-everybody-dance-now/C%2BC%20Music%20Factory%20-%20Gonna%20Make%20You%20Sweat%20%28Everybody%20Dance%20Now%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-calvin-harris-ft-rihanna-this-is-what-you-came-for",
+      "song": "Calvin Harris ft. Rihanna",
+      "singer": "This Is What You Came For",
+      "title": "Calvin Harris ft. Rihanna - This Is What You Came For (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-calvin-harris-ft-rihanna-this-is-what-you-came-for/Calvin%20Harris%20ft.%20Rihanna%20-%20This%20Is%20What%20You%20Came%20For%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-camila-cabello-ft-young-thug-havana",
+      "song": "Camila Cabello ft. Young Thug",
+      "singer": "Havana",
+      "title": "Camila Cabello ft. Young Thug - Havana (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-camila-cabello-ft-young-thug-havana/Camila%20Cabello%20ft.%20Young%20Thug%20-%20Havana%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-captain-tennille-love-will-keep-us-together",
+      "song": "Captain & Tennille",
+      "singer": "Love Will Keep Us Together",
+      "title": "Captain & Tennille - Love Will Keep Us Together (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-captain-tennille-love-will-keep-us-together/Captain%20%26%20Tennille%20-%20Love%20Will%20Keep%20Us%20Together%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-cardi-b-featuring-megan-thee-stallion-wap",
+      "song": "Cardi B featuring Megan Thee Stallion",
+      "singer": "WAP",
+      "title": "Cardi B featuring Megan Thee Stallion - WAP (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-cardi-b-featuring-megan-thee-stallion-wap/Cardi%20B%20featuring%20Megan%20Thee%20Stallion%20-%20WAP%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-cardi-b-up",
+      "song": "Cardi B",
+      "singer": "Up",
+      "title": "Cardi B - Up (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-cardi-b-up/Cardi%20B%20-%20Up%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-carly-rae-jepsen-call-me-maybe",
+      "song": "Carly Rae Jepsen",
+      "singer": "Call Me Maybe",
+      "title": "Carly Rae Jepsen - Call Me Maybe (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-carly-rae-jepsen-call-me-maybe/Carly%20Rae%20Jepsen%20-%20Call%20Me%20Maybe%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-carole-king-it-s-too-late",
+      "song": "Carole King",
+      "singer": "It's Too Late",
+      "title": "Carole King - It's Too Late (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-carole-king-it-s-too-late/Carole%20King%20-%20It%27s%20Too%20Late%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-carrie-underwood-before-he-cheats",
+      "song": "Carrie Underwood",
+      "singer": "Before He Cheats",
+      "title": "Carrie Underwood - Before He Cheats (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-carrie-underwood-before-he-cheats/Carrie%20Underwood%20-%20Before%20He%20Cheats%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ceelo-green-forget-you",
+      "song": "CeeLo Green",
+      "singer": "Forget You",
+      "title": "CeeLo Green - Forget You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ceelo-green-forget-you/CeeLo%20Green%20-%20Forget%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-celine-dion-because-you-loved-me",
+      "song": "Celine Dion",
+      "singer": "Because You Loved Me",
+      "title": "Celine Dion - Because You Loved Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-celine-dion-because-you-loved-me/Celine%20Dion%20-%20Because%20You%20Loved%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-chappell-roan-good-luck-babe",
+      "song": "Chappell Roan",
+      "singer": "Good Luck, Babe!",
+      "title": "Chappell Roan - Good Luck, Babe! (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-chappell-roan-good-luck-babe/Chappell%20Roan%20-%20Good%20Luck%2C%20Babe%21%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
