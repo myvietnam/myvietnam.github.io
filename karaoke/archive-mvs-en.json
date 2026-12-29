@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 405,
+  "count": 418,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -3241,6 +3241,110 @@
       "singer": "Good Luck, Babe!",
       "title": "Chappell Roan - Good Luck, Babe! (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-chappell-roan-good-luck-babe/Chappell%20Roan%20-%20Good%20Luck%2C%20Babe%21%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-chappell-roan-pink-pony-club",
+      "song": "Chappell Roan",
+      "singer": "Pink Pony Club",
+      "title": "Chappell Roan - Pink Pony Club (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-chappell-roan-pink-pony-club/Chappell%20Roan%20-%20Pink%20Pony%20Club%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-charli-xcx-featuring-billie-eilish-guess",
+      "song": "Charli XCX featuring Billie Eilish",
+      "singer": "Guess",
+      "title": "Charli XCX featuring Billie Eilish - Guess (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-charli-xcx-featuring-billie-eilish-guess/Charli%20XCX%20featuring%20Billie%20Eilish%20-%20Guess%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-cher-believe",
+      "song": "Cher",
+      "singer": "Believe",
+      "title": "Cher - Believe (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-cher-believe/Cher%20-%20Believe%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-chicago-if-you-leave-me-now",
+      "song": "Chicago",
+      "singer": "If You Leave Me Now",
+      "title": "Chicago - If You Leave Me Now (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-chicago-if-you-leave-me-now/Chicago%20-%20If%20You%20Leave%20Me%20Now%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-christina-aguilera-featuring-redman-dirrty",
+      "song": "Christina Aguilera featuring Redman",
+      "singer": "Dirrty",
+      "title": "Christina Aguilera featuring Redman - Dirrty (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-christina-aguilera-featuring-redman-dirrty/Christina%20Aguilera%20featuring%20Redman%20-%20Dirrty%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-christina-aguilera-genie-in-a-bottle",
+      "song": "Christina Aguilera",
+      "singer": "Genie in a Bottle",
+      "title": "Christina Aguilera - Genie in a Bottle (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-christina-aguilera-genie-in-a-bottle/Christina%20Aguilera%20-%20Genie%20in%20a%20Bottle%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-chubby-checker-the-twist",
+      "song": "Chubby Checker",
+      "singer": "The Twist",
+      "title": "Chubby Checker - The Twist (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-chubby-checker-the-twist/Chubby%20Checker%20-%20The%20Twist%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ciara-featuring-petey-pablo-goodies",
+      "song": "Ciara featuring Petey Pablo",
+      "singer": "Goodies",
+      "title": "Ciara featuring Petey Pablo - Goodies (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ciara-featuring-petey-pablo-goodies/Ciara%20featuring%20Petey%20Pablo%20-%20Goodies%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-colbie-caillat-bubbly",
+      "song": "Colbie Caillat",
+      "singer": "Bubbly",
+      "title": "Colbie Caillat - Bubbly (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-colbie-caillat-bubbly/Colbie%20Caillat%20-%20Bubbly%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-coldplay-clocks",
+      "song": "Coldplay",
+      "singer": "Clocks",
+      "title": "Coldplay - Clocks (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-coldplay-clocks/Coldplay%20-%20Clocks%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-coldplay-fix-you",
+      "song": "Coldplay",
+      "singer": "Fix You",
+      "title": "Coldplay - Fix You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-coldplay-fix-you/Coldplay%20-%20Fix%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-coldplay-the-scientist",
+      "song": "Coldplay",
+      "singer": "The Scientist",
+      "title": "Coldplay - The Scientist (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-coldplay-the-scientist/Coldplay%20-%20The%20Scientist%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-coldplay-viva-la-vida",
+      "song": "Coldplay",
+      "singer": "Viva la Vida",
+      "title": "Coldplay - Viva la Vida (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-coldplay-viva-la-vida/Coldplay%20-%20Viva%20la%20Vida%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
