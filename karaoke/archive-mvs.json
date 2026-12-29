@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 817,
+  "count": 824,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5772,6 +5772,22 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-ngot-a-oi",
+      "song": "Ngọt",
+      "singer": "À Ơi",
+      "title": "Ngọt - À Ơi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngot-a-oi/Ng%E1%BB%8Dt%20-%20%C3%80%20%C6%A0i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-ngot-cho-toi-i-theo",
+      "song": "Ngọt",
+      "singer": "Cho Tôi Đi Theo",
+      "title": "Ngọt - Cho Tôi Đi Theo (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ngot-cho-toi-i-theo/Ng%E1%BB%8Dt%20-%20Cho%20T%C3%B4i%20%C4%90i%20Theo%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-ngot-cho-toi-lang-thang",
       "song": "Ngọt",
       "singer": "Cho Tôi Lang Thang",
@@ -5825,6 +5841,46 @@
       "singer": "Em Trong Mắt Tôi",
       "title": "Nguyễn Đức Cường - Em Trong Mắt Tôi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-nguyen-uc-cuong-em-trong-mat-toi/Nguy%E1%BB%85n%20%C4%90%E1%BB%A9c%20C%C6%B0%E1%BB%9Dng%20-%20Em%20Trong%20M%E1%BA%AFt%20T%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-nhu-loan-con-mua-cuoi-mua",
+      "song": "Như Loan",
+      "singer": "Cơn Mưa Cuối Mùa",
+      "title": "Như Loan - Cơn Mưa Cuối Mùa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-loan-con-mua-cuoi-mua/Nh%C6%B0%20Loan%20-%20C%C6%A1n%20M%C6%B0a%20Cu%E1%BB%91i%20M%C3%B9a%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-nhu-loan-hoi-nguoi-tinh",
+      "song": "Như Loan",
+      "singer": "Hỡi Người Tình",
+      "title": "Như Loan - Hỡi Người Tình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-loan-hoi-nguoi-tinh/Nh%C6%B0%20Loan%20-%20H%E1%BB%A1i%20Ng%C6%B0%E1%BB%9Di%20T%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-nhu-loan-khi-giac-mo-ve",
+      "song": "Như Loan",
+      "singer": "Khi Giấc Mơ Về",
+      "title": "Như Loan - Khi Giấc Mơ Về (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-loan-khi-giac-mo-ve/Nh%C6%B0%20Loan%20-%20Khi%20Gi%E1%BA%A5c%20M%C6%A1%20V%E1%BB%81%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-nhu-loan-mau-xanh-tinh-yeu",
+      "song": "Như Loan",
+      "singer": "Màu Xanh Tình Yêu",
+      "title": "Như Loan - Màu Xanh Tình Yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-loan-mau-xanh-tinh-yeu/Nh%C6%B0%20Loan%20-%20M%C3%A0u%20Xanh%20T%C3%ACnh%20Y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-nhu-loan-nguoi-ien-biet-yeu",
+      "song": "Như Loan",
+      "singer": "Người Điên Biết Yêu",
+      "title": "Như Loan - Người Điên Biết Yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-loan-nguoi-ien-biet-yeu/Nh%C6%B0%20Loan%20-%20Ng%C6%B0%E1%BB%9Di%20%C4%90i%C3%AAn%20Bi%E1%BA%BFt%20Y%C3%AAu%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
     },
     {
