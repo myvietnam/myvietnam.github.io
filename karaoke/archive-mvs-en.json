@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 282,
+  "count": 285,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2258,6 +2258,30 @@
       "title": "Alicia Keys - Fallin' (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-alicia-keys-fallin/Alicia%20Keys%20-%20Fallin%27%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
+    },
+    {
+      "id": "en-karaoke-alicia-keys-if-i-ain-t-got-you",
+      "song": "Alicia Keys",
+      "singer": "If I Ain't Got You",
+      "title": "Alicia Keys - If I Ain't Got You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-alicia-keys-if-i-ain-t-got-you/Alicia%20Keys%20-%20If%20I%20Ain%27t%20Got%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-alicia-keys-no-one",
+      "song": "Alicia Keys",
+      "singer": "No One",
+      "title": "Alicia Keys - No One (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-alicia-keys-no-one/Alicia%20Keys%20-%20No%20One%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-all-4-one-i-swear",
+      "song": "All-4-One",
+      "singer": "I Swear",
+      "title": "All-4-One - I Swear (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-all-4-one-i-swear/All-4-One%20-%20I%20Swear%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
     }
   ]
 }

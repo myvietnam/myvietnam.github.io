@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 884,
+  "count": 891,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -6604,6 +6604,14 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-au-tat-at-em-troi",
+      "song": "Đậu Tất Đạt",
+      "singer": "Đêm Trôi",
+      "title": "Đậu Tất Đạt - Đêm Trôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-au-tat-at-em-troi/%C4%90%E1%BA%ADu%20T%E1%BA%A5t%20%C4%90%E1%BA%A1t%20-%20%C4%90%C3%AAm%20Tr%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
       "id": "vn-karaoke-b500-au-tat-at-giac-mo-tinh-yeu",
       "song": "Đậu Tất Đạt",
       "singer": "Giấc Mơ Tình Yêu",
@@ -6617,6 +6625,14 @@
       "singer": "Khi Bài Hát Này Vang Lên",
       "title": "Đậu Tất Đạt - Khi Bài Hát Này Vang Lên (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-au-tat-at-khi-bai-hat-nay-vang-len/%C4%90%E1%BA%ADu%20T%E1%BA%A5t%20%C4%90%E1%BA%A1t%20-%20Khi%20B%C3%A0i%20H%C3%A1t%20N%C3%A0y%20Vang%20L%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-au-tat-at-nu-hon-au",
+      "song": "Đậu Tất Đạt",
+      "singer": "Nụ Hôn Đầu",
+      "title": "Đậu Tất Đạt - Nụ Hôn Đầu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-au-tat-at-nu-hon-au/%C4%90%E1%BA%ADu%20T%E1%BA%A5t%20%C4%90%E1%BA%A1t%20-%20N%E1%BB%A5%20H%C3%B4n%20%C4%90%E1%BA%A7u%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     },
     {
@@ -7001,6 +7017,46 @@
       "singer": "Đường Xa Tuyết Trắng",
       "title": "Tùng Dương - Đường Xa Tuyết Trắng (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-tung-duong-uong-xa-tuyet-trang/T%C3%B9ng%20D%C6%B0%C6%A1ng%20-%20%C4%90%C6%B0%E1%BB%9Dng%20Xa%20Tuy%E1%BA%BFt%20Tr%E1%BA%AFng%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-uc-long-em-i-bo-lai-con-uong",
+      "song": "Đức Long",
+      "singer": "Em Đi Bỏ Lại Con Đường",
+      "title": "Đức Long - Em Đi Bỏ Lại Con Đường (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-uc-long-em-i-bo-lai-con-uong/%C4%90%E1%BB%A9c%20Long%20-%20Em%20%C4%90i%20B%E1%BB%8F%20L%E1%BA%A1i%20Con%20%C4%90%C6%B0%E1%BB%9Dng%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-uc-phuc-anh-o-ay-ma",
+      "song": "Đức Phúc",
+      "singer": "Anh Ở Đây Mà",
+      "title": "Đức Phúc - Anh Ở Đây Mà (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-uc-phuc-anh-o-ay-ma/%C4%90%E1%BB%A9c%20Ph%C3%BAc%20-%20Anh%20%E1%BB%9E%20%C4%90%C3%A2y%20M%C3%A0%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-uc-phuc-cu-tho-i",
+      "song": "Đức Phúc",
+      "singer": "Cứ Thở Đi",
+      "title": "Đức Phúc - Cứ Thở Đi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-uc-phuc-cu-tho-i/%C4%90%E1%BB%A9c%20Ph%C3%BAc%20-%20C%E1%BB%A9%20Th%E1%BB%9F%20%C4%90i%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-uc-phuc-ngay-au-tien",
+      "song": "Đức Phúc",
+      "singer": "Ngày Đầu Tiên",
+      "title": "Đức Phúc - Ngày Đầu Tiên (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-uc-phuc-ngay-au-tien/%C4%90%E1%BB%A9c%20Ph%C3%BAc%20-%20Ng%C3%A0y%20%C4%90%E1%BA%A7u%20Ti%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-uc-phuc-ta-con-yeu-nhau",
+      "song": "Đức Phúc",
+      "singer": "Ta Còn Yêu Nhau",
+      "title": "Đức Phúc - Ta Còn Yêu Nhau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-uc-phuc-ta-con-yeu-nhau/%C4%90%E1%BB%A9c%20Ph%C3%BAc%20-%20Ta%20C%C3%B2n%20Y%C3%AAu%20Nhau%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     },
     {
