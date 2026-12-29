@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 328,
+  "count": 341,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2596,11 +2596,115 @@
       "added": "2026-12-29"
     },
     {
+      "id": "en-karaoke-beyonce-break-my-soul",
+      "song": "Beyoncé",
+      "singer": "Break My Soul",
+      "title": "Beyoncé - Break My Soul (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-beyonce-break-my-soul/Beyonc%C3%A9%20-%20Break%20My%20Soul%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-beyonce-halo",
+      "song": "Beyoncé",
+      "singer": "Halo",
+      "title": "Beyoncé - Halo (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-beyonce-halo/Beyonc%C3%A9%20-%20Halo%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-beyonce-irreplaceable",
+      "song": "Beyoncé",
+      "singer": "Irreplaceable",
+      "title": "Beyoncé - Irreplaceable (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-beyonce-irreplaceable/Beyonc%C3%A9%20-%20Irreplaceable%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
       "id": "en-karaoke-beyonce-shakira-beautiful-liar",
       "song": "Beyoncé & Shakira",
       "singer": "Beautiful Liar",
       "title": "Beyoncé & Shakira - Beautiful Liar (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-beyonce-shakira-beautiful-liar/Beyonc%C3%A9%20%26%20Shakira%20-%20Beautiful%20Liar%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-beyonce-single-ladies-put-a-ring-on-it",
+      "song": "Beyoncé",
+      "singer": "Single Ladies (Put a Ring on It)",
+      "title": "Beyoncé - Single Ladies (Put a Ring on It) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-beyonce-single-ladies-put-a-ring-on-it/Beyonc%C3%A9%20-%20Single%20Ladies%20%28Put%20a%20Ring%20on%20It%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-beyonce-texas-hold-em",
+      "song": "Beyoncé",
+      "singer": "Texas Hold 'Em",
+      "title": "Beyoncé - Texas Hold 'Em (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-beyonce-texas-hold-em/Beyonc%C3%A9%20-%20Texas%20Hold%20%27Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bill-withers-lean-on-me",
+      "song": "Bill Withers",
+      "singer": "Lean on Me",
+      "title": "Bill Withers - Lean on Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bill-withers-lean-on-me/Bill%20Withers%20-%20Lean%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-billie-eilish-bad-guy",
+      "song": "Billie Eilish",
+      "singer": "Bad Guy",
+      "title": "Billie Eilish - Bad Guy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-billie-eilish-bad-guy/Billie%20Eilish%20-%20Bad%20Guy%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-billie-eilish-birds-of-a-feather",
+      "song": "Billie Eilish",
+      "singer": "Birds of a Feather",
+      "title": "Billie Eilish - Birds of a Feather (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-billie-eilish-birds-of-a-feather/Billie%20Eilish%20-%20Birds%20of%20a%20Feather%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-billie-eilish-bury-a-friend",
+      "song": "Billie Eilish",
+      "singer": "Bury a Friend",
+      "title": "Billie Eilish - Bury a Friend (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-billie-eilish-bury-a-friend/Billie%20Eilish%20-%20Bury%20a%20Friend%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-billie-eilish-happier-than-ever",
+      "song": "Billie Eilish",
+      "singer": "Happier Than Ever",
+      "title": "Billie Eilish - Happier Than Ever (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-billie-eilish-happier-than-ever/Billie%20Eilish%20-%20Happier%20Than%20Ever%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-billie-eilish-lunch",
+      "song": "Billie Eilish",
+      "singer": "Lunch",
+      "title": "Billie Eilish - Lunch (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-billie-eilish-lunch/Billie%20Eilish%20-%20Lunch%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-billie-eilish-therefore-i-am",
+      "song": "Billie Eilish",
+      "singer": "Therefore I Am",
+      "title": "Billie Eilish - Therefore I Am (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-billie-eilish-therefore-i-am/Billie%20Eilish%20-%20Therefore%20I%20Am%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-billie-eilish-what-was-i-made-for",
+      "song": "Billie Eilish",
+      "singer": "What Was I Made For",
+      "title": "Billie Eilish - What Was I Made For (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-billie-eilish-what-was-i-made-for/Billie%20Eilish%20-%20What%20Was%20I%20Made%20For%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     },
     {
