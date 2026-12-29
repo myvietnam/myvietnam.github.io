@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 310,
+  "count": 328,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2457,6 +2457,150 @@
       "singer": "When I See You Smile",
       "title": "Bad English - When I See You Smile (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-bad-english-when-i-see-you-smile/Bad%20English%20-%20When%20I%20See%20You%20Smile%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bailey-zimmerman-rock-and-a-hard-place",
+      "song": "Bailey Zimmerman",
+      "singer": "Rock and a Hard Place",
+      "title": "Bailey Zimmerman - Rock and a Hard Place (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bailey-zimmerman-rock-and-a-hard-place/Bailey%20Zimmerman%20-%20Rock%20and%20a%20Hard%20Place%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-barbra-streisand-the-way-we-were",
+      "song": "Barbra Streisand",
+      "singer": "The Way We Were",
+      "title": "Barbra Streisand - The Way We Were (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-barbra-streisand-the-way-we-were/Barbra%20Streisand%20-%20The%20Way%20We%20Were%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-barenaked-ladies-one-week",
+      "song": "Barenaked Ladies",
+      "singer": "One Week",
+      "title": "Barenaked Ladies - One Week (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-barenaked-ladies-one-week/Barenaked%20Ladies%20-%20One%20Week%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-beastie-boys-intergalactic",
+      "song": "Beastie Boys",
+      "singer": "Intergalactic",
+      "title": "Beastie Boys - Intergalactic (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-beastie-boys-intergalactic/Beastie%20Boys%20-%20Intergalactic%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bee-gees-how-can-you-mend-a-broken-heart",
+      "song": "Bee Gees",
+      "singer": "How Can You Mend a Broken Heart",
+      "title": "Bee Gees - How Can You Mend a Broken Heart (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bee-gees-how-can-you-mend-a-broken-heart/Bee%20Gees%20-%20How%20Can%20You%20Mend%20a%20Broken%20Heart%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bee-gees-how-deep-is-your-love",
+      "song": "Bee Gees",
+      "singer": "How Deep Is Your Love",
+      "title": "Bee Gees - How Deep Is Your Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bee-gees-how-deep-is-your-love/Bee%20Gees%20-%20How%20Deep%20Is%20Your%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bee-gees-jive-talkin",
+      "song": "Bee Gees",
+      "singer": "Jive Talkin'",
+      "title": "Bee Gees - Jive Talkin' (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bee-gees-jive-talkin/Bee%20Gees%20-%20Jive%20Talkin%27%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bee-gees-night-fever",
+      "song": "Bee Gees",
+      "singer": "Night Fever",
+      "title": "Bee Gees - Night Fever (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bee-gees-night-fever/Bee%20Gees%20-%20Night%20Fever%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bee-gees-stayin-alive",
+      "song": "Bee Gees",
+      "singer": "Stayin' Alive",
+      "title": "Bee Gees - Stayin' Alive (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bee-gees-stayin-alive/Bee%20Gees%20-%20Stayin%27%20Alive%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bee-gees-too-much-heaven",
+      "song": "Bee Gees",
+      "singer": "Too Much Heaven",
+      "title": "Bee Gees - Too Much Heaven (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bee-gees-too-much-heaven/Bee%20Gees%20-%20Too%20Much%20Heaven%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bee-gees-tragedy",
+      "song": "Bee Gees",
+      "singer": "Tragedy",
+      "title": "Bee Gees - Tragedy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bee-gees-tragedy/Bee%20Gees%20-%20Tragedy%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bell-biv-devoe-poison",
+      "song": "Bell Biv DeVoe",
+      "singer": "Poison",
+      "title": "Bell Biv DeVoe - Poison (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bell-biv-devoe-poison/Bell%20Biv%20DeVoe%20-%20Poison%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ben-e-king-stand-by-me",
+      "song": "Ben E. King",
+      "singer": "Stand by Me",
+      "title": "Ben E. King - Stand by Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ben-e-king-stand-by-me/Ben%20E.%20King%20-%20Stand%20by%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-benny-blanco-ft-halsey-khalid-eastside",
+      "song": "Benny Blanco ft. Halsey & Khalid",
+      "singer": "Eastside",
+      "title": "Benny Blanco ft. Halsey & Khalid - Eastside (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-benny-blanco-ft-halsey-khalid-eastside/Benny%20Blanco%20ft.%20Halsey%20%26%20Khalid%20-%20Eastside%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-benson-boone-beautiful-things",
+      "song": "Benson Boone",
+      "singer": "Beautiful Things",
+      "title": "Benson Boone - Beautiful Things (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-benson-boone-beautiful-things/Benson%20Boone%20-%20Beautiful%20Things%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-benson-boone-mystical-magical",
+      "song": "Benson Boone",
+      "singer": "Mystical Magical",
+      "title": "Benson Boone - Mystical Magical (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-benson-boone-mystical-magical/Benson%20Boone%20-%20Mystical%20Magical%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-berlin-take-my-breath-away",
+      "song": "Berlin",
+      "singer": "Take My Breath Away",
+      "title": "Berlin - Take My Breath Away (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-berlin-take-my-breath-away/Berlin%20-%20Take%20My%20Breath%20Away%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-beyonce-shakira-beautiful-liar",
+      "song": "Beyoncé & Shakira",
+      "singer": "Beautiful Liar",
+      "title": "Beyoncé & Shakira - Beautiful Liar (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-beyonce-shakira-beautiful-liar/Beyonc%C3%A9%20%26%20Shakira%20-%20Beautiful%20Liar%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     },
     {
