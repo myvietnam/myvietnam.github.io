@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 449,
+  "count": 461,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -3593,6 +3593,102 @@
       "singer": "Cake by the Ocean",
       "title": "DNCE - Cake by the Ocean (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-dnce-cake-by-the-ocean/DNCE%20-%20Cake%20by%20the%20Ocean%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-doja-cat-agora-hills",
+      "song": "Doja Cat",
+      "singer": "Agora Hills",
+      "title": "Doja Cat - Agora Hills (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-doja-cat-agora-hills/Doja%20Cat%20-%20Agora%20Hills%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-doja-cat-featuring-sza-kiss-me-more",
+      "song": "Doja Cat featuring SZA",
+      "singer": "Kiss Me More",
+      "title": "Doja Cat featuring SZA - Kiss Me More (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-doja-cat-featuring-sza-kiss-me-more/Doja%20Cat%20featuring%20SZA%20-%20Kiss%20Me%20More%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-doja-cat-need-to-know",
+      "song": "Doja Cat",
+      "singer": "Need to Know",
+      "title": "Doja Cat - Need to Know (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-doja-cat-need-to-know/Doja%20Cat%20-%20Need%20to%20Know%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-doja-cat-paint-the-town-red",
+      "song": "Doja Cat",
+      "singer": "Paint the Town Red",
+      "title": "Doja Cat - Paint the Town Red (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-doja-cat-paint-the-town-red/Doja%20Cat%20-%20Paint%20the%20Town%20Red%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-doja-cat-say-so",
+      "song": "Doja Cat",
+      "singer": "Say So",
+      "title": "Doja Cat - Say So (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-doja-cat-say-so/Doja%20Cat%20-%20Say%20So%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-doja-cat-vegas",
+      "song": "Doja Cat",
+      "singer": "Vegas",
+      "title": "Doja Cat - Vegas (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-doja-cat-vegas/Doja%20Cat%20-%20Vegas%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dolly-parton-9-to-5",
+      "song": "Dolly Parton",
+      "singer": "9 to 5",
+      "title": "Dolly Parton - 9 to 5 (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dolly-parton-9-to-5/Dolly%20Parton%20-%209%20to%205%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dolly-parton-jolene",
+      "song": "Dolly Parton",
+      "singer": "Jolene",
+      "title": "Dolly Parton - Jolene (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dolly-parton-jolene/Dolly%20Parton%20-%20Jolene%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-don-henley-the-boys-of-summer",
+      "song": "Don Henley",
+      "singer": "The Boys of Summer",
+      "title": "Don Henley - The Boys of Summer (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-don-henley-the-boys-of-summer/Don%20Henley%20-%20The%20Boys%20of%20Summer%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-don-mclean-american-pie",
+      "song": "Don McLean",
+      "singer": "American Pie",
+      "title": "Don McLean - American Pie (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-don-mclean-american-pie/Don%20McLean%20-%20American%20Pie%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-donna-summer-hot-stuff",
+      "song": "Donna Summer",
+      "singer": "Hot Stuff",
+      "title": "Donna Summer - Hot Stuff (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-donna-summer-hot-stuff/Donna%20Summer%20-%20Hot%20Stuff%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-donna-summer-last-dance",
+      "song": "Donna Summer",
+      "singer": "Last Dance",
+      "title": "Donna Summer - Last Dance (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-donna-summer-last-dance/Donna%20Summer%20-%20Last%20Dance%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
