@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 840,
+  "count": 846,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -6721,6 +6721,54 @@
       "singer": "Yêu Anh Đi",
       "title": "Quang Anh Rhyder - Yêu Anh Đi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-quang-anh-rhyder-yeu-anh-i/Quang%20Anh%20Rhyder%20-%20Y%C3%AAu%20Anh%20%C4%90i%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-rhymastic-ngon-uoc-em",
+      "song": "Rhymastic",
+      "singer": "Ngọn Đuốc Đêm",
+      "title": "Rhymastic - Ngọn Đuốc Đêm (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-rhymastic-ngon-uoc-em/Rhymastic%20-%20Ng%E1%BB%8Dn%20%C4%90u%E1%BB%91c%20%C4%90%C3%AAm%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-rpt-mck-anh-a-on-hon",
+      "song": "RPT MCK",
+      "singer": "ANH ĐÃ ỔN HƠN",
+      "title": "RPT MCK - ANH ĐÃ ỔN HƠN (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-rpt-mck-anh-a-on-hon/RPT%20MCK%20-%20ANH%20%C4%90%C3%83%20%E1%BB%94N%20H%C6%A0N%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-rpt-mck-nguyen-van-muoi",
+      "song": "RPT MCK",
+      "singer": "Nguyễn Văn Mười",
+      "title": "RPT MCK - Nguyễn Văn Mười (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-rpt-mck-nguyen-van-muoi/RPT%20MCK%20-%20Nguy%E1%BB%85n%20V%C4%83n%20M%C6%B0%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-rpt-mck-xa-xoi",
+      "song": "RPT MCK",
+      "singer": "Xa Xôi",
+      "title": "RPT MCK - Xa Xôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-rpt-mck-xa-xoi/RPT%20MCK%20-%20Xa%20X%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-suboi-cong",
+      "song": "Suboi",
+      "singer": "CÔNG",
+      "title": "Suboi - CÔNG (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-suboi-cong/Suboi%20-%20C%C3%94NG%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-suboi-oi",
+      "song": "Suboi",
+      "singer": "Đời",
+      "title": "Suboi - Đời (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-suboi-oi/Suboi%20-%20%C4%90%E1%BB%9Di%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
