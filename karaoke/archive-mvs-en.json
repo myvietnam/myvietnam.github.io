@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 432,
+  "count": 449,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -3449,6 +3449,142 @@
       "singer": "Fame",
       "title": "David Bowie - Fame (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-david-bowie-fame/David%20Bowie%20-%20Fame%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-david-bowie-let-s-dance",
+      "song": "David Bowie",
+      "singer": "Let's Dance",
+      "title": "David Bowie - Let's Dance (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-david-bowie-let-s-dance/David%20Bowie%20-%20Let%27s%20Dance%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-david-bowie-space-oddity",
+      "song": "David Bowie",
+      "singer": "Space Oddity",
+      "title": "David Bowie - Space Oddity (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-david-bowie-space-oddity/David%20Bowie%20-%20Space%20Oddity%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-david-bowie-starman",
+      "song": "David Bowie",
+      "singer": "Starman",
+      "title": "David Bowie - Starman (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-david-bowie-starman/David%20Bowie%20-%20Starman%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-david-kushner-daylight",
+      "song": "David Kushner",
+      "singer": "Daylight",
+      "title": "David Kushner - Daylight (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-david-kushner-daylight/David%20Kushner%20-%20Daylight%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-debby-boone-you-light-up-my-life",
+      "song": "Debby Boone",
+      "singer": "You Light Up My Life",
+      "title": "Debby Boone - You Light Up My Life (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-debby-boone-you-light-up-my-life/Debby%20Boone%20-%20You%20Light%20Up%20My%20Life%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-deee-lite-groove-is-in-the-heart",
+      "song": "Deee-Lite",
+      "singer": "Groove Is in the Heart",
+      "title": "Deee-Lite - Groove Is in the Heart (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-deee-lite-groove-is-in-the-heart/Deee-Lite%20-%20Groove%20Is%20in%20the%20Heart%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-deep-purple-smoke-on-the-water",
+      "song": "Deep Purple",
+      "singer": "Smoke on the Water",
+      "title": "Deep Purple - Smoke on the Water (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-deep-purple-smoke-on-the-water/Deep%20Purple%20-%20Smoke%20on%20the%20Water%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-del-amitri-roll-to-me",
+      "song": "Del Amitri",
+      "singer": "Roll to Me",
+      "title": "Del Amitri - Roll to Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-del-amitri-roll-to-me/Del%20Amitri%20-%20Roll%20to%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-del-shannon-runaway",
+      "song": "Del Shannon",
+      "singer": "Runaway",
+      "title": "Del Shannon - Runaway (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-del-shannon-runaway/Del%20Shannon%20-%20Runaway%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-destiny-s-child-bills-bills-bills",
+      "song": "Destiny's Child",
+      "singer": "Bills, Bills, Bills",
+      "title": "Destiny's Child - Bills, Bills, Bills (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-destiny-s-child-bills-bills-bills/Destiny%27s%20Child%20-%20Bills%2C%20Bills%2C%20Bills%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-destiny-s-child-independent-women-part-i",
+      "song": "Destiny's Child",
+      "singer": "Independent Women Part I",
+      "title": "Destiny's Child - Independent Women Part I (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-destiny-s-child-independent-women-part-i/Destiny%27s%20Child%20-%20Independent%20Women%20Part%20I%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-destiny-s-child-survivor",
+      "song": "Destiny's Child",
+      "singer": "Survivor",
+      "title": "Destiny's Child - Survivor (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-destiny-s-child-survivor/Destiny%27s%20Child%20-%20Survivor%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dexys-midnight-runners-come-on-eileen",
+      "song": "Dexys Midnight Runners",
+      "singer": "Come On Eileen",
+      "title": "Dexys Midnight Runners - Come On Eileen (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dexys-midnight-runners-come-on-eileen/Dexys%20Midnight%20Runners%20-%20Come%20On%20Eileen%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-diana-ross-lionel-richie-endless-love",
+      "song": "Diana Ross & Lionel Richie",
+      "singer": "Endless Love",
+      "title": "Diana Ross & Lionel Richie - Endless Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-diana-ross-lionel-richie-endless-love/Diana%20Ross%20%26%20Lionel%20Richie%20-%20Endless%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-diana-ross-the-supremes-love-child",
+      "song": "Diana Ross & the Supremes",
+      "singer": "Love Child",
+      "title": "Diana Ross & the Supremes - Love Child (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-diana-ross-the-supremes-love-child/Diana%20Ross%20%26%20the%20Supremes%20-%20Love%20Child%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dido-white-flag",
+      "song": "Dido",
+      "singer": "White Flag",
+      "title": "Dido - White Flag (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dido-white-flag/Dido%20-%20White%20Flag%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dion-the-wanderer",
+      "song": "Dion",
+      "singer": "The Wanderer",
+      "title": "Dion - The Wanderer (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dion-the-wanderer/Dion%20-%20The%20Wanderer%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     },
     {
