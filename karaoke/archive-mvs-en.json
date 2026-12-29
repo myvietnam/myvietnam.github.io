@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 483,
+  "count": 490,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -3857,6 +3857,62 @@
       "singer": "Take It Easy",
       "title": "Eagles - Take It Easy (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-eagles-take-it-easy/Eagles%20-%20Take%20It%20Easy%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ed-sheeran-azizam",
+      "song": "Ed Sheeran",
+      "singer": "Azizam",
+      "title": "Ed Sheeran - Azizam (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ed-sheeran-azizam/Ed%20Sheeran%20-%20Azizam%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ed-sheeran-castle-on-the-hill",
+      "song": "Ed Sheeran",
+      "singer": "Castle on the Hill",
+      "title": "Ed Sheeran - Castle on the Hill (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ed-sheeran-castle-on-the-hill/Ed%20Sheeran%20-%20Castle%20on%20the%20Hill%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ed-sheeran-justin-bieber-i-don-t-care",
+      "song": "Ed Sheeran & Justin Bieber",
+      "singer": "I Don't Care",
+      "title": "Ed Sheeran & Justin Bieber - I Don't Care (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ed-sheeran-justin-bieber-i-don-t-care/Ed%20Sheeran%20%26%20Justin%20Bieber%20-%20I%20Don%27t%20Care%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ed-sheeran-perfect",
+      "song": "Ed Sheeran",
+      "singer": "Perfect",
+      "title": "Ed Sheeran - Perfect (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ed-sheeran-perfect/Ed%20Sheeran%20-%20Perfect%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ed-sheeran-shape-of-you",
+      "song": "Ed Sheeran",
+      "singer": "Shape of You",
+      "title": "Ed Sheeran - Shape of You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ed-sheeran-shape-of-you/Ed%20Sheeran%20-%20Shape%20of%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ed-sheeran-shivers",
+      "song": "Ed Sheeran",
+      "singer": "Shivers",
+      "title": "Ed Sheeran - Shivers (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ed-sheeran-shivers/Ed%20Sheeran%20-%20Shivers%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ed-sheeran-sing",
+      "song": "Ed Sheeran",
+      "singer": "Sing",
+      "title": "Ed Sheeran - Sing (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ed-sheeran-sing/Ed%20Sheeran%20-%20Sing%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     },
     {
