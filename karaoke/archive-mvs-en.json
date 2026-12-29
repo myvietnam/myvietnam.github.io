@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 299,
+  "count": 310,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2348,6 +2348,22 @@
       "added": "2026-12-29"
     },
     {
+      "id": "en-karaoke-ariana-grande-ft-iggy-azalea-problem",
+      "song": "Ariana Grande ft. Iggy Azalea",
+      "singer": "Problem",
+      "title": "Ariana Grande ft. Iggy Azalea - Problem (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ariana-grande-ft-iggy-azalea-problem/Ariana%20Grande%20ft.%20Iggy%20Azalea%20-%20Problem%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ariana-grande-ft-nicki-minaj-side-to-side",
+      "song": "Ariana Grande ft. Nicki Minaj",
+      "singer": "Side to Side",
+      "title": "Ariana Grande ft. Nicki Minaj - Side to Side (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ariana-grande-ft-nicki-minaj-side-to-side/Ariana%20Grande%20ft.%20Nicki%20Minaj%20-%20Side%20to%20Side%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
       "id": "en-karaoke-ariana-grande-hate-that-i-made-you-love-me",
       "song": "Ariana Grande",
       "singer": "Hate That I Made You Love Me",
@@ -2393,6 +2409,78 @@
       "singer": "Yes, And",
       "title": "Ariana Grande - Yes, And (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-ariana-grande-yes-and/Ariana%20Grande%20-%20Yes%2C%20And%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-ava-max-sweet-but-psycho",
+      "song": "Ava Max",
+      "singer": "Sweet but Psycho",
+      "title": "Ava Max - Sweet but Psycho (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ava-max-sweet-but-psycho/Ava%20Max%20-%20Sweet%20but%20Psycho%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-avril-lavigne-complicated",
+      "song": "Avril Lavigne",
+      "singer": "Complicated",
+      "title": "Avril Lavigne - Complicated (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-avril-lavigne-complicated/Avril%20Lavigne%20-%20Complicated%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-b-o-b-ft-hayley-williams-airplanes",
+      "song": "B.o.B ft. Hayley Williams",
+      "singer": "Airplanes",
+      "title": "B.o.B ft. Hayley Williams - Airplanes (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-b-o-b-ft-hayley-williams-airplanes/B.o.B%20ft.%20Hayley%20Williams%20-%20Airplanes%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bachman-turner-overdrive-you-ain-t-seen-nothing-yet",
+      "song": "Bachman-Turner Overdrive",
+      "singer": "You Ain't Seen Nothing Yet",
+      "title": "Bachman-Turner Overdrive - You Ain't Seen Nothing Yet (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bachman-turner-overdrive-you-ain-t-seen-nothing-yet/Bachman-Turner%20Overdrive%20-%20You%20Ain%27t%20Seen%20Nothing%20Yet%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-backstreet-boys-i-want-it-that-way",
+      "song": "Backstreet Boys",
+      "singer": "I Want It That Way",
+      "title": "Backstreet Boys - I Want It That Way (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-backstreet-boys-i-want-it-that-way/Backstreet%20Boys%20-%20I%20Want%20It%20That%20Way%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bad-english-when-i-see-you-smile",
+      "song": "Bad English",
+      "singer": "When I See You Smile",
+      "title": "Bad English - When I See You Smile (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bad-english-when-i-see-you-smile/Bad%20English%20-%20When%20I%20See%20You%20Smile%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bts-butter",
+      "song": "BTS",
+      "singer": "Butter",
+      "title": "BTS - Butter (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bts-butter/BTS%20-%20Butter%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bts-dynamite",
+      "song": "BTS",
+      "singer": "Dynamite",
+      "title": "BTS - Dynamite (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bts-dynamite/BTS%20-%20Dynamite%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bts-swim",
+      "song": "BTS",
+      "singer": "Swim",
+      "title": "BTS - Swim (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bts-swim/BTS%20-%20Swim%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
