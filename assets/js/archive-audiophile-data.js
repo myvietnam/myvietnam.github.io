@@ -1,6 +1,35 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "4-non-blondes-what-s-up-cdm",
+      "title": "4 Non Blondes ‎– What's Up? (CDM)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-4-non-blondes-what-s-up-cdm/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-4-non-blondes-what-s-up-cdm",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-4-non-blondes-what-s-up-cdm/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-4-non-blondes-what-s-up-cdm/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-4-non-blondes-what-s-up-cdm/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-4-non-blondes-what-s-up-cdm/track-04.flac"
+        }
+      ],
+      "originalTitle": "4 Non Blondes ‎– What's Up? (CDM) **"
+    },
+    {
       "id": "facts-fiction-give-me-the-night-2006",
       "title": "Facts & Fiction — Give Me The Night 2006",
       "creator": "Various Artists",
