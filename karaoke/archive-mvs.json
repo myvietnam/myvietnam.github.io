@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 846,
+  "count": 856,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -6756,6 +6756,22 @@
       "added": "2026-12-29"
     },
     {
+      "id": "vn-karaoke-b500-son-tung-m-tp-noi-nay-co-anh",
+      "song": "Sơn Tùng M-TP",
+      "singer": "Nơi này có anh",
+      "title": "Sơn Tùng M-TP - Nơi này có anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-son-tung-m-tp-noi-nay-co-anh/S%C6%A1n%20T%C3%B9ng%20M-TP%20-%20N%C6%A1i%20n%C3%A0y%20c%C3%B3%20anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-son-tung-m-tp-ung-lam-trai-tim-anh-au",
+      "song": "Sơn Tùng M-TP",
+      "singer": "Đừng Làm Trái Tim Anh Đau",
+      "title": "Sơn Tùng M-TP - Đừng Làm Trái Tim Anh Đau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-son-tung-m-tp-ung-lam-trai-tim-anh-au/S%C6%A1n%20T%C3%B9ng%20M-TP%20-%20%C4%90%E1%BB%ABng%20L%C3%A0m%20Tr%C3%A1i%20Tim%20Anh%20%C4%90au%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
       "id": "vn-karaoke-b500-suboi-cong",
       "song": "Suboi",
       "singer": "CÔNG",
@@ -6769,6 +6785,70 @@
       "singer": "Đời",
       "title": "Suboi - Đời (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-suboi-oi/Suboi%20-%20%C4%90%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-take-me-home-country-roads-john-denver",
+      "song": "Take Me Home Country Roads",
+      "singer": "John Denver",
+      "title": "Take Me Home Country Roads - John Denver (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-take-me-home-country-roads-john-denver/Take%20Me%20Home%20Country%20Roads%20-%20John%20Denver%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-take-on-me-a-ha",
+      "song": "Take On Me",
+      "singer": "a-ha",
+      "title": "Take On Me - a-ha (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-take-on-me-a-ha/Take%20On%20Me%20-%20a-ha%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-thai-inh-i-qua-mua-ha",
+      "song": "Thái Đinh",
+      "singer": "Đi Qua Mùa Hạ",
+      "title": "Thái Đinh - Đi Qua Mùa Hạ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thai-inh-i-qua-mua-ha/Th%C3%A1i%20%C4%90inh%20-%20%C4%90i%20Qua%20M%C3%B9a%20H%E1%BA%A1%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-thai-inh-khong-con-la-cua-nhau",
+      "song": "Thái Đinh",
+      "singer": "Không Còn Là Của Nhau",
+      "title": "Thái Đinh - Không Còn Là Của Nhau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thai-inh-khong-con-la-cua-nhau/Th%C3%A1i%20%C4%90inh%20-%20Kh%C3%B4ng%20C%C3%B2n%20L%C3%A0%20C%E1%BB%A7a%20Nhau%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-thai-inh-pho-khong-em",
+      "song": "Thái Đinh",
+      "singer": "Phố Không Em",
+      "title": "Thái Đinh - Phố Không Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thai-inh-pho-khong-em/Th%C3%A1i%20%C4%90inh%20-%20Ph%E1%BB%91%20Kh%C3%B4ng%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-thang-huong-duong",
+      "song": "Thắng",
+      "singer": "Hướng Dương",
+      "title": "Thắng - Hướng Dương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thang-huong-duong/Th%E1%BA%AFng%20-%20H%C6%B0%E1%BB%9Bng%20D%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-thanh-at-co-chap-them-au",
+      "song": "Thành Đạt",
+      "singer": "Cố Chấp Thêm Đau",
+      "title": "Thành Đạt - Cố Chấp Thêm Đau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thanh-at-co-chap-them-au/Th%C3%A0nh%20%C4%90%E1%BA%A1t%20-%20C%E1%BB%91%20Ch%E1%BA%A5p%20Th%C3%AAm%20%C4%90au%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-thanh-lam-giac-mo",
+      "song": "Thanh Lam",
+      "singer": "Giấc mơ",
+      "title": "Thanh Lam - Giấc mơ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-thanh-lam-giac-mo/Thanh%20Lam%20-%20Gi%E1%BA%A5c%20m%C6%A1%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
