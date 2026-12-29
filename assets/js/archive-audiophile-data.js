@@ -1,6 +1,101 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "young-mc-bust-a-move-cds-1989-662-477",
+      "title": "Young MC — Bust A Move (CDS) 1989 (662 477)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-young-mc-bust-a-move-cds-1989-662-477/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-young-mc-bust-a-move-cds-1989-662-477",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-young-mc-bust-a-move-cds-1989-662-477/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-young-mc-bust-a-move-cds-1989-662-477/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-young-mc-bust-a-move-cds-1989-662-477/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-young-mc-bust-a-move-cds-1989-662-477/track-04.flac"
+        }
+      ],
+      "originalTitle": "Young MC — Bust A Move (CDS) 1989 (662 477)"
+    },
+    {
+      "id": "yamboo-fiesta-de-la-noche-the-sailor-dance-cdm-1999-563-783",
+      "title": "Yamboo — Fiesta De La Noche (The Sailor Dance) (CDM) 1999 (563 783-2)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-yamboo-fiesta-de-la-noche-the-sailor-dance-cdm-1999-563-783",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-fiesta-de-la-noche-the-sailor-dance-cdm-1999-563-783/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-fiesta-de-la-noche-the-sailor-dance-cdm-1999-563-783/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-fiesta-de-la-noche-the-sailor-dance-cdm-1999-563-783/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-fiesta-de-la-noche-the-sailor-dance-cdm-1999-563-783/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-fiesta-de-la-noche-the-sailor-dance-cdm-1999-563-783/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-fiesta-de-la-noche-the-sailor-dance-cdm-1999-563-783/track-06.flac"
+        }
+      ],
+      "originalTitle": "Yamboo — Fiesta De La Noche (The Sailor Dance) (CDM) 1999 (563 783-2)"
+    },
+    {
+      "id": "yamboo-come-with-me-bailamos-cdm-1999-561-512-2",
+      "title": "Yamboo — Come With Me (Bailamos) (CDM) 1999 (561 512-2)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-yamboo-come-with-me-bailamos-cdm-1999-561-512-2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-yamboo-come-with-me-bailamos-cdm-1999-561-512-2",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-come-with-me-bailamos-cdm-1999-561-512-2/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-come-with-me-bailamos-cdm-1999-561-512-2/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-come-with-me-bailamos-cdm-1999-561-512-2/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-yamboo-come-with-me-bailamos-cdm-1999-561-512-2/track-04.flac"
+        }
+      ],
+      "originalTitle": "Yamboo — Come With Me (Bailamos) (CDM) 1999 (561 512-2)"
+    },
+    {
       "id": "x-fade-give-me-more-of-your-love-cdm-1994-dst-1257-8",
       "title": "X-Fade — Give Me More Of Your Love (CDM) 1994 (DST 1257-8)",
       "creator": "Various Artists",
