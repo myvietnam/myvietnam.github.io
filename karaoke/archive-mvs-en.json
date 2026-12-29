@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 418,
+  "count": 432,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -3345,6 +3345,118 @@
       "singer": "Viva la Vida",
       "title": "Coldplay - Viva la Vida (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-coldplay-viva-la-vida/Coldplay%20-%20Viva%20la%20Vida%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-coldplay-yellow",
+      "song": "Coldplay",
+      "singer": "Yellow",
+      "title": "Coldplay - Yellow (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-coldplay-yellow/Coldplay%20-%20Yellow%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-coolio-feat-l-v-gangsta-s-paradise",
+      "song": "Coolio feat. L.V.",
+      "singer": "Gangsta's Paradise",
+      "title": "Coolio feat. L.V. - Gangsta's Paradise (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-coolio-feat-l-v-gangsta-s-paradise/Coolio%20feat.%20L.V.%20-%20Gangsta%27s%20Paradise%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-counting-crows-mr-jones",
+      "song": "Counting Crows",
+      "singer": "Mr. Jones",
+      "title": "Counting Crows - Mr. Jones (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-counting-crows-mr-jones/Counting%20Crows%20-%20Mr.%20Jones%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-creedence-clearwater-revival-bad-moon-rising",
+      "song": "Creedence Clearwater Revival",
+      "singer": "Bad Moon Rising",
+      "title": "Creedence Clearwater Revival - Bad Moon Rising (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-creedence-clearwater-revival-bad-moon-rising/Creedence%20Clearwater%20Revival%20-%20Bad%20Moon%20Rising%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-creedence-clearwater-revival-fortunate-son",
+      "song": "Creedence Clearwater Revival",
+      "singer": "Fortunate Son",
+      "title": "Creedence Clearwater Revival - Fortunate Son (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-creedence-clearwater-revival-fortunate-son/Creedence%20Clearwater%20Revival%20-%20Fortunate%20Son%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-creedence-clearwater-revival-have-you-ever-seen-the-rain",
+      "song": "Creedence Clearwater Revival",
+      "singer": "Have You Ever Seen the Rain",
+      "title": "Creedence Clearwater Revival - Have You Ever Seen the Rain (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-creedence-clearwater-revival-have-you-ever-seen-the-rain/Creedence%20Clearwater%20Revival%20-%20Have%20You%20Ever%20Seen%20the%20Rain%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-creedence-clearwater-revival-proud-mary",
+      "song": "Creedence Clearwater Revival",
+      "singer": "Proud Mary",
+      "title": "Creedence Clearwater Revival - Proud Mary (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-creedence-clearwater-revival-proud-mary/Creedence%20Clearwater%20Revival%20-%20Proud%20Mary%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-crowded-house-don-t-dream-it-s-over",
+      "song": "Crowded House",
+      "singer": "Don't Dream It's Over",
+      "title": "Crowded House - Don't Dream It's Over (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-crowded-house-don-t-dream-it-s-over/Crowded%20House%20-%20Don%27t%20Dream%20It%27s%20Over%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-culture-club-karma-chameleon",
+      "song": "Culture Club",
+      "singer": "Karma Chameleon",
+      "title": "Culture Club - Karma Chameleon (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-culture-club-karma-chameleon/Culture%20Club%20-%20Karma%20Chameleon%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-cyndi-lauper-girls-just-want-to-have-fun",
+      "song": "Cyndi Lauper",
+      "singer": "Girls Just Want to Have Fun",
+      "title": "Cyndi Lauper - Girls Just Want to Have Fun (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-cyndi-lauper-girls-just-want-to-have-fun/Cyndi%20Lauper%20-%20Girls%20Just%20Want%20to%20Have%20Fun%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-cyndi-lauper-true-colors",
+      "song": "Cyndi Lauper",
+      "singer": "True Colors",
+      "title": "Cyndi Lauper - True Colors (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-cyndi-lauper-true-colors/Cyndi%20Lauper%20-%20True%20Colors%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-daniel-powter-bad-day",
+      "song": "Daniel Powter",
+      "singer": "Bad Day",
+      "title": "Daniel Powter - Bad Day (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-daniel-powter-bad-day/Daniel%20Powter%20-%20Bad%20Day%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-david-bowie-fame",
+      "song": "David Bowie",
+      "singer": "Fame",
+      "title": "David Bowie - Fame (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-david-bowie-fame/David%20Bowie%20-%20Fame%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dnce-cake-by-the-ocean",
+      "song": "DNCE",
+      "singer": "Cake by the Ocean",
+      "title": "DNCE - Cake by the Ocean (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dnce-cake-by-the-ocean/DNCE%20-%20Cake%20by%20the%20Ocean%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
