@@ -84,6 +84,36 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 @media(max-width:820px){.controls .grid{grid-template-columns:1fr 1fr}}
 .filter-toggle{display:none}
 @media(max-width:820px){.controls{top:0;padding:.55rem 0}.filter-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;gap:.6rem;min-height:48px}.filter-toggle .chev{transition:transform .2s}.controls.open .chev{transform:rotate(180deg)}.active-dot{display:none;background:#fff;color:var(--red-dark);border-radius:999px;padding:.05rem .55rem;font-size:.8rem;font-weight:800}.has-active .active-dot{display:inline-block}.controls .grid{display:none;margin-top:.7rem;grid-template-columns:1fr 1fr;gap:.6rem}.controls.open .grid{display:grid}.controls .search{grid-column:1/-1}.controls #reset{grid-column:1/-1}#status{margin:.45rem 0 0;font-size:.92rem}}
+
+/* poem frame popup */
+.card.poem h2,.card.poem .excerpt{cursor:pointer}
+.open-poem{margin:10px 40px 0 0;align-self:flex-start;background:none;border:0;padding:.2rem 0;font:inherit;font-weight:700;color:var(--accent);cursor:pointer;text-align:left}
+.open-poem:hover{text-decoration:underline}
+.card.circle .open-poem{margin:8px auto 0}
+.poem-modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(38,24,12,.72);backdrop-filter:blur(3px)}
+.poem-modal.open{display:flex}
+.poem-frame{position:relative;width:min(680px,100%);max-height:92vh;overflow:auto;border-radius:10px;padding:14px;background:linear-gradient(145deg,#8a6420,#d9b45c 18%,#7a5518 38%,#e8cf8a 55%,#8a6420 78%,#c9a44a);box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 0 0 2px #5e430f,inset 0 0 0 5px #e8cf8a,inset 0 0 0 7px #7a5518}
+.poem-frame::before,.poem-frame::after{content:"❦";position:absolute;top:2px;font-size:22px;color:#5e430f;z-index:2}
+.poem-frame::before{left:12px}.poem-frame::after{right:44px}
+.poem-mat{background:linear-gradient(165deg,#fdf8ec,#f6ecd4 60%,#efe0bd);border:1px solid #b98f3e;border-radius:4px;padding:38px clamp(22px,6vw,54px) 30px;text-align:center;color:#3d2c1e;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.poem-close{position:absolute;top:8px;right:8px;z-index:3;width:44px;height:44px;border-radius:50%;border:2px solid #5e430f;background:radial-gradient(circle at 35% 30%,#f3dd9a,#c9a44a);color:#4a3508;font-size:20px;font-weight:800;cursor:pointer;line-height:1}
+.poem-close:hover{background:radial-gradient(circle at 35% 30%,#fff0bd,#dcb95e)}
+.poem-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:#8c2f27;margin:0 0 6px}
+.poem-title{font-family:"Dancing Script",cursive;font-size:clamp(36px,7vw,52px);line-height:1.15;color:#6d4a12;margin:0}
+.poem-author{font-family:var(--serif);font-weight:700;font-size:1.08rem;margin:.5rem 0 0;color:#5d3f16}
+.poem-years{color:#7a6552;font-size:.9rem;margin:.15rem 0 0}
+.poem-orn{color:#b98f3e;letter-spacing:10px;margin:16px 0 4px}
+.poem-text{font-family:var(--serif);font-size:clamp(1.15rem,3.4vw,1.4rem);line-height:1.9;white-space:pre-line;margin:10px 0}
+.poem-label{display:inline-block;border:1px solid #b98f3e;border-radius:999px;padding:.15rem .8rem;font-size:.82rem;font-weight:700;color:#8c2f27;background:#fffaf0}
+.poem-note{color:#6b5540;font-style:italic;margin:14px 0 0}
+.poem-meta{text-align:left;border-top:1px solid #d8c08a;margin-top:20px;padding-top:14px;font-size:.94rem;color:#5d4936}
+.poem-meta p{margin:.45rem 0}
+.poem-nav{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:18px}
+.poem-nav button{min-height:44px;border:1px solid #8a6420;border-radius:999px;background:#fffaf0;color:#6d4a12;font:inherit;font-weight:700;padding:.45rem 1rem;cursor:pointer}
+.poem-nav button[disabled]{opacity:.4;cursor:default}
+.poem-count{color:#7a6552;font-size:.88rem}
+body.modal-open{overflow:hidden}
+@media(max-width:520px){.poem-modal{padding:10px}.poem-frame{padding:10px}.poem-mat{padding:34px 18px 22px}}
 </style></head>
 <body><a class="skip-link" href="#main">Chuyển đến nội dung</a><header class="site-header">
   <div class="wrap header-inner">
@@ -154,6 +184,15 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
   </div>
 </footer>
 
+<div class="poem-modal" id="poem-modal" role="dialog" aria-modal="true" aria-labelledby="poem-title" hidden>
+<div class="poem-frame"><button type="button" class="poem-close" id="poem-close" aria-label="Đóng khung thơ">✕</button>
+<div class="poem-mat"><p class="poem-kicker" id="poem-era"></p><h2 class="poem-title" id="poem-title"></h2>
+<p class="poem-author" id="poem-author"></p><p class="poem-years" id="poem-years"></p>
+<div class="poem-orn" aria-hidden="true">❀ ❦ ❀</div><span class="poem-label" id="poem-label">Trích đoạn</span>
+<p class="poem-text" id="poem-text"></p><p class="poem-note" id="poem-note"></p>
+<div class="poem-meta"><p id="poem-bio"></p><p><b>Chủ đề:</b> <span id="poem-themes"></span></p><p><b>Nguồn:</b> <span id="poem-source"></span></p><p id="poem-fullnote"></p></div>
+<div class="poem-nav"><button type="button" id="poem-prev">‹ Bài trước</button><span class="poem-count" id="poem-count"></span><button type="button" id="poem-next">Bài sau ›</button></div>
+</div></div></div>
 <script>
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 const cards=document.getElementById('cards'),q=document.getElementById('q'),era=document.getElementById('era'),author=document.getElementById('author'),themeSel=document.getElementById('theme'),status=document.getElementById('status'),more=document.getElementById('more'),pageinfo=document.getElementById('pageinfo');
@@ -163,17 +202,42 @@ const THEMES=[[/trang|mong|dem|hon/,'#e8e4f5','#c9c2e8','#4b3f72','☾'],[/bien|
 function themeOf(d){let t=norm(d.themes+' '+d.poem+' '+d.excerpt);for(let r of THEMES)if(r[0].test(t))return r;return THEMES[THEMES.length-1]}
 const DESIGNS=['parchment','circle','rose','coastal','underwater','hanoi','whale','rain','lotus','bamboo'];
 function hash(s){let x=0;for(let i=0;i<s.length;i++)x=(x*31+s.charCodeAt(i))>>>0;return x}
-function cardHTML(d){let th=themeOf(d),v=DESIGNS[hash(d.author+'|'+d.poem)%DESIGNS.length],circle=v==='circle';
-let inner='<h2>'+esc(d.poem)+'</h2><p class="excerpt">“'+esc(d.excerpt)+'”</p>';
-return '<article class="card poem '+v+'" style="--bg1:'+th[1]+';--bg2:'+th[2]+';--accent:'+th[3]+'"><span class="motif" aria-hidden="true">'+th[4]+'</span><span class="side-title" aria-hidden="true">'+esc(d.poem)+'</span><div class="badges"><span class="badge">'+esc(d.era)+'</span><span class="badge region">'+esc(d.years)+'</span></div>'+(circle?'<div class="ring">'+inner+'</div>':inner)+'<p class="note">'+esc(d.note)+'</p><details><summary>Về nhà thơ · chủ đề</summary><p>'+esc(d.bio)+'</p><p><b>Chủ đề:</b> '+esc(d.themes)+'</p><p><b>Nguồn:</b> '+esc(d.source||'Trích dẫn có ghi nguồn')+'</p></details><p class="author-line">— '+esc(d.author)+'<small>'+esc(d.years)+' · '+esc(d.source||'trích dẫn có ghi nguồn')+'</small></p></article>'}
+function cardHTML(d,idx){let th=themeOf(d),v=DESIGNS[hash(d.author+'|'+d.poem)%DESIGNS.length],circle=v==='circle';
+let inner='<h2 data-open="'+idx+'" title="Đọc bài thơ">'+esc(d.poem)+'</h2><p class="excerpt" data-open="'+idx+'" title="Đọc bài thơ">“'+esc(d.excerpt)+'”</p>';
+return '<article class="card poem '+v+'" style="--bg1:'+th[1]+';--bg2:'+th[2]+';--accent:'+th[3]+'"><span class="motif" aria-hidden="true">'+th[4]+'</span><span class="side-title" aria-hidden="true">'+esc(d.poem)+'</span><div class="badges"><span class="badge">'+esc(d.era)+'</span><span class="badge region">'+esc(d.years)+'</span></div>'+(circle?'<div class="ring">'+inner+'</div>':inner)+'<p class="note">'+esc(d.note)+'</p><button type="button" class="open-poem" data-open="'+idx+'" aria-haspopup="dialog">▾ Đọc bài thơ · về nhà thơ</button><p class="author-line">— '+esc(d.author)+'<small>'+esc(d.years)+' · '+esc(d.source||'trích dẫn có ghi nguồn')+'</small></p></article>'}
 function applyFilter(){let needle=norm(q.value);
 list=DATA.filter(d=>(!era.value||d.era===era.value)&&(!author.value||d.author===author.value)&&(!themeSel.value||norm(d.themes).includes(norm(themeSel.value)))&&(!needle||norm([d.author,d.poem,d.excerpt,d.bio,d.note,d.themes].join(' ')).includes(needle)));
 shown=0;cards.innerHTML='';document.getElementById('empty').hidden=list.length>0;renderMore()}
 function renderMore(){let next=list.slice(shown,shown+PAGE);shown+=next.length;
-cards.insertAdjacentHTML('beforeend',next.map(cardHTML).join(''));
+let base=shown-next.length;cards.insertAdjacentHTML('beforeend',next.map((d,i)=>cardHTML(d,base+i)).join(''));
 status.textContent='Hiển thị '+shown+' / '+list.length+' thẻ thơ khớp (tổng '+DATA.length+')';
 pageinfo.textContent=list.length?('Trang '+Math.ceil(shown/PAGE)+' / '+Math.ceil(list.length/PAGE)):'';
 document.getElementById('filter-toggle').classList.toggle('has-active',!!(q.value||era.value||author.value||themeSel.value));more.disabled=shown>=list.length;more.textContent=shown>=list.length?'Đã hiển thị hết':'Xem thêm thơ ('+(list.length-shown)+' thẻ còn lại)'}
+
+// poem frame popup
+const modal=document.getElementById('poem-modal');let cur=-1,lastFocus=null;
+const $=id=>document.getElementById(id);
+function openPoem(i){if(i<0||i>=list.length)return;cur=i;let d=list[i];
+$('poem-era').textContent=d.era;$('poem-title').textContent=d.poem;
+$('poem-author').textContent='— '+d.author;$('poem-years').textContent=d.years;
+$('poem-text').textContent='“'+d.excerpt+'”';$('poem-note').textContent=d.note||'';
+$('poem-bio').textContent=d.bio||'';$('poem-themes').textContent=d.themes||'';
+$('poem-source').textContent=d.source||'Trích dẫn có ghi nguồn';
+let pd=(d.source||'').includes('công cộng');
+$('poem-label').textContent='Trích đoạn';
+$('poem-fullnote').textContent=pd?'Thẻ này trích đoạn mở đầu; toàn văn chưa có trong bộ dữ liệu nên chưa đăng tại đây.':'Thơ còn bản quyền: chỉ trích ngắn kèm ghi nguồn tác giả, không đăng toàn văn.';
+$('poem-count').textContent=(i+1)+' / '+list.length;
+$('poem-prev').disabled=i<=0;$('poem-next').disabled=i>=list.length-1;
+if(!modal.classList.contains('open')){lastFocus=document.activeElement;modal.hidden=false;modal.classList.add('open');document.body.classList.add('modal-open');$('poem-close').focus()}}
+function closePoem(){modal.classList.remove('open');modal.hidden=true;document.body.classList.remove('modal-open');if(lastFocus)lastFocus.focus()}
+cards.addEventListener('click',e=>{let t=e.target.closest('[data-open]');if(t)openPoem(+t.dataset.open)});
+$('poem-close').onclick=closePoem;
+modal.addEventListener('click',e=>{if(e.target===modal)closePoem()});
+$('poem-prev').onclick=()=>openPoem(cur-1);$('poem-next').onclick=()=>openPoem(cur+1);
+document.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;
+if(e.key==='Escape')closePoem();else if(e.key==='ArrowLeft')openPoem(cur-1);else if(e.key==='ArrowRight')openPoem(cur+1);
+else if(e.key==='Tab'){let f=[...modal.querySelectorAll('button:not([disabled])')];let first=f[0],last=f[f.length-1];
+if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
 more.addEventListener('click',renderMore);
 new IntersectionObserver(es=>{if(es[0].isIntersecting&&shown<list.length)renderMore()},{rootMargin:'600px'}).observe(document.getElementById('sentinel'));
 [q,era,author,themeSel].forEach(e=>e.addEventListener('input',applyFilter));
