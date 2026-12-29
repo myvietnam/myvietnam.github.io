@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 461,
+  "count": 472,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -3689,6 +3689,94 @@
       "singer": "Last Dance",
       "title": "Donna Summer - Last Dance (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-donna-summer-last-dance/Donna%20Summer%20-%20Last%20Dance%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-drake-ft-wizkid-kyla-one-dance",
+      "song": "Drake ft. Wizkid & Kyla",
+      "singer": "One Dance",
+      "title": "Drake ft. Wizkid & Kyla - One Dance (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-drake-ft-wizkid-kyla-one-dance/Drake%20ft.%20Wizkid%20%26%20Kyla%20-%20One%20Dance%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-drake-god-s-plan",
+      "song": "Drake",
+      "singer": "God's Plan",
+      "title": "Drake - God's Plan (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-drake-god-s-plan/Drake%20-%20God%27s%20Plan%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-drake-hotline-bling",
+      "song": "Drake",
+      "singer": "Hotline Bling",
+      "title": "Drake - Hotline Bling (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-drake-hotline-bling/Drake%20-%20Hotline%20Bling%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-drake-in-my-feelings",
+      "song": "Drake",
+      "singer": "In My Feelings",
+      "title": "Drake - In My Feelings (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-drake-in-my-feelings/Drake%20-%20In%20My%20Feelings%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-drake-janice-stfu",
+      "song": "Drake",
+      "singer": "Janice STFU",
+      "title": "Drake - Janice STFU (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-drake-janice-stfu/Drake%20-%20Janice%20STFU%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-drake-nokia",
+      "song": "Drake",
+      "singer": "Nokia",
+      "title": "Drake - Nokia (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-drake-nokia/Drake%20-%20Nokia%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-drake-toosie-slide",
+      "song": "Drake",
+      "singer": "Toosie Slide",
+      "title": "Drake - Toosie Slide (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-drake-toosie-slide/Drake%20-%20Toosie%20Slide%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dua-lipa-break-my-heart",
+      "song": "Dua Lipa",
+      "singer": "Break My Heart",
+      "title": "Dua Lipa - Break My Heart (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dua-lipa-break-my-heart/Dua%20Lipa%20-%20Break%20My%20Heart%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dua-lipa-dance-the-night",
+      "song": "Dua Lipa",
+      "singer": "Dance the Night",
+      "title": "Dua Lipa - Dance the Night (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dua-lipa-dance-the-night/Dua%20Lipa%20-%20Dance%20the%20Night%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dua-lipa-illusion",
+      "song": "Dua Lipa",
+      "singer": "Illusion",
+      "title": "Dua Lipa - Illusion (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dua-lipa-illusion/Dua%20Lipa%20-%20Illusion%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-dua-lipa-levitating",
+      "song": "Dua Lipa",
+      "singer": "Levitating",
+      "title": "Dua Lipa - Levitating (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dua-lipa-levitating/Dua%20Lipa%20-%20Levitating%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
