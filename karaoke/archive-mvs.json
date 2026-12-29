@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 874,
+  "count": 884,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -6604,6 +6604,22 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-au-tat-at-giac-mo-tinh-yeu",
+      "song": "Đậu Tất Đạt",
+      "singer": "Giấc Mơ Tình Yêu",
+      "title": "Đậu Tất Đạt - Giấc Mơ Tình Yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-au-tat-at-giac-mo-tinh-yeu/%C4%90%E1%BA%ADu%20T%E1%BA%A5t%20%C4%90%E1%BA%A1t%20-%20Gi%E1%BA%A5c%20M%C6%A1%20T%C3%ACnh%20Y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-au-tat-at-khi-bai-hat-nay-vang-len",
+      "song": "Đậu Tất Đạt",
+      "singer": "Khi Bài Hát Này Vang Lên",
+      "title": "Đậu Tất Đạt - Khi Bài Hát Này Vang Lên (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-au-tat-at-khi-bai-hat-nay-vang-len/%C4%90%E1%BA%ADu%20T%E1%BA%A5t%20%C4%90%E1%BA%A1t%20-%20Khi%20B%C3%A0i%20H%C3%A1t%20N%C3%A0y%20Vang%20L%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
       "id": "vn-karaoke-b500-nhu-loan-yeu-nhu-ngay-moi-quen",
       "song": "Như Loan",
       "singer": "Yêu Như Ngày Mới Quen",
@@ -6993,6 +7009,70 @@
       "singer": "Yêu Là Thế",
       "title": "UMIE - Yêu Là Thế (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-umie-yeu-la-the/UMIE%20-%20Y%C3%AAu%20L%C3%A0%20Th%E1%BA%BF%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-khanh-bai-khong-ten-so-3",
+      "song": "Vũ Khanh",
+      "singer": "Bài không tên số 3",
+      "title": "Vũ Khanh - Bài không tên số 3 (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-khanh-bai-khong-ten-so-3/V%C5%A9%20Khanh%20-%20B%C3%A0i%20kh%C3%B4ng%20t%C3%AAn%20s%E1%BB%91%203%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-khanh-chang-ai-hieu-ve-tinh-yeu",
+      "song": "Vũ Khanh",
+      "singer": "Chẳng ai hiểu về tình yêu",
+      "title": "Vũ Khanh - Chẳng ai hiểu về tình yêu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-khanh-chang-ai-hieu-ve-tinh-yeu/V%C5%A9%20Khanh%20-%20Ch%E1%BA%B3ng%20ai%20hi%E1%BB%83u%20v%E1%BB%81%20t%C3%ACnh%20y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-vu-khanh-hay-khoc-i-em",
+      "song": "Vũ Khanh",
+      "singer": "Hãy khóc đi em",
+      "title": "Vũ Khanh - Hãy khóc đi em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vu-khanh-hay-khoc-i-em/V%C5%A9%20Khanh%20-%20H%C3%A3y%20kh%C3%B3c%20%C4%91i%20em%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-vuong-anh-tu-anh-se-on-thoi",
+      "song": "Vuong Anh Tu",
+      "singer": "Anh Sẽ Ổn Thôi",
+      "title": "Vuong Anh Tu - Anh Sẽ Ổn Thôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-vuong-anh-tu-anh-se-on-thoi/Vuong%20Anh%20Tu%20-%20Anh%20S%E1%BA%BD%20%E1%BB%94n%20Th%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-willistic-gat-tan-suy-tu",
+      "song": "Willistic",
+      "singer": "gạt tàn suy tư",
+      "title": "Willistic - gạt tàn suy tư (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-willistic-gat-tan-suy-tu/Willistic%20-%20g%E1%BA%A1t%20t%C3%A0n%20suy%20t%C6%B0%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-willistic-tam-trang-rat-la-te",
+      "song": "Willistic",
+      "singer": "tâm trạng rất là tệ",
+      "title": "Willistic - tâm trạng rất là tệ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-willistic-tam-trang-rat-la-te/Willistic%20-%20t%C3%A2m%20tr%E1%BA%A1ng%20r%E1%BA%A5t%20l%C3%A0%20t%E1%BB%87%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-wren-evans-thich-em-hoi-nhieu",
+      "song": "Wren Evans",
+      "singer": "THÍCH EM HƠI NHIỀU",
+      "title": "Wren Evans - THÍCH EM HƠI NHIỀU (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-wren-evans-thich-em-hoi-nhieu/Wren%20Evans%20-%20TH%C3%8DCH%20EM%20H%C6%A0I%20NHI%E1%BB%80U%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-wxrdie-lau-ai",
+      "song": "Wxrdie",
+      "singer": "Lâu Đài",
+      "title": "Wxrdie - Lâu Đài (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-wxrdie-lau-ai/Wxrdie%20-%20L%C3%A2u%20%C4%90%C3%A0i%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     }
   ]
