@@ -103,7 +103,7 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 .poem-author{font-family:var(--serif);font-weight:700;font-size:1.08rem;margin:.5rem 0 0;color:#5d3f16}
 .poem-years{color:#7a6552;font-size:.9rem;margin:.15rem 0 0}
 .poem-orn{color:#b98f3e;letter-spacing:10px;margin:16px 0 4px}
-.poem-text{font-family:var(--serif);font-size:clamp(1.15rem,3.4vw,1.4rem);line-height:1.9;white-space:pre-line;margin:10px 0}
+.poem-text{font-family:var(--serif);font-size:clamp(1.15rem,3.4vw,1.4rem);line-height:1.9;white-space:pre-line;margin:10px 0;text-align:center}.poem-text.long{font-size:clamp(1rem,3vw,1.15rem);line-height:1.75}
 .poem-label{display:inline-block;border:1px solid #b98f3e;border-radius:999px;padding:.15rem .8rem;font-size:.82rem;font-weight:700;color:#8c2f27;background:#fffaf0}
 .poem-note{color:#6b5540;font-style:italic;margin:14px 0 0}
 .poem-meta{text-align:left;border-top:1px solid #d8c08a;margin-top:20px;padding-top:14px;font-size:.94rem;color:#5d4936}
@@ -151,7 +151,7 @@ body.modal-open{overflow:hidden}
 <p class="hero-actions"><a class="btn btn-primary" href="#results">Khám phá 290 bài thơ hay nhất</a><a class="btn btn-ghost" href="tuc-ngu-ca-dao.html">Tục ngữ · Ca dao</a></p>
 <ul class="stats"><li><b>290</b> bài thơ hay nhất</li><li><b>82</b> nhà thơ</li><li><b>98</b> cổ điển</li><li><b>51</b> thơ mới</li><li><b>88</b> hiện đại</li><li><b>53</b> đương đại</li></ul></div>
 <img src="../assets/covers/tuyen-tap-tho-ca.webp" alt="Tuyển tập thơ ca — Những áng thơ đi cùng năm tháng" onerror="this.remove()"></div></section>
-<section class="wrap"><h2>Bốn dòng chảy của thơ Việt</h2><p><b>Cổ điển:</b> thơ Đường luật, thơ Nôm, lục bát — Nguyễn Trãi, Hồ Xuân Hương, Bà Huyện Thanh Quan, Nguyễn Du, Tú Xương. <b>Thơ mới lãng mạn:</b> cái tôi, tình yêu, mộng và nhạc điệu — Thế Lữ, Xuân Diệu, Huy Cận, Hàn Mặc Tử, Nguyễn Bính. <b>Hiện đại:</b> thơ sau 1945 — Tế Hanh, Nguyên Sa, Thanh Tâm Tuyền, Bùi Giáng. <b>Đương đại:</b> đời thường, đô thị, phụ nữ, thiền và ngôn ngữ trẻ — Xuân Quỳnh, Ý Nhi, Vi Thùy Linh, Nguyễn Phong Việt. Tuyển chọn những bài hay nhất, dễ đọc, dễ nhớ — không chạy theo số lượng. Mỗi thẻ chỉ trích ngắn hai dòng cho dễ đọc; khung thơ hiện trích đoạn kèm thể thơ và liên kết nguồn đối chiếu (Thi Viện thivien.net, Lối Nhạt loinhat.com), không đăng toàn văn. Truyện Kiều và tác phẩm dài trích đoạn tiêu biểu.</p></section>
+<section class="wrap"><h2>Bốn dòng chảy của thơ Việt</h2><p><b>Cổ điển:</b> thơ Đường luật, thơ Nôm, lục bát — Nguyễn Trãi, Hồ Xuân Hương, Bà Huyện Thanh Quan, Nguyễn Du, Tú Xương. <b>Thơ mới lãng mạn:</b> cái tôi, tình yêu, mộng và nhạc điệu — Thế Lữ, Xuân Diệu, Huy Cận, Hàn Mặc Tử, Nguyễn Bính. <b>Hiện đại:</b> thơ sau 1945 — Tế Hanh, Nguyên Sa, Thanh Tâm Tuyền, Bùi Giáng. <b>Đương đại:</b> đời thường, đô thị, phụ nữ, thiền và ngôn ngữ trẻ — Xuân Quỳnh, Ý Nhi, Vi Thùy Linh, Nguyễn Phong Việt. Tuyển chọn những bài hay nhất, dễ đọc, dễ nhớ — không chạy theo số lượng. Mỗi thẻ chỉ trích ngắn hai dòng cho dễ đọc; bấm mở khung thơ: bài ngắn thuộc phạm vi công cộng hiện toàn văn, bài dài và thơ còn bản quyền hiện trích đoạn kèm thể thơ và liên kết nguồn đối chiếu (Thi Viện thivien.net, Lối Nhạt loinhat.com).</p></section>
 <section class="controls" id="controls"><div class="wrap"><button type="button" class="filter-toggle" id="filter-toggle" aria-expanded="false" aria-controls="filter-grid"><span>🔍 Tìm kiếm &amp; lọc <span class="active-dot">đang lọc</span></span><span class="chev">▾</span></button><div class="grid" id="filter-grid"><div class="search"><label for="q">Tìm kiếm</label><input id="q" type="search" placeholder="Ví dụ: Xuân Diệu, trăng, quê hương…" autocomplete="off"></div>
 <div><label for="era">Thời kỳ</label><select id="era"><option value="">Tất cả thời kỳ</option><option>Cổ điển</option><option>Thơ mới · Lãng mạn</option><option>Hiện đại</option><option>Đương đại</option></select></div>
 <div><label for="author">Nhà thơ</label><select id="author"><option value="">Tất cả nhà thơ</option></select></div>
@@ -220,11 +220,13 @@ const $=id=>document.getElementById(id);
 function openPoem(i){if(i<0||i>=list.length)return;cur=i;let d=list[i];
 $('poem-era').textContent=d.era;$('poem-title').textContent=d.poem;
 $('poem-author').textContent='— '+d.author;$('poem-years').textContent=d.years;
-$('poem-text').textContent='“'+(d.excerpt||'').split('\n').slice(0,4).join('\n')+'”';$('poem-note').textContent=d.note||'';
+let lines=(d.full_text||'').split('\n'),isFull=!!d.full_text&&lines.length<=40,isLong=!!d.full_text&&lines.length>40;
+$('poem-text').textContent=isFull?d.full_text:(isLong?lines.slice(0,24).join('\n')+'\n…':'“'+(d.excerpt||'').split('\n').slice(0,4).join('\n')+'”');
+$('poem-text').classList.toggle('long',isLong||lines.length>16);$('poem-note').textContent=d.note||'';
 $('poem-bio').textContent=d.bio||'';$('poem-themes').textContent=d.themes||'';$('poem-form').textContent=d.form||'—';
 $('poem-source').innerHTML=d.source_url?('<a href="'+esc(d.source_url)+'" target="_blank" rel="noopener">'+esc(d.source||'Nguồn đối chiếu')+'</a>'):esc(d.source||'Trích dẫn có ghi nguồn');
-$('poem-label').textContent=d.full_status==='long-form-excerpt'?'Trích đoạn tác phẩm dài':'Trích đoạn';
-$('poem-fullnote').textContent=d.full_status==='long-form-excerpt'?'Tác phẩm dài: trích đoạn tiêu biểu, đọc tiếp tại nguồn liên kết.':'Chỉ trích ngắn kèm ghi nguồn; đọc tiếp tại nguồn liên kết.';
+$('poem-label').textContent=isFull?'Toàn văn':(isLong||d.full_status==='long-form-excerpt'?'Trích đoạn dài':'Trích đoạn');
+$('poem-fullnote').innerHTML=isFull?'Văn bản thuộc phạm vi công cộng, đăng toàn văn kèm nguồn đối chiếu.':(isLong?'Bài dài: hiện 24 dòng đầu — <a href="'+esc(d.source_url)+'" target="_blank" rel="noopener">Đọc tiếp tại nguồn</a>.':'Chỉ trích ngắn kèm ghi nguồn; đọc tiếp tại nguồn liên kết.');
 $('poem-count').textContent=(i+1)+' / '+list.length;
 $('poem-prev').disabled=i<=0;$('poem-next').disabled=i>=list.length-1;
 if(!modal.classList.contains('open')){lastFocus=document.activeElement;modal.hidden=false;modal.classList.add('open');document.body.classList.add('modal-open');$('poem-close').focus()}}
