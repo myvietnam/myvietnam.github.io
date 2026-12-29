@@ -38,6 +38,14 @@ box-shadow:0 30px 80px rgba(0,0,0,.75),inset 0 0 0 3px #5d430f,inset 0 0 0 6px #
 .lb-btn:hover{background:#8c2f27}.lb-btn:focus-visible{outline:3px solid #fff8e6;outline-offset:2px}
 .lb-close{right:16px}.lb-prev{left:14px;top:50%;transform:translateY(-50%)}.lb-next{right:14px;top:50%;transform:translateY(-50%)}
 @media(max-width:700px){.lb-img{max-height:68vh}.lb-prev{left:6px}.lb-next{right:6px}.lb-btn{width:46px;height:46px}}
+
+body{padding-bottom:78px}
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:2px;align-items:center;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:linear-gradient(180deg,#3a2a12,#241a08);border-top:2px solid #c9a24d;box-shadow:0 -8px 24px rgba(40,26,4,.35)}
+.bottom-nav::-webkit-scrollbar{display:none}
+.bottom-nav a{color:#f3e6c8;text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 12px;border-radius:999px}
+.bottom-nav a:hover,.bottom-nav a:focus-visible{background:#8c2f27;color:#fff8e6;outline:none}
+.bottom-nav a[aria-current="page"]{background:linear-gradient(145deg,#e8cf8f,#c9a24d);color:#2e2008}
+@media(max-width:700px){.bottom-nav a{font-size:.88rem;padding:9px 10px}}
 </style></head><body>
 <section class="hero"><div class="wrap"><p class="script">Phố Phái · Em Thúy · Sơn mài · Lụa</p>
 <h1 data-lang="vi">Hội Họa Việt Nam</h1><h1 data-lang="en">Vietnamese Painting</h1>
@@ -649,6 +657,7 @@ box-shadow:0 30px 80px rgba(0,0,0,.75),inset 0 0 0 3px #5d430f,inset 0 0 0 6px #
  <p class="credit">Ảnh tranh / Image: <a href="https://binhminh-artgallery.vn/en/ganh-con-pham-luc" rel="noopener" target="_blank">binhminh-artgallery.vn</a></p>
  <p class="meta">1943– · Hiện đại · Sơn dầu</p><h2>Phạm Lực</h2>
  <p data-lang="vi">Mái phố cổ chồng lớp nâu vàng, cột điện nghiêng — nét vẽ nhanh, màu trầm, nhịp phố xưa.</p><p data-lang="en">Layered ochre old-quarter roofs and a leaning pole — swift strokes, muted colour, the rhythm of old streets.</p></article></div><button class="more" id="more" type="button">Xem thêm tranh / Show more</button></main>
+<nav class="bottom-nav" aria-label="Điều hướng cuối trang / Bottom navigation"><a href="../index.html"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a><a href="../index.html#topics"><span data-lang="vi">Chủ đề</span><span data-lang="en">Themes</span></a><a href="tho-co-dien.html"><span data-lang="vi">Thơ · 1.000</span><span data-lang="en">Poetry · 1,000</span></a><a href="tuc-ngu-ca-dao.html"><span data-lang="vi">Tục Ngữ · 1.452</span><span data-lang="en">Proverbs · 1,452</span></a><a href="hoi-hoa.html" aria-current="page"><span data-lang="vi">Hội Họa · 100</span><span data-lang="en">Painting · 100</span></a><a href="viet-nam-tren-phim.html"><span data-lang="vi">Việt Nam trên phim</span><span data-lang="en">Vietnam on Film</span></a><a href="../history.html"><span data-lang="vi">Lịch sử</span><span data-lang="en">History</span></a><a href="../library.html"><span data-lang="vi">Thư viện</span><span data-lang="en">Library</span></a><a href="../music.html"><span data-lang="vi">Âm nhạc</span><span data-lang="en">Music</span></a><a href="../audiobooks.html"><span data-lang="vi">Sách nói</span><span data-lang="en">Audiobooks</span></a><a href="../audiophile.html"><span data-lang="vi">Audiophile</span><span data-lang="en">Audiophile</span></a><a href="../musicvideo/"><span data-lang="vi">Music Video</span><span data-lang="en">Music Video</span></a><a href="../karaoke/"><span data-lang="vi">Karaoke</span><span data-lang="en">Karaoke</span></a><a href="../books.html"><span data-lang="vi">Sách · 49</span><span data-lang="en">Books · 49</span></a><a href="../about.html"><span data-lang="vi">Giới thiệu</span><span data-lang="en">About</span></a></nav>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem tranh lớn / View painting" hidden>
 <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Đóng / Close">✕</button>
 <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Tranh trước / Previous painting">‹</button>
