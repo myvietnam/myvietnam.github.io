@@ -1,6 +1,101 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "facts-fiction-give-me-the-night-2006",
+      "title": "Facts & Fiction — Give Me The Night 2006",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-facts-fiction-give-me-the-night-2006/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-facts-fiction-give-me-the-night-2006",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-facts-fiction-give-me-the-night-2006/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-facts-fiction-give-me-the-night-2006/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-facts-fiction-give-me-the-night-2006/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-facts-fiction-give-me-the-night-2006/track-04.flac"
+        }
+      ],
+      "originalTitle": "Facts & Fiction — Give Me The Night 2006"
+    },
+    {
+      "id": "eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061",
+      "title": "Eighth Wonder — The Best Remixes (CD, EP, Compilation)1989 (ESCA 5061)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-eighth-wonder-the-best-remixes-ep-compilation-1989-esca-5061/track-06.flac"
+        }
+      ],
+      "originalTitle": "Eighth Wonder — The Best Remixes (CD, EP, Compilation)1989 (ESCA 5061)"
+    },
+    {
+      "id": "expose-tell-me-why-cds-1989-ascd-9918",
+      "title": "Exposé — Tell Me Why (CDS) 1989 (ASCD-9918)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-expose-tell-me-why-cds-1989-ascd-9918/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-expose-tell-me-why-cds-1989-ascd-9918",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-expose-tell-me-why-cds-1989-ascd-9918/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-expose-tell-me-why-cds-1989-ascd-9918/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-expose-tell-me-why-cds-1989-ascd-9918/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-expose-tell-me-why-cds-1989-ascd-9918/track-04.flac"
+        }
+      ],
+      "originalTitle": "Exposé — Tell Me Why (CDS) 1989 (ASCD-9918)"
+    },
+    {
       "id": "young-mc-bust-a-move-cds-1989-662-477",
       "title": "Young MC — Bust A Move (CDS) 1989 (662 477)",
       "creator": "Various Artists",
