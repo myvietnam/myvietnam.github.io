@@ -75,6 +75,21 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 @media(max-width:1100px){.controls .grid{grid-template-columns:1fr 1fr 1fr}.controls .search{grid-column:1/-1}}
 @media(max-width:520px){.controls .grid{grid-template-columns:1fr}.card.folk .ribbon h2{font-size:1.02rem}}
 @media(prefers-reduced-motion:reduce){.card.folk{transition:none}.card.folk:hover{transform:none}}
+/* Phone: collapse search + filters behind a toggle so cards fill the screen */
+.filter-toggle{display:none}
+@media(max-width:820px){
+  .controls{top:0;padding:.55rem 0}
+  .filter-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;gap:.6rem;min-height:48px}
+  .filter-toggle .chev{transition:transform .2s ease;font-size:1.05rem;line-height:1}
+  .controls.open .filter-toggle .chev{transform:rotate(180deg)}
+  .filter-toggle .active-dot{display:none;background:#fff;color:var(--red-dark);border-radius:999px;padding:.05rem .55rem;font-size:.8rem;font-weight:800}
+  .filter-toggle.has-active .active-dot{display:inline-block}
+  .controls .grid{display:none;margin-top:.7rem;grid-template-columns:1fr 1fr;gap:.6rem}
+  .controls.open .grid{display:grid}
+  .controls .search{grid-column:1/-1}
+  .controls #reset{grid-column:1/-1}
+  #status{margin:.45rem 0 0;font-size:.92rem}
+}
 </style>
 </head>
 <body>
@@ -129,8 +144,8 @@ input,select{width:100%;min-height:48px;border-radius:10px;border:1px solid var(
 <li>Nguyễn Lân, <i>Từ điển thành ngữ và tục ngữ Việt Nam</i> (1989) — tra cứu, đối chiếu thêm nguồn khác.</li>
 <li><i>Kho tàng ca dao người Việt</i>, Nguyễn Xuân Kính &amp; Phan Đăng Nhật chủ biên (1995), và Vũ Ngọc Phan, <i>Tục ngữ ca dao dân ca Việt Nam</i> (1956) — ấn phẩm in để tra cứu/đối chiếu; không có giấy phép mở được ghi nhận cho việc sao chép toàn văn.</li>
 <li><a href="https://www.digitizingvietnam.com/en/online-resources/digital-collections" rel="noopener">Thư viện Quốc gia Việt Nam / Hán Nôm — bộ sưu tập số</a> cho hướng tra cứu bản cổ.</li></ul></section>
-<section class="controls" aria-label="Tìm kiếm và lọc">
-<div class="wrap"><div class="grid">
+<section class="controls" id="controls" aria-label="Tìm kiếm và lọc">
+<div class="wrap"><button type="button" class="filter-toggle" id="filter-toggle" aria-expanded="false" aria-controls="filter-grid"><span>🔍 Tìm kiếm &amp; lọc <span class="active-dot">đang lọc</span></span><span class="chev" aria-hidden="true">▾</span></button><div class="grid" id="filter-grid">
 <div class="search"><label for="q">Tìm kiếm</label><input id="q" type="search" placeholder="Ví dụ: gieo nhân, quan họ, quê hương…" autocomplete="off"></div>
 <div><label for="type">Thể loại</label><select id="type"><option value="">Tất cả thể loại</option><option value="tuc_ngu">Tục ngữ</option><option value="ca_dao">Ca dao</option><option value="dan_ca">Dân ca</option></select></div>
 <div><label for="theme">Chủ đề</label><select id="theme"><option value="">Tất cả chủ đề</option><option value="gia-dinh-hieu-dao">Gia đình · Hiếu đạo</option><option value="hoc-tap-y-chi">Học tập · Ý chí</option><option value="que-huong-thien-nhien">Quê hương · Thiên nhiên</option><option value="ung-xu-dao-ly">Ứng xử · Đạo lý</option></select></div>
@@ -225,6 +240,7 @@ function render(){
   $("more").textContent=`Xem thêm (${Math.min(shown,list.length)} / ${list.length})`;
   $("empty").hidden=list.length>0;
   $("status").textContent=`Hiển thị ${Math.min(shown,list.length)} / ${list.length} mục khớp · tổng ${entries.length} mục`+(t?` · ${TYPE[t]}`:"")+(r?` · ${r}`:"")+(me?` · ${me}`:"")+(q?` · “${$("q").value.trim()}”`:"");
+  $("filter-toggle").classList.toggle("has-active",!!(q||t||r||th||me));
 }
 
 fetch("tuc-ngu-ca-dao-data.json?v="+Date.now(),{cache:"no-store"})
@@ -246,6 +262,11 @@ fetch("tuc-ngu-ca-dao-data.json?v="+Date.now(),{cache:"no-store"})
 })
 .catch(()=>{$("status").textContent="Không tải được dữ liệu.";$("error").hidden=false;});
 
+$("filter-toggle").addEventListener("click",()=>{
+  const open=$("controls").classList.toggle("open");
+  $("filter-toggle").setAttribute("aria-expanded",open?"true":"false");
+  if(open&&window.matchMedia("(max-width:820px)").matches)$("q").focus({preventScroll:true});
+});
 ["q","type","region","theme","melody"].forEach(id=>$(id).addEventListener("input",()=>{shown=60;render();}));
 $("more").addEventListener("click",()=>{shown+=60;render();});
 $("reset").addEventListener("click",()=>{shown=60;$("q").value="";$("type").value="";$("region").value="";$("theme").value="";$("melody").value="";render();$("q").focus();});
