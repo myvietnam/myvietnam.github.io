@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 824,
+  "count": 831,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -5884,6 +5884,14 @@
       "added": "2026-12-28"
     },
     {
+      "id": "vn-karaoke-b500-nhu-loan-yeu-nhau-duoi-nang-mai",
+      "song": "Như Loan",
+      "singer": "Yêu Nhau Dưới Nắng Mai",
+      "title": "Như Loan - Yêu Nhau Dưới Nắng Mai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-loan-yeu-nhau-duoi-nang-mai/Nh%C6%B0%20Loan%20-%20Y%C3%AAu%20Nhau%20D%C6%B0%E1%BB%9Bi%20N%E1%BA%AFng%20Mai%20%28Karaoke%29.mp4",
+      "added": "2026-12-28"
+    },
+    {
       "id": "vn-karaoke-b500-ong-nhi-guong",
       "song": "Gương",
       "singer": "Đông Nhi",
@@ -6594,6 +6602,54 @@
       "title": "Youre So Vain - Carly Simon (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-youre-so-vain-carly-simon/Youre%20So%20Vain%20-%20Carly%20Simon%20%28Karaoke%29.mp4",
       "added": "2026-12-28"
+    },
+    {
+      "id": "vn-karaoke-b500-nhu-loan-yeu-nhu-ngay-moi-quen",
+      "song": "Như Loan",
+      "singer": "Yêu Như Ngày Mới Quen",
+      "title": "Như Loan - Yêu Như Ngày Mới Quen (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-nhu-loan-yeu-nhu-ngay-moi-quen/Nh%C6%B0%20Loan%20-%20Y%C3%AAu%20Nh%C6%B0%20Ng%C3%A0y%20M%E1%BB%9Bi%20Quen%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-obito-xuat-phat-iem",
+      "song": "Obito",
+      "singer": "Xuất Phát Điểm",
+      "title": "Obito - Xuất Phát Điểm (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-obito-xuat-phat-iem/Obito%20-%20Xu%E1%BA%A5t%20Ph%C3%A1t%20%C4%90i%E1%BB%83m%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-truong-chiec-la-kho",
+      "song": "Pham Truong",
+      "singer": "Chiếc Lá Khô",
+      "title": "Pham Truong - Chiếc Lá Khô (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-truong-chiec-la-kho/Pham%20Truong%20-%20Chi%E1%BA%BFc%20L%C3%A1%20Kh%C3%B4%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-truong-hai-con-uong",
+      "song": "Pham Truong",
+      "singer": "Hai Con Đường",
+      "title": "Pham Truong - Hai Con Đường (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-truong-hai-con-uong/Pham%20Truong%20-%20Hai%20Con%20%C4%90%C6%B0%E1%BB%9Dng%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-truong-khong-ngu-uoc",
+      "song": "Pham Truong",
+      "singer": "Không ngủ được",
+      "title": "Pham Truong - Không ngủ được (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-truong-khong-ngu-uoc/Pham%20Truong%20-%20Kh%C3%B4ng%20ng%E1%BB%A7%20%C4%91%C6%B0%E1%BB%A3c%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-pham-truong-ngay-o",
+      "song": "Pham Truong",
+      "singer": "Ngày đó",
+      "title": "Pham Truong - Ngày đó (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-pham-truong-ngay-o/Pham%20Truong%20-%20Ng%C3%A0y%20%C4%91%C3%B3%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
     }
   ]
 }
