@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 360,
+  "count": 378,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -2857,6 +2857,150 @@
       "singer": "Livin' on a Prayer",
       "title": "Bon Jovi - Livin' on a Prayer (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-bon-jovi-livin-on-a-prayer/Bon%20Jovi%20-%20Livin%27%20on%20a%20Prayer%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bon-jovi-you-give-love-a-bad-name",
+      "song": "Bon Jovi",
+      "singer": "You Give Love a Bad Name",
+      "title": "Bon Jovi - You Give Love a Bad Name (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bon-jovi-you-give-love-a-bad-name/Bon%20Jovi%20-%20You%20Give%20Love%20a%20Bad%20Name%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-boney-m-rasputin",
+      "song": "Boney M.",
+      "singer": "Rasputin",
+      "title": "Boney M. - Rasputin (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-boney-m-rasputin/Boney%20M.%20-%20Rasputin%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-boney-m-rivers-of-babylon",
+      "song": "Boney M.",
+      "singer": "Rivers of Babylon",
+      "title": "Boney M. - Rivers of Babylon (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-boney-m-rivers-of-babylon/Boney%20M.%20-%20Rivers%20of%20Babylon%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bonnie-raitt-something-to-talk-about",
+      "song": "Bonnie Raitt",
+      "singer": "Something to Talk About",
+      "title": "Bonnie Raitt - Something to Talk About (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bonnie-raitt-something-to-talk-about/Bonnie%20Raitt%20-%20Something%20to%20Talk%20About%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bonnie-tyler-total-eclipse-of-the-heart",
+      "song": "Bonnie Tyler",
+      "singer": "Total Eclipse of the Heart",
+      "title": "Bonnie Tyler - Total Eclipse of the Heart (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bonnie-tyler-total-eclipse-of-the-heart/Bonnie%20Tyler%20-%20Total%20Eclipse%20of%20the%20Heart%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-boston-more-than-a-feeling",
+      "song": "Boston",
+      "singer": "More Than a Feeling",
+      "title": "Boston - More Than a Feeling (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-boston-more-than-a-feeling/Boston%20-%20More%20Than%20a%20Feeling%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-boyz-ii-men-end-of-the-road",
+      "song": "Boyz II Men",
+      "singer": "End of the Road",
+      "title": "Boyz II Men - End of the Road (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-boyz-ii-men-end-of-the-road/Boyz%20II%20Men%20-%20End%20of%20the%20Road%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-boyz-ii-men-i-ll-make-love-to-you",
+      "song": "Boyz II Men",
+      "singer": "I'll Make Love to You",
+      "title": "Boyz II Men - I'll Make Love to You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-boyz-ii-men-i-ll-make-love-to-you/Boyz%20II%20Men%20-%20I%27ll%20Make%20Love%20to%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-boyz-ii-men-motownphilly",
+      "song": "Boyz II Men",
+      "singer": "Motownphilly",
+      "title": "Boyz II Men - Motownphilly (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-boyz-ii-men-motownphilly/Boyz%20II%20Men%20-%20Motownphilly%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bread-make-it-with-you",
+      "song": "Bread",
+      "singer": "Make It with You",
+      "title": "Bread - Make It with You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bread-make-it-with-you/Bread%20-%20Make%20It%20with%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-britney-spears-3",
+      "song": "Britney Spears",
+      "singer": "3",
+      "title": "Britney Spears - 3 (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-britney-spears-3/Britney%20Spears%20-%203%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-britney-spears-baby-one-more-time",
+      "song": "Britney Spears",
+      "singer": "...Baby One More Time",
+      "title": "Britney Spears - ...Baby One More Time (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-britney-spears-baby-one-more-time/Britney%20Spears%20-%20...Baby%20One%20More%20Time%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-britney-spears-featuring-madonna-me-against-the-music",
+      "song": "Britney Spears featuring Madonna",
+      "singer": "Me Against the Music",
+      "title": "Britney Spears featuring Madonna - Me Against the Music (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-britney-spears-featuring-madonna-me-against-the-music/Britney%20Spears%20featuring%20Madonna%20-%20Me%20Against%20the%20Music%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-britney-spears-gimme-more",
+      "song": "Britney Spears",
+      "singer": "Gimme More",
+      "title": "Britney Spears - Gimme More (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-britney-spears-gimme-more/Britney%20Spears%20-%20Gimme%20More%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-britney-spears-i-m-a-slave-4-u",
+      "song": "Britney Spears",
+      "singer": "I'm a Slave 4 U",
+      "title": "Britney Spears - I'm a Slave 4 U (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-britney-spears-i-m-a-slave-4-u/Britney%20Spears%20-%20I%27m%20a%20Slave%204%20U%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-britney-spears-toxic",
+      "song": "Britney Spears",
+      "singer": "Toxic",
+      "title": "Britney Spears - Toxic (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-britney-spears-toxic/Britney%20Spears%20-%20Toxic%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-britney-spears-womanizer",
+      "song": "Britney Spears",
+      "singer": "Womanizer",
+      "title": "Britney Spears - Womanizer (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-britney-spears-womanizer/Britney%20Spears%20-%20Womanizer%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruce-springsteen-born-in-the-u-s-a",
+      "song": "Bruce Springsteen",
+      "singer": "Born in the U.S.A.",
+      "title": "Bruce Springsteen - Born in the U.S.A. (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruce-springsteen-born-in-the-u-s-a/Bruce%20Springsteen%20-%20Born%20in%20the%20U.S.A.%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     },
     {
