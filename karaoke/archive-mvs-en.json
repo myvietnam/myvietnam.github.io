@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 378,
+  "count": 390,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -3001,6 +3001,102 @@
       "singer": "Born in the U.S.A.",
       "title": "Bruce Springsteen - Born in the U.S.A. (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-bruce-springsteen-born-in-the-u-s-a/Bruce%20Springsteen%20-%20Born%20in%20the%20U.S.A.%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruce-springsteen-born-to-run",
+      "song": "Bruce Springsteen",
+      "singer": "Born to Run",
+      "title": "Bruce Springsteen - Born to Run (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruce-springsteen-born-to-run/Bruce%20Springsteen%20-%20Born%20to%20Run%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruce-springsteen-dancing-in-the-dark",
+      "song": "Bruce Springsteen",
+      "singer": "Dancing in the Dark",
+      "title": "Bruce Springsteen - Dancing in the Dark (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruce-springsteen-dancing-in-the-dark/Bruce%20Springsteen%20-%20Dancing%20in%20the%20Dark%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruce-springsteen-hungry-heart",
+      "song": "Bruce Springsteen",
+      "singer": "Hungry Heart",
+      "title": "Bruce Springsteen - Hungry Heart (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruce-springsteen-hungry-heart/Bruce%20Springsteen%20-%20Hungry%20Heart%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruce-springsteen-streets-of-philadelphia",
+      "song": "Bruce Springsteen",
+      "singer": "Streets of Philadelphia",
+      "title": "Bruce Springsteen - Streets of Philadelphia (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruce-springsteen-streets-of-philadelphia/Bruce%20Springsteen%20-%20Streets%20of%20Philadelphia%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruno-mars-24k-magic",
+      "song": "Bruno Mars",
+      "singer": "24K Magic",
+      "title": "Bruno Mars - 24K Magic (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruno-mars-24k-magic/Bruno%20Mars%20-%2024K%20Magic%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruno-mars-grenade",
+      "song": "Bruno Mars",
+      "singer": "Grenade",
+      "title": "Bruno Mars - Grenade (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruno-mars-grenade/Bruno%20Mars%20-%20Grenade%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruno-mars-i-just-might",
+      "song": "Bruno Mars",
+      "singer": "I Just Might",
+      "title": "Bruno Mars - I Just Might (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruno-mars-i-just-might/Bruno%20Mars%20-%20I%20Just%20Might%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruno-mars-just-the-way-you-are",
+      "song": "Bruno Mars",
+      "singer": "Just the Way You Are",
+      "title": "Bruno Mars - Just the Way You Are (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruno-mars-just-the-way-you-are/Bruno%20Mars%20-%20Just%20the%20Way%20You%20Are%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruno-mars-locked-out-of-heaven",
+      "song": "Bruno Mars",
+      "singer": "Locked Out of Heaven",
+      "title": "Bruno Mars - Locked Out of Heaven (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruno-mars-locked-out-of-heaven/Bruno%20Mars%20-%20Locked%20Out%20of%20Heaven%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruno-mars-that-s-what-i-like",
+      "song": "Bruno Mars",
+      "singer": "That's What I Like",
+      "title": "Bruno Mars - That's What I Like (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruno-mars-that-s-what-i-like/Bruno%20Mars%20-%20That%27s%20What%20I%20Like%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruno-mars-the-lazy-song",
+      "song": "Bruno Mars",
+      "singer": "The Lazy Song",
+      "title": "Bruno Mars - The Lazy Song (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruno-mars-the-lazy-song/Bruno%20Mars%20-%20The%20Lazy%20Song%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-bruno-mars-treasure",
+      "song": "Bruno Mars",
+      "singer": "Treasure",
+      "title": "Bruno Mars - Treasure (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bruno-mars-treasure/Bruno%20Mars%20-%20Treasure%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
     },
     {
