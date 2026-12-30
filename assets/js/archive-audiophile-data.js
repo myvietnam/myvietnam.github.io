@@ -1,6 +1,23 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "dj-caspol-clasicos-050",
+      "title": "Dj Caspol (Clásicos Vol 050)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-dj-caspol-clasicos-050",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-dj-caspol-clasicos-050/track-01.mp3"
+        }
+      ],
+      "originalTitle": "Dj Caspol (Clásicos Vol 050)"
+    },
+    {
       "id": "james-last-non-stop-dancing-box-20cd-box-set-limited-edition",
       "title": "James Last: Non Stop Dancing Box [20CD Box Set, Limited Edition, Remastered] (2023) FLAC - 9,66GB",
       "creator": "Various Artists",
