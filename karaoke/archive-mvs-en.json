@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 676,
+  "count": 690,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -5388,6 +5388,22 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-maroon-5-ft-sza-what-lovers-do",
+      "song": "Maroon 5 ft. SZA",
+      "singer": "What Lovers Do",
+      "title": "Maroon 5 ft. SZA - What Lovers Do (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-ft-sza-what-lovers-do/Maroon%205%20ft.%20SZA%20-%20What%20Lovers%20Do%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-maroon-5-ft-wiz-khalifa-payphone",
+      "song": "Maroon 5 ft. Wiz Khalifa",
+      "singer": "Payphone",
+      "title": "Maroon 5 ft. Wiz Khalifa - Payphone (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-ft-wiz-khalifa-payphone/Maroon%205%20ft.%20Wiz%20Khalifa%20-%20Payphone%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-maroon-5-one-more-night",
       "song": "Maroon 5",
       "singer": "One More Night",
@@ -5409,6 +5425,102 @@
       "singer": "This Love",
       "title": "Maroon 5 - This Love (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-maroon-5-this-love/Maroon%205%20-%20This%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-martha-and-the-vandellas-dancing-in-the-street",
+      "song": "Martha and the Vandellas",
+      "singer": "Dancing in the Street",
+      "title": "Martha and the Vandellas - Dancing in the Street (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-martha-and-the-vandellas-dancing-in-the-street/Martha%20and%20the%20Vandellas%20-%20Dancing%20in%20the%20Street%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-marvin-gaye-i-heard-it-through-the-grapevine",
+      "song": "Marvin Gaye",
+      "singer": "I Heard It Through the Grapevine",
+      "title": "Marvin Gaye - I Heard It Through the Grapevine (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-marvin-gaye-i-heard-it-through-the-grapevine/Marvin%20Gaye%20-%20I%20Heard%20It%20Through%20the%20Grapevine%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-marvin-gaye-let-s-get-it-on",
+      "song": "Marvin Gaye",
+      "singer": "Let's Get It On",
+      "title": "Marvin Gaye - Let's Get It On (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-marvin-gaye-let-s-get-it-on/Marvin%20Gaye%20-%20Let%27s%20Get%20It%20On%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-marvin-gaye-what-s-going-on",
+      "song": "Marvin Gaye",
+      "singer": "What's Going On",
+      "title": "Marvin Gaye - What's Going On (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-marvin-gaye-what-s-going-on/Marvin%20Gaye%20-%20What%27s%20Going%20On%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-meat-loaf-i-d-do-anything-for-love-but-i-won-t-do-that",
+      "song": "Meat Loaf",
+      "singer": "I'd Do Anything for Love (But I Won't Do That)",
+      "title": "Meat Loaf - I'd Do Anything for Love (But I Won't Do That) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-meat-loaf-i-d-do-anything-for-love-but-i-won-t-do-that/Meat%20Loaf%20-%20I%27d%20Do%20Anything%20for%20Love%20%28But%20I%20Won%27t%20Do%20That%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-megan-thee-stallion-and-dua-lipa-sweetest-pie",
+      "song": "Megan Thee Stallion and Dua Lipa",
+      "singer": "Sweetest Pie",
+      "title": "Megan Thee Stallion and Dua Lipa - Sweetest Pie (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-megan-thee-stallion-and-dua-lipa-sweetest-pie/Megan%20Thee%20Stallion%20and%20Dua%20Lipa%20-%20Sweetest%20Pie%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-megan-thee-stallion-savage",
+      "song": "Megan Thee Stallion",
+      "singer": "Savage",
+      "title": "Megan Thee Stallion - Savage (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-megan-thee-stallion-savage/Megan%20Thee%20Stallion%20-%20Savage%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-meghan-trainor-all-about-that-bass",
+      "song": "Meghan Trainor",
+      "singer": "All About That Bass",
+      "title": "Meghan Trainor - All About That Bass (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-meghan-trainor-all-about-that-bass/Meghan%20Trainor%20-%20All%20About%20That%20Bass%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-metallica-enter-sandman",
+      "song": "Metallica",
+      "singer": "Enter Sandman",
+      "title": "Metallica - Enter Sandman (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-metallica-enter-sandman/Metallica%20-%20Enter%20Sandman%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-metro-boomin-the-weeknd-and-21-savage-creepin",
+      "song": "Metro Boomin, The Weeknd and 21 Savage",
+      "singer": "Creepin'",
+      "title": "Metro Boomin, The Weeknd and 21 Savage - Creepin' (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-metro-boomin-the-weeknd-and-21-savage-creepin/Metro%20Boomin%2C%20The%20Weeknd%20and%2021%20Savage%20-%20Creepin%27%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-michael-jackson-beat-it",
+      "song": "Michael Jackson",
+      "singer": "Beat It",
+      "title": "Michael Jackson - Beat It (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-michael-jackson-beat-it/Michael%20Jackson%20-%20Beat%20It%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-michael-jackson-black-or-white",
+      "song": "Michael Jackson",
+      "singer": "Black or White",
+      "title": "Michael Jackson - Black or White (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-michael-jackson-black-or-white/Michael%20Jackson%20-%20Black%20or%20White%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
