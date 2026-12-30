@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 704,
+  "count": 721,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -5604,6 +5604,14 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-morgan-wallen-featuring-tate-mcrae-what-i-want",
+      "song": "Morgan Wallen featuring Tate McRae",
+      "singer": "What I Want",
+      "title": "Morgan Wallen featuring Tate McRae - What I Want (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-morgan-wallen-featuring-tate-mcrae-what-i-want/Morgan%20Wallen%20featuring%20Tate%20McRae%20-%20What%20I%20Want%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-morgan-wallen-i-m-the-problem",
       "song": "Morgan Wallen",
       "singer": "I'm the Problem",
@@ -5633,6 +5641,134 @@
       "singer": "You Proof",
       "title": "Morgan Wallen - You Proof (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-morgan-wallen-you-proof/Morgan%20Wallen%20-%20You%20Proof%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-motorhead-ace-of-spades",
+      "song": "Motörhead",
+      "singer": "Ace of Spades",
+      "title": "Motörhead - Ace of Spades (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-motorhead-ace-of-spades/Mot%C3%B6rhead%20-%20Ace%20of%20Spades%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-myles-smith-stargazing",
+      "song": "Myles Smith",
+      "singer": "Stargazing",
+      "title": "Myles Smith - Stargazing (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-myles-smith-stargazing/Myles%20Smith%20-%20Stargazing%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nancy-sinatra-these-boots-are-made-for-walkin",
+      "song": "Nancy Sinatra",
+      "singer": "These Boots Are Made for Walkin'",
+      "title": "Nancy Sinatra - These Boots Are Made for Walkin' (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nancy-sinatra-these-boots-are-made-for-walkin/Nancy%20Sinatra%20-%20These%20Boots%20Are%20Made%20for%20Walkin%27%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-natalie-imbruglia-torn",
+      "song": "Natalie Imbruglia",
+      "singer": "Torn",
+      "title": "Natalie Imbruglia - Torn (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-natalie-imbruglia-torn/Natalie%20Imbruglia%20-%20Torn%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-neil-diamond-cracklin-rosie",
+      "song": "Neil Diamond",
+      "singer": "Cracklin' Rosie",
+      "title": "Neil Diamond - Cracklin' Rosie (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-neil-diamond-cracklin-rosie/Neil%20Diamond%20-%20Cracklin%27%20Rosie%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-neil-diamond-sweet-caroline",
+      "song": "Neil Diamond",
+      "singer": "Sweet Caroline",
+      "title": "Neil Diamond - Sweet Caroline (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-neil-diamond-sweet-caroline/Neil%20Diamond%20-%20Sweet%20Caroline%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-neil-sedaka-breaking-up-is-hard-to-do",
+      "song": "Neil Sedaka",
+      "singer": "Breaking Up Is Hard to Do",
+      "title": "Neil Sedaka - Breaking Up Is Hard to Do (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-neil-sedaka-breaking-up-is-hard-to-do/Neil%20Sedaka%20-%20Breaking%20Up%20Is%20Hard%20to%20Do%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-neil-young-heart-of-gold",
+      "song": "Neil Young",
+      "singer": "Heart of Gold",
+      "title": "Neil Young - Heart of Gold (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-neil-young-heart-of-gold/Neil%20Young%20-%20Heart%20of%20Gold%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nelly-featuring-kelly-rowland-dilemma",
+      "song": "Nelly featuring Kelly Rowland",
+      "singer": "Dilemma",
+      "title": "Nelly featuring Kelly Rowland - Dilemma (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nelly-featuring-kelly-rowland-dilemma/Nelly%20featuring%20Kelly%20Rowland%20-%20Dilemma%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nelly-furtado-featuring-timbaland-promiscuous",
+      "song": "Nelly Furtado featuring Timbaland",
+      "singer": "Promiscuous",
+      "title": "Nelly Furtado featuring Timbaland - Promiscuous (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nelly-furtado-featuring-timbaland-promiscuous/Nelly%20Furtado%20featuring%20Timbaland%20-%20Promiscuous%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nickelback-how-you-remind-me",
+      "song": "Nickelback",
+      "singer": "How You Remind Me",
+      "title": "Nickelback - How You Remind Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nickelback-how-you-remind-me/Nickelback%20-%20How%20You%20Remind%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nicki-minaj-and-ice-spice-featuring-aqua-barbie-world",
+      "song": "Nicki Minaj and Ice Spice featuring Aqua",
+      "singer": "Barbie World",
+      "title": "Nicki Minaj and Ice Spice featuring Aqua - Barbie World (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nicki-minaj-and-ice-spice-featuring-aqua-barbie-world/Nicki%20Minaj%20and%20Ice%20Spice%20featuring%20Aqua%20-%20Barbie%20World%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nirvana-all-apologies",
+      "song": "Nirvana",
+      "singer": "All Apologies",
+      "title": "Nirvana - All Apologies (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nirvana-all-apologies/Nirvana%20-%20All%20Apologies%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nirvana-come-as-you-are",
+      "song": "Nirvana",
+      "singer": "Come as You Are",
+      "title": "Nirvana - Come as You Are (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nirvana-come-as-you-are/Nirvana%20-%20Come%20as%20You%20Are%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nirvana-heart-shaped-box",
+      "song": "Nirvana",
+      "singer": "Heart-Shaped Box",
+      "title": "Nirvana - Heart-Shaped Box (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nirvana-heart-shaped-box/Nirvana%20-%20Heart-Shaped%20Box%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nsync-bye-bye-bye",
+      "song": "NSYNC",
+      "singer": "Bye Bye Bye",
+      "title": "NSYNC - Bye Bye Bye (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nsync-bye-bye-bye/NSYNC%20-%20Bye%20Bye%20Bye%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
