@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 567,
+  "count": 581,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -4516,6 +4516,14 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-imagine-dragons-bones",
+      "song": "Imagine Dragons",
+      "singer": "Bones",
+      "title": "Imagine Dragons - Bones (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-imagine-dragons-bones/Imagine%20Dragons%20-%20Bones%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-imagine-dragons-radioactive",
       "song": "Imagine Dragons",
       "singer": "Radioactive",
@@ -4537,6 +4545,110 @@
       "singer": "First Class",
       "title": "Jack Harlow - First Class (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-jack-harlow-first-class/Jack%20Harlow%20-%20First%20Class%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jack-harlow-lovin-on-me",
+      "song": "Jack Harlow",
+      "singer": "Lovin on Me",
+      "title": "Jack Harlow - Lovin on Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jack-harlow-lovin-on-me/Jack%20Harlow%20-%20Lovin%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jackie-wilson-your-love-keeps-lifting-me-higher-and-higher",
+      "song": "Jackie Wilson",
+      "singer": "(Your Love Keeps Lifting Me) Higher and Higher",
+      "title": "Jackie Wilson - (Your Love Keeps Lifting Me) Higher and Higher (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jackie-wilson-your-love-keeps-lifting-me-higher-and-higher/Jackie%20Wilson%20-%20%28Your%20Love%20Keeps%20Lifting%20Me%29%20Higher%20and%20Higher%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-james-taylor-fire-and-rain",
+      "song": "James Taylor",
+      "singer": "Fire and Rain",
+      "title": "James Taylor - Fire and Rain (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-james-taylor-fire-and-rain/James%20Taylor%20-%20Fire%20and%20Rain%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-janet-jackson-again",
+      "song": "Janet Jackson",
+      "singer": "Again",
+      "title": "Janet Jackson - Again (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-janet-jackson-again/Janet%20Jackson%20-%20Again%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-janet-jackson-black-cat",
+      "song": "Janet Jackson",
+      "singer": "Black Cat",
+      "title": "Janet Jackson - Black Cat (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-janet-jackson-black-cat/Janet%20Jackson%20-%20Black%20Cat%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-janet-jackson-escapade",
+      "song": "Janet Jackson",
+      "singer": "Escapade",
+      "title": "Janet Jackson - Escapade (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-janet-jackson-escapade/Janet%20Jackson%20-%20Escapade%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-janet-jackson-that-s-the-way-love-goes",
+      "song": "Janet Jackson",
+      "singer": "That's the Way Love Goes",
+      "title": "Janet Jackson - That's the Way Love Goes (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-janet-jackson-that-s-the-way-love-goes/Janet%20Jackson%20-%20That%27s%20the%20Way%20Love%20Goes%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-janis-joplin-me-and-bobby-mcgee",
+      "song": "Janis Joplin",
+      "singer": "Me and Bobby McGee",
+      "title": "Janis Joplin - Me and Bobby McGee (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-janis-joplin-me-and-bobby-mcgee/Janis%20Joplin%20-%20Me%20and%20Bobby%20McGee%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jason-aldean-don-t-tell-on-me",
+      "song": "Jason Aldean",
+      "singer": "Don't Tell on Me",
+      "title": "Jason Aldean - Don't Tell on Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jason-aldean-don-t-tell-on-me/Jason%20Aldean%20-%20Don%27t%20Tell%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jason-aldean-try-that-in-a-small-town",
+      "song": "Jason Aldean",
+      "singer": "Try That in a Small Town",
+      "title": "Jason Aldean - Try That in a Small Town (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jason-aldean-try-that-in-a-small-town/Jason%20Aldean%20-%20Try%20That%20in%20a%20Small%20Town%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jason-mraz-i-m-yours",
+      "song": "Jason Mraz",
+      "singer": "I'm Yours",
+      "title": "Jason Mraz - I'm Yours (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jason-mraz-i-m-yours/Jason%20Mraz%20-%20I%27m%20Yours%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jay-sean-featuring-lil-wayne-down",
+      "song": "Jay Sean featuring Lil Wayne",
+      "singer": "Down",
+      "title": "Jay Sean featuring Lil Wayne - Down (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jay-sean-featuring-lil-wayne-down/Jay%20Sean%20featuring%20Lil%20Wayne%20-%20Down%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jay-z-hard-knock-life-ghetto-anthem",
+      "song": "Jay-Z",
+      "singer": "Hard Knock Life (Ghetto Anthem)",
+      "title": "Jay-Z - Hard Knock Life (Ghetto Anthem) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jay-z-hard-knock-life-ghetto-anthem/Jay-Z%20-%20Hard%20Knock%20Life%20%28Ghetto%20Anthem%29%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
