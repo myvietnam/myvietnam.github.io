@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 607,
+  "count": 614,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -4857,6 +4857,62 @@
       "singer": "Seven",
       "title": "Jung Kook featuring Latto - Seven (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-jung-kook-featuring-latto-seven/Jung%20Kook%20featuring%20Latto%20-%20Seven%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-boyfriend",
+      "song": "Justin Bieber",
+      "singer": "Boyfriend",
+      "title": "Justin Bieber - Boyfriend (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-boyfriend/Justin%20Bieber%20-%20Boyfriend%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-daisies",
+      "song": "Justin Bieber",
+      "singer": "Daisies",
+      "title": "Justin Bieber - Daisies (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-daisies/Justin%20Bieber%20-%20Daisies%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-featuring-chance-the-rapper-holy",
+      "song": "Justin Bieber featuring Chance the Rapper",
+      "singer": "Holy",
+      "title": "Justin Bieber featuring Chance the Rapper - Holy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-featuring-chance-the-rapper-holy/Justin%20Bieber%20featuring%20Chance%20the%20Rapper%20-%20Holy%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-ghost",
+      "song": "Justin Bieber",
+      "singer": "Ghost",
+      "title": "Justin Bieber - Ghost (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-ghost/Justin%20Bieber%20-%20Ghost%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-love-yourself",
+      "song": "Justin Bieber",
+      "singer": "Love Yourself",
+      "title": "Justin Bieber - Love Yourself (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-love-yourself/Justin%20Bieber%20-%20Love%20Yourself%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-sorry",
+      "song": "Justin Bieber",
+      "singer": "Sorry",
+      "title": "Justin Bieber - Sorry (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-sorry/Justin%20Bieber%20-%20Sorry%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-what-do-you-mean",
+      "song": "Justin Bieber",
+      "singer": "What Do You Mean",
+      "title": "Justin Bieber - What Do You Mean (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-what-do-you-mean/Justin%20Bieber%20-%20What%20Do%20You%20Mean%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
