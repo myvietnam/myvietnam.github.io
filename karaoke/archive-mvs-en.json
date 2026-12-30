@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 505,
+  "count": 520,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -4036,12 +4036,132 @@
       "added": "2026-12-29"
     },
     {
+      "id": "en-karaoke-elvis-presley-always-on-my-mind",
+      "song": "Elvis Presley",
+      "singer": "Always on My Mind",
+      "title": "Elvis Presley - Always on My Mind (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elvis-presley-always-on-my-mind/Elvis%20Presley%20-%20Always%20on%20My%20Mind%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-elvis-presley-can-t-help-falling-in-love",
+      "song": "Elvis Presley",
+      "singer": "Can't Help Falling in Love",
+      "title": "Elvis Presley - Can't Help Falling in Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elvis-presley-can-t-help-falling-in-love/Elvis%20Presley%20-%20Can%27t%20Help%20Falling%20in%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-29"
+    },
+    {
       "id": "en-karaoke-emf-unbelievable",
       "song": "EMF",
       "singer": "Unbelievable",
       "title": "EMF - Unbelievable (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-emf-unbelievable/EMF%20-%20Unbelievable%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
+    },
+    {
+      "id": "en-karaoke-elvis-presley-the-wonder-of-you",
+      "song": "Elvis Presley",
+      "singer": "The Wonder of You",
+      "title": "Elvis Presley - The Wonder of You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elvis-presley-the-wonder-of-you/Elvis%20Presley%20-%20The%20Wonder%20of%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eminem-featuring-dido-stan",
+      "song": "Eminem featuring Dido",
+      "singer": "Stan",
+      "title": "Eminem featuring Dido - Stan (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eminem-featuring-dido-stan/Eminem%20featuring%20Dido%20-%20Stan%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eminem-ft-rihanna-love-the-way-you-lie",
+      "song": "Eminem ft. Rihanna",
+      "singer": "Love the Way You Lie",
+      "title": "Eminem ft. Rihanna - Love the Way You Lie (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eminem-ft-rihanna-love-the-way-you-lie/Eminem%20ft.%20Rihanna%20-%20Love%20the%20Way%20You%20Lie%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eminem-lose-yourself",
+      "song": "Eminem",
+      "singer": "Lose Yourself",
+      "title": "Eminem - Lose Yourself (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eminem-lose-yourself/Eminem%20-%20Lose%20Yourself%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eminem-not-afraid",
+      "song": "Eminem",
+      "singer": "Not Afraid",
+      "title": "Eminem - Not Afraid (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eminem-not-afraid/Eminem%20-%20Not%20Afraid%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eminem-the-real-slim-shady",
+      "song": "Eminem",
+      "singer": "The Real Slim Shady",
+      "title": "Eminem - The Real Slim Shady (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eminem-the-real-slim-shady/Eminem%20-%20The%20Real%20Slim%20Shady%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eminem-without-me",
+      "song": "Eminem",
+      "singer": "Without Me",
+      "title": "Eminem - Without Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eminem-without-me/Eminem%20-%20Without%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eric-clapton-change-the-world",
+      "song": "Eric Clapton",
+      "singer": "Change the World",
+      "title": "Eric Clapton - Change the World (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eric-clapton-change-the-world/Eric%20Clapton%20-%20Change%20the%20World%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eric-clapton-i-shot-the-sheriff",
+      "song": "Eric Clapton",
+      "singer": "I Shot the Sheriff",
+      "title": "Eric Clapton - I Shot the Sheriff (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eric-clapton-i-shot-the-sheriff/Eric%20Clapton%20-%20I%20Shot%20the%20Sheriff%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eric-clapton-tears-in-heaven",
+      "song": "Eric Clapton",
+      "singer": "Tears in Heaven",
+      "title": "Eric Clapton - Tears in Heaven (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eric-clapton-tears-in-heaven/Eric%20Clapton%20-%20Tears%20in%20Heaven%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eric-clapton-wonderful-tonight",
+      "song": "Eric Clapton",
+      "singer": "Wonderful Tonight",
+      "title": "Eric Clapton - Wonderful Tonight (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eric-clapton-wonderful-tonight/Eric%20Clapton%20-%20Wonderful%20Tonight%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-europe-the-final-countdown",
+      "song": "Europe",
+      "singer": "The Final Countdown",
+      "title": "Europe - The Final Countdown (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-europe-the-final-countdown/Europe%20-%20The%20Final%20Countdown%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-eurythmics-sweet-dreams-are-made-of-this",
+      "song": "Eurythmics",
+      "singer": "Sweet Dreams (Are Made of This)",
+      "title": "Eurythmics - Sweet Dreams (Are Made of This) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-eurythmics-sweet-dreams-are-made-of-this/Eurythmics%20-%20Sweet%20Dreams%20%28Are%20Made%20of%20This%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
     }
   ]
 }
