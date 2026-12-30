@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 533,
+  "count": 544,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -4260,11 +4260,99 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-future-featuring-drake-and-tems-wait-for-u",
+      "song": "Future featuring Drake and Tems",
+      "singer": "Wait for U",
+      "title": "Future featuring Drake and Tems - Wait for U (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-future-featuring-drake-and-tems-wait-for-u/Future%20featuring%20Drake%20and%20Tems%20-%20Wait%20for%20U%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-future-featuring-drake-life-is-good",
       "song": "Future featuring Drake",
       "singer": "Life Is Good",
       "title": "Future featuring Drake - Life Is Good (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-future-featuring-drake-life-is-good/Future%20featuring%20Drake%20-%20Life%20Is%20Good%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-gayle-abcdefu",
+      "song": "Gayle",
+      "singer": "abcdefu",
+      "title": "Gayle - abcdefu (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-gayle-abcdefu/Gayle%20-%20abcdefu%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-george-michael-freedom-90",
+      "song": "George Michael",
+      "singer": "Freedom! '90",
+      "title": "George Michael - Freedom! '90 (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-george-michael-freedom-90/George%20Michael%20-%20Freedom%21%20%2790%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-gladys-knight-the-pips-midnight-train-to-georgia",
+      "song": "Gladys Knight & the Pips",
+      "singer": "Midnight Train to Georgia",
+      "title": "Gladys Knight & the Pips - Midnight Train to Georgia (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-gladys-knight-the-pips-midnight-train-to-georgia/Gladys%20Knight%20%26%20the%20Pips%20-%20Midnight%20Train%20to%20Georgia%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-glen-campbell-rhinestone-cowboy",
+      "song": "Glen Campbell",
+      "singer": "Rhinestone Cowboy",
+      "title": "Glen Campbell - Rhinestone Cowboy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-glen-campbell-rhinestone-cowboy/Glen%20Campbell%20-%20Rhinestone%20Cowboy%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-goo-goo-dolls-iris",
+      "song": "Goo Goo Dolls",
+      "singer": "Iris",
+      "title": "Goo Goo Dolls - Iris (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-goo-goo-dolls-iris/Goo%20Goo%20Dolls%20-%20Iris%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-goo-goo-dolls-name",
+      "song": "Goo Goo Dolls",
+      "singer": "Name",
+      "title": "Goo Goo Dolls - Name (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-goo-goo-dolls-name/Goo%20Goo%20Dolls%20-%20Name%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-gotye-ft-kimbra-somebody-that-i-used-to-know",
+      "song": "Gotye ft. Kimbra",
+      "singer": "Somebody That I Used to Know",
+      "title": "Gotye ft. Kimbra - Somebody That I Used to Know (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-gotye-ft-kimbra-somebody-that-i-used-to-know/Gotye%20ft.%20Kimbra%20-%20Somebody%20That%20I%20Used%20to%20Know%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-green-day-21-guns",
+      "song": "Green Day",
+      "singer": "21 Guns",
+      "title": "Green Day - 21 Guns (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-green-day-21-guns/Green%20Day%20-%2021%20Guns%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-green-day-american-idiot",
+      "song": "Green Day",
+      "singer": "American Idiot",
+      "title": "Green Day - American Idiot (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-green-day-american-idiot/Green%20Day%20-%20American%20Idiot%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-green-day-basket-case",
+      "song": "Green Day",
+      "singer": "Basket Case",
+      "title": "Green Day - Basket Case (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-green-day-basket-case/Green%20Day%20-%20Basket%20Case%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
