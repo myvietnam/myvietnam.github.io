@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 581,
+  "count": 595,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -4628,6 +4628,14 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-jason-derulo-want-to-want-me",
+      "song": "Jason Derulo",
+      "singer": "Want to Want Me",
+      "title": "Jason Derulo - Want to Want Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jason-derulo-want-to-want-me/Jason%20Derulo%20-%20Want%20to%20Want%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-jason-mraz-i-m-yours",
       "song": "Jason Mraz",
       "singer": "I'm Yours",
@@ -4649,6 +4657,110 @@
       "singer": "Hard Knock Life (Ghetto Anthem)",
       "title": "Jay-Z - Hard Knock Life (Ghetto Anthem) (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-jay-z-hard-knock-life-ghetto-anthem/Jay-Z%20-%20Hard%20Knock%20Life%20%28Ghetto%20Anthem%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jefferson-airplane-white-rabbit",
+      "song": "Jefferson Airplane",
+      "singer": "White Rabbit",
+      "title": "Jefferson Airplane - White Rabbit (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jefferson-airplane-white-rabbit/Jefferson%20Airplane%20-%20White%20Rabbit%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jennifer-lopez-if-you-had-my-love",
+      "song": "Jennifer Lopez",
+      "singer": "If You Had My Love",
+      "title": "Jennifer Lopez - If You Had My Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jennifer-lopez-if-you-had-my-love/Jennifer%20Lopez%20-%20If%20You%20Had%20My%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jessie-j-ft-ariana-grande-nicki-minaj-bang-bang",
+      "song": "Jessie J ft. Ariana Grande & Nicki Minaj",
+      "singer": "Bang Bang",
+      "title": "Jessie J ft. Ariana Grande & Nicki Minaj - Bang Bang (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jessie-j-ft-ariana-grande-nicki-minaj-bang-bang/Jessie%20J%20ft.%20Ariana%20Grande%20%26%20Nicki%20Minaj%20-%20Bang%20Bang%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jewel-foolish-games",
+      "song": "Jewel",
+      "singer": "Foolish Games",
+      "title": "Jewel - Foolish Games (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jewel-foolish-games/Jewel%20-%20Foolish%20Games%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jim-croce-bad-bad-leroy-brown",
+      "song": "Jim Croce",
+      "singer": "Bad, Bad Leroy Brown",
+      "title": "Jim Croce - Bad, Bad Leroy Brown (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jim-croce-bad-bad-leroy-brown/Jim%20Croce%20-%20Bad%2C%20Bad%20Leroy%20Brown%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jimi-hendrix-all-along-the-watchtower",
+      "song": "Jimi Hendrix",
+      "singer": "All Along the Watchtower",
+      "title": "Jimi Hendrix - All Along the Watchtower (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jimi-hendrix-all-along-the-watchtower/Jimi%20Hendrix%20-%20All%20Along%20the%20Watchtower%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jimi-hendrix-purple-haze",
+      "song": "Jimi Hendrix",
+      "singer": "Purple Haze",
+      "title": "Jimi Hendrix - Purple Haze (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jimi-hendrix-purple-haze/Jimi%20Hendrix%20-%20Purple%20Haze%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jimmy-buffett-margaritaville",
+      "song": "Jimmy Buffett",
+      "singer": "Margaritaville",
+      "title": "Jimmy Buffett - Margaritaville (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jimmy-buffett-margaritaville/Jimmy%20Buffett%20-%20Margaritaville%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-joan-jett-the-blackhearts-i-love-rock-n-roll",
+      "song": "Joan Jett & the Blackhearts",
+      "singer": "I Love Rock 'n' Roll",
+      "title": "Joan Jett & the Blackhearts - I Love Rock 'n' Roll (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-joan-jett-the-blackhearts-i-love-rock-n-roll/Joan%20Jett%20%26%20the%20Blackhearts%20-%20I%20Love%20Rock%20%27n%27%20Roll%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-joe-cocker-jennifer-warnes-up-where-we-belong",
+      "song": "Joe Cocker & Jennifer Warnes",
+      "singer": "Up Where We Belong",
+      "title": "Joe Cocker & Jennifer Warnes - Up Where We Belong (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-joe-cocker-jennifer-warnes-up-where-we-belong/Joe%20Cocker%20%26%20Jennifer%20Warnes%20-%20Up%20Where%20We%20Belong%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-john-denver-annie-s-song",
+      "song": "John Denver",
+      "singer": "Annie's Song",
+      "title": "John Denver - Annie's Song (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-john-denver-annie-s-song/John%20Denver%20-%20Annie%27s%20Song%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-john-denver-take-me-home-country-roads",
+      "song": "John Denver",
+      "singer": "Take Me Home, Country Roads",
+      "title": "John Denver - Take Me Home, Country Roads (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-john-denver-take-me-home-country-roads/John%20Denver%20-%20Take%20Me%20Home%2C%20Country%20Roads%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-john-legend-all-of-me",
+      "song": "John Legend",
+      "singer": "All of Me",
+      "title": "John Legend - All of Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-john-legend-all-of-me/John%20Legend%20-%20All%20of%20Me%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
