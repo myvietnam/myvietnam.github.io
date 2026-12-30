@@ -1,6 +1,55 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "sidekick-deep-fear",
+      "title": "Sidekick — Deep Fear",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-sidekick-deep-fear",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-sidekick-deep-fear/track-09.flac"
+        }
+      ],
+      "originalTitle": "Sidekick — Deep Fear"
+    },
+    {
       "id": "kristian-conde-dolce-vita-eu-1986",
       "title": "KRISTIAN CONDE — DOLCE VITA (EU 1986)",
       "creator": "Various Artists",
