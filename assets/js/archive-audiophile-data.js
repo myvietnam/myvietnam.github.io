@@ -1,6 +1,23 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "kristian-conde-dolce-vita-eu-1986",
+      "title": "KRISTIAN CONDE — DOLCE VITA (EU 1986)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-kristian-conde-dolce-vita-eu-1986",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-kristian-conde-dolce-vita-eu-1986/track-01.flac"
+        }
+      ],
+      "originalTitle": "KRISTIAN CONDE — DOLCE VITA (EU 1986)."
+    },
+    {
       "id": "dj-caspol-clasicos-050",
       "title": "Dj Caspol (Clásicos Vol 050)",
       "creator": "Various Artists",
