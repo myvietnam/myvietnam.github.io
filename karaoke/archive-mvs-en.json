@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 614,
+  "count": 627,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -4884,6 +4884,30 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-justin-bieber-featuring-daniel-caesar-and-giveon-peaches",
+      "song": "Justin Bieber featuring Daniel Caesar and Giveon",
+      "singer": "Peaches",
+      "title": "Justin Bieber featuring Daniel Caesar and Giveon - Peaches (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-featuring-daniel-caesar-and-giveon-peaches/Justin%20Bieber%20featuring%20Daniel%20Caesar%20and%20Giveon%20-%20Peaches%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-featuring-quavo-intentions",
+      "song": "Justin Bieber featuring Quavo",
+      "singer": "Intentions",
+      "title": "Justin Bieber featuring Quavo - Intentions (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-featuring-quavo-intentions/Justin%20Bieber%20featuring%20Quavo%20-%20Intentions%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-bieber-ft-ludacris-baby",
+      "song": "Justin Bieber ft. Ludacris",
+      "singer": "Baby",
+      "title": "Justin Bieber ft. Ludacris - Baby (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-bieber-ft-ludacris-baby/Justin%20Bieber%20ft.%20Ludacris%20-%20Baby%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-justin-bieber-ghost",
       "song": "Justin Bieber",
       "singer": "Ghost",
@@ -4913,6 +4937,86 @@
       "singer": "What Do You Mean",
       "title": "Justin Bieber - What Do You Mean (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-justin-bieber-what-do-you-mean/Justin%20Bieber%20-%20What%20Do%20You%20Mean%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-timberlake-can-t-stop-the-feeling",
+      "song": "Justin Timberlake",
+      "singer": "Can't Stop the Feeling!",
+      "title": "Justin Timberlake - Can't Stop the Feeling! (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-timberlake-can-t-stop-the-feeling/Justin%20Timberlake%20-%20Can%27t%20Stop%20the%20Feeling%21%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-timberlake-cry-me-a-river",
+      "song": "Justin Timberlake",
+      "singer": "Cry Me a River",
+      "title": "Justin Timberlake - Cry Me a River (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-timberlake-cry-me-a-river/Justin%20Timberlake%20-%20Cry%20Me%20a%20River%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-timberlake-featuring-t-i-my-love",
+      "song": "Justin Timberlake featuring T.I.",
+      "singer": "My Love",
+      "title": "Justin Timberlake featuring T.I. - My Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-timberlake-featuring-t-i-my-love/Justin%20Timberlake%20featuring%20T.I.%20-%20My%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-timberlake-featuring-timbaland-sexyback",
+      "song": "Justin Timberlake featuring Timbaland",
+      "singer": "SexyBack",
+      "title": "Justin Timberlake featuring Timbaland - SexyBack (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-timberlake-featuring-timbaland-sexyback/Justin%20Timberlake%20featuring%20Timbaland%20-%20SexyBack%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-timberlake-like-i-love-you",
+      "song": "Justin Timberlake",
+      "singer": "Like I Love You",
+      "title": "Justin Timberlake - Like I Love You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-timberlake-like-i-love-you/Justin%20Timberlake%20-%20Like%20I%20Love%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-justin-timberlake-rock-your-body",
+      "song": "Justin Timberlake",
+      "singer": "Rock Your Body",
+      "title": "Justin Timberlake - Rock Your Body (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-justin-timberlake-rock-your-body/Justin%20Timberlake%20-%20Rock%20Your%20Body%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-kanye-west-featuring-jamie-foxx-gold-digger",
+      "song": "Kanye West featuring Jamie Foxx",
+      "singer": "Gold Digger",
+      "title": "Kanye West featuring Jamie Foxx - Gold Digger (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-kanye-west-featuring-jamie-foxx-gold-digger/Kanye%20West%20featuring%20Jamie%20Foxx%20-%20Gold%20Digger%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-kanye-west-jesus-walks",
+      "song": "Kanye West",
+      "singer": "Jesus Walks",
+      "title": "Kanye West - Jesus Walks (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-kanye-west-jesus-walks/Kanye%20West%20-%20Jesus%20Walks%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-kanye-west-stronger",
+      "song": "Kanye West",
+      "singer": "Stronger",
+      "title": "Kanye West - Stronger (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-kanye-west-stronger/Kanye%20West%20-%20Stronger%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-katrina-and-the-waves-walking-on-sunshine",
+      "song": "Katrina and the Waves",
+      "singer": "Walking on Sunshine",
+      "title": "Katrina and the Waves - Walking on Sunshine (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-katrina-and-the-waves-walking-on-sunshine/Katrina%20and%20the%20Waves%20-%20Walking%20on%20Sunshine%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
