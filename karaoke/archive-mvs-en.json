@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 670,
+  "count": 676,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -5361,6 +5361,54 @@
       "singer": "Hero",
       "title": "Mariah Carey - Hero (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-mariah-carey-hero/Mariah%20Carey%20-%20Hero%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-mark-ronson-ft-bruno-mars-uptown-funk",
+      "song": "Mark Ronson ft. Bruno Mars",
+      "singer": "Uptown Funk",
+      "title": "Mark Ronson ft. Bruno Mars - Uptown Funk (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-mark-ronson-ft-bruno-mars-uptown-funk/Mark%20Ronson%20ft.%20Bruno%20Mars%20-%20Uptown%20Funk%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-maroon-5-ft-cardi-b-girls-like-you",
+      "song": "Maroon 5 ft. Cardi B",
+      "singer": "Girls Like You",
+      "title": "Maroon 5 ft. Cardi B - Girls Like You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-ft-cardi-b-girls-like-you/Maroon%205%20ft.%20Cardi%20B%20-%20Girls%20Like%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-maroon-5-ft-christina-aguilera-moves-like-jagger",
+      "song": "Maroon 5 ft. Christina Aguilera",
+      "singer": "Moves Like Jagger",
+      "title": "Maroon 5 ft. Christina Aguilera - Moves Like Jagger (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-ft-christina-aguilera-moves-like-jagger/Maroon%205%20ft.%20Christina%20Aguilera%20-%20Moves%20Like%20Jagger%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-maroon-5-one-more-night",
+      "song": "Maroon 5",
+      "singer": "One More Night",
+      "title": "Maroon 5 - One More Night (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-one-more-night/Maroon%205%20-%20One%20More%20Night%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-maroon-5-she-will-be-loved",
+      "song": "Maroon 5",
+      "singer": "She Will Be Loved",
+      "title": "Maroon 5 - She Will Be Loved (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-she-will-be-loved/Maroon%205%20-%20She%20Will%20Be%20Loved%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-maroon-5-this-love",
+      "song": "Maroon 5",
+      "singer": "This Love",
+      "title": "Maroon 5 - This Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-this-love/Maroon%205%20-%20This%20Love%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
