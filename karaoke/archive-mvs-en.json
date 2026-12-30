@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 669,
+  "count": 670,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -5353,6 +5353,14 @@
       "singer": "Party Rock Anthem",
       "title": "LMFAO ft. Lauren Bennett & GoonRock - Party Rock Anthem (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-lmfao-ft-lauren-bennett-goonrock-party-rock-anthem/LMFAO%20ft.%20Lauren%20Bennett%20%26%20GoonRock%20-%20Party%20Rock%20Anthem%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-mariah-carey-hero",
+      "song": "Mariah Carey",
+      "singer": "Hero",
+      "title": "Mariah Carey - Hero (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-mariah-carey-hero/Mariah%20Carey%20-%20Hero%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
