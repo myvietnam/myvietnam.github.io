@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 734,
+  "count": 741,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -5873,6 +5873,62 @@
       "singer": "Drop Dead",
       "title": "Olivia Rodrigo - Drop Dead (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-olivia-rodrigo-drop-dead/Olivia%20Rodrigo%20-%20Drop%20Dead%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-rodrigo-good-4-u",
+      "song": "Olivia Rodrigo",
+      "singer": "Good 4 U",
+      "title": "Olivia Rodrigo - Good 4 U (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-rodrigo-good-4-u/Olivia%20Rodrigo%20-%20Good%204%20U%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-rodrigo-traitor",
+      "song": "Olivia Rodrigo",
+      "singer": "Traitor",
+      "title": "Olivia Rodrigo - Traitor (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-rodrigo-traitor/Olivia%20Rodrigo%20-%20Traitor%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-rodrigo-vampire",
+      "song": "Olivia Rodrigo",
+      "singer": "Vampire",
+      "title": "Olivia Rodrigo - Vampire (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-rodrigo-vampire/Olivia%20Rodrigo%20-%20Vampire%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-one-direction-drag-me-down",
+      "song": "One Direction",
+      "singer": "Drag Me Down",
+      "title": "One Direction - Drag Me Down (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-one-direction-drag-me-down/One%20Direction%20-%20Drag%20Me%20Down%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-one-direction-little-things",
+      "song": "One Direction",
+      "singer": "Little Things",
+      "title": "One Direction - Little Things (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-one-direction-little-things/One%20Direction%20-%20Little%20Things%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-one-direction-what-makes-you-beautiful",
+      "song": "One Direction",
+      "singer": "What Makes You Beautiful",
+      "title": "One Direction - What Makes You Beautiful (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-one-direction-what-makes-you-beautiful/One%20Direction%20-%20What%20Makes%20You%20Beautiful%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-onerepublic-counting-stars",
+      "song": "OneRepublic",
+      "singer": "Counting Stars",
+      "title": "OneRepublic - Counting Stars (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-onerepublic-counting-stars/OneRepublic%20-%20Counting%20Stars%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
