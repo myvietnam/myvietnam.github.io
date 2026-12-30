@@ -1,6 +1,39 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "james-last-non-stop-dancing-box-20cd-box-set-limited-edition",
+      "title": "James Last: Non Stop Dancing Box [20CD Box Set, Limited Edition, Remastered] (2023) FLAC - 9,66GB",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-james-last-non-stop-dancing-box-20cd-box-set-limited-edition",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-james-last-non-stop-dancing-box-20cd-box-set-limited-edition/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-james-last-non-stop-dancing-box-20cd-box-set-limited-edition/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-james-last-non-stop-dancing-box-20cd-box-set-limited-edition/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-james-last-non-stop-dancing-box-20cd-box-set-limited-edition/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-james-last-non-stop-dancing-box-20cd-box-set-limited-edition/track-05.flac"
+        }
+      ],
+      "originalTitle": "James Last: Non Stop Dancing Box [20CD Box Set, Limited Edition, Remastered] (2023) FLAC - 9,66GB**"
+    },
+    {
       "id": "4-non-blondes-what-s-up-cdm",
       "title": "4 Non Blondes ‎– What's Up? (CDM)",
       "creator": "Various Artists",
