@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 560,
+  "count": 567,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -4476,11 +4476,67 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-huey-lewis-and-the-news-the-power-of-love",
+      "song": "Huey Lewis and the News",
+      "singer": "The Power of Love",
+      "title": "Huey Lewis and the News - The Power of Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-huey-lewis-and-the-news-the-power-of-love/Huey%20Lewis%20and%20the%20News%20-%20The%20Power%20of%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-huntrx-golden",
       "song": "HUNTRX",
       "singer": "Golden",
       "title": "HUNTRX - Golden (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-huntrx-golden/HUNTRX%20-%20Golden%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-idina-menzel-let-it-go",
+      "song": "Idina Menzel",
+      "singer": "Let It Go",
+      "title": "Idina Menzel - Let It Go (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-idina-menzel-let-it-go/Idina%20Menzel%20-%20Let%20It%20Go%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-iggy-azalea-ft-charli-xcx-fancy",
+      "song": "Iggy Azalea ft. Charli XCX",
+      "singer": "Fancy",
+      "title": "Iggy Azalea ft. Charli XCX - Fancy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-iggy-azalea-ft-charli-xcx-fancy/Iggy%20Azalea%20ft.%20Charli%20XCX%20-%20Fancy%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-imagine-dragons-believer",
+      "song": "Imagine Dragons",
+      "singer": "Believer",
+      "title": "Imagine Dragons - Believer (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-imagine-dragons-believer/Imagine%20Dragons%20-%20Believer%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-imagine-dragons-radioactive",
+      "song": "Imagine Dragons",
+      "singer": "Radioactive",
+      "title": "Imagine Dragons - Radioactive (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-imagine-dragons-radioactive/Imagine%20Dragons%20-%20Radioactive%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-irene-cara-flashdance-what-a-feeling",
+      "song": "Irene Cara",
+      "singer": "Flashdance... What a Feeling",
+      "title": "Irene Cara - Flashdance... What a Feeling (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-irene-cara-flashdance-what-a-feeling/Irene%20Cara%20-%20Flashdance...%20What%20a%20Feeling%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jack-harlow-first-class",
+      "song": "Jack Harlow",
+      "singer": "First Class",
+      "title": "Jack Harlow - First Class (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jack-harlow-first-class/Jack%20Harlow%20-%20First%20Class%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
