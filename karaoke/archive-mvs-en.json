@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 649,
+  "count": 655,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -5185,6 +5185,54 @@
       "singer": "Need You Now",
       "title": "Lady Antebellum - Need You Now (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-lady-antebellum-need-you-now/Lady%20Antebellum%20-%20Need%20You%20Now%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-lady-gaga-abracadabra",
+      "song": "Lady Gaga",
+      "singer": "Abracadabra",
+      "title": "Lady Gaga - Abracadabra (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-abracadabra/Lady%20Gaga%20-%20Abracadabra%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-lady-gaga-and-ariana-grande-rain-on-me",
+      "song": "Lady Gaga and Ariana Grande",
+      "singer": "Rain on Me",
+      "title": "Lady Gaga and Ariana Grande - Rain on Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-and-ariana-grande-rain-on-me/Lady%20Gaga%20and%20Ariana%20Grande%20-%20Rain%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-lady-gaga-applause",
+      "song": "Lady Gaga",
+      "singer": "Applause",
+      "title": "Lady Gaga - Applause (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-applause/Lady%20Gaga%20-%20Applause%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-lady-gaga-born-this-way",
+      "song": "Lady Gaga",
+      "singer": "Born This Way",
+      "title": "Lady Gaga - Born This Way (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-born-this-way/Lady%20Gaga%20-%20Born%20This%20Way%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-lady-gaga-paparazzi",
+      "song": "Lady Gaga",
+      "singer": "Paparazzi",
+      "title": "Lady Gaga - Paparazzi (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-paparazzi/Lady%20Gaga%20-%20Paparazzi%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-lady-gaga-poker-face",
+      "song": "Lady Gaga",
+      "singer": "Poker Face",
+      "title": "Lady Gaga - Poker Face (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-poker-face/Lady%20Gaga%20-%20Poker%20Face%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     },
     {
