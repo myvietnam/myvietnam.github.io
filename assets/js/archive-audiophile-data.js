@@ -1,6 +1,51 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "outta-control-togheter-in-electric-dreams-for-you-i-will",
+      "title": "Outta Control — Togheter in Electric Dreams & For You I Will",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-outta-control-togheter-in-electric-dreams-for-you-i-will/track-08.flac"
+        }
+      ],
+      "originalTitle": "Outta Control — Togheter in Electric Dreams & For You I Will"
+    },
+    {
       "id": "sidekick-deep-fear",
       "title": "Sidekick — Deep Fear",
       "creator": "Various Artists",
