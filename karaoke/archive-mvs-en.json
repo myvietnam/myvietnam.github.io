@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 721,
+  "count": 734,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -5764,11 +5764,115 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-nirvana-lithium",
+      "song": "Nirvana",
+      "singer": "Lithium",
+      "title": "Nirvana - Lithium (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nirvana-lithium/Nirvana%20-%20Lithium%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-nirvana-smells-like-teen-spirit",
+      "song": "Nirvana",
+      "singer": "Smells Like Teen Spirit",
+      "title": "Nirvana - Smells Like Teen Spirit (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nirvana-smells-like-teen-spirit/Nirvana%20-%20Smells%20Like%20Teen%20Spirit%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-no-doubt-don-t-speak",
+      "song": "No Doubt",
+      "singer": "Don't Speak",
+      "title": "No Doubt - Don't Speak (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-no-doubt-don-t-speak/No%20Doubt%20-%20Don%27t%20Speak%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-noah-kahan-stick-season",
+      "song": "Noah Kahan",
+      "singer": "Stick Season",
+      "title": "Noah Kahan - Stick Season (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-noah-kahan-stick-season/Noah%20Kahan%20-%20Stick%20Season%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-nsync-bye-bye-bye",
       "song": "NSYNC",
       "singer": "Bye Bye Bye",
       "title": "NSYNC - Bye Bye Bye (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-nsync-bye-bye-bye/NSYNC%20-%20Bye%20Bye%20Bye%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-oasis-champagne-supernova",
+      "song": "Oasis",
+      "singer": "Champagne Supernova",
+      "title": "Oasis - Champagne Supernova (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-oasis-champagne-supernova/Oasis%20-%20Champagne%20Supernova%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-oasis-don-t-look-back-in-anger",
+      "song": "Oasis",
+      "singer": "Don't Look Back in Anger",
+      "title": "Oasis - Don't Look Back in Anger (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-oasis-don-t-look-back-in-anger/Oasis%20-%20Don%27t%20Look%20Back%20in%20Anger%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-oasis-wonderwall",
+      "song": "Oasis",
+      "singer": "Wonderwall",
+      "title": "Oasis - Wonderwall (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-oasis-wonderwall/Oasis%20-%20Wonderwall%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-dean-man-i-need",
+      "song": "Olivia Dean",
+      "singer": "Man I Need",
+      "title": "Olivia Dean - Man I Need (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-dean-man-i-need/Olivia%20Dean%20-%20Man%20I%20Need%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-newton-john-hopelessly-devoted-to-you",
+      "song": "Olivia Newton-John",
+      "singer": "Hopelessly Devoted to You",
+      "title": "Olivia Newton-John - Hopelessly Devoted to You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-newton-john-hopelessly-devoted-to-you/Olivia%20Newton-John%20-%20Hopelessly%20Devoted%20to%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-newton-john-physical",
+      "song": "Olivia Newton-John",
+      "singer": "Physical",
+      "title": "Olivia Newton-John - Physical (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-newton-john-physical/Olivia%20Newton-John%20-%20Physical%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-rodrigo-deja-vu",
+      "song": "Olivia Rodrigo",
+      "singer": "Deja Vu",
+      "title": "Olivia Rodrigo - Deja Vu (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-rodrigo-deja-vu/Olivia%20Rodrigo%20-%20Deja%20Vu%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-rodrigo-drivers-license",
+      "song": "Olivia Rodrigo",
+      "singer": "Drivers License",
+      "title": "Olivia Rodrigo - Drivers License (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-rodrigo-drivers-license/Olivia%20Rodrigo%20-%20Drivers%20License%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-olivia-rodrigo-drop-dead",
+      "song": "Olivia Rodrigo",
+      "singer": "Drop Dead",
+      "title": "Olivia Rodrigo - Drop Dead (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-olivia-rodrigo-drop-dead/Olivia%20Rodrigo%20-%20Drop%20Dead%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
