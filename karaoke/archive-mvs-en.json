@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 655,
+  "count": 663,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -5204,6 +5204,14 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-lady-gaga-and-bruno-mars-die-with-a-smile",
+      "song": "Lady Gaga and Bruno Mars",
+      "singer": "Die With a Smile",
+      "title": "Lady Gaga and Bruno Mars - Die With a Smile (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-and-bruno-mars-die-with-a-smile/Lady%20Gaga%20and%20Bruno%20Mars%20-%20Die%20With%20a%20Smile%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-lady-gaga-applause",
       "song": "Lady Gaga",
       "singer": "Applause",
@@ -5220,6 +5228,14 @@
       "added": "2026-12-30"
     },
     {
+      "id": "en-karaoke-lady-gaga-featuring-colby-o-donis-just-dance",
+      "song": "Lady Gaga featuring Colby O'Donis",
+      "singer": "Just Dance",
+      "title": "Lady Gaga featuring Colby O'Donis - Just Dance (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-featuring-colby-o-donis-just-dance/Lady%20Gaga%20featuring%20Colby%20O%27Donis%20-%20Just%20Dance%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
       "id": "en-karaoke-lady-gaga-paparazzi",
       "song": "Lady Gaga",
       "singer": "Paparazzi",
@@ -5233,6 +5249,54 @@
       "singer": "Poker Face",
       "title": "Lady Gaga - Poker Face (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-lady-gaga-poker-face/Lady%20Gaga%20-%20Poker%20Face%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-latto-big-energy",
+      "song": "Latto",
+      "singer": "Big Energy",
+      "title": "Latto - Big Energy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-latto-big-energy/Latto%20-%20Big%20Energy%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-laura-branigan-gloria",
+      "song": "Laura Branigan",
+      "singer": "Gloria",
+      "title": "Laura Branigan - Gloria (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-laura-branigan-gloria/Laura%20Branigan%20-%20Gloria%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-leann-rimes-how-do-i-live",
+      "song": "LeAnn Rimes",
+      "singer": "How Do I Live",
+      "title": "LeAnn Rimes - How Do I Live (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-leann-rimes-how-do-i-live/LeAnn%20Rimes%20-%20How%20Do%20I%20Live%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-lee-ann-womack-i-hope-you-dance",
+      "song": "Lee Ann Womack",
+      "singer": "I Hope You Dance",
+      "title": "Lee Ann Womack - I Hope You Dance (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lee-ann-womack-i-hope-you-dance/Lee%20Ann%20Womack%20-%20I%20Hope%20You%20Dance%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-leona-lewis-bleeding-love",
+      "song": "Leona Lewis",
+      "singer": "Bleeding Love",
+      "title": "Leona Lewis - Bleeding Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-leona-lewis-bleeding-love/Leona%20Lewis%20-%20Bleeding%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-lesley-gore-it-s-my-party",
+      "song": "Lesley Gore",
+      "singer": "It's My Party",
+      "title": "Lesley Gore - It's My Party (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lesley-gore-it-s-my-party/Lesley%20Gore%20-%20It%27s%20My%20Party%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     },
     {
