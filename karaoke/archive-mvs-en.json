@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 595,
+  "count": 607,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -4761,6 +4761,102 @@
       "singer": "All of Me",
       "title": "John Legend - All of Me (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-john-legend-all-of-me/John%20Legend%20-%20All%20of%20Me%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-john-lennon-imagine",
+      "song": "John Lennon",
+      "singer": "Imagine",
+      "title": "John Lennon - Imagine (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-john-lennon-imagine/John%20Lennon%20-%20Imagine%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-john-mayer-daughters",
+      "song": "John Mayer",
+      "singer": "Daughters",
+      "title": "John Mayer - Daughters (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-john-mayer-daughters/John%20Mayer%20-%20Daughters%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-john-mayer-your-body-is-a-wonderland",
+      "song": "John Mayer",
+      "singer": "Your Body Is a Wonderland",
+      "title": "John Mayer - Your Body Is a Wonderland (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-john-mayer-your-body-is-a-wonderland/John%20Mayer%20-%20Your%20Body%20Is%20a%20Wonderland%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-john-travolta-and-olivia-newton-john-summer-nights",
+      "song": "John Travolta and Olivia Newton-John",
+      "singer": "Summer Nights",
+      "title": "John Travolta and Olivia Newton-John - Summer Nights (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-john-travolta-and-olivia-newton-john-summer-nights/John%20Travolta%20and%20Olivia%20Newton-John%20-%20Summer%20Nights%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-john-travolta-and-olivia-newton-john-you-re-the-one-that-i-want",
+      "song": "John Travolta and Olivia Newton-John",
+      "singer": "You're the One That I Want",
+      "title": "John Travolta and Olivia Newton-John - You're the One That I Want (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-john-travolta-and-olivia-newton-john-you-re-the-one-that-i-want/John%20Travolta%20and%20Olivia%20Newton-John%20-%20You%27re%20the%20One%20That%20I%20Want%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-joji-glimpse-of-us",
+      "song": "Joji",
+      "singer": "Glimpse of Us",
+      "title": "Joji - Glimpse of Us (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-joji-glimpse-of-us/Joji%20-%20Glimpse%20of%20Us%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jon-bon-jovi-blaze-of-glory",
+      "song": "Jon Bon Jovi",
+      "singer": "Blaze of Glory",
+      "title": "Jon Bon Jovi - Blaze of Glory (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jon-bon-jovi-blaze-of-glory/Jon%20Bon%20Jovi%20-%20Blaze%20of%20Glory%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jonas-brothers-sucker",
+      "song": "Jonas Brothers",
+      "singer": "Sucker",
+      "title": "Jonas Brothers - Sucker (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jonas-brothers-sucker/Jonas%20Brothers%20-%20Sucker%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jordin-sparks-featuring-chris-brown-no-air",
+      "song": "Jordin Sparks featuring Chris Brown",
+      "singer": "No Air",
+      "title": "Jordin Sparks featuring Chris Brown - No Air (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jordin-sparks-featuring-chris-brown-no-air/Jordin%20Sparks%20featuring%20Chris%20Brown%20-%20No%20Air%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-journey-don-t-stop-believin",
+      "song": "Journey",
+      "singer": "Don't Stop Believin'",
+      "title": "Journey - Don't Stop Believin' (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-journey-don-t-stop-believin/Journey%20-%20Don%27t%20Stop%20Believin%27%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-juice-wrld-lucid-dreams",
+      "song": "Juice WRLD",
+      "singer": "Lucid Dreams",
+      "title": "Juice WRLD - Lucid Dreams (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-juice-wrld-lucid-dreams/Juice%20WRLD%20-%20Lucid%20Dreams%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-jung-kook-featuring-latto-seven",
+      "song": "Jung Kook featuring Latto",
+      "singer": "Seven",
+      "title": "Jung Kook featuring Latto - Seven (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jung-kook-featuring-latto-seven/Jung%20Kook%20featuring%20Latto%20-%20Seven%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
     }
   ]
