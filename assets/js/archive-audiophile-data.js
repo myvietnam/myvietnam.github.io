@@ -1,6 +1,39 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "cua-alang",
+      "title": "của ALang",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-cua-alang",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-cua-alang/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-cua-alang/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-cua-alang/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-cua-alang/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-cua-alang/track-05.flac"
+        }
+      ],
+      "originalTitle": "của ALang"
+    },
+    {
       "id": "outta-control-togheter-in-electric-dreams-for-you-i-will",
       "title": "Outta Control — Togheter in Electric Dreams & For You I Will",
       "creator": "Various Artists",
