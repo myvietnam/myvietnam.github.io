@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 760,
+  "count": 767,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6082,6 +6082,62 @@
       "title": "Pharrell Williams - Happy (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-pharrell-williams-happy/Pharrell%20Williams%20-%20Happy%20%28Karaoke%29.mp4",
       "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-phil-collins-against-all-odds-take-a-look-at-me-now",
+      "song": "Phil Collins",
+      "singer": "Against All Odds (Take a Look at Me Now)",
+      "title": "Phil Collins - Against All Odds (Take a Look at Me Now) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-phil-collins-against-all-odds-take-a-look-at-me-now/Phil%20Collins%20-%20Against%20All%20Odds%20%28Take%20a%20Look%20at%20Me%20Now%29%20%28Karaoke%29.mp4",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "en-karaoke-phil-collins-another-day-in-paradise",
+      "song": "Phil Collins",
+      "singer": "Another Day in Paradise",
+      "title": "Phil Collins - Another Day in Paradise (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-phil-collins-another-day-in-paradise/Phil%20Collins%20-%20Another%20Day%20in%20Paradise%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-phil-collins-in-the-air-tonight",
+      "song": "Phil Collins",
+      "singer": "In the Air Tonight",
+      "title": "Phil Collins - In the Air Tonight (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-phil-collins-in-the-air-tonight/Phil%20Collins%20-%20In%20the%20Air%20Tonight%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-pink-floyd-wish-you-were-here",
+      "song": "Pink Floyd",
+      "singer": "Wish You Were Here",
+      "title": "Pink Floyd - Wish You Were Here (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-pink-floyd-wish-you-were-here/Pink%20Floyd%20-%20Wish%20You%20Were%20Here%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-pink-so-what",
+      "song": "Pink",
+      "singer": "So What",
+      "title": "Pink - So What (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-pink-so-what/Pink%20-%20So%20What%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-post-malone-circles",
+      "song": "Post Malone",
+      "singer": "Circles",
+      "title": "Post Malone - Circles (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-post-malone-circles/Post%20Malone%20-%20Circles%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-post-malone-featuring-morgan-wallen-i-had-some-help",
+      "song": "Post Malone featuring Morgan Wallen",
+      "singer": "I Had Some Help",
+      "title": "Post Malone featuring Morgan Wallen - I Had Some Help (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-post-malone-featuring-morgan-wallen-i-had-some-help/Post%20Malone%20featuring%20Morgan%20Wallen%20-%20I%20Had%20Some%20Help%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
     }
   ]
 }
