@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 991,
+  "count": 996,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7924,11 +7924,51 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-juun-ang-dung-em-mau-xanh",
+      "song": "Juun Đăng Dũng",
+      "singer": "Đêm Màu Xanh",
+      "title": "Juun Đăng Dũng - Đêm Màu Xanh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-juun-ang-dung-em-mau-xanh/Juun%20%C4%90%C4%83ng%20D%C5%A9ng%20-%20%C4%90%C3%AAm%20M%C3%A0u%20Xanh%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-juun-ang-dung-so-rang-em-biet-anh-con-yeu-em",
       "song": "Juun Đăng Dũng",
       "singer": "Sợ Rằng Em Biết Anh Còn Yêu Em",
       "title": "Juun Đăng Dũng - Sợ Rằng Em Biết Anh Còn Yêu Em (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-juun-ang-dung-so-rang-em-biet-anh-con-yeu-em/Juun%20%C4%90%C4%83ng%20D%C5%A9ng%20-%20S%E1%BB%A3%20R%E1%BA%B1ng%20Em%20Bi%E1%BA%BFt%20Anh%20C%C3%B2n%20Y%C3%AAu%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-karik-ban-oi",
+      "song": "Karik",
+      "singer": "BẠN ĐỜI",
+      "title": "Karik - BẠN ĐỜI (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-karik-ban-oi/Karik%20-%20B%E1%BA%A0N%20%C4%90%E1%BB%9CI%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-kha-oan-uong-sao-bang",
+      "song": "Kha",
+      "singer": "Đoạn Đường Sao Băng",
+      "title": "Kha - Đoạn Đường Sao Băng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-kha-oan-uong-sao-bang/Kha%20-%20%C4%90o%E1%BA%A1n%20%C4%90%C6%B0%E1%BB%9Dng%20Sao%20B%C4%83ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-khiem-hanh-phuc-khong-sac",
+      "song": "Khiem",
+      "singer": "Hạnh Phúc Không Sắc",
+      "title": "Khiem - Hạnh Phúc Không Sắc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-khiem-hanh-phuc-khong-sac/Khiem%20-%20H%E1%BA%A1nh%20Ph%C3%BAc%20Kh%C3%B4ng%20S%E1%BA%AFc%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-khiem-the-gioi-khong-con-niem-au",
+      "song": "Khiem",
+      "singer": "Thế Giới Không Còn Niềm Đau",
+      "title": "Khiem - Thế Giới Không Còn Niềm Đau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-khiem-the-gioi-khong-con-niem-au/Khiem%20-%20Th%E1%BA%BF%20Gi%E1%BB%9Bi%20Kh%C3%B4ng%20C%C3%B2n%20Ni%E1%BB%81m%20%C4%90au%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
