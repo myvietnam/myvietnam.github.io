@@ -1,6 +1,89 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "whitney-houston-my-name-is-not-susan-the-remixes-cdm-1991-ar",
+      "title": "Whitney Houston — My Name Is Not Susan (The Remixes) (CDM) 1991 (Arista – 664 659)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-the-remixes-cdm-1991-ar/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-whitney-houston-my-name-is-not-susan-the-remixes-cdm-1991-ar",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-the-remixes-cdm-1991-ar/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-the-remixes-cdm-1991-ar/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-whitney-houston-my-name-is-not-susan-the-remixes-cdm-1991-ar/track-03.flac"
+        }
+      ],
+      "originalTitle": "Whitney Houston — My Name Is Not Susan (The Remixes) (CDM) 1991 (Arista – 664 659)"
+    },
+    {
+      "id": "vertigo-magic-eyes-cdm-1997-epd-664659-2",
+      "title": "Vertigo — Magic Eyes (CDM) 1997 (EPD 664659 2)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-vertigo-magic-eyes-cdm-1997-epd-664659-2",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-vertigo-magic-eyes-cdm-1997-epd-664659-2/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-vertigo-magic-eyes-cdm-1997-epd-664659-2/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-vertigo-magic-eyes-cdm-1997-epd-664659-2/track-03.flac"
+        }
+      ],
+      "originalTitle": "Vertigo — Magic Eyes (CDM) 1997 (EPD 664659 2)"
+    },
+    {
+      "id": "vertigo-twilight-zone-cdm-1997-epd-665152-2",
+      "title": "Vertigo — Twilight Zone (CDM) 1997 (EPD 665152 2)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-vertigo-twilight-zone-cdm-1997-epd-665152-2/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-vertigo-twilight-zone-cdm-1997-epd-665152-2",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-vertigo-twilight-zone-cdm-1997-epd-665152-2/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-vertigo-twilight-zone-cdm-1997-epd-665152-2/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-vertigo-twilight-zone-cdm-1997-epd-665152-2/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-vertigo-twilight-zone-cdm-1997-epd-665152-2/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-vertigo-twilight-zone-cdm-1997-epd-665152-2/track-05.flac"
+        }
+      ],
+      "originalTitle": "Vertigo — Twilight Zone (CDM) 1997 (EPD 665152 2)"
+    },
+    {
       "id": "hola-buen-dia-feliz-navidad-dejo-algo-para-variar-agregar-la",
       "title": "Hola buen dia feliz navidad dejo algo para variar . agregar la (h) ttps://pixeldrain.com/u/ezsVNGUg",
       "creator": "Various Artists",
