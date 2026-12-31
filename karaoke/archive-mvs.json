@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 948,
+  "count": 954,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7564,6 +7564,14 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-haisam-anh-ang-ve-nha",
+      "song": "Haisam",
+      "singer": "Anh Đang Về Nhà",
+      "title": "Haisam - Anh Đang Về Nhà (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-haisam-anh-ang-ve-nha/Haisam%20-%20Anh%20%C4%90ang%20V%E1%BB%81%20Nh%C3%A0%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-haisam-bay-gio-anh-co-the-nghe-giong-cua-em",
       "song": "Haisam",
       "singer": "Bây Giờ Anh Có Thể Nghe Giọng Của Em",
@@ -7585,6 +7593,46 @@
       "singer": "Nhiều Hơn Một Lý Do",
       "title": "Haisam - Nhiều Hơn Một Lý Do (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-haisam-nhieu-hon-mot-ly-do/Haisam%20-%20Nhi%E1%BB%81u%20H%C6%A1n%20M%E1%BB%99t%20L%C3%BD%20Do%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-haisam-nhung-vi-tinh-tu-trong-oi-mat-em",
+      "song": "Haisam",
+      "singer": "Những Vì Tinh Tú Trong Đôi Mắt Em",
+      "title": "Haisam - Những Vì Tinh Tú Trong Đôi Mắt Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-haisam-nhung-vi-tinh-tu-trong-oi-mat-em/Haisam%20-%20Nh%E1%BB%AFng%20V%C3%AC%20Tinh%20T%C3%BA%20Trong%20%C4%90%C3%B4i%20M%E1%BA%AFt%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-haisam-sao-khong-noi",
+      "song": "Haisam",
+      "singer": "Sao Không Nói",
+      "title": "Haisam - Sao Không Nói (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-haisam-sao-khong-noi/Haisam%20-%20Sao%20Kh%C3%B4ng%20N%C3%B3i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-hien-ho-co-nhu-khong-co",
+      "song": "Hiền Hồ",
+      "singer": "Có Như Không Có",
+      "title": "Hiền Hồ - Có Như Không Có (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hien-ho-co-nhu-khong-co/Hi%E1%BB%81n%20H%E1%BB%93%20-%20C%C3%B3%20Nh%C6%B0%20Kh%C3%B4ng%20C%C3%B3%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-ho-quang-hieu-co-niu-lay-oi-tay",
+      "song": "Ho Quang Hieu",
+      "singer": "Cố Níu Lấy Đôi Tay",
+      "title": "Ho Quang Hieu - Cố Níu Lấy Đôi Tay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ho-quang-hieu-co-niu-lay-oi-tay/Ho%20Quang%20Hieu%20-%20C%E1%BB%91%20N%C3%ADu%20L%E1%BA%A5y%20%C4%90%C3%B4i%20Tay%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-ho-quang-hieu-khong-cam-xuc",
+      "song": "Ho Quang Hieu",
+      "singer": "Không cảm xúc",
+      "title": "Ho Quang Hieu - Không cảm xúc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ho-quang-hieu-khong-cam-xuc/Ho%20Quang%20Hieu%20-%20Kh%C3%B4ng%20c%E1%BA%A3m%20x%C3%BAc%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
