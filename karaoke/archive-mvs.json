@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 898,
+  "count": 906,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7180,11 +7180,75 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-bang-cuong-e-tang-qua-khu",
+      "song": "Bằng Cường",
+      "singer": "Để Tang Quá Khứ",
+      "title": "Bằng Cường - Để Tang Quá Khứ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bang-cuong-e-tang-qua-khu/B%E1%BA%B1ng%20C%C6%B0%E1%BB%9Dng%20-%20%C4%90%E1%BB%83%20Tang%20Qu%C3%A1%20Kh%E1%BB%A9%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bet-band-cach-u-ruou-sake",
+      "song": "Bệt Band",
+      "singer": "cách ủ rượu sake",
+      "title": "Bệt Band - cách ủ rượu sake (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bet-band-cach-u-ruou-sake/B%E1%BB%87t%20Band%20-%20c%C3%A1ch%20%E1%BB%A7%20r%C6%B0%E1%BB%A3u%20sake%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bet-band-mot-loi-on",
+      "song": "Bệt Band",
+      "singer": "một lời đồn",
+      "title": "Bệt Band - một lời đồn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bet-band-mot-loi-on/B%E1%BB%87t%20Band%20-%20m%E1%BB%99t%20l%E1%BB%9Di%20%C4%91%E1%BB%93n%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bet-band-ung-nen-hoi-vi-sao",
+      "song": "Bệt Band",
+      "singer": "đừng nên hỏi vì sao",
+      "title": "Bệt Band - đừng nên hỏi vì sao (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bet-band-ung-nen-hoi-vi-sao/B%E1%BB%87t%20Band%20-%20%C4%91%E1%BB%ABng%20n%C3%AAn%20h%E1%BB%8Fi%20v%C3%AC%20sao%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-binh-gold-ngao-ngo-het-ngay",
       "song": "Bình Gold",
       "singer": "Ngáo Ngơ Hết Ngày",
       "title": "Bình Gold - Ngáo Ngơ Hết Ngày (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-binh-gold-ngao-ngo-het-ngay/B%C3%ACnh%20Gold%20-%20Ng%C3%A1o%20Ng%C6%A1%20H%E1%BA%BFt%20Ng%C3%A0y%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-lan-huong-mat-trang",
+      "song": "Bùi Lan Hương",
+      "singer": "Mặt Trăng",
+      "title": "Bùi Lan Hương - Mặt Trăng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-lan-huong-mat-trang/B%C3%B9i%20Lan%20H%C6%B0%C6%A1ng%20-%20M%E1%BA%B7t%20Tr%C4%83ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-lan-huong-mau-thuan",
+      "song": "Bùi Lan Hương",
+      "singer": "Mâu Thuẫn",
+      "title": "Bùi Lan Hương - Mâu Thuẫn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-lan-huong-mau-thuan/B%C3%B9i%20Lan%20H%C6%B0%C6%A1ng%20-%20M%C3%A2u%20Thu%E1%BA%ABn%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-lan-huong-su-that-vo-oi",
+      "song": "Bùi Lan Hương",
+      "singer": "Sự Thật Vỡ Đôi",
+      "title": "Bùi Lan Hương - Sự Thật Vỡ Đôi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-lan-huong-su-that-vo-oi/B%C3%B9i%20Lan%20H%C6%B0%C6%A1ng%20-%20S%E1%BB%B1%20Th%E1%BA%ADt%20V%E1%BB%A1%20%C4%90%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-vinh-phuc-yeu-nguoi-lua-doi",
+      "song": "Bùi Vĩnh PHúc",
+      "singer": "Yêu Người Lừa Dối",
+      "title": "Bùi Vĩnh PHúc - Yêu Người Lừa Dối (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-vinh-phuc-yeu-nguoi-lua-doi/B%C3%B9i%20V%C4%A9nh%20PH%C3%BAc%20-%20Y%C3%AAu%20Ng%C6%B0%E1%BB%9Di%20L%E1%BB%ABa%20D%E1%BB%91i%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
