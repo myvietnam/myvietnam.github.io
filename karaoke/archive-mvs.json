@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 906,
+  "count": 916,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7220,6 +7220,22 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-bui-gio-hoat-canh-tet-goy-cuoi-luong",
+      "song": "Bụi Gió",
+      "singer": "HOẠT CẢNH TẾT GÒY CƯỚI LUÔNG",
+      "title": "Bụi Gió - HOẠT CẢNH TẾT GÒY CƯỚI LUÔNG (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-gio-hoat-canh-tet-goy-cuoi-luong/B%E1%BB%A5i%20Gi%C3%B3%20-%20HO%E1%BA%A0T%20C%E1%BA%A2NH%20T%E1%BA%BET%20G%C3%92Y%20C%C6%AF%E1%BB%9AI%20LU%C3%94NG%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bui-gio-noi-thanh-pho-khac",
+      "song": "Bụi Gió",
+      "singer": "Nơi Thành Phố Khác",
+      "title": "Bụi Gió - Nơi Thành Phố Khác (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bui-gio-noi-thanh-pho-khac/B%E1%BB%A5i%20Gi%C3%B3%20-%20N%C6%A1i%20Th%C3%A0nh%20Ph%E1%BB%91%20Kh%C3%A1c%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-bui-lan-huong-mat-trang",
       "song": "Bùi Lan Hương",
       "singer": "Mặt Trăng",
@@ -7249,6 +7265,70 @@
       "singer": "Yêu Người Lừa Dối",
       "title": "Bùi Vĩnh PHúc - Yêu Người Lừa Dối (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-bui-vinh-phuc-yeu-nguoi-lua-doi/B%C3%B9i%20V%C4%A9nh%20PH%C3%BAc%20-%20Y%C3%AAu%20Ng%C6%B0%E1%BB%9Di%20L%E1%BB%ABa%20D%E1%BB%91i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bung-mo-a-oi-tieng-hat-con-tang-me-cha",
+      "song": "Bụng Mỡ",
+      "singer": "à ơi tiếng hát con tặng mẹ cha",
+      "title": "Bụng Mỡ - à ơi tiếng hát con tặng mẹ cha (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bung-mo-a-oi-tieng-hat-con-tang-me-cha/B%E1%BB%A5ng%20M%E1%BB%A1%20-%20%C3%A0%20%C6%A1i%20ti%E1%BA%BFng%20h%C3%A1t%20con%20t%E1%BA%B7ng%20m%E1%BA%B9%20cha%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-bung-mo-trang-ram",
+      "song": "Bụng Mỡ",
+      "singer": "trăng rằm",
+      "title": "Bụng Mỡ - trăng rằm (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-bung-mo-trang-ram/B%E1%BB%A5ng%20M%E1%BB%A1%20-%20tr%C4%83ng%20r%E1%BA%B1m%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-cao-thai-son-anh-se-khong-niu-keo",
+      "song": "Cao Thai Son",
+      "singer": "Anh Sẽ Không Níu Kéo",
+      "title": "Cao Thai Son - Anh Sẽ Không Níu Kéo (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cao-thai-son-anh-se-khong-niu-keo/Cao%20Thai%20Son%20-%20Anh%20S%E1%BA%BD%20Kh%C3%B4ng%20N%C3%ADu%20K%C3%A9o%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-cao-thai-son-anh-trang-buon",
+      "song": "Cao Thai Son",
+      "singer": "Ánh Trăng Buồn",
+      "title": "Cao Thai Son - Ánh Trăng Buồn (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cao-thai-son-anh-trang-buon/Cao%20Thai%20Son%20-%20%C3%81nh%20Tr%C4%83ng%20Bu%E1%BB%93n%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-cao-thai-son-giac-mo-khong-phai-anh",
+      "song": "Cao Thai Son",
+      "singer": "Giấc Mơ Không Phải Anh",
+      "title": "Cao Thai Son - Giấc Mơ Không Phải Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cao-thai-son-giac-mo-khong-phai-anh/Cao%20Thai%20Son%20-%20Gi%E1%BA%A5c%20M%C6%A1%20Kh%C3%B4ng%20Ph%E1%BA%A3i%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-cao-thai-son-loi-nho-vao-oi",
+      "song": "Cao Thai Son",
+      "singer": "Lối Nhỏ Vào Đời",
+      "title": "Cao Thai Son - Lối Nhỏ Vào Đời (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cao-thai-son-loi-nho-vao-oi/Cao%20Thai%20Son%20-%20L%E1%BB%91i%20Nh%E1%BB%8F%20V%C3%A0o%20%C4%90%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-cao-thai-son-nguoi-o-lai",
+      "song": "Cao Thai Son",
+      "singer": "Người Ở Lại",
+      "title": "Cao Thai Son - Người Ở Lại (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cao-thai-son-nguoi-o-lai/Cao%20Thai%20Son%20-%20Ng%C6%B0%E1%BB%9Di%20%E1%BB%9E%20L%E1%BA%A1i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-congb-bai-hat-nay-danh-rieng-cho-minh-em",
+      "song": "CONGB",
+      "singer": "bài hát này dành riêng cho mình em",
+      "title": "CONGB - bài hát này dành riêng cho mình em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-congb-bai-hat-nay-danh-rieng-cho-minh-em/CONGB%20-%20b%C3%A0i%20h%C3%A1t%20n%C3%A0y%20d%C3%A0nh%20ri%C3%AAng%20cho%20m%C3%ACnh%20em%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
