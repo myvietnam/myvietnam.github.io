@@ -1,6 +1,23 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "ice-mc-it-s-a-rainy-day-the-christmas-remix-maxi-1994",
+      "title": "Ice Mc — It's A Rainy Day (The Christmas Remix) -MAXI-(1994)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-ice-mc-it-s-a-rainy-day-the-christmas-remix-maxi-1994",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-ice-mc-it-s-a-rainy-day-the-christmas-remix-maxi-1994/track-01.flac"
+        }
+      ],
+      "originalTitle": "Ice Mc — It's A Rainy Day (The Christmas Remix) -MAXI-(1994) -FLAC"
+    },
+    {
       "id": "x-why-feat-melina-live-is-life-cdm-1997-col-664625-2",
       "title": "X-Why Feat. Melina — Live Is Life (CDM) 1997 (COL 664625 2)",
       "creator": "Various Artists",
