@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 931,
+  "count": 937,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7388,6 +7388,14 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-dau-van-tay-giac-mo-cua-loai-nguoi",
+      "song": "Dấu Vân Tay",
+      "singer": "Giấc Mơ Của Loài Người",
+      "title": "Dấu Vân Tay - Giấc Mơ Của Loài Người (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-dau-van-tay-giac-mo-cua-loai-nguoi/D%E1%BA%A5u%20V%C3%A2n%20Tay%20-%20Gi%E1%BA%A5c%20M%C6%A1%20C%E1%BB%A7a%20Lo%C3%A0i%20Ng%C6%B0%E1%BB%9Di%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-duong-domic-yeu-em-2-ngay",
       "song": "Yêu Em 2 Ngày",
       "singer": "Dương Domic",
@@ -7449,6 +7457,46 @@
       "singer": "Duy Zuno",
       "title": "Hẹn Yêu - Duy Zuno (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-duy-zuno-hen-yeu/Duy%20Zuno%20-%20H%E1%BA%B9n%20Y%C3%AAu%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-giang-tien-buon-vao-em",
+      "song": "Giáng Tiên",
+      "singer": "Buồn vào đêm",
+      "title": "Giáng Tiên - Buồn vào đêm (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giang-tien-buon-vao-em/Gi%C3%A1ng%20Ti%C3%AAn%20-%20Bu%E1%BB%93n%20v%C3%A0o%20%C4%91%C3%AAm%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-giang-tien-chieu-san-ga",
+      "song": "Giáng Tiên",
+      "singer": "Chiều Sân Ga",
+      "title": "Giáng Tiên - Chiều Sân Ga (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giang-tien-chieu-san-ga/Gi%C3%A1ng%20Ti%C3%AAn%20-%20Chi%E1%BB%81u%20S%C3%A2n%20Ga%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-giang-trang-vuon-xua",
+      "song": "Giang Trang",
+      "singer": "Vườn Xưa",
+      "title": "Giang Trang - Vườn Xưa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-giang-trang-vuon-xua/Giang%20Trang%20-%20V%C6%B0%E1%BB%9Dn%20X%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-grey-d-du-bao-thoi-tiet-hom-nay-mua",
+      "song": "GREY D",
+      "singer": "dự báo thời tiết hôm nay mưa",
+      "title": "GREY D - dự báo thời tiết hôm nay mưa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-grey-d-du-bao-thoi-tiet-hom-nay-mua/GREY%20D%20-%20d%E1%BB%B1%20b%C3%A1o%20th%E1%BB%9Di%20ti%E1%BA%BFt%20h%C3%B4m%20nay%20m%C6%B0a%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-grey-d-tinh-thuc-sau-giac-ngu-ong",
+      "song": "GREY D",
+      "singer": "tỉnh thức sau giấc ngủ đông",
+      "title": "GREY D - tỉnh thức sau giấc ngủ đông (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-grey-d-tinh-thuc-sau-giac-ngu-ong/GREY%20D%20-%20t%E1%BB%89nh%20th%E1%BB%A9c%20sau%20gi%E1%BA%A5c%20ng%E1%BB%A7%20%C4%91%C3%B4ng%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
