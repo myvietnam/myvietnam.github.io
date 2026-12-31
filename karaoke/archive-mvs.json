@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 984,
+  "count": 991,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7868,11 +7868,67 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-jimmi-nguyen-nguoi-a-xa-roi",
+      "song": "Jimmi Nguyen",
+      "singer": "Người Đã Xa Rồi",
+      "title": "Jimmi Nguyen - Người Đã Xa Rồi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jimmi-nguyen-nguoi-a-xa-roi/Jimmi%20Nguyen%20-%20Ng%C6%B0%E1%BB%9Di%20%C4%90%C3%A3%20Xa%20R%E1%BB%93i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jimmi-nguyen-tinh-yeu-con-xa",
+      "song": "Jimmi Nguyen",
+      "singer": "Tình Yêu Còn Xa",
+      "title": "Jimmi Nguyen - Tình Yêu Còn Xa (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jimmi-nguyen-tinh-yeu-con-xa/Jimmi%20Nguyen%20-%20T%C3%ACnh%20Y%C3%AAu%20C%C3%B2n%20Xa%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jombie-tieng-chuong-bat-nha",
+      "song": "Jombie",
+      "singer": "Tiếng Chuông Bát Nhã",
+      "title": "Jombie - Tiếng Chuông Bát Nhã (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jombie-tieng-chuong-bat-nha/Jombie%20-%20Ti%E1%BA%BFng%20Chu%C3%B4ng%20B%C3%A1t%20Nh%C3%A3%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jombie-ut-oi",
+      "song": "Jombie",
+      "singer": "Út Ơi",
+      "title": "Jombie - Út Ơi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jombie-ut-oi/Jombie%20-%20%C3%9At%20%C6%A0i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-jsol-va-son-k-khong-phai-em-khong-phai-ai",
       "song": "JSOL và SƠN.K",
       "singer": "KHÔNG PHẢI EM, KHÔNG PHẢI AI",
       "title": "JSOL và SƠN.K - KHÔNG PHẢI EM, KHÔNG PHẢI AI (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-jsol-va-son-k-khong-phai-em-khong-phai-ai/JSOL%20v%C3%A0%20S%C6%A0N.K%20-%20KH%C3%94NG%20PH%E1%BA%A2I%20EM%2C%20KH%C3%94NG%20PH%E1%BA%A2I%20AI%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jun-pham-tinh-yeu-ngu-quen",
+      "song": "Jun Pham",
+      "singer": "Tình Yêu Ngủ Quên",
+      "title": "Jun Pham - Tình Yêu Ngủ Quên (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jun-pham-tinh-yeu-ngu-quen/Jun%20Pham%20-%20T%C3%ACnh%20Y%C3%AAu%20Ng%E1%BB%A7%20Qu%C3%AAn%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jun-pham-uong-xa-uot-mua-x-ung-qua-loi-o",
+      "song": "Jun Pham",
+      "singer": "Đường Xa Ướt Mưa x Đừng Qua Lối Đó",
+      "title": "Jun Pham - Đường Xa Ướt Mưa x Đừng Qua Lối Đó (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jun-pham-uong-xa-uot-mua-x-ung-qua-loi-o/Jun%20Pham%20-%20%C4%90%C6%B0%E1%BB%9Dng%20Xa%20%C6%AF%E1%BB%9Bt%20M%C6%B0a%20x%20%C4%90%E1%BB%ABng%20Qua%20L%E1%BB%91i%20%C4%90%C3%B3%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-juun-ang-dung-so-rang-em-biet-anh-con-yeu-em",
+      "song": "Juun Đăng Dũng",
+      "singer": "Sợ Rằng Em Biết Anh Còn Yêu Em",
+      "title": "Juun Đăng Dũng - Sợ Rằng Em Biết Anh Còn Yêu Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-juun-ang-dung-so-rang-em-biet-anh-con-yeu-em/Juun%20%C4%90%C4%83ng%20D%C5%A9ng%20-%20S%E1%BB%A3%20R%E1%BA%B1ng%20Em%20Bi%E1%BA%BFt%20Anh%20C%C3%B2n%20Y%C3%AAu%20Em%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
