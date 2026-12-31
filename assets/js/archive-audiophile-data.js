@@ -1,6 +1,116 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "my-tam-duong-nhu-ta-da",
+      "title": "Mỹ Tâm-Dường như ta đã",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-my-tam-duong-nhu-ta-da",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-duong-nhu-ta-da/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-duong-nhu-ta-da/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-duong-nhu-ta-da/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-duong-nhu-ta-da/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-duong-nhu-ta-da/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-duong-nhu-ta-da/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-duong-nhu-ta-da/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-duong-nhu-ta-da/track-08.flac"
+        }
+      ],
+      "originalTitle": "Mỹ Tâm-Dường như ta đã"
+    },
+    {
+      "id": "my-tam-tam-9",
+      "title": "Mỹ Tâm-Tâm 9",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-my-tam-tam-9/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-my-tam-tam-9",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-my-tam-tam-9/track-13.flac"
+        }
+      ],
+      "originalTitle": "Mỹ Tâm-Tâm 9"
+    },
+    {
       "id": "anh-tho-viet-hoan-gui-em-o-cuoi-song-100084229972106-2048-ho",
       "title": "Anh Thơ-Việt Hoàn; Gửi em ở cuối sông @[100084229972106:2048:Hồng]",
       "creator": "Various Artists",
