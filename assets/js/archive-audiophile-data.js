@@ -1,6 +1,137 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "da-khuc-mung-xuan",
+      "title": "Dạ Khúc Mừng Xuân",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-da-khuc-mung-xuan",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-da-khuc-mung-xuan/track-01.flac"
+        }
+      ],
+      "originalTitle": "Dạ Khúc Mừng Xuân"
+    },
+    {
+      "id": "hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20",
+      "title": "Hôm trước chia sẻ với các anh em cũng album Te Atraparé... Bandido (2003) - của Ca sĩ Mexico Ana Bárbara, bản CD stereo 2 kênh WAV 16bit/44.1",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-hom-truoc-chia-se-voi-cac-anh-em-cung-te-atrapare-bandido-20/track-12.wav"
+        }
+      ],
+      "originalTitle": "Hôm trước chia sẻ với các anh em cũng album **Te Atraparé... Bandido (2003) **- của **Ca sĩ Mexico Ana Bárbara**, bản CD stereo 2 kênh WAV 16bit/44.1"
+    },
+    {
+      "id": "ha-vy-duong-ve-hai-thon",
+      "title": "Hạ Vy Đường Về Hai Thôn",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-ha-vy-duong-ve-hai-thon",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-ha-vy-duong-ve-hai-thon/track-10.flac"
+        }
+      ],
+      "originalTitle": "Hạ Vy Đường Về Hai Thôn"
+    },
+    {
       "id": "hoang-chau-5-co-cay-cung-biet-buon",
       "title": "Hoàng Châu Vol.5 Cỏ Cây Cũng Biết Buồn",
       "creator": "Various Artists",
