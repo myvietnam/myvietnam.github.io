@@ -1,6 +1,67 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "lang-thang-minh-tuyet-huy-vu",
+      "title": "Lang Thang Minh Tuyết — Huy Vũ",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-lang-thang-minh-tuyet-huy-vu",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-lang-thang-minh-tuyet-huy-vu/track-12.flac"
+        }
+      ],
+      "originalTitle": "Lang Thang Minh Tuyết — Huy Vũ"
+    },
+    {
       "id": "cua-alang",
       "title": "của ALang",
       "creator": "Various Artists",
