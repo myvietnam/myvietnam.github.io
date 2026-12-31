@@ -1,6 +1,108 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "da-vu-mung-xuan",
+      "title": "Dạ Vũ Mừng Xuân",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-da-vu-mung-xuan",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-da-vu-mung-xuan/track-10.flac"
+        }
+      ],
+      "originalTitle": "Dạ Vũ Mừng Xuân"
+    },
+    {
+      "id": "khanh-linh-giac-mo-mang-ten-minh-4",
+      "title": "Khánh Linh -Giấc Mơ Mang Tên Mình (Vol.4)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-khanh-linh-giac-mo-mang-ten-minh-4/track-09.flac"
+        }
+      ],
+      "originalTitle": "Khánh Linh -Giấc Mơ Mang Tên Mình (Vol.4)"
+    },
+    {
       "id": "my-tam-duong-nhu-ta-da",
       "title": "Mỹ Tâm-Dường như ta đã",
       "creator": "Various Artists",
