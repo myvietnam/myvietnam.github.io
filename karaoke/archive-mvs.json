@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 977,
+  "count": 984,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7796,6 +7796,14 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-hua-kim-tuyen-hai-muoi-hai",
+      "song": "Hứa Kim Tuyền",
+      "singer": "hai mươi hai",
+      "title": "Hứa Kim Tuyền - hai mươi hai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hua-kim-tuyen-hai-muoi-hai/H%E1%BB%A9a%20Kim%20Tuy%E1%BB%81n%20-%20hai%20m%C6%B0%C6%A1i%20hai%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-huynh-tu-en-ay-thoi",
       "song": "Đến Đây Thôi",
       "singer": "Huynh Tu",
@@ -7817,6 +7825,54 @@
       "singer": "Huynh Tu",
       "title": "Đường Một Chiều - Huynh Tu (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-huynh-tu-uong-mot-chieu/Huynh%20Tu%20-%20%C4%90%C6%B0%E1%BB%9Dng%20M%E1%BB%99t%20Chi%E1%BB%81u%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jaigon-orchestra-choi-i-choi-i-choi",
+      "song": "Jaigon Orchestra",
+      "singer": "Chơi Đi! Chơi! Đi Chơi!",
+      "title": "Jaigon Orchestra - Chơi Đi! Chơi! Đi Chơi! (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jaigon-orchestra-choi-i-choi-i-choi/Jaigon%20Orchestra%20-%20Ch%C6%A1i%20%C4%90i%21%20Ch%C6%A1i%21%20%C4%90i%20Ch%C6%A1i%21%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jang-mi-nho-thuong-lam-chi",
+      "song": "Jang Mi",
+      "singer": "Nhớ Thương Làm Chi",
+      "title": "Jang Mi - Nhớ Thương Làm Chi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jang-mi-nho-thuong-lam-chi/Jang%20Mi%20-%20Nh%E1%BB%9B%20Th%C6%B0%C6%A1ng%20L%C3%A0m%20Chi%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jaykii-chieu-hom-ay",
+      "song": "JayKii",
+      "singer": "Chiều Hôm Ấy",
+      "title": "JayKii - Chiều Hôm Ấy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jaykii-chieu-hom-ay/JayKii%20-%20Chi%E1%BB%81u%20H%C3%B4m%20%E1%BA%A4y%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jaysonlei-am-say-ngay-lan-au",
+      "song": "Jaysonlei",
+      "singer": "Đắm Say Ngay Lần Đầu",
+      "title": "Jaysonlei - Đắm Say Ngay Lần Đầu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jaysonlei-am-say-ngay-lan-au/Jaysonlei%20-%20%C4%90%E1%BA%AFm%20Say%20Ngay%20L%E1%BA%A7n%20%C4%90%E1%BA%A7u%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jimmi-nguyen-con-tim-ang-co-quen-em",
+      "song": "Jimmi Nguyen",
+      "singer": "Con Tim Đang Cố Quên Em",
+      "title": "Jimmi Nguyen - Con Tim Đang Cố Quên Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jimmi-nguyen-con-tim-ang-co-quen-em/Jimmi%20Nguyen%20-%20Con%20Tim%20%C4%90ang%20C%E1%BB%91%20Qu%C3%AAn%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-jsol-va-son-k-khong-phai-em-khong-phai-ai",
+      "song": "JSOL và SƠN.K",
+      "singer": "KHÔNG PHẢI EM, KHÔNG PHẢI AI",
+      "title": "JSOL và SƠN.K - KHÔNG PHẢI EM, KHÔNG PHẢI AI (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-jsol-va-son-k-khong-phai-em-khong-phai-ai/JSOL%20v%C3%A0%20S%C6%A0N.K%20-%20KH%C3%94NG%20PH%E1%BA%A2I%20EM%2C%20KH%C3%94NG%20PH%E1%BA%A2I%20AI%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
