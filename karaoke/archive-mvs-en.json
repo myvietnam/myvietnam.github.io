@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 767,
+  "count": 778,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6137,6 +6137,94 @@
       "singer": "I Had Some Help",
       "title": "Post Malone featuring Morgan Wallen - I Had Some Help (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-post-malone-featuring-morgan-wallen-i-had-some-help/Post%20Malone%20featuring%20Morgan%20Wallen%20-%20I%20Had%20Some%20Help%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-post-malone-ft-21-savage-rockstar",
+      "song": "Post Malone ft. 21 Savage",
+      "singer": "Rockstar",
+      "title": "Post Malone ft. 21 Savage - Rockstar (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-post-malone-ft-21-savage-rockstar/Post%20Malone%20ft.%2021%20Savage%20-%20Rockstar%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-prince-cream",
+      "song": "Prince",
+      "singer": "Cream",
+      "title": "Prince - Cream (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-prince-cream/Prince%20-%20Cream%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-prince-when-doves-cry",
+      "song": "Prince",
+      "singer": "When Doves Cry",
+      "title": "Prince - When Doves Cry (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-prince-when-doves-cry/Prince%20-%20When%20Doves%20Cry%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-procol-harum-a-whiter-shade-of-pale",
+      "song": "Procol Harum",
+      "singer": "A Whiter Shade of Pale",
+      "title": "Procol Harum - A Whiter Shade of Pale (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-procol-harum-a-whiter-shade-of-pale/Procol%20Harum%20-%20A%20Whiter%20Shade%20of%20Pale%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-puff-daddy-feat-faith-evans-112-i-ll-be-missing-you",
+      "song": "Puff Daddy feat. Faith Evans & 112",
+      "singer": "I'll Be Missing You",
+      "title": "Puff Daddy feat. Faith Evans & 112 - I'll Be Missing You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-puff-daddy-feat-faith-evans-112-i-ll-be-missing-you/Puff%20Daddy%20feat.%20Faith%20Evans%20%26%20112%20-%20I%27ll%20Be%20Missing%20You%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-queen-another-one-bites-the-dust",
+      "song": "Queen",
+      "singer": "Another One Bites the Dust",
+      "title": "Queen - Another One Bites the Dust (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-queen-another-one-bites-the-dust/Queen%20-%20Another%20One%20Bites%20the%20Dust%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-queen-bohemian-rhapsody",
+      "song": "Queen",
+      "singer": "Bohemian Rhapsody",
+      "title": "Queen - Bohemian Rhapsody (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-queen-bohemian-rhapsody/Queen%20-%20Bohemian%20Rhapsody%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-queen-david-bowie-under-pressure",
+      "song": "Queen & David Bowie",
+      "singer": "Under Pressure",
+      "title": "Queen & David Bowie - Under Pressure (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-queen-david-bowie-under-pressure/Queen%20%26%20David%20Bowie%20-%20Under%20Pressure%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-queen-don-t-stop-me-now",
+      "song": "Queen",
+      "singer": "Don't Stop Me Now",
+      "title": "Queen - Don't Stop Me Now (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-queen-don-t-stop-me-now/Queen%20-%20Don%27t%20Stop%20Me%20Now%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-queen-killer-queen",
+      "song": "Queen",
+      "singer": "Killer Queen",
+      "title": "Queen - Killer Queen (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-queen-killer-queen/Queen%20-%20Killer%20Queen%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-queen-somebody-to-love",
+      "song": "Queen",
+      "singer": "Somebody to Love",
+      "title": "Queen - Somebody to Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-queen-somebody-to-love/Queen%20-%20Somebody%20to%20Love%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
