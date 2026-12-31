@@ -1,6 +1,51 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "hoang-chau-5-co-cay-cung-biet-buon",
+      "title": "Hoàng Châu Vol.5 Cỏ Cây Cũng Biết Buồn",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-hoang-chau-5-co-cay-cung-biet-buon/track-08.flac"
+        }
+      ],
+      "originalTitle": "Hoàng Châu Vol.5 Cỏ Cây Cũng Biết Buồn"
+    },
+    {
       "id": "lang-thang-minh-tuyet-huy-vu",
       "title": "Lang Thang Minh Tuyết — Huy Vũ",
       "creator": "Various Artists",
