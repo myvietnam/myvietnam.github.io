@@ -1,6 +1,67 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "anh-tho-nguoi-con-gai-song-la",
+      "title": "Anh Thơ; Người con gái sông La",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-anh-tho-nguoi-con-gai-song-la",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-anh-tho-nguoi-con-gai-song-la/track-12.wav"
+        }
+      ],
+      "originalTitle": "Anh Thơ; Người con gái sông La"
+    },
+    {
       "id": "da-khuc-mung-xuan",
       "title": "Dạ Khúc Mừng Xuân",
       "creator": "Various Artists",
