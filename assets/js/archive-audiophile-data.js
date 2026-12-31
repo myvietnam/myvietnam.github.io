@@ -1,6 +1,35 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "x-why-feat-melina-live-is-life-cdm-1997-col-664625-2",
+      "title": "X-Why Feat. Melina — Live Is Life (CDM) 1997 (COL 664625 2)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-x-why-feat-melina-live-is-life-cdm-1997-col-664625-2",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-x-why-feat-melina-live-is-life-cdm-1997-col-664625-2/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-x-why-feat-melina-live-is-life-cdm-1997-col-664625-2/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-x-why-feat-melina-live-is-life-cdm-1997-col-664625-2/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-x-why-feat-melina-live-is-life-cdm-1997-col-664625-2/track-04.flac"
+        }
+      ],
+      "originalTitle": "X-Why Feat. Melina — Live Is Life (CDM) 1997 (COL 664625 2)"
+    },
+    {
       "id": "whitney-houston-my-name-is-not-susan-the-remixes-cdm-1991-ar",
       "title": "Whitney Houston — My Name Is Not Susan (The Remixes) (CDM) 1991 (Arista – 664 659)",
       "creator": "Various Artists",
