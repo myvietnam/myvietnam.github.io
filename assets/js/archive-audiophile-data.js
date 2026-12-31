@@ -1,6 +1,39 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "taboo-i-dream-of-you-tonight-maxi-1995",
+      "title": "Taboo — I Dream Of You Tonight -MAXI-(1995)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-taboo-i-dream-of-you-tonight-maxi-1995/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-taboo-i-dream-of-you-tonight-maxi-1995",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-taboo-i-dream-of-you-tonight-maxi-1995/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-taboo-i-dream-of-you-tonight-maxi-1995/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-taboo-i-dream-of-you-tonight-maxi-1995/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-taboo-i-dream-of-you-tonight-maxi-1995/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-taboo-i-dream-of-you-tonight-maxi-1995/track-05.flac"
+        }
+      ],
+      "originalTitle": "Taboo — I Dream Of You Tonight -MAXI-(1995) -FLAC"
+    },
+    {
       "id": "dance-club-volume-4-2cds",
       "title": "Dance Club Volume 4 (2cds)",
       "creator": "Various Artists",
