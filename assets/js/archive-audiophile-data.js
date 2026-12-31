@@ -1,6 +1,44 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "hola-buen-dia-feliz-navidad-dejo-algo-para-variar-agregar-la",
+      "title": "Hola buen dia feliz navidad dejo algo para variar . agregar la (h) ttps://pixeldrain.com/u/ezsVNGUg",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-hola-buen-dia-feliz-navidad-dejo-algo-para-variar-agregar-la",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-hola-buen-dia-feliz-navidad-dejo-algo-para-variar-agregar-la/track-01.wav"
+        }
+      ],
+      "originalTitle": "Hola buen dia feliz navidad dejo algo para variar . agregar la (h) ttps://pixeldrain.com/u/ezsVNGUg"
+    },
+    {
+      "id": "les-comparto-lo-que-para-mi-fue-el-mejor-mtv-unplugged-bueno",
+      "title": "Les comparto lo que para mi fue el mejor MTv Unplugged, bueno es que está bastante complicado definir porque el grunge en esa época fue lo mejor. NIRVANA",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-les-comparto-lo-que-para-mi-fue-el-mejor-mtv-unplugged-bueno",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-les-comparto-lo-que-para-mi-fue-el-mejor-mtv-unplugged-bueno/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-les-comparto-lo-que-para-mi-fue-el-mejor-mtv-unplugged-bueno/track-02.flac"
+        }
+      ],
+      "originalTitle": "Les comparto lo que para mi fue el mejor MTv Unplugged, bueno es que está bastante complicado definir porque el grunge en esa época fue lo mejor. NIRVANA"
+    },
+    {
       "id": "da-vu-mung-xuan",
       "title": "Dạ Vũ Mừng Xuân",
       "creator": "Various Artists",
