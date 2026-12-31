@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 963,
+  "count": 969,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7564,6 +7564,22 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-ha-nhi-bong-dung-muon-khoc",
+      "song": "Bỗng Dưng Muốn Khóc",
+      "singer": "Hà Nhi",
+      "title": "Bỗng Dưng Muốn Khóc - Hà Nhi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-nhi-bong-dung-muon-khoc/H%C3%A0%20Nhi%20-%20B%E1%BB%97ng%20D%C6%B0ng%20Mu%E1%BB%91n%20Kh%C3%B3c%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-ha-nhi-yeu-anh-nen-vay-thoi",
+      "song": "Yêu Anh Nên Vậy Thôi",
+      "singer": "Hà Nhi",
+      "title": "Yêu Anh Nên Vậy Thôi - Hà Nhi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-nhi-yeu-anh-nen-vay-thoi/H%C3%A0%20Nhi%20-%20Y%C3%AAu%20Anh%20N%C3%AAn%20V%E1%BA%ADy%20Th%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-haisam-anh-ang-ve-nha",
       "song": "Haisam",
       "singer": "Anh Đang Về Nhà",
@@ -7705,6 +7721,38 @@
       "singer": "Cảm Ơn Anh",
       "title": "Hoàng Yến Chibi - Cảm Ơn Anh (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-yen-chibi-cam-on-anh/Ho%C3%A0ng%20Y%E1%BA%BFn%20Chibi%20-%20C%E1%BA%A3m%20%C6%A0n%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-hoang-yen-chibi-em-a-khoc",
+      "song": "Em Đã Khóc",
+      "singer": "Hoàng Yến Chibi",
+      "title": "Em Đã Khóc - Hoàng Yến Chibi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-yen-chibi-em-a-khoc/Ho%C3%A0ng%20Y%E1%BA%BFn%20Chibi%20-%20Em%20%C4%90%C3%A3%20Kh%C3%B3c%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-huynh-tu-en-ay-thoi",
+      "song": "Đến Đây Thôi",
+      "singer": "Huynh Tu",
+      "title": "Đến Đây Thôi - Huynh Tu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huynh-tu-en-ay-thoi/Huynh%20Tu%20-%20%C4%90%E1%BA%BFn%20%C4%90%C3%A2y%20Th%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-huynh-tu-thang-muoi-ba",
+      "song": "Tháng Mười Ba",
+      "singer": "Huynh Tu",
+      "title": "Tháng Mười Ba - Huynh Tu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huynh-tu-thang-muoi-ba/Huynh%20Tu%20-%20Th%C3%A1ng%20M%C6%B0%E1%BB%9Di%20Ba%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-huynh-tu-uong-mot-chieu",
+      "song": "Đường Một Chiều",
+      "singer": "Huynh Tu",
+      "title": "Đường Một Chiều - Huynh Tu (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-huynh-tu-uong-mot-chieu/Huynh%20Tu%20-%20%C4%90%C6%B0%E1%BB%9Dng%20M%E1%BB%99t%20Chi%E1%BB%81u%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
