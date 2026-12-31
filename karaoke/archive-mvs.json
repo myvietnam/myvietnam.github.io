@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 891,
+  "count": 898,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7130,6 +7130,62 @@
       "title": "Wxrdie - Lâu Đài (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-wxrdie-lau-ai/Wxrdie%20-%20L%C3%A2u%20%C4%90%C3%A0i%20%28Karaoke%29.mp4",
       "added": "2026-12-29"
+    },
+    {
+      "id": "vn-karaoke-b500-52hz-rio-ngan-ha",
+      "song": "52Hz; RIO",
+      "singer": "Ngân Hà",
+      "title": "52Hz; RIO - Ngân Hà (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-52hz-rio-ngan-ha/52Hz%3B%20RIO%20-%20Ng%C3%A2n%20H%C3%A0%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-akira-phan-thien-uong-thu-hai",
+      "song": "Akira Phan",
+      "singer": "Thiên Đường Thứ Hai",
+      "title": "Akira Phan - Thiên Đường Thứ Hai (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-akira-phan-thien-uong-thu-hai/Akira%20Phan%20-%20Thi%C3%AAn%20%C4%90%C6%B0%E1%BB%9Dng%20Th%E1%BB%A9%20Hai%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-quan-idol-anh-se-en-ben-em",
+      "song": "Anh Quan Idol",
+      "singer": "Anh Sẽ Đến Bên Em",
+      "title": "Anh Quan Idol - Anh Sẽ Đến Bên Em (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-quan-idol-anh-se-en-ben-em/Anh%20Quan%20Idol%20-%20Anh%20S%E1%BA%BD%20%C4%90%E1%BA%BFn%20B%C3%AAn%20Em%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-quan-idol-nguoi-minh-thuong-khong-thuong-minh",
+      "song": "Anh Quan Idol",
+      "singer": "Người Mình Thương Không Thương Mình",
+      "title": "Anh Quan Idol - Người Mình Thương Không Thương Mình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-quan-idol-nguoi-minh-thuong-khong-thuong-minh/Anh%20Quan%20Idol%20-%20Ng%C6%B0%E1%BB%9Di%20M%C3%ACnh%20Th%C6%B0%C6%A1ng%20Kh%C3%B4ng%20Th%C6%B0%C6%A1ng%20M%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-tu-anh-au-phai-anh-ay",
+      "song": "Anh Tú",
+      "singer": "Anh Đâu Phải Anh Ấy",
+      "title": "Anh Tú - Anh Đâu Phải Anh Ấy (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-tu-anh-au-phai-anh-ay/Anh%20T%C3%BA%20-%20Anh%20%C4%90%C3%A2u%20Ph%E1%BA%A3i%20Anh%20%E1%BA%A4y%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-anh-tu-lan-nay-anh-buong",
+      "song": "Anh Tú",
+      "singer": "Lần Này Anh Buông",
+      "title": "Anh Tú - Lần Này Anh Buông (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-anh-tu-lan-nay-anh-buong/Anh%20T%C3%BA%20-%20L%E1%BA%A7n%20N%C3%A0y%20Anh%20Bu%C3%B4ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-binh-gold-ngao-ngo-het-ngay",
+      "song": "Bình Gold",
+      "singer": "Ngáo Ngơ Hết Ngày",
+      "title": "Bình Gold - Ngáo Ngơ Hết Ngày (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-binh-gold-ngao-ngo-het-ngay/B%C3%ACnh%20Gold%20-%20Ng%C3%A1o%20Ng%C6%A1%20H%E1%BA%BFt%20Ng%C3%A0y%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
     }
   ]
 }

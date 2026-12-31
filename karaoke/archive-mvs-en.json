@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 802,
+  "count": 803,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6417,6 +6417,14 @@
       "singer": "Blurred Lines",
       "title": "Robin Thicke ft. T.I. & Pharrell Williams - Blurred Lines (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-robin-thicke-ft-t-i-pharrell-williams-blurred-lines/Robin%20Thicke%20ft.%20T.I.%20%26%20Pharrell%20Williams%20-%20Blurred%20Lines%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-rod-stewart-da-ya-think-i-m-sexy",
+      "song": "Rod Stewart",
+      "singer": "Da Ya Think I'm Sexy",
+      "title": "Rod Stewart - Da Ya Think I'm Sexy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-rod-stewart-da-ya-think-i-m-sexy/Rod%20Stewart%20-%20Da%20Ya%20Think%20I%27m%20Sexy%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
