@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 969,
+  "count": 977,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7572,11 +7572,35 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-ha-nhi-e-mai-co-nhau",
+      "song": "Hà Nhi",
+      "singer": "Để Mãi Có Nhau",
+      "title": "Hà Nhi - Để Mãi Có Nhau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-nhi-e-mai-co-nhau/H%C3%A0%20Nhi%20-%20%C4%90%E1%BB%83%20M%C3%A3i%20C%C3%B3%20Nhau%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-ha-nhi-yeu-anh-nen-vay-thoi",
       "song": "Yêu Anh Nên Vậy Thôi",
       "singer": "Hà Nhi",
       "title": "Yêu Anh Nên Vậy Thôi - Hà Nhi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-ha-nhi-yeu-anh-nen-vay-thoi/H%C3%A0%20Nhi%20-%20Y%C3%AAu%20Anh%20N%C3%AAn%20V%E1%BA%ADy%20Th%C3%B4i%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-ha-tran-mua-thang-gieng",
+      "song": "Hà Trần",
+      "singer": "Mưa tháng giêng",
+      "title": "Hà Trần - Mưa tháng giêng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-tran-mua-thang-gieng/H%C3%A0%20Tr%E1%BA%A7n%20-%20M%C6%B0a%20th%C3%A1ng%20gi%C3%AAng%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-ha-tran-mua-xuan-goi",
+      "song": "Hà Trần",
+      "singer": "Mùa Xuân Gọi",
+      "title": "Hà Trần - Mùa Xuân Gọi (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-ha-tran-mua-xuan-goi/H%C3%A0%20Tr%E1%BA%A7n%20-%20M%C3%B9a%20Xu%C3%A2n%20G%E1%BB%8Di%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     },
     {
@@ -7729,6 +7753,46 @@
       "singer": "Hoàng Yến Chibi",
       "title": "Em Đã Khóc - Hoàng Yến Chibi (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-hoang-yen-chibi-em-a-khoc/Ho%C3%A0ng%20Y%E1%BA%BFn%20Chibi%20-%20Em%20%C4%90%C3%A3%20Kh%C3%B3c%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-truc-ben-goi-mong",
+      "song": "Hồng Trúc",
+      "singer": "Bên Gối Mộng",
+      "title": "Hồng Trúc - Bên Gối Mộng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-truc-ben-goi-mong/H%E1%BB%93ng%20Tr%C3%BAc%20-%20B%C3%AAn%20G%E1%BB%91i%20M%E1%BB%99ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-truc-mot-thuo-yeu-anh",
+      "song": "Hồng Trúc",
+      "singer": "Một Thuở Yêu Anh",
+      "title": "Hồng Trúc - Một Thuở Yêu Anh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-truc-mot-thuo-yeu-anh/H%E1%BB%93ng%20Tr%C3%BAc%20-%20M%E1%BB%99t%20Thu%E1%BB%9F%20Y%C3%AAu%20Anh%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-truc-mua-ong-binh-si",
+      "song": "Hồng Trúc",
+      "singer": "Mùa Đông Binh Sĩ",
+      "title": "Hồng Trúc - Mùa Đông Binh Sĩ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-truc-mua-ong-binh-si/H%E1%BB%93ng%20Tr%C3%BAc%20-%20M%C3%B9a%20%C4%90%C3%B4ng%20Binh%20S%C4%A9%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-truc-mua-ong-xu-hue",
+      "song": "Hồng Trúc",
+      "singer": "Mùa Đông Xứ Huế",
+      "title": "Hồng Trúc - Mùa Đông Xứ Huế (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-truc-mua-ong-xu-hue/H%E1%BB%93ng%20Tr%C3%BAc%20-%20M%C3%B9a%20%C4%90%C3%B4ng%20X%E1%BB%A9%20Hu%E1%BA%BF%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-hong-truc-xuan-ve-tren-at-me",
+      "song": "Hồng Trúc",
+      "singer": "Xuân Về Trên Đất Mẹ",
+      "title": "Hồng Trúc - Xuân Về Trên Đất Mẹ (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-hong-truc-xuan-ve-tren-at-me/H%E1%BB%93ng%20Tr%C3%BAc%20-%20Xu%C3%A2n%20V%E1%BB%81%20Tr%C3%AAn%20%C4%90%E1%BA%A5t%20M%E1%BA%B9%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     },
     {
