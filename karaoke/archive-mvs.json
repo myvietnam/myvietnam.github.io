@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 916,
+  "count": 923,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7284,6 +7284,14 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-cao-thai-son-ang-cay",
+      "song": "Cao Thai Son",
+      "singer": "Đắng Cay",
+      "title": "Cao Thai Son - Đắng Cay (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cao-thai-son-ang-cay/Cao%20Thai%20Son%20-%20%C4%90%E1%BA%AFng%20Cay%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-cao-thai-son-anh-se-khong-niu-keo",
       "song": "Cao Thai Son",
       "singer": "Anh Sẽ Không Níu Kéo",
@@ -7324,11 +7332,59 @@
       "added": "2026-12-31"
     },
     {
+      "id": "vn-karaoke-b500-cece-truong-tu-minh-lam-minh-au",
+      "song": "CeCe Trương",
+      "singer": "Tự Mình Làm Mình Đau",
+      "title": "CeCe Trương - Tự Mình Làm Mình Đau (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cece-truong-tu-minh-lam-minh-au/CeCe%20Tr%C6%B0%C6%A1ng%20-%20T%E1%BB%B1%20M%C3%ACnh%20L%C3%A0m%20M%C3%ACnh%20%C4%90au%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-changg-sai-gon-au-co-lanh",
+      "song": "Changg",
+      "singer": "Sài Gòn Đâu Có Lạnh",
+      "title": "Changg - Sài Gòn Đâu Có Lạnh (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-changg-sai-gon-au-co-lanh/Changg%20-%20S%C3%A0i%20G%C3%B2n%20%C4%90%C3%A2u%20C%C3%B3%20L%E1%BA%A1nh%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "vn-karaoke-b500-congb-bai-hat-nay-danh-rieng-cho-minh-em",
       "song": "CONGB",
       "singer": "bài hát này dành riêng cho mình em",
       "title": "CONGB - bài hát này dành riêng cho mình em (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-congb-bai-hat-nay-danh-rieng-cho-minh-em/CONGB%20-%20b%C3%A0i%20h%C3%A1t%20n%C3%A0y%20d%C3%A0nh%20ri%C3%AAng%20cho%20m%C3%ACnh%20em%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-cu-cai-ngay-xua-co-mot-chuyen-tinh",
+      "song": "Củ Cải",
+      "singer": "Ngày Xưa Có Một Chuyện Tình",
+      "title": "Củ Cải - Ngày Xưa Có Một Chuyện Tình (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-cu-cai-ngay-xua-co-mot-chuyen-tinh/C%E1%BB%A7%20C%E1%BA%A3i%20-%20Ng%C3%A0y%20X%C6%B0a%20C%C3%B3%20M%E1%BB%99t%20Chuy%E1%BB%87n%20T%C3%ACnh%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-datkaa-ha-con-vuong-nang",
+      "song": "DatKaa",
+      "singer": "Hạ Còn Vương Nắng",
+      "title": "DatKaa - Hạ Còn Vương Nắng (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-datkaa-ha-con-vuong-nang/DatKaa%20-%20H%E1%BA%A1%20C%C3%B2n%20V%C6%B0%C6%A1ng%20N%E1%BA%AFng%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-datkaa-nguoi-co-thuong",
+      "song": "DatKaa",
+      "singer": "Người Có Thương",
+      "title": "DatKaa - Người Có Thương (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-datkaa-nguoi-co-thuong/DatKaa%20-%20Ng%C6%B0%E1%BB%9Di%20C%C3%B3%20Th%C6%B0%C6%A1ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-datmaniac-inh-nui-tuyet-cua-nuoi-tiec",
+      "song": "Datmaniac",
+      "singer": "Đỉnh Núi Tuyết Của Nuối Tiếc",
+      "title": "Datmaniac - Đỉnh Núi Tuyết Của Nuối Tiếc (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-datmaniac-inh-nui-tuyet-cua-nuoi-tiec/Datmaniac%20-%20%C4%90%E1%BB%89nh%20N%C3%BAi%20Tuy%E1%BA%BFt%20C%E1%BB%A7a%20Nu%E1%BB%91i%20Ti%E1%BA%BFc%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
