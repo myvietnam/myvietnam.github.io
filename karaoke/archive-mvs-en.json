@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 793,
+  "count": 802,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6332,6 +6332,14 @@
       "added": "2026-12-31"
     },
     {
+      "id": "en-karaoke-red-hot-chili-peppers-under-the-bridge",
+      "song": "Red Hot Chili Peppers",
+      "singer": "Under the Bridge",
+      "title": "Red Hot Chili Peppers - Under the Bridge (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-red-hot-chili-peppers-under-the-bridge/Red%20Hot%20Chili%20Peppers%20-%20Under%20the%20Bridge%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
       "id": "en-karaoke-richard-marx-right-here-waiting",
       "song": "Richard Marx",
       "singer": "Right Here Waiting",
@@ -6345,6 +6353,70 @@
       "singer": "Jessie's Girl",
       "title": "Rick Springfield - Jessie's Girl (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-rick-springfield-jessie-s-girl/Rick%20Springfield%20-%20Jessie%27s%20Girl%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-ricky-martin-livin-la-vida-loca",
+      "song": "Ricky Martin",
+      "singer": "Livin' la Vida Loca",
+      "title": "Ricky Martin - Livin' la Vida Loca (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ricky-martin-livin-la-vida-loca/Ricky%20Martin%20-%20Livin%27%20la%20Vida%20Loca%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-rihanna-disturbia",
+      "song": "Rihanna",
+      "singer": "Disturbia",
+      "title": "Rihanna - Disturbia (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-rihanna-disturbia/Rihanna%20-%20Disturbia%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-rihanna-featuring-jay-z-umbrella",
+      "song": "Rihanna featuring Jay-Z",
+      "singer": "Umbrella",
+      "title": "Rihanna featuring Jay-Z - Umbrella (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-rihanna-featuring-jay-z-umbrella/Rihanna%20featuring%20Jay-Z%20-%20Umbrella%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-rihanna-ft-calvin-harris-we-found-love",
+      "song": "Rihanna ft. Calvin Harris",
+      "singer": "We Found Love",
+      "title": "Rihanna ft. Calvin Harris - We Found Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-rihanna-ft-calvin-harris-we-found-love/Rihanna%20ft.%20Calvin%20Harris%20-%20We%20Found%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-robert-palmer-addicted-to-love",
+      "song": "Robert Palmer",
+      "singer": "Addicted to Love",
+      "title": "Robert Palmer - Addicted to Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-robert-palmer-addicted-to-love/Robert%20Palmer%20-%20Addicted%20to%20Love%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-roberta-flack-killing-me-softly-with-his-song",
+      "song": "Roberta Flack",
+      "singer": "Killing Me Softly with His Song",
+      "title": "Roberta Flack - Killing Me Softly with His Song (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-roberta-flack-killing-me-softly-with-his-song/Roberta%20Flack%20-%20Killing%20Me%20Softly%20with%20His%20Song%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-roberta-flack-the-first-time-ever-i-saw-your-face",
+      "song": "Roberta Flack",
+      "singer": "The First Time Ever I Saw Your Face",
+      "title": "Roberta Flack - The First Time Ever I Saw Your Face (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-roberta-flack-the-first-time-ever-i-saw-your-face/Roberta%20Flack%20-%20The%20First%20Time%20Ever%20I%20Saw%20Your%20Face%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-robin-thicke-ft-t-i-pharrell-williams-blurred-lines",
+      "song": "Robin Thicke ft. T.I. & Pharrell Williams",
+      "singer": "Blurred Lines",
+      "title": "Robin Thicke ft. T.I. & Pharrell Williams - Blurred Lines (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-robin-thicke-ft-t-i-pharrell-williams-blurred-lines/Robin%20Thicke%20ft.%20T.I.%20%26%20Pharrell%20Williams%20-%20Blurred%20Lines%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     }
   ]
