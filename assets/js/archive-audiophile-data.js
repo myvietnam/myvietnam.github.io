@@ -1,6 +1,155 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "dance-club-volume-4-2cds",
+      "title": "Dance Club Volume 4 (2cds)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-dance-club-volume-4-2cds",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-14.flac"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-15.flac"
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-16.flac"
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-17.flac"
+        },
+        {
+          "title": "Track 18",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-18.flac"
+        },
+        {
+          "title": "Track 19",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-19.flac"
+        },
+        {
+          "title": "Track 20",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-20.flac"
+        },
+        {
+          "title": "Track 21",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-21.flac"
+        },
+        {
+          "title": "Track 22",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-22.flac"
+        },
+        {
+          "title": "Track 23",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-23.flac"
+        },
+        {
+          "title": "Track 24",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-24.flac"
+        },
+        {
+          "title": "Track 25",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-25.flac"
+        },
+        {
+          "title": "Track 26",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-26.flac"
+        },
+        {
+          "title": "Track 27",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-27.flac"
+        },
+        {
+          "title": "Track 28",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-28.flac"
+        },
+        {
+          "title": "Track 29",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-29.flac"
+        },
+        {
+          "title": "Track 30",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-30.flac"
+        },
+        {
+          "title": "Track 31",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-31.flac"
+        },
+        {
+          "title": "Track 32",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-32.flac"
+        },
+        {
+          "title": "Track 33",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-33.flac"
+        },
+        {
+          "title": "Track 34",
+          "src": "https://archive.org/download/vn-audiophile-dance-club-volume-4-2cds/track-34.flac"
+        }
+      ],
+      "originalTitle": "Dance Club Volume 4 (2cds)"
+    },
+    {
       "id": "ice-mc-it-s-a-rainy-day-the-christmas-remix-maxi-1994",
       "title": "Ice Mc — It's A Rainy Day (The Christmas Remix) -MAXI-(1994)",
       "creator": "Various Artists",
