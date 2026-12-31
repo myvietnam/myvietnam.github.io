@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-wb-*, vn-karaoke-b500-*, karaoke-tre-em-* and vn-karaoke-maya-*",
-  "count": 996,
+  "count": 998,
   "items": [
     {
       "id": "vn-karaoke-b500-can-nha-ngoai-o-dan-nguyen",
@@ -7953,6 +7953,22 @@
       "singer": "Đoạn Đường Sao Băng",
       "title": "Kha - Đoạn Đường Sao Băng (Karaoke)",
       "mp4": "https://archive.org/download/vn-karaoke-b500-kha-oan-uong-sao-bang/Kha%20-%20%C4%90o%E1%BA%A1n%20%C4%90%C6%B0%E1%BB%9Dng%20Sao%20B%C4%83ng%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-khanh-linh-em-khong-thuoc-ve-noi-ay",
+      "song": "Khánh Linh",
+      "singer": "Em Không Thuộc Về Nơi Đây",
+      "title": "Khánh Linh - Em Không Thuộc Về Nơi Đây (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-khanh-linh-em-khong-thuoc-ve-noi-ay/Kh%C3%A1nh%20Linh%20-%20Em%20Kh%C3%B4ng%20Thu%E1%BB%99c%20V%E1%BB%81%20N%C6%A1i%20%C4%90%C3%A2y%20%28Karaoke%29.mp4",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "vn-karaoke-b500-khiem-en-au-hay-en-o",
+      "song": "Khiem",
+      "singer": "Đến Đâu, Hay Đến Đó",
+      "title": "Khiem - Đến Đâu, Hay Đến Đó (Karaoke)",
+      "mp4": "https://archive.org/download/vn-karaoke-b500-khiem-en-au-hay-en-o/Khiem%20-%20%C4%90%E1%BA%BFn%20%C4%90%C3%A2u%2C%20Hay%20%C4%90%E1%BA%BFn%20%C4%90%C3%B3%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
     },
     {
