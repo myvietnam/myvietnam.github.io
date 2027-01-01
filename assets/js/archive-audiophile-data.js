@@ -1,6 +1,23 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "jazz-blues-classical-folk-world-country-hay-minh-up-gui-cac",
+      "title": "Various Artists – The Best of Linn Records (2004)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-blues-classical-folk-world-country-hay-minh-up-gui-cac/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-blues-classical-folk-world-country-hay-minh-up-gui-cac",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-blues-classical-folk-world-country-hay-minh-up-gui-cac/track-01.wav"
+        }
+      ],
+      "originalTitle": "Album Jazz, Blues, Classical, Folk, World, Country...HAY**..., mình Up gửi các bạn **nghe...ấm êm..đêm đông...: VA - The Best of Linn Records (2004). File Zip"
+    },
+    {
       "id": "jazz-vocal-hay-5-sao-minh-up-gui-cac-ban-nghe-me-say-thoi-er",
       "title": "Ernestine Anderson - Live from Concord to London (1978)",
       "creator": "Various Artists",
