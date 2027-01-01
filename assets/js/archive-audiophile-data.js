@@ -1,6 +1,84 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "jazz-vocal-hay-5-sao-minh-up-gui-cac-ban-nghe-me-say-thoi-er",
+      "title": "Ernestine Anderson - Live from Concord to London (1978)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-5-sao-minh-up-gui-cac-ban-nghe-me-say-thoi-er/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-vocal-hay-5-sao-minh-up-gui-cac-ban-nghe-me-say-thoi-er",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-5-sao-minh-up-gui-cac-ban-nghe-me-say-thoi-er/track-01.flac"
+        }
+      ],
+      "originalTitle": "Album Jazz, Vocal...HAY...5 sao**, mình UP gửi các bạn **nghe...mê say thôi...: Ernestine Anderson - Live from Concord to London (1978). File Zip và Extract"
+    },
+    {
+      "id": "jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t",
+      "title": "Claire Martin - The Waiting Game (1992)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-jazz-vocal-hay-nhe-nhang-minh-up-gui-cac-ban-nghe-diu-dang-t/track-12.flac"
+        }
+      ],
+      "originalTitle": "Album Jazz, Vocal....HAY...nhẹ nhàng**, mình Up gửi các bạn **nghe...dịu dàng thôi...: Claire Martin - The Waiting Game (1992) [Linn Records]. File Zip và"
+    },
+    {
       "id": "dance-2-trance-power-of-american-natives-2009-web-armada-dig",
       "title": "Dance 2 Trance — Power Of American Natives 2009 (WEB) (Armada Digital - ARDI1081). Netherlands (2009)",
       "creator": "Various Artists",
