@@ -1,6 +1,185 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "funky-connection-1998-funky-idea-ma-quale-idea-cdm-mx",
+      "title": "Funky Connection — 1998 - Funky Idea (Ma Quale Idea) (CDM - MX)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-funky-connection-1998-funky-idea-ma-quale-idea-cdm-mx/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-funky-connection-1998-funky-idea-ma-quale-idea-cdm-mx",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-funky-connection-1998-funky-idea-ma-quale-idea-cdm-mx/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-funky-connection-1998-funky-idea-ma-quale-idea-cdm-mx/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-funky-connection-1998-funky-idea-ma-quale-idea-cdm-mx/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-funky-connection-1998-funky-idea-ma-quale-idea-cdm-mx/track-04.flac"
+        }
+      ],
+      "originalTitle": "Funky Connection — 1998 - Funky Idea (Ma Quale Idea) (CDM - MX) **"
+    },
+    {
+      "id": "groove-theory",
+      "title": "Groove Theory",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-groove-theory/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-groove-theory",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-12.wav"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-13.wav"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-groove-theory/track-14.wav"
+        }
+      ],
+      "originalTitle": "Groove Theory...***"
+    },
+    {
+      "id": "various-dance-mix-usa",
+      "title": "Various — Dance Mix USA",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-various-dance-mix-usa",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-12.wav"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-13.wav"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-14.wav"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-15.wav"
+        },
+        {
+          "title": "Track 16",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-16.wav"
+        },
+        {
+          "title": "Track 17",
+          "src": "https://archive.org/download/vn-audiophile-various-dance-mix-usa/track-17.wav"
+        }
+      ],
+      "originalTitle": "Various — Dance Mix USA...***"
+    },
+    {
       "id": "amya-got-to-believe-cds-oval-7243-8-71044-2-6-dance-factory",
       "title": "Amya — Got To Believe (CDS) (Oval - 7243 8 71044 2 6, Dance Factory - 8 71044 2). ItalY (1996)",
       "creator": "Various Artists",
