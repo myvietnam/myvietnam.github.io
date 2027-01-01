@@ -1,6 +1,84 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "https-mega-nz-file-y6yexzqazltvatj-qyeu7ip0twffsqxuyblngtur7",
+      "title": "https://mega.nz/file/y6YEXZqAZltvATj-qYeU7IP0TwFfSqxuYBLngtur7iy6RQBKsgM",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-https-mega-nz-file-y6yexzqazltvatj-qyeu7ip0twffsqxuyblngtur7/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-https-mega-nz-file-y6yexzqazltvatj-qyeu7ip0twffsqxuyblngtur7",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-https-mega-nz-file-y6yexzqazltvatj-qyeu7ip0twffsqxuyblngtur7/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-https-mega-nz-file-y6yexzqazltvatj-qyeu7ip0twffsqxuyblngtur7/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-https-mega-nz-file-y6yexzqazltvatj-qyeu7ip0twffsqxuyblngtur7/track-03.flac"
+        }
+      ],
+      "originalTitle": "https://mega.nz/file/y6YEXZqAZltvATj-qYeU7IP0TwFfSqxuYBLngtur7iy6RQBKsgM"
+    },
+    {
+      "id": "glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu",
+      "title": "Glass Houses , año 1980 ,Billie Joel en uno de sus mejores álbumes de estudio, Hires Max, de mi colección privada , que lo disfruten, la h ya saben donde va",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-glass-houses-ano-1980-billie-joel-en-uno-de-sus-mejores-albu/track-10.flac"
+        }
+      ],
+      "originalTitle": "Glass Houses , año 1980 ,Billie Joel en uno de sus mejores álbumes de estudio, Hires Max, de mi colección privada , que lo disfruten, la h ya saben donde va"
+    },
+    {
       "id": "taboo-i-dream-of-you-tonight-maxi-1995",
       "title": "Taboo — I Dream Of You Tonight -MAXI-(1995)",
       "creator": "Various Artists",
