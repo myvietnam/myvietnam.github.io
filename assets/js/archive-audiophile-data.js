@@ -1,6 +1,80 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "dance-2-trance-power-of-american-natives-2009-web-armada-dig",
+      "title": "Dance 2 Trance — Power Of American Natives 2009 (WEB) (Armada Digital - ARDI1081). Netherlands (2009)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-power-of-american-natives-2009-web-armada-dig/track-09.flac"
+        }
+      ],
+      "originalTitle": "Dance 2 Trance — Power Of American Natives 2009 (WEB) (Armada Digital - ARDI1081). Netherlands (2009)"
+    },
+    {
+      "id": "dance-2-trance-take-a-free-fall-remixes-cdm-blow-up-int-825",
+      "title": "Dance 2 Trance — Take A Free Fall (Remixes) (CDM) (Blow Up - INT 825.616, Intercord - INT 825.616). Germany (1993)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-dance-2-trance-take-a-free-fall-remixes-cdm-blow-up-int-825/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-dance-2-trance-take-a-free-fall-remixes-cdm-blow-up-int-825",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-take-a-free-fall-remixes-cdm-blow-up-int-825/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-take-a-free-fall-remixes-cdm-blow-up-int-825/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-dance-2-trance-take-a-free-fall-remixes-cdm-blow-up-int-825/track-03.flac"
+        }
+      ],
+      "originalTitle": "Dance 2 Trance — Take A Free Fall (Remixes) (CDM) (Blow Up - INT 825.616, Intercord - INT 825.616). Germany (1993)"
+    },
+    {
       "id": "nance-big-brother-is-watching-you-cdm-polydor-575-387-2-neth",
       "title": "Nance — Big Brother Is Watching You (CDM) (Polydor - 575 387-2). Netherlands (1996)",
       "creator": "Various Artists",
