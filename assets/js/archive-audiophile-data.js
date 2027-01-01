@@ -1,6 +1,72 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "nance-big-brother-is-watching-you-cdm-polydor-575-387-2-neth",
+      "title": "Nance — Big Brother Is Watching You (CDM) (Polydor - 575 387-2). Netherlands (1996)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nance-big-brother-is-watching-you-cdm-polydor-575-387-2-neth/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nance-big-brother-is-watching-you-cdm-polydor-575-387-2-neth",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nance-big-brother-is-watching-you-cdm-polydor-575-387-2-neth/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nance-big-brother-is-watching-you-cdm-polydor-575-387-2-neth/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nance-big-brother-is-watching-you-cdm-polydor-575-387-2-neth/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nance-big-brother-is-watching-you-cdm-polydor-575-387-2-neth/track-04.flac"
+        }
+      ],
+      "originalTitle": "Nance — Big Brother Is Watching You (CDM) (Polydor - 575 387-2). Netherlands (1996)"
+    },
+    {
+      "id": "nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996",
+      "title": "Nance — Kiss It! (CDM) (Polydor - 573 089-2). Netherlands (1996)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-nance-kiss-it-cdm-polydor-573-089-2-netherlands-1996/track-06.flac"
+        }
+      ],
+      "originalTitle": "Nance — Kiss It! (CDM) (Polydor - 573 089-2). Netherlands (1996)"
+    },
+    {
       "id": "security-2-i-can-make-you-dance",
       "title": "Security (2) — I Can Make You Dance",
       "creator": "Various Artists",
