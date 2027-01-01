@@ -1,6 +1,35 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "security-2-i-can-make-you-dance",
+      "title": "Security (2) — I Can Make You Dance",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-security-2-i-can-make-you-dance/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-security-2-i-can-make-you-dance",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-security-2-i-can-make-you-dance/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-security-2-i-can-make-you-dance/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-security-2-i-can-make-you-dance/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-security-2-i-can-make-you-dance/track-04.flac"
+        }
+      ],
+      "originalTitle": "Security (2) — I Can Make You Dance"
+    },
+    {
       "id": "the-sign-i-like-chopin-cdm-nova-nova-010-20-austria-1997",
       "title": "The Sign — I Like Chopin (CDM) (Nova - NOVA 010-20). Austria (1997)",
       "creator": "Various Artists",
