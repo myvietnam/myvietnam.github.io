@@ -1,6 +1,35 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "the-sign-i-like-chopin-cdm-nova-nova-010-20-austria-1997",
+      "title": "The Sign — I Like Chopin (CDM) (Nova - NOVA 010-20). Austria (1997)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "classical",
+      "cover": "https://archive.org/download/vn-audiophile-the-sign-i-like-chopin-cdm-nova-nova-010-20-austria-1997/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-the-sign-i-like-chopin-cdm-nova-nova-010-20-austria-1997",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-the-sign-i-like-chopin-cdm-nova-nova-010-20-austria-1997/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-the-sign-i-like-chopin-cdm-nova-nova-010-20-austria-1997/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-the-sign-i-like-chopin-cdm-nova-nova-010-20-austria-1997/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-the-sign-i-like-chopin-cdm-nova-nova-010-20-austria-1997/track-04.flac"
+        }
+      ],
+      "originalTitle": "The Sign — I Like Chopin (CDM) (Nova - NOVA 010-20). Austria (1997)"
+    },
+    {
       "id": "funky-connection-1998-funky-idea-ma-quale-idea-cdm-mx",
       "title": "Funky Connection — 1998 - Funky Idea (Ma Quale Idea) (CDM - MX)",
       "creator": "Various Artists",
