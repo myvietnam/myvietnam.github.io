@@ -1,6 +1,157 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "bass-bumpers-feat-e-mello-felicia-the-music-s-got-me-cdm-tou",
+      "title": "Bass Bumpers Feat. E. Mello & Felicia — The Music's Got Me! (CDM) (Touch Of Gold - 190 223.2). France (1992)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-bass-bumpers-feat-e-mello-felicia-the-music-s-got-me-cdm-tou/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-bass-bumpers-feat-e-mello-felicia-the-music-s-got-me-cdm-tou",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-bass-bumpers-feat-e-mello-felicia-the-music-s-got-me-cdm-tou/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-bass-bumpers-feat-e-mello-felicia-the-music-s-got-me-cdm-tou/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-bass-bumpers-feat-e-mello-felicia-the-music-s-got-me-cdm-tou/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-bass-bumpers-feat-e-mello-felicia-the-music-s-got-me-cdm-tou/track-04.flac"
+        }
+      ],
+      "originalTitle": "Bass Bumpers Feat. E. Mello & Felicia — The Music's Got Me! (CDM) (Touch Of Gold - 190 223.2). France (1992)"
+    },
+    {
+      "id": "art-of-noise-moments-in-love",
+      "title": "Art Of Noise — Moments In Love",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-art-of-noise-moments-in-love",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-art-of-noise-moments-in-love/track-11.flac"
+        }
+      ],
+      "originalTitle": "Art Of Noise — Moments In Love...*"
+    },
+    {
+      "id": "buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso",
+      "title": "Buenos días, tardes, noches, les comparto un par de CD's que pasó a ser de mi colección por regalo de un amigo, justo para estas fechas",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-10.wav"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-11.wav"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-12.wav"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-buenos-dias-tardes-noches-les-comparto-un-par-de-s-que-paso/track-13.wav"
+        }
+      ],
+      "originalTitle": "Buenos días, tardes, noches, les comparto un par de CD's que pasó a ser de mi colección por regalo de un amigo, justo para estas fechas"
+    },
+    {
       "id": "https-mega-nz-file-y6yexzqazltvatj-qyeu7ip0twffsqxuyblngtur7",
       "title": "https://mega.nz/file/y6YEXZqAZltvATj-qYeU7IP0TwFfSqxuYBLngtur7iy6RQBKsgM",
       "creator": "Various Artists",
