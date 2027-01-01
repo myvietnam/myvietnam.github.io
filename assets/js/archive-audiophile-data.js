@@ -1,6 +1,55 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai",
+      "title": "Có thể ít người biết về V.Music, nhưng đối với mình thì 2 bài Vẫn đợi em về, Nơi đó có tình yêu đến giờ nghe lại vẫn cảm thấy thật hoài niệm",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai/track-09.flac"
+        }
+      ],
+      "originalTitle": "Có thể ít người biết về V.Music, nhưng đối với mình thì 2 bài Vẫn đợi em về, Nơi đó có tình yêu đến giờ nghe lại vẫn cảm thấy thật hoài niệm."
+    },
+    {
       "id": "jazz-blues-classical-folk-world-country-hay-minh-up-gui-cac",
       "title": "Various Artists – The Best of Linn Records (2004)",
       "creator": "Various Artists",
