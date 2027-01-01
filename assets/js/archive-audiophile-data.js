@@ -1,6 +1,57 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "pop-rock-blues-folk-world-country-hay-audiophile-minh-up-gui",
+      "title": "Various Artists – In-Akustik Reference Sound Edition",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-pop-rock-blues-folk-world-country-hay-audiophile-minh-up-gui/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-pop-rock-blues-folk-world-country-hay-audiophile-minh-up-gui",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-pop-rock-blues-folk-world-country-hay-audiophile-minh-up-gui/track-01.flac"
+        }
+      ],
+      "originalTitle": "Album Pop, Rock, Blues, Folk, World, Country....HAY, Audiophile**, mình Up gửi các bạn **nghe...Men...mê...say...: VA - In-Akustik Reference Sound Edition -"
+    },
+    {
+      "id": "jazz-classical-hay-audiophile-minh-up-gui-cac-ban-nghe-mai-m",
+      "title": "Various Artists – Linn Records - Super Audio Sound Collection Vol. 4 (2010)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-jazz-classical-hay-audiophile-minh-up-gui-cac-ban-nghe-mai-m/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-jazz-classical-hay-audiophile-minh-up-gui-cac-ban-nghe-mai-m",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-jazz-classical-hay-audiophile-minh-up-gui-cac-ban-nghe-mai-m/track-01.flac"
+        }
+      ],
+      "originalTitle": "Album Jazz, Classical....HAY, Audiophile**, mình Up gửi các bạn **nghe...mải mê....: VA - Linn Records - Super Audio Sound Collection Vol. 4 (2010). File Zip"
+    },
+    {
+      "id": "don-giang-sinh-voi-nhung-giong-ca-nu-thanh-thot",
+      "title": "Đón Giáng sinh với những giọng ca Nữ thánh thót",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "",
+      "item": "https://archive.org/details/vn-audiophile-don-giang-sinh-voi-nhung-giong-ca-nu-thanh-thot",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-don-giang-sinh-voi-nhung-giong-ca-nu-thanh-thot/track-01.wav"
+        }
+      ],
+      "originalTitle": "Đón Giáng sinh với những giọng ca Nữ thánh thót"
+    },
+    {
       "id": "co-the-it-nguoi-biet-ve-v-music-nhung-doi-voi-minh-thi-2-bai",
       "title": "Có thể ít người biết về V.Music, nhưng đối với mình thì 2 bài Vẫn đợi em về, Nơi đó có tình yêu đến giờ nghe lại vẫn cảm thấy thật hoài niệm",
       "creator": "Various Artists",
