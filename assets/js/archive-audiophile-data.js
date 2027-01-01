@@ -1,6 +1,35 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "amya-got-to-believe-cds-oval-7243-8-71044-2-6-dance-factory",
+      "title": "Amya — Got To Believe (CDS) (Oval - 7243 8 71044 2 6, Dance Factory - 8 71044 2). ItalY (1996)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-amya-got-to-believe-cds-oval-7243-8-71044-2-6-dance-factory/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-amya-got-to-believe-cds-oval-7243-8-71044-2-6-dance-factory",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-amya-got-to-believe-cds-oval-7243-8-71044-2-6-dance-factory/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-amya-got-to-believe-cds-oval-7243-8-71044-2-6-dance-factory/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-amya-got-to-believe-cds-oval-7243-8-71044-2-6-dance-factory/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-amya-got-to-believe-cds-oval-7243-8-71044-2-6-dance-factory/track-04.flac"
+        }
+      ],
+      "originalTitle": "Amya — Got To Believe (CDS) (Oval - 7243 8 71044 2 6, Dance Factory - 8 71044 2). ItalY (1996)"
+    },
+    {
       "id": "bass-bumpers-feat-e-mello-felicia-the-music-s-got-me-cdm-tou",
       "title": "Bass Bumpers Feat. E. Mello & Felicia — The Music's Got Me! (CDM) (Touch Of Gold - 190 223.2). France (1992)",
       "creator": "Various Artists",
