@@ -1,6 +1,23 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "classic-rock-pop-rock-hay-minh-up-gui-cac-ban-nghe-mai-me-va",
+      "title": "Rod Stewart - The Very Best Of (1998)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-classic-rock-pop-rock-hay-minh-up-gui-cac-ban-nghe-mai-me-va/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-classic-rock-pop-rock-hay-minh-up-gui-cac-ban-nghe-mai-me-va",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-classic-rock-pop-rock-hay-minh-up-gui-cac-ban-nghe-mai-me-va/track-01.flac"
+        }
+      ],
+      "originalTitle": "Album Classic Rock, Pop Rock...HAY,** mình Up gửi các bạn **nghe...mải mê và....nhớ 1 thời...say....: Rod Stewart - The Very Best Of (1998). File Zip và"
+    },
+    {
       "id": "pop-rock-blues-folk-world-country-hay-audiophile-minh-up-gui",
       "title": "Various Artists – In-Akustik Reference Sound Edition",
       "creator": "Various Artists",
