@@ -1,6 +1,59 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc",
+      "title": "với các bác một Album khá hay của Trường Vũ, Viết từ KBC:",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "vietnam-1975",
+      "cover": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-03.wav"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-04.wav"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-05.wav"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-06.wav"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-07.wav"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-08.wav"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-09.wav"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc/track-10.wav"
+        }
+      ],
+      "originalTitle": "Chia sẻ với các bác một Album khá hay của Trường Vũ, Viết từ KBC:"
+    },
+    {
       "id": "classic-rock-pop-rock-hay-minh-up-gui-cac-ban-nghe-mai-me-va",
       "title": "Rod Stewart - The Very Best Of (1998)",
       "creator": "Various Artists",
