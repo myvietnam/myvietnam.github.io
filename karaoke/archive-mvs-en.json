@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-02",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 866,
+  "count": 895,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6540,6 +6540,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-dusty-springfield-son-of-a-preacher-man",
+      "song": "Dusty Springfield",
+      "singer": "Son of a Preacher Man",
+      "title": "Dusty Springfield - Son of a Preacher Man (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dusty-springfield-son-of-a-preacher-man/Dusty%20Springfield%20-%20Son%20of%20a%20Preacher%20Man%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-ed-sheeran-the-a-team",
       "song": "Ed Sheeran",
       "singer": "The A Team",
@@ -6553,6 +6561,22 @@
       "singer": "Cold Heart (Pnau Remix)",
       "title": "Elton John and Dua Lipa - Cold Heart (Pnau Remix) (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-elton-john-and-dua-lipa-cold-heart-pnau-remix/Elton%20John%20and%20Dua%20Lipa%20-%20Cold%20Heart%20%28Pnau%20Remix%29%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-elvis-presley-burning-love",
+      "song": "Elvis Presley",
+      "singer": "Burning Love",
+      "title": "Elvis Presley - Burning Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elvis-presley-burning-love/Elvis%20Presley%20-%20Burning%20Love%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-elvis-presley-suspicious-minds",
+      "song": "Elvis Presley",
+      "singer": "Suspicious Minds",
+      "title": "Elvis Presley - Suspicious Minds (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elvis-presley-suspicious-minds/Elvis%20Presley%20-%20Suspicious%20Minds%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6700,6 +6724,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-lizzo-about-damn-time",
+      "song": "Lizzo",
+      "singer": "About Damn Time",
+      "title": "Lizzo - About Damn Time (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lizzo-about-damn-time/Lizzo%20-%20About%20Damn%20Time%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-lukas-graham-7-years",
       "song": "Lukas Graham",
       "singer": "7 Years",
@@ -6780,6 +6812,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-pinkpantheress-ice-spice-boy-s-a-liar-pt-2",
+      "song": "PinkPantheress & Ice Spice",
+      "singer": "Boy's a Liar Pt. 2",
+      "title": "PinkPantheress & Ice Spice - Boy's a Liar Pt. 2 (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-pinkpantheress-ice-spice-boy-s-a-liar-pt-2/PinkPantheress%20%26%20Ice%20Spice%20-%20Boy%27s%20a%20Liar%20Pt.%202%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-poison-every-rose-has-its-thorn",
       "song": "Poison",
       "singer": "Every Rose Has Its Thorn",
@@ -6828,6 +6868,62 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-sabrina-carpenter-espresso",
+      "song": "Sabrina Carpenter",
+      "singer": "Espresso",
+      "title": "Sabrina Carpenter - Espresso (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sabrina-carpenter-espresso/Sabrina%20Carpenter%20-%20Espresso%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sabrina-carpenter-manchild",
+      "song": "Sabrina Carpenter",
+      "singer": "Manchild",
+      "title": "Sabrina Carpenter - Manchild (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sabrina-carpenter-manchild/Sabrina%20Carpenter%20-%20Manchild%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sabrina-carpenter-please-please-please",
+      "song": "Sabrina Carpenter",
+      "singer": "Please Please Please",
+      "title": "Sabrina Carpenter - Please Please Please (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sabrina-carpenter-please-please-please/Sabrina%20Carpenter%20-%20Please%20Please%20Please%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sabrina-carpenter-taste",
+      "song": "Sabrina Carpenter",
+      "singer": "Taste",
+      "title": "Sabrina Carpenter - Taste (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sabrina-carpenter-taste/Sabrina%20Carpenter%20-%20Taste%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-saja-boys-soda-pop",
+      "song": "Saja Boys",
+      "singer": "Soda Pop",
+      "title": "Saja Boys - Soda Pop (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-saja-boys-soda-pop/Saja%20Boys%20-%20Soda%20Pop%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-silk-sonic-leave-the-door-open",
+      "song": "Silk Sonic",
+      "singer": "Leave the Door Open",
+      "title": "Silk Sonic - Leave the Door Open (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-silk-sonic-leave-the-door-open/Silk%20Sonic%20-%20Leave%20the%20Door%20Open%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-steve-lacy-bad-habit",
+      "song": "Steve Lacy",
+      "singer": "Bad Habit",
+      "title": "Steve Lacy - Bad Habit (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-steve-lacy-bad-habit/Steve%20Lacy%20-%20Bad%20Habit%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-steve-winwood-higher-love",
       "song": "Steve Winwood",
       "singer": "Higher Love",
@@ -6836,11 +6932,107 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-sza-kill-bill",
+      "song": "SZA",
+      "singer": "Kill Bill",
+      "title": "SZA - Kill Bill (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sza-kill-bill/SZA%20-%20Kill%20Bill%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sza-snooze",
+      "song": "SZA",
+      "singer": "Snooze",
+      "title": "SZA - Snooze (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sza-snooze/SZA%20-%20Snooze%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-tate-mcrae-greedy",
+      "song": "Tate McRae",
+      "singer": "Greedy",
+      "title": "Tate McRae - Greedy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-tate-mcrae-greedy/Tate%20McRae%20-%20Greedy%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-tate-mcrae-sports-car",
+      "song": "Tate McRae",
+      "singer": "Sports Car",
+      "title": "Tate McRae - Sports Car (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-tate-mcrae-sports-car/Tate%20McRae%20-%20Sports%20Car%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-anti-hero",
+      "song": "Taylor Swift",
+      "singer": "Anti-Hero",
+      "title": "Taylor Swift - Anti-Hero (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-anti-hero/Taylor%20Swift%20-%20Anti-Hero%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-featuring-post-malone-fortnight",
+      "song": "Taylor Swift featuring Post Malone",
+      "singer": "Fortnight",
+      "title": "Taylor Swift featuring Post Malone - Fortnight (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-featuring-post-malone-fortnight/Taylor%20Swift%20featuring%20Post%20Malone%20-%20Fortnight%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-i-knew-it-i-knew-you",
+      "song": "Taylor Swift",
+      "singer": "I Knew It, I Knew You",
+      "title": "Taylor Swift - I Knew It, I Knew You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-i-knew-it-i-knew-you/Taylor%20Swift%20-%20I%20Knew%20It%2C%20I%20Knew%20You%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-taylor-swift-is-it-over-now",
       "song": "Taylor Swift",
       "singer": "Is It Over Now",
       "title": "Taylor Swift - Is It Over Now (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-taylor-swift-is-it-over-now/Taylor%20Swift%20-%20Is%20It%20Over%20Now%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-opalite",
+      "song": "Taylor Swift",
+      "singer": "Opalite",
+      "title": "Taylor Swift - Opalite (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-opalite/Taylor%20Swift%20-%20Opalite%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-patient-zero",
+      "song": "Taylor Swift",
+      "singer": "Patient Zero",
+      "title": "Taylor Swift - Patient Zero (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-patient-zero/Taylor%20Swift%20-%20Patient%20Zero%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-the-fate-of-ophelia",
+      "song": "Taylor Swift",
+      "singer": "The Fate of Ophelia",
+      "title": "Taylor Swift - The Fate of Ophelia (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-the-fate-of-ophelia/Taylor%20Swift%20-%20The%20Fate%20of%20Ophelia%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-willow",
+      "song": "Taylor Swift",
+      "singer": "Willow",
+      "title": "Taylor Swift - Willow (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-willow/Taylor%20Swift%20-%20Willow%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-teddy-swims-lose-control",
+      "song": "Teddy Swims",
+      "singer": "Lose Control",
+      "title": "Teddy Swims - Lose Control (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-teddy-swims-lose-control/Teddy%20Swims%20-%20Lose%20Control%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6900,6 +7092,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-tyla-water",
+      "song": "Tyla",
+      "singer": "Water",
+      "title": "Tyla - Water (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-tyla-water/Tyla%20-%20Water%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-u2-i-still-haven-t-found-what-i-m-looking-for",
       "song": "U2",
       "singer": "I Still Haven't Found What I'm Looking For",
@@ -6916,6 +7116,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-u2-with-or-without-you",
+      "song": "U2",
+      "singer": "With or Without You",
+      "title": "U2 - With or Without You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-u2-with-or-without-you/U2%20-%20With%20or%20Without%20You%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-usher-ft-pitbull-dj-got-us-fallin-in-love",
       "song": "Usher ft. Pitbull",
       "singer": "DJ Got Us Fallin' in Love",
@@ -6924,11 +7132,35 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-walker-hayes-fancy-like",
+      "song": "Walker Hayes",
+      "singer": "Fancy Like",
+      "title": "Walker Hayes - Fancy Like (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-walker-hayes-fancy-like/Walker%20Hayes%20-%20Fancy%20Like%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-whitney-houston-i-wanna-dance-with-somebody",
       "song": "Whitney Houston",
       "singer": "I Wanna Dance with Somebody",
       "title": "Whitney Houston - I Wanna Dance with Somebody (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-whitney-houston-i-wanna-dance-with-somebody/Whitney%20Houston%20-%20I%20Wanna%20Dance%20with%20Somebody%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-zach-bryan-featuring-kacey-musgraves-i-remember-everything",
+      "song": "Zach Bryan featuring Kacey Musgraves",
+      "singer": "I Remember Everything",
+      "title": "Zach Bryan featuring Kacey Musgraves - I Remember Everything (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-zach-bryan-featuring-kacey-musgraves-i-remember-everything/Zach%20Bryan%20featuring%20Kacey%20Musgraves%20-%20I%20Remember%20Everything%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-zach-bryan-something-in-the-orange",
+      "song": "Zach Bryan",
+      "singer": "Something in the Orange",
+      "title": "Zach Bryan - Something in the Orange (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-zach-bryan-something-in-the-orange/Zach%20Bryan%20-%20Something%20in%20the%20Orange%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     }
   ]
