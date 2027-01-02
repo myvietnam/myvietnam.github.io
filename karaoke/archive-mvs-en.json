@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-02",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 825,
+  "count": 843,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6452,6 +6452,30 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-chicago-look-away",
+      "song": "Chicago",
+      "singer": "Look Away",
+      "title": "Chicago - Look Away (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-chicago-look-away/Chicago%20-%20Look%20Away%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-color-me-badd-i-wanna-sex-you-up",
+      "song": "Color Me Badd",
+      "singer": "I Wanna Sex You Up",
+      "title": "Color Me Badd - I Wanna Sex You Up (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-color-me-badd-i-wanna-sex-you-up/Color%20Me%20Badd%20-%20I%20Wanna%20Sex%20You%20Up%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-def-leppard-love-bites",
+      "song": "Def Leppard",
+      "singer": "Love Bites",
+      "title": "Def Leppard - Love Bites (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-def-leppard-love-bites/Def%20Leppard%20-%20Love%20Bites%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-dionne-friends-that-s-what-friends-are-for",
       "song": "Dionne & Friends",
       "singer": "That's What Friends Are For",
@@ -6492,6 +6516,22 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-fine-young-cannibals-she-drives-me-crazy",
+      "song": "Fine Young Cannibals",
+      "singer": "She Drives Me Crazy",
+      "title": "Fine Young Cannibals - She Drives Me Crazy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-fine-young-cannibals-she-drives-me-crazy/Fine%20Young%20Cannibals%20-%20She%20Drives%20Me%20Crazy%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-foreigner-i-want-to-know-what-love-is",
+      "song": "Foreigner",
+      "singer": "I Want to Know What Love Is",
+      "title": "Foreigner - I Want to Know What Love Is (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-foreigner-i-want-to-know-what-love-is/Foreigner%20-%20I%20Want%20to%20Know%20What%20Love%20Is%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-glass-animals-heat-waves",
       "song": "Glass Animals",
       "singer": "Heat Waves",
@@ -6505,6 +6545,14 @@
       "singer": "I Will Survive",
       "title": "Gloria Gaynor - I Will Survive (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-gloria-gaynor-i-will-survive/Gloria%20Gaynor%20-%20I%20Will%20Survive%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-guns-n-roses-paradise-city",
+      "song": "Guns N' Roses",
+      "singer": "Paradise City",
+      "title": "Guns N' Roses - Paradise City (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-guns-n-roses-paradise-city/Guns%20N%27%20Roses%20-%20Paradise%20City%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6524,6 +6572,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-inxs-never-tear-us-apart",
+      "song": "INXS",
+      "singer": "Never Tear Us Apart",
+      "title": "INXS - Never Tear Us Apart (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-inxs-never-tear-us-apart/INXS%20-%20Never%20Tear%20Us%20Apart%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-jay-z-featuring-alicia-keys-empire-state-of-mind",
       "song": "Jay-Z featuring Alicia Keys",
       "singer": "Empire State of Mind",
@@ -6540,11 +6596,35 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-lionel-richie-all-night-long-all-night",
+      "song": "Lionel Richie",
+      "singer": "All Night Long (All Night)",
+      "title": "Lionel Richie - All Night Long (All Night) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lionel-richie-all-night-long-all-night/Lionel%20Richie%20-%20All%20Night%20Long%20%28All%20Night%29%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-lukas-graham-7-years",
       "song": "Lukas Graham",
       "singer": "7 Years",
       "title": "Lukas Graham - 7 Years (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-lukas-graham-7-years/Lukas%20Graham%20-%207%20Years%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-michael-jackson-man-in-the-mirror",
+      "song": "Michael Jackson",
+      "singer": "Man in the Mirror",
+      "title": "Michael Jackson - Man in the Mirror (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-michael-jackson-man-in-the-mirror/Michael%20Jackson%20-%20Man%20in%20the%20Mirror%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-michael-jackson-smooth-criminal",
+      "song": "Michael Jackson",
+      "singer": "Smooth Criminal",
+      "title": "Michael Jackson - Smooth Criminal (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-michael-jackson-smooth-criminal/Michael%20Jackson%20-%20Smooth%20Criminal%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6556,11 +6636,27 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-paula-abdul-straight-up",
+      "song": "Paula Abdul",
+      "singer": "Straight Up",
+      "title": "Paula Abdul - Straight Up (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-paula-abdul-straight-up/Paula%20Abdul%20-%20Straight%20Up%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-phil-collins-sussudio",
       "song": "Phil Collins",
       "singer": "Sussudio",
       "title": "Phil Collins - Sussudio (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-phil-collins-sussudio/Phil%20Collins%20-%20Sussudio%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-prince-purple-rain",
+      "song": "Prince",
+      "singer": "Purple Rain",
+      "title": "Prince - Purple Rain (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-prince-purple-rain/Prince%20-%20Purple%20Rain%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6588,11 +6684,59 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-taylor-swift-is-it-over-now",
+      "song": "Taylor Swift",
+      "singer": "Is It Over Now",
+      "title": "Taylor Swift - Is It Over Now (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-is-it-over-now/Taylor%20Swift%20-%20Is%20It%20Over%20Now%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-beach-boys-kokomo",
+      "song": "The Beach Boys",
+      "singer": "Kokomo",
+      "title": "The Beach Boys - Kokomo (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-beach-boys-kokomo/The%20Beach%20Boys%20-%20Kokomo%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-black-eyed-peas-where-is-the-love",
+      "song": "The Black Eyed Peas",
+      "singer": "Where Is the Love",
+      "title": "The Black Eyed Peas - Where Is the Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-black-eyed-peas-where-is-the-love/The%20Black%20Eyed%20Peas%20-%20Where%20Is%20the%20Love%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-carpenters-they-long-to-be-close-to-you",
+      "song": "The Carpenters",
+      "singer": "(They Long to Be) Close to You",
+      "title": "The Carpenters - (They Long to Be) Close to You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-carpenters-they-long-to-be-close-to-you/The%20Carpenters%20-%20%28They%20Long%20to%20Be%29%20Close%20to%20You%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-human-league-don-t-you-want-me",
+      "song": "The Human League",
+      "singer": "Don't You Want Me",
+      "title": "The Human League - Don't You Want Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-human-league-don-t-you-want-me/The%20Human%20League%20-%20Don%27t%20You%20Want%20Me%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-the-weeknd-take-my-breath",
       "song": "The Weeknd",
       "singer": "Take My Breath",
       "title": "The Weeknd - Take My Breath (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-the-weeknd-take-my-breath/The%20Weeknd%20-%20Take%20My%20Breath%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-tracy-chapman-fast-car",
+      "song": "Tracy Chapman",
+      "singer": "Fast Car",
+      "title": "Tracy Chapman - Fast Car (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-tracy-chapman-fast-car/Tracy%20Chapman%20-%20Fast%20Car%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
