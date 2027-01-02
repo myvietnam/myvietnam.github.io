@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 803,
+  "count": 825,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6426,6 +6426,182 @@
       "title": "Rod Stewart - Da Ya Think I'm Sexy (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-rod-stewart-da-ya-think-i-m-sexy/Rod%20Stewart%20-%20Da%20Ya%20Think%20I%27m%20Sexy%20%28Karaoke%29.mp4",
       "added": "2026-12-31"
+    },
+    {
+      "id": "en-karaoke-brandy-monica-the-boy-is-mine",
+      "song": "Brandy & Monica",
+      "singer": "The Boy Is Mine",
+      "title": "Brandy & Monica - The Boy Is Mine (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-brandy-monica-the-boy-is-mine/Brandy%20%26%20Monica%20-%20The%20Boy%20Is%20Mine%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-bryan-adams-summer-of-69",
+      "song": "Bryan Adams",
+      "singer": "Summer of '69",
+      "title": "Bryan Adams - Summer of '69 (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bryan-adams-summer-of-69/Bryan%20Adams%20-%20Summer%20of%20%2769%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-celine-dion-my-heart-will-go-on",
+      "song": "Celine Dion",
+      "singer": "My Heart Will Go On",
+      "title": "Celine Dion - My Heart Will Go On (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-celine-dion-my-heart-will-go-on/Celine%20Dion%20-%20My%20Heart%20Will%20Go%20On%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-dionne-friends-that-s-what-friends-are-for",
+      "song": "Dionne & Friends",
+      "singer": "That's What Friends Are For",
+      "title": "Dionne & Friends - That's What Friends Are For (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dionne-friends-that-s-what-friends-are-for/Dionne%20%26%20Friends%20-%20That%27s%20What%20Friends%20Are%20For%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-dire-straits-money-for-nothing",
+      "song": "Dire Straits",
+      "singer": "Money for Nothing",
+      "title": "Dire Straits - Money for Nothing (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-dire-straits-money-for-nothing/Dire%20Straits%20-%20Money%20for%20Nothing%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-ed-sheeran-the-a-team",
+      "song": "Ed Sheeran",
+      "singer": "The A Team",
+      "title": "Ed Sheeran - The A Team (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-ed-sheeran-the-a-team/Ed%20Sheeran%20-%20The%20A%20Team%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-elton-john-and-dua-lipa-cold-heart-pnau-remix",
+      "song": "Elton John and Dua Lipa",
+      "singer": "Cold Heart (Pnau Remix)",
+      "title": "Elton John and Dua Lipa - Cold Heart (Pnau Remix) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-elton-john-and-dua-lipa-cold-heart-pnau-remix/Elton%20John%20and%20Dua%20Lipa%20-%20Cold%20Heart%20%28Pnau%20Remix%29%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-extreme-more-than-words",
+      "song": "Extreme",
+      "singer": "More Than Words",
+      "title": "Extreme - More Than Words (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-extreme-more-than-words/Extreme%20-%20More%20Than%20Words%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-glass-animals-heat-waves",
+      "song": "Glass Animals",
+      "singer": "Heat Waves",
+      "title": "Glass Animals - Heat Waves (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-glass-animals-heat-waves/Glass%20Animals%20-%20Heat%20Waves%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-gloria-gaynor-i-will-survive",
+      "song": "Gloria Gaynor",
+      "singer": "I Will Survive",
+      "title": "Gloria Gaynor - I Will Survive (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-gloria-gaynor-i-will-survive/Gloria%20Gaynor%20-%20I%20Will%20Survive%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-gwen-stefani-cool",
+      "song": "Gwen Stefani",
+      "singer": "Cool",
+      "title": "Gwen Stefani - Cool (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-gwen-stefani-cool/Gwen%20Stefani%20-%20Cool%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-house-of-pain-jump-around",
+      "song": "House of Pain",
+      "singer": "Jump Around",
+      "title": "House of Pain - Jump Around (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-house-of-pain-jump-around/House%20of%20Pain%20-%20Jump%20Around%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-jay-z-featuring-alicia-keys-empire-state-of-mind",
+      "song": "Jay-Z featuring Alicia Keys",
+      "singer": "Empire State of Mind",
+      "title": "Jay-Z featuring Alicia Keys - Empire State of Mind (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-jay-z-featuring-alicia-keys-empire-state-of-mind/Jay-Z%20featuring%20Alicia%20Keys%20-%20Empire%20State%20of%20Mind%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-katy-perry-hot-n-cold",
+      "song": "Katy Perry",
+      "singer": "Hot n Cold",
+      "title": "Katy Perry - Hot n Cold (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-katy-perry-hot-n-cold/Katy%20Perry%20-%20Hot%20n%20Cold%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-lukas-graham-7-years",
+      "song": "Lukas Graham",
+      "singer": "7 Years",
+      "title": "Lukas Graham - 7 Years (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lukas-graham-7-years/Lukas%20Graham%20-%207%20Years%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-nicky-youre-and-dazy-sunroof",
+      "song": "Nicky Youre and dazy",
+      "singer": "Sunroof",
+      "title": "Nicky Youre and dazy - Sunroof (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-nicky-youre-and-dazy-sunroof/Nicky%20Youre%20and%20dazy%20-%20Sunroof%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-phil-collins-sussudio",
+      "song": "Phil Collins",
+      "singer": "Sussudio",
+      "title": "Phil Collins - Sussudio (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-phil-collins-sussudio/Phil%20Collins%20-%20Sussudio%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-rihanna-diamonds",
+      "song": "Rihanna",
+      "singer": "Diamonds",
+      "title": "Rihanna - Diamonds (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-rihanna-diamonds/Rihanna%20-%20Diamonds%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-rihanna-pon-de-replay",
+      "song": "Rihanna",
+      "singer": "Pon de Replay",
+      "title": "Rihanna - Pon de Replay (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-rihanna-pon-de-replay/Rihanna%20-%20Pon%20de%20Replay%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-steve-winwood-higher-love",
+      "song": "Steve Winwood",
+      "singer": "Higher Love",
+      "title": "Steve Winwood - Higher Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-steve-winwood-higher-love/Steve%20Winwood%20-%20Higher%20Love%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-weeknd-take-my-breath",
+      "song": "The Weeknd",
+      "singer": "Take My Breath",
+      "title": "The Weeknd - Take My Breath (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-weeknd-take-my-breath/The%20Weeknd%20-%20Take%20My%20Breath%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-usher-ft-pitbull-dj-got-us-fallin-in-love",
+      "song": "Usher ft. Pitbull",
+      "singer": "DJ Got Us Fallin' in Love",
+      "title": "Usher ft. Pitbull - DJ Got Us Fallin' in Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-usher-ft-pitbull-dj-got-us-fallin-in-love/Usher%20ft.%20Pitbull%20-%20DJ%20Got%20Us%20Fallin%27%20in%20Love%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
     }
   ]
 }
