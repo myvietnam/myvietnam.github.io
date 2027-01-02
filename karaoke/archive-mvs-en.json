@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-02",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 895,
+  "count": 909,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6716,6 +6716,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-lady-gaga-bradley-cooper-shallow",
+      "song": "Lady Gaga & Bradley Cooper",
+      "singer": "Shallow",
+      "title": "Lady Gaga & Bradley Cooper - Shallow (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lady-gaga-bradley-cooper-shallow/Lady%20Gaga%20%26%20Bradley%20Cooper%20-%20Shallow%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-lionel-richie-all-night-long-all-night",
       "song": "Lionel Richie",
       "singer": "All Night Long (All Night)",
@@ -6745,6 +6753,14 @@
       "singer": "La Isla Bonita",
       "title": "Madonna - La Isla Bonita (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-madonna-la-isla-bonita/Madonna%20-%20La%20Isla%20Bonita%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-maroon-5-memories",
+      "song": "Maroon 5",
+      "singer": "Memories",
+      "title": "Maroon 5 - Memories (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-memories/Maroon%205%20-%20Memories%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6868,6 +6884,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-roddy-ricch-the-box",
+      "song": "Roddy Ricch",
+      "singer": "The Box",
+      "title": "Roddy Ricch - The Box (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-roddy-ricch-the-box/Roddy%20Ricch%20-%20The%20Box%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-sabrina-carpenter-espresso",
       "song": "Sabrina Carpenter",
       "singer": "Espresso",
@@ -6905,6 +6929,22 @@
       "singer": "Soda Pop",
       "title": "Saja Boys - Soda Pop (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-saja-boys-soda-pop/Saja%20Boys%20-%20Soda%20Pop%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sam-smith-normani-dancing-with-a-stranger",
+      "song": "Sam Smith & Normani",
+      "singer": "Dancing with a Stranger",
+      "title": "Sam Smith & Normani - Dancing with a Stranger (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sam-smith-normani-dancing-with-a-stranger/Sam%20Smith%20%26%20Normani%20-%20Dancing%20with%20a%20Stranger%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-shawn-mendes-camila-cabello-senorita",
+      "song": "Shawn Mendes & Camila Cabello",
+      "singer": "Senorita",
+      "title": "Shawn Mendes & Camila Cabello - Senorita (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-shawn-mendes-camila-cabello-senorita/Shawn%20Mendes%20%26%20Camila%20Cabello%20-%20Senorita%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6996,6 +7036,22 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-taylor-swift-look-what-you-made-me-do",
+      "song": "Taylor Swift",
+      "singer": "Look What You Made Me Do",
+      "title": "Taylor Swift - Look What You Made Me Do (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-look-what-you-made-me-do/Taylor%20Swift%20-%20Look%20What%20You%20Made%20Me%20Do%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-lover",
+      "song": "Taylor Swift",
+      "singer": "Lover",
+      "title": "Taylor Swift - Lover (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-lover/Taylor%20Swift%20-%20Lover%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-taylor-swift-opalite",
       "song": "Taylor Swift",
       "singer": "Opalite",
@@ -7025,6 +7081,14 @@
       "singer": "Willow",
       "title": "Taylor Swift - Willow (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-taylor-swift-willow/Taylor%20Swift%20-%20Willow%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-you-need-to-calm-down",
+      "song": "Taylor Swift",
+      "singer": "You Need to Calm Down",
+      "title": "Taylor Swift - You Need to Calm Down (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-you-need-to-calm-down/Taylor%20Swift%20-%20You%20Need%20to%20Calm%20Down%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7068,11 +7132,43 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-the-chainsmokers-coldplay-something-just-like-this",
+      "song": "The Chainsmokers & Coldplay",
+      "singer": "Something Just Like This",
+      "title": "The Chainsmokers & Coldplay - Something Just Like This (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-chainsmokers-coldplay-something-just-like-this/The%20Chainsmokers%20%26%20Coldplay%20-%20Something%20Just%20Like%20This%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-the-human-league-don-t-you-want-me",
       "song": "The Human League",
       "singer": "Don't You Want Me",
       "title": "The Human League - Don't You Want Me (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-the-human-league-don-t-you-want-me/The%20Human%20League%20-%20Don%27t%20You%20Want%20Me%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-weeknd-blinding-lights",
+      "song": "The Weeknd",
+      "singer": "Blinding Lights",
+      "title": "The Weeknd - Blinding Lights (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-weeknd-blinding-lights/The%20Weeknd%20-%20Blinding%20Lights%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-weeknd-ft-daft-punk-starboy",
+      "song": "The Weeknd ft. Daft Punk",
+      "singer": "Starboy",
+      "title": "The Weeknd ft. Daft Punk - Starboy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-weeknd-ft-daft-punk-starboy/The%20Weeknd%20ft.%20Daft%20Punk%20-%20Starboy%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-weeknd-save-your-tears",
+      "song": "The Weeknd",
+      "singer": "Save Your Tears",
+      "title": "The Weeknd - Save Your Tears (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-weeknd-save-your-tears/The%20Weeknd%20-%20Save%20Your%20Tears%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7089,6 +7185,14 @@
       "singer": "Fast Car",
       "title": "Tracy Chapman - Fast Car (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-tracy-chapman-fast-car/Tracy%20Chapman%20-%20Fast%20Car%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-travis-scott-ft-drake-sicko-mode",
+      "song": "Travis Scott ft. Drake",
+      "singer": "Sicko Mode",
+      "title": "Travis Scott ft. Drake - Sicko Mode (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-travis-scott-ft-drake-sicko-mode/Travis%20Scott%20ft.%20Drake%20-%20Sicko%20Mode%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7161,6 +7265,14 @@
       "singer": "Something in the Orange",
       "title": "Zach Bryan - Something in the Orange (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-zach-bryan-something-in-the-orange/Zach%20Bryan%20-%20Something%20in%20the%20Orange%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-zedd-maren-morris-grey-the-middle",
+      "song": "Zedd, Maren Morris & Grey",
+      "singer": "The Middle",
+      "title": "Zedd, Maren Morris & Grey - The Middle (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-zedd-maren-morris-grey-the-middle/Zedd%2C%20Maren%20Morris%20%26%20Grey%20-%20The%20Middle%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     }
   ]
