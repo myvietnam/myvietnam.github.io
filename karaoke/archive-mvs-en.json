@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-02",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 843,
+  "count": 866,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6428,6 +6428,38 @@
       "added": "2026-12-31"
     },
     {
+      "id": "en-karaoke-alice-cooper-school-s-out",
+      "song": "Alice Cooper",
+      "singer": "School's Out",
+      "title": "Alice Cooper - School's Out (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-alice-cooper-school-s-out/Alice%20Cooper%20-%20School%27s%20Out%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-bill-medley-jennifer-warnes-i-ve-had-the-time-of-my-life",
+      "song": "Bill Medley & Jennifer Warnes",
+      "singer": "(I've Had) The Time of My Life",
+      "title": "Bill Medley & Jennifer Warnes - (I've Had) The Time of My Life (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bill-medley-jennifer-warnes-i-ve-had-the-time-of-my-life/Bill%20Medley%20%26%20Jennifer%20Warnes%20-%20%28I%27ve%20Had%29%20The%20Time%20of%20My%20Life%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-bobby-mcferrin-don-t-worry-be-happy",
+      "song": "Bobby McFerrin",
+      "singer": "Don't Worry, Be Happy",
+      "title": "Bobby McFerrin - Don't Worry, Be Happy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bobby-mcferrin-don-t-worry-be-happy/Bobby%20McFerrin%20-%20Don%27t%20Worry%2C%20Be%20Happy%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-bon-jovi-wanted-dead-or-alive",
+      "song": "Bon Jovi",
+      "singer": "Wanted Dead or Alive",
+      "title": "Bon Jovi - Wanted Dead or Alive (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-bon-jovi-wanted-dead-or-alive/Bon%20Jovi%20-%20Wanted%20Dead%20or%20Alive%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-brandy-monica-the-boy-is-mine",
       "song": "Brandy & Monica",
       "singer": "The Boy Is Mine",
@@ -6476,6 +6508,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-def-leppard-pour-some-sugar-on-me",
+      "song": "Def Leppard",
+      "singer": "Pour Some Sugar on Me",
+      "title": "Def Leppard - Pour Some Sugar on Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-def-leppard-pour-some-sugar-on-me/Def%20Leppard%20-%20Pour%20Some%20Sugar%20on%20Me%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-dionne-friends-that-s-what-friends-are-for",
       "song": "Dionne & Friends",
       "singer": "That's What Friends Are For",
@@ -6489,6 +6529,14 @@
       "singer": "Money for Nothing",
       "title": "Dire Straits - Money for Nothing (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-dire-straits-money-for-nothing/Dire%20Straits%20-%20Money%20for%20Nothing%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-duran-duran-rio",
+      "song": "Duran Duran",
+      "singer": "Rio",
+      "title": "Duran Duran - Rio (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-duran-duran-rio/Duran%20Duran%20-%20Rio%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6532,6 +6580,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-george-michael-faith",
+      "song": "George Michael",
+      "singer": "Faith",
+      "title": "George Michael - Faith (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-george-michael-faith/George%20Michael%20-%20Faith%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-glass-animals-heat-waves",
       "song": "Glass Animals",
       "singer": "Heat Waves",
@@ -6556,6 +6612,22 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-guns-n-roses-sweet-child-o-mine",
+      "song": "Guns N' Roses",
+      "singer": "Sweet Child O' Mine",
+      "title": "Guns N' Roses - Sweet Child O' Mine (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-guns-n-roses-sweet-child-o-mine/Guns%20N%27%20Roses%20-%20Sweet%20Child%20O%27%20Mine%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-guns-n-roses-welcome-to-the-jungle",
+      "song": "Guns N' Roses",
+      "singer": "Welcome to the Jungle",
+      "title": "Guns N' Roses - Welcome to the Jungle (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-guns-n-roses-welcome-to-the-jungle/Guns%20N%27%20Roses%20-%20Welcome%20to%20the%20Jungle%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-gwen-stefani-cool",
       "song": "Gwen Stefani",
       "singer": "Cool",
@@ -6564,11 +6636,27 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-heart-alone",
+      "song": "Heart",
+      "singer": "Alone",
+      "title": "Heart - Alone (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-heart-alone/Heart%20-%20Alone%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-house-of-pain-jump-around",
       "song": "House of Pain",
       "singer": "Jump Around",
       "title": "House of Pain - Jump Around (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-house-of-pain-jump-around/House%20of%20Pain%20-%20Jump%20Around%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-inxs-need-you-tonight",
+      "song": "INXS",
+      "singer": "Need You Tonight",
+      "title": "INXS - Need You Tonight (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-inxs-need-you-tonight/INXS%20-%20Need%20You%20Tonight%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6596,6 +6684,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-kim-carnes-bette-davis-eyes",
+      "song": "Kim Carnes",
+      "singer": "Bette Davis Eyes",
+      "title": "Kim Carnes - Bette Davis Eyes (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-kim-carnes-bette-davis-eyes/Kim%20Carnes%20-%20Bette%20Davis%20Eyes%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-lionel-richie-all-night-long-all-night",
       "song": "Lionel Richie",
       "singer": "All Night Long (All Night)",
@@ -6612,6 +6708,22 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-madonna-la-isla-bonita",
+      "song": "Madonna",
+      "singer": "La Isla Bonita",
+      "title": "Madonna - La Isla Bonita (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-madonna-la-isla-bonita/Madonna%20-%20La%20Isla%20Bonita%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-michael-jackson-bad",
+      "song": "Michael Jackson",
+      "singer": "Bad",
+      "title": "Michael Jackson - Bad (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-michael-jackson-bad/Michael%20Jackson%20-%20Bad%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-michael-jackson-man-in-the-mirror",
       "song": "Michael Jackson",
       "singer": "Man in the Mirror",
@@ -6625,6 +6737,22 @@
       "singer": "Smooth Criminal",
       "title": "Michael Jackson - Smooth Criminal (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-michael-jackson-smooth-criminal/Michael%20Jackson%20-%20Smooth%20Criminal%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-michael-jackson-the-way-you-make-me-feel",
+      "song": "Michael Jackson",
+      "singer": "The Way You Make Me Feel",
+      "title": "Michael Jackson - The Way You Make Me Feel (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-michael-jackson-the-way-you-make-me-feel/Michael%20Jackson%20-%20The%20Way%20You%20Make%20Me%20Feel%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-neil-diamond-song-sung-blue",
+      "song": "Neil Diamond",
+      "singer": "Song Sung Blue",
+      "title": "Neil Diamond - Song Sung Blue (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-neil-diamond-song-sung-blue/Neil%20Diamond%20-%20Song%20Sung%20Blue%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6652,11 +6780,35 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-poison-every-rose-has-its-thorn",
+      "song": "Poison",
+      "singer": "Every Rose Has Its Thorn",
+      "title": "Poison - Every Rose Has Its Thorn (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-poison-every-rose-has-its-thorn/Poison%20-%20Every%20Rose%20Has%20Its%20Thorn%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-prince-purple-rain",
       "song": "Prince",
       "singer": "Purple Rain",
       "title": "Prince - Purple Rain (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-prince-purple-rain/Prince%20-%20Purple%20Rain%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-queen-you-re-my-best-friend",
+      "song": "Queen",
+      "singer": "You're My Best Friend",
+      "title": "Queen - You're My Best Friend (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-queen-you-re-my-best-friend/Queen%20-%20You%27re%20My%20Best%20Friend%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-rick-astley-never-gonna-give-you-up",
+      "song": "Rick Astley",
+      "singer": "Never Gonna Give You Up",
+      "title": "Rick Astley - Never Gonna Give You Up (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-rick-astley-never-gonna-give-you-up/Rick%20Astley%20-%20Never%20Gonna%20Give%20You%20Up%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6689,6 +6841,14 @@
       "singer": "Is It Over Now",
       "title": "Taylor Swift - Is It Over Now (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-taylor-swift-is-it-over-now/Taylor%20Swift%20-%20Is%20It%20Over%20Now%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-bangles-manic-monday",
+      "song": "The Bangles",
+      "singer": "Manic Monday",
+      "title": "The Bangles - Manic Monday (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-bangles-manic-monday/The%20Bangles%20-%20Manic%20Monday%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6740,11 +6900,35 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-u2-i-still-haven-t-found-what-i-m-looking-for",
+      "song": "U2",
+      "singer": "I Still Haven't Found What I'm Looking For",
+      "title": "U2 - I Still Haven't Found What I'm Looking For (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-u2-i-still-haven-t-found-what-i-m-looking-for/U2%20-%20I%20Still%20Haven%27t%20Found%20What%20I%27m%20Looking%20For%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-u2-where-the-streets-have-no-name",
+      "song": "U2",
+      "singer": "Where the Streets Have No Name",
+      "title": "U2 - Where the Streets Have No Name (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-u2-where-the-streets-have-no-name/U2%20-%20Where%20the%20Streets%20Have%20No%20Name%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-usher-ft-pitbull-dj-got-us-fallin-in-love",
       "song": "Usher ft. Pitbull",
       "singer": "DJ Got Us Fallin' in Love",
       "title": "Usher ft. Pitbull - DJ Got Us Fallin' in Love (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-usher-ft-pitbull-dj-got-us-fallin-in-love/Usher%20ft.%20Pitbull%20-%20DJ%20Got%20Us%20Fallin%27%20in%20Love%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-whitney-houston-i-wanna-dance-with-somebody",
+      "song": "Whitney Houston",
+      "singer": "I Wanna Dance with Somebody",
+      "title": "Whitney Houston - I Wanna Dance with Somebody (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-whitney-houston-i-wanna-dance-with-somebody/Whitney%20Houston%20-%20I%20Wanna%20Dance%20with%20Somebody%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     }
   ]
