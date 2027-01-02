@@ -1,6 +1,31 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "francesco-napoli-balla-balla-italian-hit-connection-1987",
+      "title": "FRANCESCO NAPOLI — BALLA BALLA (ITALIAN HIT CONNECTION) (1987)",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-francesco-napoli-balla-balla-italian-hit-connection-1987/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-francesco-napoli-balla-balla-italian-hit-connection-1987",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-francesco-napoli-balla-balla-italian-hit-connection-1987/track-01.wav"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-francesco-napoli-balla-balla-italian-hit-connection-1987/track-02.wav"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-francesco-napoli-balla-balla-italian-hit-connection-1987/track-03.wav"
+        }
+      ],
+      "originalTitle": "FRANCESCO NAPOLI — BALLA BALLA (ITALIAN HIT CONNECTION) (1987)."
+    },
+    {
       "id": "deep-purple-best-of-ii",
       "title": "Deep Purple — Best Of II",
       "creator": "Various Artists",
