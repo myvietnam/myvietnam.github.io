@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-02",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 981,
+  "count": 1006,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6828,6 +6828,54 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-madonna-take-a-bow",
+      "song": "Madonna",
+      "singer": "Take a Bow",
+      "title": "Madonna - Take a Bow (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-madonna-take-a-bow/Madonna%20-%20Take%20a%20Bow%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-madonna-vogue",
+      "song": "Madonna",
+      "singer": "Vogue",
+      "title": "Madonna - Vogue (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-madonna-vogue/Madonna%20-%20Vogue%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-mariah-carey-boyz-ii-men-one-sweet-day",
+      "song": "Mariah Carey & Boyz II Men",
+      "singer": "One Sweet Day",
+      "title": "Mariah Carey & Boyz II Men - One Sweet Day (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-mariah-carey-boyz-ii-men-one-sweet-day/Mariah%20Carey%20%26%20Boyz%20II%20Men%20-%20One%20Sweet%20Day%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-mariah-carey-dreamlover",
+      "song": "Mariah Carey",
+      "singer": "Dreamlover",
+      "title": "Mariah Carey - Dreamlover (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-mariah-carey-dreamlover/Mariah%20Carey%20-%20Dreamlover%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-mariah-carey-fantasy",
+      "song": "Mariah Carey",
+      "singer": "Fantasy",
+      "title": "Mariah Carey - Fantasy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-mariah-carey-fantasy/Mariah%20Carey%20-%20Fantasy%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-mariah-carey-vision-of-love",
+      "song": "Mariah Carey",
+      "singer": "Vision of Love",
+      "title": "Mariah Carey - Vision of Love (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-mariah-carey-vision-of-love/Mariah%20Carey%20-%20Vision%20of%20Love%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-mariah-carey-we-belong-together",
       "song": "Mariah Carey",
       "singer": "We Belong Together",
@@ -6849,6 +6897,14 @@
       "singer": "Memories",
       "title": "Maroon 5 - Memories (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-maroon-5-memories/Maroon%205%20-%20Memories%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-mc-hammer-u-can-t-touch-this",
+      "song": "MC Hammer",
+      "singer": "U Can't Touch This",
+      "title": "MC Hammer - U Can't Touch This (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-mc-hammer-u-can-t-touch-this/MC%20Hammer%20-%20U%20Can%27t%20Touch%20This%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7060,6 +7116,22 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-scorpions-wind-of-change",
+      "song": "Scorpions",
+      "singer": "Wind of Change",
+      "title": "Scorpions - Wind of Change (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-scorpions-wind-of-change/Scorpions%20-%20Wind%20of%20Change%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-seal-kiss-from-a-rose",
+      "song": "Seal",
+      "singer": "Kiss from a Rose",
+      "title": "Seal - Kiss from a Rose (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-seal-kiss-from-a-rose/Seal%20-%20Kiss%20from%20a%20Rose%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-sean-paul-get-busy",
       "song": "Sean Paul",
       "singer": "Get Busy",
@@ -7108,6 +7180,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-sheryl-crow-all-i-wanna-do",
+      "song": "Sheryl Crow",
+      "singer": "All I Wanna Do",
+      "title": "Sheryl Crow - All I Wanna Do (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sheryl-crow-all-i-wanna-do/Sheryl%20Crow%20-%20All%20I%20Wanna%20Do%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-sia-chandelier",
       "song": "Sia",
       "singer": "Chandelier",
@@ -7140,6 +7220,22 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-sinead-o-connor-nothing-compares-2-u",
+      "song": "Sinéad O'Connor",
+      "singer": "Nothing Compares 2 U",
+      "title": "Sinéad O'Connor - Nothing Compares 2 U (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sinead-o-connor-nothing-compares-2-u/Sin%C3%A9ad%20O%27Connor%20-%20Nothing%20Compares%202%20U%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sir-mix-a-lot-baby-got-back",
+      "song": "Sir Mix-a-Lot",
+      "singer": "Baby Got Back",
+      "title": "Sir Mix-a-Lot - Baby Got Back (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sir-mix-a-lot-baby-got-back/Sir%20Mix-a-Lot%20-%20Baby%20Got%20Back%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-smash-mouth-all-star",
       "song": "Smash Mouth",
       "singer": "All Star",
@@ -7161,6 +7257,14 @@
       "singer": "Chasing Cars",
       "title": "Snow Patrol - Chasing Cars (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-snow-patrol-chasing-cars/Snow%20Patrol%20-%20Chasing%20Cars%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-soul-asylum-runaway-train",
+      "song": "Soul Asylum",
+      "singer": "Runaway Train",
+      "title": "Soul Asylum - Runaway Train (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-soul-asylum-runaway-train/Soul%20Asylum%20-%20Runaway%20Train%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7196,11 +7300,27 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-stone-temple-pilots-plush",
+      "song": "Stone Temple Pilots",
+      "singer": "Plush",
+      "title": "Stone Temple Pilots - Plush (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-stone-temple-pilots-plush/Stone%20Temple%20Pilots%20-%20Plush%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-sugar-ray-every-morning",
       "song": "Sugar Ray",
       "singer": "Every Morning",
       "title": "Sugar Ray - Every Morning (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-sugar-ray-every-morning/Sugar%20Ray%20-%20Every%20Morning%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-swv-weak",
+      "song": "SWV",
+      "singer": "Weak",
+      "title": "SWV - Weak (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-swv-weak/SWV%20-%20Weak%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7217,6 +7337,14 @@
       "singer": "Snooze",
       "title": "SZA - Snooze (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-sza-snooze/SZA%20-%20Snooze%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-tag-team-whoomp-there-it-is",
+      "song": "Tag Team",
+      "singer": "Whoomp! (There It Is)",
+      "title": "Tag Team - Whoomp! (There It Is) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-tag-team-whoomp-there-it-is/Tag%20Team%20-%20Whoomp%21%20%28There%20It%20Is%29%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7460,6 +7588,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-the-cranberries-zombie",
+      "song": "The Cranberries",
+      "singer": "Zombie",
+      "title": "The Cranberries - Zombie (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-cranberries-zombie/The%20Cranberries%20-%20Zombie%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-the-fray-how-to-save-a-life",
       "song": "The Fray",
       "singer": "How to Save a Life",
@@ -7497,6 +7633,30 @@
       "singer": "Ho Hey",
       "title": "The Lumineers - Ho Hey (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-the-lumineers-ho-hey/The%20Lumineers%20-%20Ho%20Hey%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-notorious-b-i-g-big-poppa",
+      "song": "The Notorious B.I.G.",
+      "singer": "Big Poppa",
+      "title": "The Notorious B.I.G. - Big Poppa (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-notorious-b-i-g-big-poppa/The%20Notorious%20B.I.G.%20-%20Big%20Poppa%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-notorious-b-i-g-juicy",
+      "song": "The Notorious B.I.G.",
+      "singer": "Juicy",
+      "title": "The Notorious B.I.G. - Juicy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-notorious-b-i-g-juicy/The%20Notorious%20B.I.G.%20-%20Juicy%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-offspring-come-out-and-play",
+      "song": "The Offspring",
+      "singer": "Come Out and Play",
+      "title": "The Offspring - Come Out and Play (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-offspring-come-out-and-play/The%20Offspring%20-%20Come%20Out%20and%20Play%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7732,6 +7892,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-u2-one",
+      "song": "U2",
+      "singer": "One",
+      "title": "U2 - One (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-u2-one/U2%20-%20One%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-u2-where-the-streets-have-no-name",
       "song": "U2",
       "singer": "Where the Streets Have No Name",
@@ -7796,6 +7964,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-vanessa-williams-save-the-best-for-last",
+      "song": "Vanessa Williams",
+      "singer": "Save the Best for Last",
+      "title": "Vanessa Williams - Save the Best for Last (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-vanessa-williams-save-the-best-for-last/Vanessa%20Williams%20-%20Save%20the%20Best%20for%20Last%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-walker-hayes-fancy-like",
       "song": "Walker Hayes",
       "singer": "Fancy Like",
@@ -7804,11 +7980,35 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-warren-g-feat-nate-dogg-regulate",
+      "song": "Warren G feat. Nate Dogg",
+      "singer": "Regulate",
+      "title": "Warren G feat. Nate Dogg - Regulate (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-warren-g-feat-nate-dogg-regulate/Warren%20G%20feat.%20Nate%20Dogg%20-%20Regulate%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-whitney-houston-exhale-shoop-shoop",
+      "song": "Whitney Houston",
+      "singer": "Exhale (Shoop Shoop)",
+      "title": "Whitney Houston - Exhale (Shoop Shoop) (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-whitney-houston-exhale-shoop-shoop/Whitney%20Houston%20-%20Exhale%20%28Shoop%20Shoop%29%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-whitney-houston-i-wanna-dance-with-somebody",
       "song": "Whitney Houston",
       "singer": "I Wanna Dance with Somebody",
       "title": "Whitney Houston - I Wanna Dance with Somebody (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-whitney-houston-i-wanna-dance-with-somebody/Whitney%20Houston%20-%20I%20Wanna%20Dance%20with%20Somebody%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-whitney-houston-i-will-always-love-you",
+      "song": "Whitney Houston",
+      "singer": "I Will Always Love You",
+      "title": "Whitney Houston - I Will Always Love You (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-whitney-houston-i-will-always-love-you/Whitney%20Houston%20-%20I%20Will%20Always%20Love%20You%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
