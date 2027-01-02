@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-02",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 950,
+  "count": 981,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6796,6 +6796,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-madonna-frozen",
+      "song": "Madonna",
+      "singer": "Frozen",
+      "title": "Madonna - Frozen (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-madonna-frozen/Madonna%20-%20Frozen%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-madonna-hung-up",
       "song": "Madonna",
       "singer": "Hung Up",
@@ -6809,6 +6817,14 @@
       "singer": "La Isla Bonita",
       "title": "Madonna - La Isla Bonita (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-madonna-la-isla-bonita/Madonna%20-%20La%20Isla%20Bonita%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-madonna-ray-of-light",
+      "song": "Madonna",
+      "singer": "Ray of Light",
+      "title": "Madonna - Ray of Light (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-madonna-ray-of-light/Madonna%20-%20Ray%20of%20Light%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7036,11 +7052,51 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-sarah-mclachlan-building-a-mystery",
+      "song": "Sarah McLachlan",
+      "singer": "Building a Mystery",
+      "title": "Sarah McLachlan - Building a Mystery (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sarah-mclachlan-building-a-mystery/Sarah%20McLachlan%20-%20Building%20a%20Mystery%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sean-paul-get-busy",
+      "song": "Sean Paul",
+      "singer": "Get Busy",
+      "title": "Sean Paul - Get Busy (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sean-paul-get-busy/Sean%20Paul%20-%20Get%20Busy%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-shaggy-featuring-rik-rok-it-wasn-t-me",
+      "song": "Shaggy featuring Rik Rok",
+      "singer": "It Wasn't Me",
+      "title": "Shaggy featuring Rik Rok - It Wasn't Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-shaggy-featuring-rik-rok-it-wasn-t-me/Shaggy%20featuring%20Rik%20Rok%20-%20It%20Wasn%27t%20Me%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-shakira-featuring-wyclef-jean-hips-don-t-lie",
       "song": "Shakira featuring Wyclef Jean",
       "singer": "Hips Don't Lie",
       "title": "Shakira featuring Wyclef Jean - Hips Don't Lie (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-shakira-featuring-wyclef-jean-hips-don-t-lie/Shakira%20featuring%20Wyclef%20Jean%20-%20Hips%20Don%27t%20Lie%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-shania-twain-from-this-moment-on",
+      "song": "Shania Twain",
+      "singer": "From This Moment On",
+      "title": "Shania Twain - From This Moment On (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-shania-twain-from-this-moment-on/Shania%20Twain%20-%20From%20This%20Moment%20On%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-shania-twain-man-i-feel-like-a-woman",
+      "song": "Shania Twain",
+      "singer": "Man! I Feel Like a Woman!",
+      "title": "Shania Twain - Man! I Feel Like a Woman! (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-shania-twain-man-i-feel-like-a-woman/Shania%20Twain%20-%20Man%21%20I%20Feel%20Like%20a%20Woman%21%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7084,11 +7140,43 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-smash-mouth-all-star",
+      "song": "Smash Mouth",
+      "singer": "All Star",
+      "title": "Smash Mouth - All Star (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-smash-mouth-all-star/Smash%20Mouth%20-%20All%20Star%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-snoop-dogg-featuring-pharrell-williams-drop-it-like-it-s-hot",
+      "song": "Snoop Dogg featuring Pharrell Williams",
+      "singer": "Drop It Like It's Hot",
+      "title": "Snoop Dogg featuring Pharrell Williams - Drop It Like It's Hot (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-snoop-dogg-featuring-pharrell-williams-drop-it-like-it-s-hot/Snoop%20Dogg%20featuring%20Pharrell%20Williams%20-%20Drop%20It%20Like%20It%27s%20Hot%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-snow-patrol-chasing-cars",
       "song": "Snow Patrol",
       "singer": "Chasing Cars",
       "title": "Snow Patrol - Chasing Cars (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-snow-patrol-chasing-cars/Snow%20Patrol%20-%20Chasing%20Cars%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-spice-girls-spice-up-your-life",
+      "song": "Spice Girls",
+      "singer": "Spice Up Your Life",
+      "title": "Spice Girls - Spice Up Your Life (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-spice-girls-spice-up-your-life/Spice%20Girls%20-%20Spice%20Up%20Your%20Life%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-spice-girls-wannabe",
+      "song": "Spice Girls",
+      "singer": "Wannabe",
+      "title": "Spice Girls - Wannabe (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-spice-girls-wannabe/Spice%20Girls%20-%20Wannabe%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7105,6 +7193,14 @@
       "singer": "Higher Love",
       "title": "Steve Winwood - Higher Love (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-steve-winwood-higher-love/Steve%20Winwood%20-%20Higher%20Love%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sugar-ray-every-morning",
+      "song": "Sugar Ray",
+      "singer": "Every Morning",
+      "title": "Sugar Ray - Every Morning (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sugar-ray-every-morning/Sugar%20Ray%20-%20Every%20Morning%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7316,11 +7412,27 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-the-black-eyed-peas-shut-up",
+      "song": "The Black Eyed Peas",
+      "singer": "Shut Up",
+      "title": "The Black Eyed Peas - Shut Up (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-black-eyed-peas-shut-up/The%20Black%20Eyed%20Peas%20-%20Shut%20Up%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-the-black-eyed-peas-where-is-the-love",
       "song": "The Black Eyed Peas",
       "singer": "Where Is the Love",
       "title": "The Black Eyed Peas - Where Is the Love (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-the-black-eyed-peas-where-is-the-love/The%20Black%20Eyed%20Peas%20-%20Where%20Is%20the%20Love%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-calling-wherever-you-will-go",
+      "song": "The Calling",
+      "singer": "Wherever You Will Go",
+      "title": "The Calling - Wherever You Will Go (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-calling-wherever-you-will-go/The%20Calling%20-%20Wherever%20You%20Will%20Go%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7364,6 +7476,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-the-killers-mr-brightside",
+      "song": "The Killers",
+      "singer": "Mr. Brightside",
+      "title": "The Killers - Mr. Brightside (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-killers-mr-brightside/The%20Killers%20-%20Mr.%20Brightside%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-the-killers-when-you-were-young",
       "song": "The Killers",
       "singer": "When You Were Young",
@@ -7393,6 +7513,30 @@
       "singer": "Stickwitu",
       "title": "The Pussycat Dolls - Stickwitu (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-the-pussycat-dolls-stickwitu/The%20Pussycat%20Dolls%20-%20Stickwitu%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-smashing-pumpkins-1979",
+      "song": "The Smashing Pumpkins",
+      "singer": "1979",
+      "title": "The Smashing Pumpkins - 1979 (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-smashing-pumpkins-1979/The%20Smashing%20Pumpkins%20-%201979%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-strokes-last-nite",
+      "song": "The Strokes",
+      "singer": "Last Nite",
+      "title": "The Strokes - Last Nite (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-strokes-last-nite/The%20Strokes%20-%20Last%20Nite%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-verve-bitter-sweet-symphony",
+      "song": "The Verve",
+      "singer": "Bitter Sweet Symphony",
+      "title": "The Verve - Bitter Sweet Symphony (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-verve-bitter-sweet-symphony/The%20Verve%20-%20Bitter%20Sweet%20Symphony%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7468,6 +7612,22 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-the-white-stripes-seven-nation-army",
+      "song": "The White Stripes",
+      "singer": "Seven Nation Army",
+      "title": "The White Stripes - Seven Nation Army (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-white-stripes-seven-nation-army/The%20White%20Stripes%20-%20Seven%20Nation%20Army%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-third-eye-blind-semi-charmed-life",
+      "song": "Third Eye Blind",
+      "singer": "Semi-Charmed Life",
+      "title": "Third Eye Blind - Semi-Charmed Life (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-third-eye-blind-semi-charmed-life/Third%20Eye%20Blind%20-%20Semi-Charmed%20Life%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-timbaland-featuring-onerepublic-apologize",
       "song": "Timbaland featuring OneRepublic",
       "singer": "Apologize",
@@ -7476,11 +7636,51 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-tlc-no-scrubs",
+      "song": "TLC",
+      "singer": "No Scrubs",
+      "title": "TLC - No Scrubs (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-tlc-no-scrubs/TLC%20-%20No%20Scrubs%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-tlc-waterfalls",
+      "song": "TLC",
+      "singer": "Waterfalls",
+      "title": "TLC - Waterfalls (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-tlc-waterfalls/TLC%20-%20Waterfalls%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-toni-braxton-un-break-my-heart",
+      "song": "Toni Braxton",
+      "singer": "Un-Break My Heart",
+      "title": "Toni Braxton - Un-Break My Heart (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-toni-braxton-un-break-my-heart/Toni%20Braxton%20-%20Un-Break%20My%20Heart%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-tracy-chapman-fast-car",
       "song": "Tracy Chapman",
       "singer": "Fast Car",
       "title": "Tracy Chapman - Fast Car (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-tracy-chapman-fast-car/Tracy%20Chapman%20-%20Fast%20Car%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-tracy-chapman-give-me-one-reason",
+      "song": "Tracy Chapman",
+      "singer": "Give Me One Reason",
+      "title": "Tracy Chapman - Give Me One Reason (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-tracy-chapman-give-me-one-reason/Tracy%20Chapman%20-%20Give%20Me%20One%20Reason%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-train-drops-of-jupiter",
+      "song": "Train",
+      "singer": "Drops of Jupiter",
+      "title": "Train - Drops of Jupiter (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-train-drops-of-jupiter/Train%20-%20Drops%20of%20Jupiter%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7516,6 +7716,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-u2-beautiful-day",
+      "song": "U2",
+      "singer": "Beautiful Day",
+      "title": "U2 - Beautiful Day (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-u2-beautiful-day/U2%20-%20Beautiful%20Day%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-u2-i-still-haven-t-found-what-i-m-looking-for",
       "song": "U2",
       "singer": "I Still Haven't Found What I'm Looking For",
@@ -7540,6 +7748,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-usher-alicia-keys-my-boo",
+      "song": "Usher & Alicia Keys",
+      "singer": "My Boo",
+      "title": "Usher & Alicia Keys - My Boo (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-usher-alicia-keys-my-boo/Usher%20%26%20Alicia%20Keys%20-%20My%20Boo%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-usher-featuring-lil-jon-ludacris-yeah",
       "song": "Usher featuring Lil Jon & Ludacris",
       "singer": "Yeah!",
@@ -7556,6 +7772,30 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-usher-nice-slow",
+      "song": "Usher",
+      "singer": "Nice & Slow",
+      "title": "Usher - Nice & Slow (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-usher-nice-slow/Usher%20-%20Nice%20%26%20Slow%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-usher-u-got-it-bad",
+      "song": "Usher",
+      "singer": "U Got It Bad",
+      "title": "Usher - U Got It Bad (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-usher-u-got-it-bad/Usher%20-%20U%20Got%20It%20Bad%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-vanessa-carlton-a-thousand-miles",
+      "song": "Vanessa Carlton",
+      "singer": "A Thousand Miles",
+      "title": "Vanessa Carlton - A Thousand Miles (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-vanessa-carlton-a-thousand-miles/Vanessa%20Carlton%20-%20A%20Thousand%20Miles%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-walker-hayes-fancy-like",
       "song": "Walker Hayes",
       "singer": "Fancy Like",
@@ -7569,6 +7809,14 @@
       "singer": "I Wanna Dance with Somebody",
       "title": "Whitney Houston - I Wanna Dance with Somebody (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-whitney-houston-i-wanna-dance-with-somebody/Whitney%20Houston%20-%20I%20Wanna%20Dance%20with%20Somebody%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-will-smith-men-in-black",
+      "song": "Will Smith",
+      "singer": "Men in Black",
+      "title": "Will Smith - Men in Black (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-will-smith-men-in-black/Will%20Smith%20-%20Men%20in%20Black%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
