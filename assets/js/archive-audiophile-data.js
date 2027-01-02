@@ -1,6 +1,79 @@
 window.ARCHIVE_AUDIOPHILE = {
   "releases": [
     {
+      "id": "deep-purple-best-of-ii",
+      "title": "Deep Purple — Best Of II",
+      "creator": "Various Artists",
+      "year": "",
+      "note": "",
+      "category": "quoc-te",
+      "cover": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/cover.jpg",
+      "item": "https://archive.org/details/vn-audiophile-deep-purple-best-of-ii",
+      "tracks": [
+        {
+          "title": "Track 01",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-01.flac"
+        },
+        {
+          "title": "Track 02",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-02.flac"
+        },
+        {
+          "title": "Track 03",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-03.flac"
+        },
+        {
+          "title": "Track 04",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-04.flac"
+        },
+        {
+          "title": "Track 05",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-05.flac"
+        },
+        {
+          "title": "Track 06",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-06.flac"
+        },
+        {
+          "title": "Track 07",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-07.flac"
+        },
+        {
+          "title": "Track 08",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-08.flac"
+        },
+        {
+          "title": "Track 09",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-09.flac"
+        },
+        {
+          "title": "Track 10",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-10.flac"
+        },
+        {
+          "title": "Track 11",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-11.flac"
+        },
+        {
+          "title": "Track 12",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-12.flac"
+        },
+        {
+          "title": "Track 13",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-13.flac"
+        },
+        {
+          "title": "Track 14",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-14.flac"
+        },
+        {
+          "title": "Track 15",
+          "src": "https://archive.org/download/vn-audiophile-deep-purple-best-of-ii/track-15.flac"
+        }
+      ],
+      "originalTitle": "Deep Purple — Best Of II."
+    },
+    {
       "id": "chia-se-voi-cac-bac-mot-kha-hay-cua-truong-vu-viet-tu-kbc",
       "title": "với các bác một Album khá hay của Trường Vũ, Viết từ KBC:",
       "creator": "Various Artists",
