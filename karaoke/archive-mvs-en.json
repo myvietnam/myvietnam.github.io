@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-02",
   "source": "archive.org account @pro_karaokesinger (prokaraokesinger@gmail.com), identifiers vn-karaoke-en-* and en-karaoke-* (1,000 famous English songs)",
-  "count": 909,
+  "count": 929,
   "items": [
     {
       "id": "en-karaoke-elvis-presley-are-you-lonesome-tonight",
@@ -6604,6 +6604,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-fun-some-nights",
+      "song": "fun.",
+      "singer": "Some Nights",
+      "title": "fun. - Some Nights (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-fun-some-nights/fun.%20-%20Some%20Nights%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-george-michael-faith",
       "song": "George Michael",
       "singer": "Faith",
@@ -6740,6 +6748,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-lorde-royals",
+      "song": "Lorde",
+      "singer": "Royals",
+      "title": "Lorde - Royals (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-lorde-royals/Lorde%20-%20Royals%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-lukas-graham-7-years",
       "song": "Lukas Graham",
       "singer": "7 Years",
@@ -6748,11 +6764,35 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-macklemore-ryan-lewis-ft-ray-dalton-can-t-hold-us",
+      "song": "Macklemore & Ryan Lewis ft. Ray Dalton",
+      "singer": "Can't Hold Us",
+      "title": "Macklemore & Ryan Lewis ft. Ray Dalton - Can't Hold Us (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-macklemore-ryan-lewis-ft-ray-dalton-can-t-hold-us/Macklemore%20%26%20Ryan%20Lewis%20ft.%20Ray%20Dalton%20-%20Can%27t%20Hold%20Us%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-macklemore-ryan-lewis-ft-wanz-thrift-shop",
+      "song": "Macklemore & Ryan Lewis ft. Wanz",
+      "singer": "Thrift Shop",
+      "title": "Macklemore & Ryan Lewis ft. Wanz - Thrift Shop (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-macklemore-ryan-lewis-ft-wanz-thrift-shop/Macklemore%20%26%20Ryan%20Lewis%20ft.%20Wanz%20-%20Thrift%20Shop%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-madonna-la-isla-bonita",
       "song": "Madonna",
       "singer": "La Isla Bonita",
       "title": "Madonna - La Isla Bonita (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-madonna-la-isla-bonita/Madonna%20-%20La%20Isla%20Bonita%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-maroon-5-animals",
+      "song": "Maroon 5",
+      "singer": "Animals",
+      "title": "Maroon 5 - Animals (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-maroon-5-animals/Maroon%205%20-%20Animals%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -6932,6 +6972,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-sam-smith-i-m-not-the-only-one",
+      "song": "Sam Smith",
+      "singer": "I'm Not the Only One",
+      "title": "Sam Smith - I'm Not the Only One (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sam-smith-i-m-not-the-only-one/Sam%20Smith%20-%20I%27m%20Not%20the%20Only%20One%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-sam-smith-normani-dancing-with-a-stranger",
       "song": "Sam Smith & Normani",
       "singer": "Dancing with a Stranger",
@@ -6940,11 +6988,51 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-sam-smith-stay-with-me",
+      "song": "Sam Smith",
+      "singer": "Stay With Me",
+      "title": "Sam Smith - Stay With Me (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sam-smith-stay-with-me/Sam%20Smith%20-%20Stay%20With%20Me%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sam-smith-writing-s-on-the-wall",
+      "song": "Sam Smith",
+      "singer": "Writing's on the Wall",
+      "title": "Sam Smith - Writing's on the Wall (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sam-smith-writing-s-on-the-wall/Sam%20Smith%20-%20Writing%27s%20on%20the%20Wall%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-shawn-mendes-camila-cabello-senorita",
       "song": "Shawn Mendes & Camila Cabello",
       "singer": "Senorita",
       "title": "Shawn Mendes & Camila Cabello - Senorita (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-shawn-mendes-camila-cabello-senorita/Shawn%20Mendes%20%26%20Camila%20Cabello%20-%20Senorita%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sia-chandelier",
+      "song": "Sia",
+      "singer": "Chandelier",
+      "title": "Sia - Chandelier (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sia-chandelier/Sia%20-%20Chandelier%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sia-elastic-heart",
+      "song": "Sia",
+      "singer": "Elastic Heart",
+      "title": "Sia - Elastic Heart (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sia-elastic-heart/Sia%20-%20Elastic%20Heart%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-sia-ft-sean-paul-cheap-thrills",
+      "song": "Sia ft. Sean Paul",
+      "singer": "Cheap Thrills",
+      "title": "Sia ft. Sean Paul - Cheap Thrills (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-sia-ft-sean-paul-cheap-thrills/Sia%20ft.%20Sean%20Paul%20-%20Cheap%20Thrills%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7012,6 +7100,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-taylor-swift-blank-space",
+      "song": "Taylor Swift",
+      "singer": "Blank Space",
+      "title": "Taylor Swift - Blank Space (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-blank-space/Taylor%20Swift%20-%20Blank%20Space%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-taylor-swift-featuring-post-malone-fortnight",
       "song": "Taylor Swift featuring Post Malone",
       "singer": "Fortnight",
@@ -7065,6 +7161,14 @@
       "singer": "Patient Zero",
       "title": "Taylor Swift - Patient Zero (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-taylor-swift-patient-zero/Taylor%20Swift%20-%20Patient%20Zero%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-taylor-swift-shake-it-off",
+      "song": "Taylor Swift",
+      "singer": "Shake It Off",
+      "title": "Taylor Swift - Shake It Off (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-taylor-swift-shake-it-off/Taylor%20Swift%20-%20Shake%20It%20Off%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7140,6 +7244,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-the-chainsmokers-ft-halsey-closer",
+      "song": "The Chainsmokers ft. Halsey",
+      "singer": "Closer",
+      "title": "The Chainsmokers ft. Halsey - Closer (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-chainsmokers-ft-halsey-closer/The%20Chainsmokers%20ft.%20Halsey%20-%20Closer%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-the-human-league-don-t-you-want-me",
       "song": "The Human League",
       "singer": "Don't You Want Me",
@@ -7153,6 +7265,30 @@
       "singer": "Blinding Lights",
       "title": "The Weeknd - Blinding Lights (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-the-weeknd-blinding-lights/The%20Weeknd%20-%20Blinding%20Lights%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-weeknd-can-t-feel-my-face",
+      "song": "The Weeknd",
+      "singer": "Can't Feel My Face",
+      "title": "The Weeknd - Can't Feel My Face (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-weeknd-can-t-feel-my-face/The%20Weeknd%20-%20Can%27t%20Feel%20My%20Face%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-weeknd-earned-it",
+      "song": "The Weeknd",
+      "singer": "Earned It",
+      "title": "The Weeknd - Earned It (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-weeknd-earned-it/The%20Weeknd%20-%20Earned%20It%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-the-weeknd-ft-daft-punk-i-feel-it-coming",
+      "song": "The Weeknd ft. Daft Punk",
+      "singer": "I Feel It Coming",
+      "title": "The Weeknd ft. Daft Punk - I Feel It Coming (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-weeknd-ft-daft-punk-i-feel-it-coming/The%20Weeknd%20ft.%20Daft%20Punk%20-%20I%20Feel%20It%20Coming%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7180,6 +7316,14 @@
       "added": "2027-01-02"
     },
     {
+      "id": "en-karaoke-the-weeknd-the-hills",
+      "song": "The Weeknd",
+      "singer": "The Hills",
+      "title": "The Weeknd - The Hills (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-the-weeknd-the-hills/The%20Weeknd%20-%20The%20Hills%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
       "id": "en-karaoke-tracy-chapman-fast-car",
       "song": "Tracy Chapman",
       "singer": "Fast Car",
@@ -7193,6 +7337,14 @@
       "singer": "Sicko Mode",
       "title": "Travis Scott ft. Drake - Sicko Mode (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-travis-scott-ft-drake-sicko-mode/Travis%20Scott%20ft.%20Drake%20-%20Sicko%20Mode%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-twenty-one-pilots-stressed-out",
+      "song": "Twenty One Pilots",
+      "singer": "Stressed Out",
+      "title": "Twenty One Pilots - Stressed Out (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-twenty-one-pilots-stressed-out/Twenty%20One%20Pilots%20-%20Stressed%20Out%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
@@ -7249,6 +7401,14 @@
       "singer": "I Wanna Dance with Somebody",
       "title": "Whitney Houston - I Wanna Dance with Somebody (Karaoke)",
       "mp4": "https://archive.org/download/en-karaoke-whitney-houston-i-wanna-dance-with-somebody/Whitney%20Houston%20-%20I%20Wanna%20Dance%20with%20Somebody%20%28Karaoke%29.mp4",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "en-karaoke-wiz-khalifa-ft-charlie-puth-see-you-again",
+      "song": "Wiz Khalifa ft. Charlie Puth",
+      "singer": "See You Again",
+      "title": "Wiz Khalifa ft. Charlie Puth - See You Again (Karaoke)",
+      "mp4": "https://archive.org/download/en-karaoke-wiz-khalifa-ft-charlie-puth-see-you-again/Wiz%20Khalifa%20ft.%20Charlie%20Puth%20-%20See%20You%20Again%20%28Karaoke%29.mp4",
       "added": "2027-01-02"
     },
     {
